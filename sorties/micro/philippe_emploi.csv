@@ -27,10 +27,10 @@ philippe,PHI-FIS-02,crise,938,0.02,-1.746
 philippe,PHI-FIS-02,prudent,1407,0.03,-1.746
 philippe,PHI-FIS-02,median,3552,0.076,-1.746
 philippe,PHI-FIS-02,optimiste,6667,0.142,-1.746
-philippe,PHI-SOC-01,crise,-59087,-1.508,-7.377
-philippe,PHI-SOC-01,prudent,-31371,-0.804,-7.377
-philippe,PHI-SOC-01,median,-12395,-0.318,-7.377
-philippe,PHI-SOC-01,optimiste,-8263,-0.212,-7.377
+philippe,PHI-SOC-01,crise,-59327,-1.514,-7.737
+philippe,PHI-SOC-01,prudent,-31499,-0.806,-7.737
+philippe,PHI-SOC-01,median,-12445,-0.319,-7.737
+philippe,PHI-SOC-01,optimiste,-8297,-0.213,-7.737
 philippe,PHI-SOC-06,crise,28422,0.266,2.343
 philippe,PHI-SOC-06,prudent,42633,0.398,2.343
 philippe,PHI-SOC-06,median,108164,1.01,2.343

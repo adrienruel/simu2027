@@ -3,7 +3,7 @@
 Chaque canal déclaré d'un programme (réformes de structure, logement, solde migratoire, IA, école, fraude) et chaque
 lecture commune (capitalisation lue comme celle de Retailleau) repose sur une lecture d'une mesure floue. Pour en
 montrer le poids, le programme est recalculé sans cette lecture, et l'on publie l'écart de solde primaire au statu
-quo, en points de PIB, avec et sans elle (scénario prudent, 2032 et 2037). Écrit docs/lectures_poids.md et
+quo, en points de PIB, avec et sans elle (scénario médian, 2032 et 2037). Écrit docs/lectures_poids.md et
 sorties/comparaison_lectures.csv.
 
     python -m outils.poids_lectures
@@ -21,8 +21,8 @@ ANNEES = (2032, 2037)
 
 
 def _sp(r, base, t):
-    return (r["prudent"][t]["solde_primaire"] / r["prudent"][t]["pib"]
-            - base["prudent"][t]["solde_primaire"] / base["prudent"][t]["pib"]) * 100
+    s = noyau.SCENARIO_REFERENCE
+    return (r[s][t]["solde_primaire"] / r[s][t]["pib"] - base[s][t]["solde_primaire"] / base[s][t]["pib"]) * 100
 
 
 def lectures(prog) -> list[tuple[str, str]]:
@@ -65,7 +65,7 @@ def main() -> list[dict]:
     from outils import trace
     trace.enregistrer(f, script="outils.poids_lectures")
     md = ["# Poids des lectures de programme (calculé le 16/11/2026, `python -m outils.poids_lectures`)", "",
-          "Écart de solde primaire au statu quo en 2037, scénario prudent, en points de PIB (+ = meilleur) : avec la",
+          "Écart de solde primaire au statu quo en 2037, scénario médian, en points de PIB (+ = meilleur) : avec la",
           "lecture, sans elle, et son poids. Une lecture est la traduction d'une mesure floue en paramètre du modèle",
           "(barème commun) ; celles qui pèsent le plus sont à faire valider en priorité.", "",
           "| Programme | Lecture | Avec | Sans | Poids 2037 | Statut |", "|---|---|---|---|---|---|"]

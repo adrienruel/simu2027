@@ -2,7 +2,7 @@
 
     python -m outils.export_incidence     # sorties/comparaison_incidence_entreprises.csv
 
-Une ligne par programme, année et décile (scénario prudent) : Md€ laissés aux entreprises (+) ou pris (−), arrivés
+Une ligne par programme, année et décile (scénario médian) : Md€ laissés aux entreprises (+) ou pris (−), arrivés
 aux ménages en salaires, en prix et en revenus des actionnaires (moteur/incidence_entreprises.py). Sans effet sur le
 solde publié."""
 from __future__ import annotations
