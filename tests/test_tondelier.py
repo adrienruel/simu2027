@@ -60,3 +60,20 @@ def test_mesures_sur_des_postes_connus(prog, p):
     # le programme creuse le déficit par rapport au statu quo dans le prudent
     base = sq.simuler(p)
     assert res["prudent"][2037]["solde_primaire"] < base["prudent"][2037]["solde_primaire"]
+
+
+def test_smic_regle_commune(prog, p):
+    """M6 (28/11/2026) : le SMIC de Tondelier passe par moteur/bibliotheque.smic ; la part des agents publics n'est
+    comptée que tant que la grille FP-02 (+10 % pour B et C, 2028-2032) ne la couvre pas."""
+    from moteur import bibliotheque as bib
+    s = prog.smic(p)
+    infl = p.val("inflation.base")["2027"]
+    r = bib.smic(p, prog.v("smic.smic_programme") / (1 + infl), prog.v("smic.diffusion_jusqu_a"),
+                 prog.v("smic.part_marge_absorbee"), prog.v("smic.valeur_emploi_chomeur"),
+                 smic_brut_mensuel_2026=prog.v("smic.smic_brut_mensuel_2026"))
+    assert s["prelevements"] == pytest.approx(r["prive"]["prelevements"])
+    assert s["public"]["hausse_cout"] > 0
+    h = s["hausse_brut_smic"]
+    assert prog.part_smic_public_hors_grille(2027, h) == pytest.approx(0.5)
+    assert 0 < prog.part_smic_public_hors_grille(2029, h) < 1
+    assert prog.part_smic_public_hors_grille(2031, h) == 0

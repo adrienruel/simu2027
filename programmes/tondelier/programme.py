@@ -6,7 +6,7 @@ Premier programme d'un autre candidat. Il se lit comme le statu quo + des mesure
   sa montée, et ce qu'il suit ensuite (PIB, pensions, successions, un bloc du statu quo…). Une dépense de
   rémunération publique (fp) rend une part en prélèvements (57 %, OpenFisca) ;
 - **mesures calculées** : hausse des rémunérations publiques (parts de masse par catégorie), retour à 62 ans (pensions
-  de toutes les générations avec le profil de départ à 62 ans, même calcul que le statu quo), SMIC à 2 000 € (table
+  de toutes les générations avec le profil de départ à 62 ans, même calcul que le statu quo), SMIC à 2 000 € (moteur/bibliotheque.smic, règle commune ; agents publics comptés tant que la grille FP-02 ne les couvre pas ; table
   OpenFisca de 2026 lue au salaire relevé : allègements nominalisés ; prélèvements, prime d'activité, IS, emplois
   perdus), génération sans tabac (population de l'Insee) ;
 - **effets macroéconomiques** : multiplicateur commun appliqué à l'impulsion budgétaire nette des mesures (même
@@ -125,71 +125,28 @@ class Tondelier:
         self._non_retraites[(p.jeton, s)] = {t: -v for t, v in det["retraites_en_plus"].items()}
         return det["pensions"]
 
-    def smic(self, p: Parametres) -> dict[str, float]:
-        """SMIC à 2 000 € brut (Md€ de 2026 à l'économie de 2029, effet plein) et emplois perdus, scénario par
-        scénario pour l'élasticité. Table OpenFisca de 2026 lue au salaire relevé : les allègements restent au barème
-        de 2026 (nominalisés), ce qui est la lecture du programme (p. 67)."""
-        from moteur.recettes.impot_salaires import effectifs_prive_2026
-        from moteur.systeme_actuel import _interp, _table_openfisca
-        T = _table_openfisca()
-        brut, cout = T["brut"], T["cout_du_travail"]
-        b_smic = self.v("smic.smic_brut_mensuel_2026") * 12
+    def smic(self, p: Parametres) -> dict:
+        """SMIC à 2 000 € brut (Md€ de 2026 à l'économie de 2029, effet plein) : moteur/bibliotheque.smic, la règle
+        commune (Mélenchon, Arthaud). Table OpenFisca de 2026 lue au salaire relevé : les allègements restent au
+        barème de 2026 (nominalisés, p. 67). Clés du privé au premier niveau (emplois perdus × élasticité dans le
+        programme), agents publics sous « public » (M6, 28/11/2026 : avant, code propre sans les agents publics)."""
+        from moteur import bibliotheque as bib
         infl27 = p.val("inflation.base")["2027"]
-        b_new = self.v("smic.smic_programme") * 12 / (1 + infl27)
-        plafond = self.v("smic.diffusion_jusqu_a") * b_new
-        taux_tva = p.val("systeme_actuel.taux_tva_moyen")
-        part_marge = self.v("smic.part_marge_absorbee")
-
-        def cout_de(b):
-            return _interp(b, brut, cout)
-
-        def brut_de(c):
-            return _interp(c, cout, brut)
-
-        def lev(c):  # prélèvements (cotisations, CSG, CRDS, IR) au coût c
-            return c - (_interp(c, cout, T["salaire_net"]) + _interp(c, cout, T["impot_revenu_restant_a_payer"]))
-
-        def net(c):
-            return _interp(c, cout, T["salaire_net"]) + _interp(c, cout, T["impot_revenu_restant_a_payer"])
-
-        def aides(c):
-            return _interp(c, cout, T["ppa"]) + _interp(c, cout, T["rsa"]) + _interp(c, cout, T["aide_logement"])
-        d = effectifs_prive_2026(p)
-        out = {"prelevements": 0.0, "aides": 0.0, "tva": 0.0, "is": 0.0, "hausse_cout": 0.0,
-               "emplois_ponderes": 0.0, "perte_par_emploi": 0.0, "salaries_touches": 0.0}
-        pertes = []
-        for c, n in zip(d.milieux, d.effectifs):
-            b = brut_de(c)
-            if b >= plafond:
-                continue
-            # distribution en salaire annuel : sous le SMIC annuel, temps partiel ou année incomplète, hausse
-            # proportionnelle (salaire horaire au SMIC) ; au-dessus, rattrapage du nouveau SMIC puis diffusion
-            # décroissante jusqu'au plafond
-            if b <= b_smic:
-                b2 = b * b_new / b_smic
-            else:
-                diff = (b_new - b_smic) * max(0.0, 1 - (b - b_smic) / (plafond - b_smic))
-                b2 = max(b + diff, b_new)
-            c2 = cout_de(b2)
-            dc = c2 - c
-            if dc <= 0:
-                continue
-            out["salaries_touches"] += n
-            out["prelevements"] += n * (lev(c2) - lev(c))
-            out["aides"] += n * (aides(c2) - aides(c))
-            out["tva"] += n * taux_tva * ((net(c2) + aides(c2)) - (net(c) + aides(c)))
-            out["is"] += -n * p.val("entreprises.retour_is_charges")["taux_is_effectif"] * p.val("entreprises.retour_is_charges")["part_employeurs_is"] * part_marge * dc
-            out["hausse_cout"] += n * dc
-            out["emplois_ponderes"] += n * dc / c  # × élasticité = emplois perdus
-            pertes.append((n * dc / c, lev(c2) + taux_tva * net(c2) + self.v("smic.valeur_emploi_chomeur"), c2))
-        poids = sum(x[0] for x in pertes)
-        out["perte_par_emploi"] = sum(x[0] * x[1] for x in pertes) / poids
-        out["cout_moyen_emploi_perdu"] = sum(x[0] * x[2] for x in pertes) / poids
-        out["hausse_brut_smic"] = b_new / b_smic - 1
-        out["hausse_cout_smic"] = cout_de(b_new) / cout_de(b_smic) - 1
-        for k in ("prelevements", "aides", "tva", "is", "hausse_cout"):
-            out[k] /= 1e9
+        r = bib.smic(p, self.v("smic.smic_programme") / (1 + infl27), self.v("smic.diffusion_jusqu_a"),
+                     self.v("smic.part_marge_absorbee"), self.v("smic.valeur_emploi_chomeur"),
+                     smic_brut_mensuel_2026=self.v("smic.smic_brut_mensuel_2026"))
+        out = {k: v for k, v in r["prive"].items() if k != "chocs"}
+        out.update(public=r["public"], hausse_brut_smic=r["hausse_brut_smic"], hausse_cout_smic=r["hausse_cout_smic"])
         return out
+
+    def part_smic_public_hors_grille(self, t: int, hausse_smic: float) -> float:
+        """Part de la hausse du SMIC des agents publics que FP-02 (+10 % pour les catégories B et C, montée de 2028 à
+        2032) ne couvre pas encore l'année t : max(0, 1 − 10 % × montée(t) / hausse du SMIC), SMIC à moitié en 2027.
+        Les agents touchés par le SMIC sont en catégorie C ou B : la grille, plus haute à plein effet, les rattrape
+        (pas de double compte)."""
+        x = {"debut": 2028, "plein": 2032, "_montant": 1.0, "moteur": "bloc:autres"}
+        couvert = 0.10 * (self._profil(x, t) if t >= 2028 else 0.0) / hausse_smic
+        return max(0.0, 1.0 - couvert) * (0.5 if t == 2027 else 1.0)
 
     def tabac(self, p: Parametres, s: str) -> dict[int, float]:
         """Part des adultes nés en 2014 ou après (génération sans tabac)."""
@@ -347,6 +304,19 @@ class Tondelier:
             liste.append(Mesure("PRE-01 — SMIC à 2 000 € : TVA sur les revenus en plus", "recettes", ser(smic["tva"])))
             liste.append(Mesure("PRE-01 — SMIC à 2 000 € : prime d'activité et aides en moins", "pauvrete", ser(smic["aides"])))
             liste.append(Mesure("PRE-01 — SMIC à 2 000 € : IS sur les marges réduites", "recettes", ser(smic["is"])))
+            # agents publics (règle commune, bibliotheque.smic) : seulement la part que FP-02 ne couvre pas encore
+            pu = smic["public"]
+            fpub = {t: self.part_smic_public_hors_grille(t, smic["hausse_brut_smic"]) * (ip[t] if t >= 2029 else 1.0) for t in (*ANNEES_AVANT, *ANNEES)}
+            for versant, poste in VERSANTS.items():
+                if versant == "etat_militaires":
+                    continue
+                part = fp2["versants"][versant] + (fp2["versants"]["etat_militaires"] if versant == "etat_civils" else 0.0)
+                liste.append(Mesure(f"PRE-01 — SMIC à 2 000 € : rémunérations publiques avant la grille FP-02 ({poste})",
+                                    poste, {t: pu["hausse_cout"] * part * v for t, v in fpub.items()}))
+            liste.append(Mesure("PRE-01 — SMIC à 2 000 € : prélèvements et TVA sur les rémunérations publiques", "recettes",
+                                {t: (pu["prelevements"] + pu["tva"]) * v for t, v in fpub.items()}))
+            liste.append(Mesure("PRE-01 — SMIC à 2 000 € : aides en moins (agents publics)", "pauvrete",
+                                {t: pu["aides"] * v for t, v in fpub.items()}))
             el = self.v("smic.elasticite_emploi", s)
             emplois = -el * smic["emplois_ponderes"]  # emplois perdus (> 0)
             montee_emploi = {2027: 1 / 3, 2028: 2 / 3}
