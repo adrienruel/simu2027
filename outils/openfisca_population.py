@@ -237,19 +237,35 @@ def totaux(lignes: list[dict], annee: int = 2026, tbs=None) -> dict:
         w[s[cle]] = poids_p  # poids du ménage, identique pour toutes ses personnes
         poids[ent] = w
     recours = Parametres().val("microsimulation.recours")
-    asf = Parametres().val("microsimulation.allocation_soutien_familial")
     res = {}
     for nom, (variables, ent, signe) in AGREGATS.items():
         x = 0.0
         for var in variables:
             y = sim.calculate_add(var, an) if sim.tax_benefit_system.variables[var].definition_period != "year" else sim.calculate(var, an)
             if var == "asf":  # l'autre parent verse souvent une pension : seule une part des éligibles la perçoit
-                y = y * recourt(y, poids[ent], asf * 1e6 / float((poids[ent] * (y > 0)).sum()), graine=7, forme="uniforme")
+                u7 = np.random.default_rng(7).random(len(y))
+                y = y * ((y > 0) & (u7 < part_asf(y, poids[ent], u7)))
             x = x + y
         if nom in recours:
             x = x * recourt(x, poids[ent], recours[nom], graine=zlib.crc32(nom.encode()) % 1000, gamma=recours["forme"])
         res[nom] = signe * float((x * poids[ent]).sum()) / 1e9
     return res
+
+
+def part_asf(asf, poids, u, p=None) -> float:
+    """Seuil du tirage uniforme de l'ASF (perçue si u < seuil) : OpenFisca la suppose due à tout parent isolé pour tous
+    ses enfants ; des familles éligibles, dans l'ordre de leur tirage u, la perçoivent jusqu'à la masse de la Cnaf
+    (microsimulation.allocation_soutien_familial.masse_md). Calage sur la masse réalisée, pas sur l'espérance : la
+    population n'a qu'environ 1 500 familles éligibles et le tirage s'écartait de 15 % de la cible (28/11/2026)."""
+    p = p or Parametres()
+    cible = p.val("microsimulation.allocation_soutien_familial")["masse_md"] * 1e9
+    m = poids * asf
+    el = np.flatnonzero(asf > 0)
+    if not len(el) or m[el].sum() <= cible:
+        return 1.0
+    o = el[np.argsort(u[el])]
+    k = int(np.searchsorted(np.cumsum(m[o]), cible))  # première famille qui dépasse la cible
+    return float(u[o[k]])
 
 
 def recourt(montant, poids, part, graine=0, forme="racine", gamma=0.5):
@@ -282,7 +298,7 @@ def non_recours_menages(sim, s, lignes: list[dict], annee: int = 2026) -> np.nda
         x = sim.calculate_add(var, an)
         perdu += x * (u[k] >= proba_recours(x, wf, part, rec["forme"]))
     asf = sim.calculate_add("asf", an)
-    c_asf = p.val("microsimulation.allocation_soutien_familial") * 1e6 / float((wf * (asf > 0)).sum())
+    c_asf = part_asf(asf, wf, u["asf"], p)
     perdu += asf * (u["asf"] >= c_asf)
     aspa = sim.calculate_add("aspa", an)
     n65 = np.bincount(s["famille"], weights=np.array([l["age"] >= 65 for l in lignes], float), minlength=n_f)

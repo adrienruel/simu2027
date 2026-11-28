@@ -360,7 +360,7 @@ class Base:
         m = (pr > 0) & (pr < 1)
         self.c["aspa"] = float(np.median(pr[m] / r[m])) if m.any() else 1.0
         asf = self.sim.calculate_add("asf", "2026")
-        self.c["asf"] = Parametres().val("microsimulation.allocation_soutien_familial") * 1e6 / float((self.wf * (asf > 0)).sum())
+        self.c["asf"] = op.part_asf(asf, self.wf, self.u["asf"])  # tirage calé sur la masse de la Cnaf
         # travailleurs : en emploi, de 18 à 64 ans, avec un revenu d'activité
         self.travaille = np.array([l["statut"] in EMPLOI and 18 <= l["age"] <= 64
                                    and l["salaire_brut"] + max(l["revenu_independant"], 0) > 0 for l in self.lignes])
