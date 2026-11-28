@@ -37,6 +37,9 @@ from typing import Any, Callable
 from .parametres import Parametres
 
 ANNEES = list(range(2029, 2074))
+# scénario de référence des sorties à un seul scénario et du comparateur (DÉCISION d'Adrien du 28/11/2026 : le
+# médian ; avant, le prudent)
+SCENARIO_REFERENCE = "median"
 POSTES = ("recettes", "participations")  # en plus des blocs de dépense du statu quo
 CONTEXTE = ("pib", "inflation", "taux_supplementaire", "chomage", "dette_depart", "emploi", "emplois_canaux",
             "pib_hors_consommation", "inflation_taux", "taux_marche", "inflation_bouclage", "prix_bouclage", "facture_energie",

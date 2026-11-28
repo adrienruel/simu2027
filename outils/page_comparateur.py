@@ -39,7 +39,7 @@ def donnees() -> dict:
                                             "proba": float(r["proba_mieux_que_statu_quo"]) if r["proba_mieux_que_statu_quo"] else None}
     mes = defaultdict(list)
     for r in _lire("comparaison_mesures.csv"):
-        if r["scenario"] == "Prudent" and int(r["annee"]) == ANNEE and r["nature"] == "mesure" and r["programme"] != "Statu quo":
+        if r["scenario"] == "Médian" and int(r["annee"]) == ANNEE and r["nature"] == "mesure" and r["programme"] != "Statu quo":
             mes[r["programme"]].append({"m": r["mesure"], "g": r["groupe"], "md": float(r["md"])})
     mes = {k: sorted(v, key=lambda x: -abs(x["md"]))[:10] for k, v in mes.items()}
     red = {}
@@ -135,7 +135,7 @@ footer { color: var(--encre-2); font-size: 13px; }
 <div class="carte avertir" role="note">
   <strong>À lire avant les chiffres</strong>
   <ul>
-    <li>Le scénario prudent n'est pas un scénario central : c'est une borne basse raisonnable. Le médian est à côté.</li>
+    <li>Les chiffres sont ceux du scénario médian ; le prudent, une borne basse raisonnable, est à côté.</li>
     <li>La mesure robuste est l'écart de solde primaire au statu quo : elle ne dépend pas de l'emballement des intérêts. Les niveaux de déficit et de dette après 2037 ne sont pas des prévisions.</li>
     <li>Au-delà de <span id="seuil-dette"></span> % de dette, une trajectoire n'a plus valeur de prévision : ces années sont en gris.</li>
     <li>Programmes marqués « partiel » : leur document complet n'est pas publié.</li>
@@ -147,8 +147,8 @@ footer { color: var(--encre-2); font-size: 13px; }
   <h2 id="t-synthese">Synthèse en <span class="an"></span></h2>
   <p class="sous">Classement sur l'écart de solde primaire au statu quo (points de PIB, positif = meilleur que le statu quo), déficit public et fourchette du calcul d'incertitude (600 tirages par borne, 10e et 90e centiles, hypothèses indépendantes ou liées). Cliquez sur une ligne pour la suivre dans les courbes et le détail.</p>
   <div class="carte defile"><table id="synthese"><thead><tr>
-    <th>Programme</th><th class="n">Écart de solde<br>primaire, prudent</th><th class="n">Écart,<br>médian</th>
-    <th class="n">Déficit,<br>prudent</th><th class="n">Fourchette<br>du déficit</th><th class="n">Mieux que le<br>statu quo</th><th class="n">Dette,<br>prudent</th>
+    <th>Programme</th><th class="n">Écart de solde<br>primaire, médian</th><th class="n">Écart,<br>prudent</th>
+    <th class="n">Déficit,<br>médian</th><th class="n">Fourchette<br>du déficit</th><th class="n">Mieux que le<br>statu quo</th><th class="n">Dette,<br>médian</th>
   </tr></thead><tbody></tbody></table></div>
 </section>
 
@@ -156,7 +156,7 @@ footer { color: var(--encre-2); font-size: 13px; }
   <h2 id="t-courbes">Trajectoires jusqu'en 2060</h2>
   <div class="controles">
     <label for="scen">Scénario</label>
-    <select id="scen"><option>Prudent</option><option>Médian</option><option>Crise</option><option>Optimiste</option></select>
+    <select id="scen"><option>Médian</option><option>Prudent</option><option>Crise</option><option>Optimiste</option></select>
     <label for="prog">Programme suivi</label><select id="prog"></select>
   </div>
   <div class="legende"><span><i style="border-color:var(--accent)"></i><span id="leg-prog"></span></span><span><i style="border-color:var(--encre);border-top-style:dashed"></i>Statu quo</span><span><i style="border-color:var(--gris-serie)"></i>Autres programmes</span><span><i style="border-color:var(--hors)"></i>Au-delà du seuil de plausibilité</span></div>
@@ -169,7 +169,7 @@ footer { color: var(--encre-2); font-size: 13px; }
 <section aria-labelledby="t-detail">
   <h2 id="t-detail">Ce qui fait le chiffre : <span id="nom-detail"></span></h2>
   <div class="graphes">
-    <div class="carte"><strong>Dix mesures les plus lourdes en <span class="an"></span>, prudent (Md€ de 2026, signe du solde)</strong><div class="defile"><table id="mesures"><tbody></tbody></table></div></div>
+    <div class="carte"><strong>Dix mesures les plus lourdes en <span class="an"></span>, médian (Md€ de 2026, signe du solde)</strong><div class="defile"><table id="mesures"><tbody></tbody></table></div></div>
     <div class="carte" style="display:grid;gap:10px;align-content:start"><strong>Redistribution en 2032</strong><div id="redis"></div><svg id="g-deciles" viewBox="0 0 440 200" role="img" aria-label="Variation du niveau de vie par décile"></svg></div>
   </div>
 </section>
@@ -193,7 +193,7 @@ document.querySelectorAll(".an").forEach(e => e.textContent = A);
 $("#seuil-dette").textContent = D.seuil_dette; $("#seuil-dec").textContent = D.seuil_deciles;
 const progs = Object.keys(D.traj).filter(p => p !== "Statu quo");
 const v = (p, s, t, i) => (D.traj[p][s][t] || [])[i];
-progs.sort((a, b) => v(b, "Prudent", A, 2) - v(a, "Prudent", A, 2));
+progs.sort((a, b) => v(b, "Médian", A, 2) - v(a, "Médian", A, 2));
 let choisi = progs[0];
 let enregistre = null; try { enregistre = localStorage.getItem("simu2027-prog"); } catch (e) {}
 if (enregistre && progs.includes(enregistre)) choisi = enregistre;
@@ -204,18 +204,18 @@ function synthese() {
     const m0 = (D.mc[p] || {})["0"], m1 = (D.mc[p] || {})["1"];
     const lo = m0 && m1 ? Math.min(m0.p10, m1.p10) : null, hi = m0 && m1 ? Math.max(m0.p90, m1.p90) : null;
     const pr = m0 && m1 ? [m0.proba, m1.proba].sort((a, b) => a - b) : null;
-    const e = v(p, "Prudent", A, 2), em = v(p, "Médian", A, 2);
+    const e = v(p, "Médian", A, 2), em = v(p, "Prudent", A, 2);
     const tr = document.createElement("tr"); tr.tabIndex = 0; if (p === choisi) tr.className = "choisi";
     tr.innerHTML = `<td>${p.replace(" — partiel", ' <span class="puce">partiel</span>')}</td>
       <td class="n ${e >= 0 ? "bon" : "mauvais"}">${signe(e)}</td><td class="n">${signe(em)}</td>
-      <td class="n">${fmt(v(p, "Prudent", A, 0), 2)} %</td><td class="n">${lo == null ? "–" : fmt(lo) + " à " + fmt(hi) + " %"}</td>
+      <td class="n">${fmt(v(p, "Médian", A, 0), 2)} %</td><td class="n">${lo == null ? "–" : fmt(lo) + " à " + fmt(hi) + " %"}</td>
       <td class="n">${pr ? Math.round(pr[0] * 100) + " à " + Math.round(pr[1] * 100) + " %" : "–"}</td>
-      <td class="n">${fmt(v(p, "Prudent", A, 1), 0)} %</td>`;
+      <td class="n">${fmt(v(p, "Médian", A, 1), 0)} %</td>`;
     const go = () => choisir(p); tr.onclick = go; tr.onkeydown = ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } };
     tb.appendChild(tr);
   }
   const sq = document.createElement("tr"); sq.style.cursor = "default";
-  sq.innerHTML = `<td>Statu quo</td><td class="n">0,00</td><td class="n">0,00</td><td class="n">${fmt(v("Statu quo", "Prudent", A, 0), 2)} %</td><td class="n">–</td><td class="n">–</td><td class="n">${fmt(v("Statu quo", "Prudent", A, 1), 0)} %</td>`;
+  sq.innerHTML = `<td>Statu quo</td><td class="n">0,00</td><td class="n">0,00</td><td class="n">${fmt(v("Statu quo", "Médian", A, 0), 2)} %</td><td class="n">–</td><td class="n">–</td><td class="n">${fmt(v("Statu quo", "Médian", A, 1), 0)} %</td>`;
   tb.appendChild(sq);
 }
 

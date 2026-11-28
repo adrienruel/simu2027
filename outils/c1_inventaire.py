@@ -1,7 +1,7 @@
 """Phase C1 de la roadmap (13/11/2026) : hypothèses sans source, classées par poids sur le déficit de 2037.
 
 Pour chaque paramètre au statut HYPOTHESE sans champ « source » : +10 % (sous-champ par sous-champ, comme
-moteur/sensibilite.py), écart de déficit (points de PIB) en 2037 et 2050 au prudent, sans règle de trajectoire.
+moteur/sensibilite.py), écart de déficit (points de PIB) en 2037 et 2050 au médian (noyau.SCENARIO_REFERENCE), sans règle de trajectoire.
 - paramètres communs : sur le statu quo ;
 - paramètres d'un programme : sur ce programme.
 
@@ -25,7 +25,7 @@ def _deficit(p: Parametres, programme: str | None, q: Parametres | None = None) 
     prog = noyau.charger(programme) if programme else None
     if q is not None:
         prog.pt = q
-    r = noyau.simuler(p, prog, scenarios=("prudent",), contrefactuel=False)["prudent"]
+    r = noyau.simuler(p, prog, scenarios=(noyau.SCENARIO_REFERENCE,), contrefactuel=False)[noyau.SCENARIO_REFERENCE]
     return {t: r[t]["deficit"] for t in (2037, 2050)}
 
 

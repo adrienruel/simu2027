@@ -10,7 +10,7 @@ rémunérations publiques, retour d'IS des charges) qui touchent directement le 
 - recettes dont l'instrument est un prélèvement des ménages (travail, capital des ménages, successions, consommation,
   transferts aux actifs) ;
 - dépenses des blocs de transferts aux ménages (retraites, chômage, famille, logement, pauvreté, AAH et invalidité).
-Chaque mesure compte en valeur absolue (une hausse et une baisse ne se compensent pas), au scénario prudent de
+Chaque mesure compte en valeur absolue (une hausse et une baisse ne se compensent pas), au scénario de référence (médian) de
 l'année publication.annee_couverture_deciles. Une mesure est codée si son identifiant a une entrée dans
 micro_mesures.yaml (« REC-20/21 » couvre REC-20 et REC-21).
 
@@ -58,7 +58,7 @@ def couverture(p: Parametres, nom: str, prog=None, specs: dict | None = None) ->
     codes = identifiants_codes(nom, specs)
     total = code = 0.0
     manquantes = []
-    for m in prog.mesures(p)["prudent"]:
+    for m in prog.mesures(p)[noyau.SCENARIO_REFERENCE]:
         if not est_menages(m):
             continue
         v = abs(m.valeurs.get(t, 0.0))

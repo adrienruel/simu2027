@@ -43,13 +43,13 @@ def main() -> list[dict]:
     lignes = []
     for nom in noyau.programmes_disponibles()[1:]:
         prog = noyau.charger(nom)
-        r = noyau.simuler(p, prog, scenarios=("prudent",), contrefactuel=False)
+        r = noyau.simuler(p, prog, scenarios=(noyau.SCENARIO_REFERENCE,), contrefactuel=False)
         for cle, lib in lectures(prog):
             sans = noyau.charger(nom)
             c = prog.pt.avec()
             c.retirer(cle)
             sans.pt = c
-            r2 = noyau.simuler(p, sans, scenarios=("prudent",), contrefactuel=False)
+            r2 = noyau.simuler(p, sans, scenarios=(noyau.SCENARIO_REFERENCE,), contrefactuel=False)
             par = prog.pt[cle]
             lignes.append({"programme": getattr(prog, "libelle", nom), "dossier": nom, "cle": cle, "lecture": lib,
                            "valeur": json.dumps(par.valeur, ensure_ascii=False)[:160],

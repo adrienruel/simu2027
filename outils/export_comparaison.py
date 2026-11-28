@@ -241,7 +241,7 @@ def main() -> None:
 
 
 def redistribution() -> None:
-    """Pauvreté, inégalités et déciles de la microsimulation (vieillissement statique, scénario prudent),
+    """Pauvreté, inégalités et déciles de la microsimulation (vieillissement statique, scénario médian),
     avec les noms affichés du comparateur. Ne relance aucun calcul : lit sorties/micro_vieillissement*.csv."""
     noms = {}
     for nom in noyau.programmes_disponibles():
