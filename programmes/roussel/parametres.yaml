@@ -349,15 +349,15 @@ roussel_canaux:
   fraude:
     valeur: {agents: 8000, debut: 2028, plein: 2032, cout_deja_compte: true}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Barème commun fraude.bareme (DGFiP 2024 ; commission des finances, 2026)"
-    note: "Phase B5 (12/11/2026, nuit) : PCF-FIS-08 : 20 000 postes dans les douanes et les finances publiques, dont 40 % lus comme du contrôle (8 000) ; le reste sert l'accueil et la gestion. Coût déjà dans roussel_mesures.fisc_douanes. Remplace la mesure à montant fixe."
+    note: "Phase B5 (12/11/2026, nuit) : PCF-FIS-08 : 20 000 postes dans les douanes et les finances publiques, dont 40 % lus comme du contrôle (8 000) ; le reste sert l'accueil et la gestion. Coût déjà dans roussel_mesures.fisc_douanes. Remplace la mesure à montant fixe. Lecture validée par Adrien le 29/11/2026 (DÉCISION)."
   reformes_structurelles:
-    valeur: {pmr: -1.5, epl: 0, debut: 2028}
+    valeur: {pmr: -1.0, epl: 0, debut: 2028}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Égert et Gal (2017), OCDE, document de travail n° 1354"
-    note: "Marchés de produits : Engie nationalisé dans un pôle public de l'énergie (PCF-PAR-01, 0,5), transports nationalisés (PCF-PAR-01, 0,5), sortie du marché européen de l'électricité avec prix baissés (PCF-ENE-02, prix réglementés, 0,5) ; banques, AXA, autoroutes, pharmacie et carburant bloqué sont hors champ (−2 avant le 12/11/2026). Barème restreint au champ des deux indicateurs de l'OCDE (relecture neutre n° 2, point 2 ; DÉCISION d'Adrien du 12/11/2026, docs/reformes_structurelles.md) : marchés de produits = réglementation de l'électricité, du gaz, des télécommunications, de la poste, du rail, de l'aérien et du fret routier (indicateur ETCR : entrée, propriété publique, structure du marché, prix réglementés) ; protection de l'emploi = règles du licenciement des contrats réguliers. Hors champ, donc non comptés pour aucun programme : normes générales, simplification, commande publique, banques et assurances, autoroutes, aéroports, audiovisuel, santé, logement, commerce extérieur, prix de détail. Grille : 1 = un secteur entier du champ (nationalisation, refonte, interdiction des licenciements), 0,5 = mesure ciblée dans un secteur du champ (une grande entreprise, prix réglementés, entrée interdite ou facilitée sur un segment) ; positif = libéralise, négatif = réglemente ; plafond ±2."
+    note: "Marchés de produits : Engie nationalisé dans un pôle public de l'énergie (PCF-PAR-01, 0,5), sortie du marché européen de l'électricité avec prix baissés (PCF-ENE-02, prix réglementés, 0,5) ; banques, AXA, autoroutes, pharmacie et carburant bloqué sont hors champ (−2 avant le 12/11/2026). Barème restreint au champ des deux indicateurs de l'OCDE (relecture neutre n° 2, point 2 ; DÉCISION d'Adrien du 12/11/2026, docs/reformes_structurelles.md) : marchés de produits = réglementation de l'électricité, du gaz, des télécommunications, de la poste, du rail, de l'aérien et du fret routier (indicateur ETCR : entrée, propriété publique, structure du marché, prix réglementés) ; protection de l'emploi = règles du licenciement des contrats réguliers. Hors champ, donc non comptés pour aucun programme : normes générales, simplification, commande publique, banques et assurances, autoroutes, aéroports, audiovisuel, santé, logement, commerce extérieur, prix de détail. Grille : 1 = un secteur entier du champ (nationalisation, refonte, interdiction des licenciements), 0,5 = mesure ciblée dans un secteur du champ (une grande entreprise, prix réglementés, entrée interdite ou facilitée sur un segment) ; positif = libéralise, négatif = réglemente ; plafond ±2. DÉCISION d'Adrien du 29/11/2026 : transports à 0 (PCF-PAR-01 ne nationalise que les autoroutes, hors champ, et le rail est déjà public) : marchés de produits −1,0."
 
 roussel_chomage:
   reforme:

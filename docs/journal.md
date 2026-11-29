@@ -2309,3 +2309,11 @@ supprimé du dépôt (il reste dans l'historique git : étiquette `ref-2026-11-2
 - Régénération complète (micro des 12 programmes, vieillissement, exports, Monte Carlo de 600 tirages) avec M6 et l'ASF calée sur la Cnaf. Une micro de Tondelier et de Mélenchon tuée par manque de mémoire (tests lancés en parallèle) a été relancée seule.
 - Médian 2037, déficit aux taux du statu quo : statu quo 6,2 % ; Philippe 5,9, Retailleau 6,0, Attal 6,5, Lisnard 7,6, Zemmour 7,8, Tondelier 7,9, Le Pen 8,3, Glucksmann 8,7, Arthaud 9,5, Roussel 14,7, Mélenchon 16,6. Philippe et Retailleau passent sous le statu quo ; Tondelier passe devant Glucksmann sur le déficit et la dette, Glucksmann reste devant sur l'activité.
 - consommation.exposant : url et page (Insee Première n° 1815, figures 1 et 4).
+
+## 29/11/2026 (matin) — Décisions d'Adrien avant la prochaine régénération
+
+- **Règle de la micro (DÉCISION)** : elle fait foi, au médian, pour les mesures qui appliquent un barème à des revenus calés (impôt sur le revenu, CSG, cotisations, prestations, minima) ; pour un attribut imputé (nationalité, patrimoine, durée au RSA) ou un montant réparti, le moteur fait foi et la micro sert de contrôle. Avant tout recalage : bootstrap des ménages (intervalle à 90 % par mesure ; une mesure trop bruitée garde le moteur) et masses de 2026 comparées aux comptes officiels. Quand la micro fait foi, les autres scénarios gardent leur écart relatif actuel au médian. Prestation nouvelle : recours complet.
+- **Conditions de résidence** : RET-IMM-03 et LIS-ECO-03b calées sur l'étude d'impact de 2024 (0,5 / 1,0 / 1,5 / 2,0 Md€, plus l'export chez Lisnard) ; Le Pen garde un périmètre plus large sur la même base (à appliquer).
+- **Monte Carlo (6.1)** : centre = colonne médiane ; la littérature donne les centiles 10 et 90 (lois à écrire : IA, tendance de productivité, réformes de structure, prime de dette).
+- **Lectures validées (DÉCISION)** : réformes de structure de Mélenchon, Lisnard et Glucksmann ; solde migratoire de Lisnard et Zemmour ; fraude de Roussel (40 %) ; logement de Retailleau (1). Roussel : réformes de structure −1,0 (transports à 0). Attal : IA proportionnelle au budget, sans palier, avec une source du rendement (à faire).
+- Bertrand gardé comme programme de test. Ordre : appliquer tout ça, régénérer, puis les 35 lectures légères.

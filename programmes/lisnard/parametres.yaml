@@ -195,11 +195,12 @@ lisnard_mesures:
     source: "Fiche « Questions » (03/10/2026) et Fiche « Questions » (16/10/2026) ; encadrement : RSA, prime d'activité, aides au logement ≈ 43 Md€ ; plafond en pourcentage du SMIC : ménages au-dessus du plafond (familles nombreuses, aides au logement en zone chère) ; non-recours réduit en sens inverse"
   prestations_etranger:
     valeur: {id: LIS-ECO-03b, instrument: transferts_actifs, libelle: "Prestations non contributives réservées aux résidents depuis cinq ans, plus versées à l'étranger", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2029,
-             montant: {crise: -1.1, prudent: -2.2, median: -3.3, optimiste: -4.4}}
+             montant: {crise: -0.55, prudent: -1.1, median: -1.75, optimiste: -2.4}}
     unite: md_eur
     annee_euros: 2026
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Encadrement : condition de cinq ans de la loi immigration de 2024 (censurée) ≈ 1 à 2 Md€ ; même chiffrage que retailleau_mesures.prestations_residence, plus ≈ 0,1 à 0,4 Md€ de prestations exportées"
+    note: "DÉCISION d'Adrien du 29/11/2026 : même calage que RET-IMM-03 (étude d'impact : 0,5 / 1,0 / 1,5 / 2,0 Md€), plus les prestations exportées (0,05 / 0,1 / 0,25 / 0,4) ; avant 3,3 au médian."
   ame:
     valeur: {id: LIS-IMM-03, libelle: "AME remplacée par une aide médicale d'urgence", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
              montant: {crise: -0.2, prudent: -0.4, median: -0.6, optimiste: -0.8}}
@@ -342,15 +343,15 @@ lisnard_canaux:
   solde_migratoire:
     valeur: {titres_en_moins: 336200, debut: 2028, montee: 3}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Premiers titres de séjour de 2025 (DGEF, 27/01/2026) ; conversion commune demographie.titres_vers_solde"
-    note: "Variante migratoire commune (phase B2, DÉCISION d'Adrien du 12/11/2026, soir : canal emploi pour tous les programmes qui changent le solde migratoire). Lecture : LIS-IMM-01 « titres de séjour divisés par huit » : 7/8 des 384 230 premiers titres de 2025. Montée de 2028 à 2030. À valider par Adrien."
+    note: "Variante migratoire commune (phase B2, DÉCISION d'Adrien du 12/11/2026, soir : canal emploi pour tous les programmes qui changent le solde migratoire). Lecture : LIS-IMM-01 « titres de séjour divisés par huit » : 7/8 des 384 230 premiers titres de 2025. Montée de 2028 à 2030. À valider par Adrien. Lecture validée par Adrien le 29/11/2026 (DÉCISION)."
   reformes_structurelles:
     valeur: {pmr: 0, epl: 1, debut: 2028}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Égert et Gal (2017), OCDE, document de travail n° 1354"
-    note: "Marchés de produits : aucune mesure dans le champ (moratoire sur les normes, « silence vaut accord », assurance maladie en concurrence, France 2 : hors champ ; 1,75 avant le 12/11/2026). Protection de l'emploi : contrat de travail unique (LIS-EMP-01, 1). Barème restreint au champ des deux indicateurs de l'OCDE (relecture neutre n° 2, point 2 ; DÉCISION d'Adrien du 12/11/2026, docs/reformes_structurelles.md) : marchés de produits = réglementation de l'électricité, du gaz, des télécommunications, de la poste, du rail, de l'aérien et du fret routier (indicateur ETCR : entrée, propriété publique, structure du marché, prix réglementés) ; protection de l'emploi = règles du licenciement des contrats réguliers. Hors champ, donc non comptés pour aucun programme : normes générales, simplification, commande publique, banques et assurances, autoroutes, aéroports, audiovisuel, santé, logement, commerce extérieur, prix de détail. Grille : 1 = un secteur entier du champ (nationalisation, refonte, interdiction des licenciements), 0,5 = mesure ciblée dans un secteur du champ (une grande entreprise, prix réglementés, entrée interdite ou facilitée sur un segment) ; positif = libéralise, négatif = réglemente ; plafond ±2."
+    note: "Marchés de produits : aucune mesure dans le champ (moratoire sur les normes, « silence vaut accord », assurance maladie en concurrence, France 2 : hors champ ; 1,75 avant le 12/11/2026). Protection de l'emploi : contrat de travail unique (LIS-EMP-01, 1). Barème restreint au champ des deux indicateurs de l'OCDE (relecture neutre n° 2, point 2 ; DÉCISION d'Adrien du 12/11/2026, docs/reformes_structurelles.md) : marchés de produits = réglementation de l'électricité, du gaz, des télécommunications, de la poste, du rail, de l'aérien et du fret routier (indicateur ETCR : entrée, propriété publique, structure du marché, prix réglementés) ; protection de l'emploi = règles du licenciement des contrats réguliers. Hors champ, donc non comptés pour aucun programme : normes générales, simplification, commande publique, banques et assurances, autoroutes, aéroports, audiovisuel, santé, logement, commerce extérieur, prix de détail. Grille : 1 = un secteur entier du champ (nationalisation, refonte, interdiction des licenciements), 0,5 = mesure ciblée dans un secteur du champ (une grande entreprise, prix réglementés, entrée interdite ou facilitée sur un segment) ; positif = libéralise, négatif = réglemente ; plafond ±2. Lecture validée par Adrien le 29/11/2026 (DÉCISION)."
   adoption_ia:
     valeur: {budget_md: non_chiffre}
     unite: sans_unite
