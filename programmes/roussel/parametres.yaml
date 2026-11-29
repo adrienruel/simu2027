@@ -143,9 +143,8 @@ roussel_mesures:
     unite: md_eur
     annee_euros: 2026
     statut: DECISION
-    note: "Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian -24.81 (avant -22.1), autres scénarios à la même proportion."
     source: "Discours de la Fête de l'Humanité 2025 (pcf.fr, repris par programme-candidat.fr), à confirmer pour 2027"
-    note: "Montant recalé le 14/11/2026 sur la microsimulation (OpenFisca sur la population synthétique, effet statique au prudent, même écart entre scénarios qu'avant ; outils/openfisca_mesures.py, DÉCISION d'Adrien). Ancien montant : {crise: -23.0, prudent: -22.0, median: -21.0, optimiste: -20.0}. CSG sur les pensions de retraite ≈ 22 Md€ (Commission des comptes de la Sécurité sociale, 2025 ; taux de 3,8 à 8,3 %). La CSG déductible est remplacée par un peu plus d'impôt sur le revenu : déjà compté dans le bas de la fourchette."
+    note: "Montant recalé le 14/11/2026 sur la microsimulation (OpenFisca sur la population synthétique, effet statique au prudent, même écart entre scénarios qu'avant ; outils/openfisca_mesures.py, DÉCISION d'Adrien). Ancien montant : {crise: -23.0, prudent: -22.0, median: -21.0, optimiste: -20.0}. CSG sur les pensions de retraite ≈ 22 Md€ (Commission des comptes de la Sécurité sociale, 2025 ; taux de 3,8 à 8,3 %). La CSG déductible est remplacée par un peu plus d'impôt sur le revenu : déjà compté dans le bas de la fourchette. Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian -24.81 (avant -22.1), autres scénarios à la même proportion."
   demi_part_veuves:
     valeur: {id: PCF-RET-04, libelle: "Demi-part fiscale des veuves et veufs rétablie", poste: recettes, moteur: "recette:retraites", debut: 2028, plein: 2028,
              montant: {crise: -1.7, prudent: -1.5, median: -1.3, optimiste: -1.1}}
@@ -248,9 +247,8 @@ roussel_mesures:
     unite: md_eur
     annee_euros: 2026
     statut: DECISION
-    note: "Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 0.82 (avant 0.6), autres scénarios à la même proportion."
     source: "pcf.fr, lutte contre la pauvreté"
-    note: "Revalorisation non chiffrée : ≈ 5 % des ≈ 16 Md€ d'aides au logement."
+    note: "Revalorisation non chiffrée : ≈ 5 % des ≈ 16 Md€ d'aides au logement. Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 0.82 (avant 0.6), autres scénarios à la même proportion."
   rsa_jeunes:
     valeur: {id: PCF-PRE-01, libelle: "RSA ouvert aux moins de 25 ans (en attendant la sécurité d'emploi ou de formation)", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2028, fin: 2032,
              montant: {crise: 2.2, prudent: 2.0, median: 1.6, optimiste: 1.2}}

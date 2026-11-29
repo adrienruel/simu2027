@@ -339,18 +339,16 @@ melenchon_mesures:
     unite: md_eur
     annee_euros: 2026
     statut: DECISION
-    note: "Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 33.46 (avant 24.0), autres scénarios à la même proportion."
     source: "Encadrement : Insee (enquête Revenus fiscaux et sociaux 2022) : 9,1 millions de personnes sous le seuil de 60 %, intensité de la pauvreté (écart médian) ≈ 20 % du seuil ; écart moyen plus grand (queue basse) ≈ 25 % ; ≈ 6 millions d'unités de consommation × ≈ 320 € par mois × 12 ≈ 23 Md€ en euros de 2026, avant le recours plus élevé (prestation automatique, p. 72) et la baisse d'activité au voisinage du seuil (taux marginal de 100 %) ; Institut Montaigne (2022, garantie à 1 063 €) : 15 Md€"
-    note: "Arbitrage : seuil appliqué au niveau de vie du ménage (définition de l'Insee), pas au revenu individuel ; un seuil individuel (« individualisation des droits », p. 72) coûterait plusieurs fois plus. Remplace la hausse « immédiate » des minima sociaux (p. 57). Les allocataires de l'AAH (portée au SMIC) sont au-dessus du seuil. Suit les salaires (seuil de pauvreté) : moteur « salaire » depuis le 27/11/2026 (analyse indépendante : « bloc:pauvrete » restait à plat, −1,8 Md€ en 2037 et −6,2 Md€ en 2050)."
+    note: "Arbitrage : seuil appliqué au niveau de vie du ménage (définition de l'Insee), pas au revenu individuel ; un seuil individuel (« individualisation des droits », p. 72) coûterait plusieurs fois plus. Remplace la hausse « immédiate » des minima sociaux (p. 57). Les allocataires de l'AAH (portée au SMIC) sont au-dessus du seuil. Suit les salaires (seuil de pauvreté) : moteur « salaire » depuis le 27/11/2026 (analyse indépendante : « bloc:pauvrete » restait à plat, −1,8 Md€ en 2037 et −6,2 Md€ en 2050). Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 33.46 (avant 24.0), autres scénarios à la même proportion."
   garantie_jeunes:
     valeur: {id: LFI-PRE-02, instrument: transferts_actifs, libelle: "Garantie d'autonomie pour les jeunes détachés du foyer fiscal de leurs parents", poste: pauvrete, moteur: "salaire", debut: 2028, plein: 2030,
              montant: {crise: 18.44, prudent: 16.09, median: 13.74, optimiste: 11.39}}
     unite: md_eur
     annee_euros: 2026
     statut: DECISION
-    note: "Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 13.74 (avant 11.7), autres scénarios à la même proportion."
     source: "Recalé le 28/11/2026 sur la microsimulation (DÉCISION d'Adrien, contrôle micro/macro : 13,7 Md€ au seuil du programme, 1 337 €, sur la population synthétique ; outils/openfisca_mesures.py), même écart entre scénarios qu'avant (avant : 12 / 10 / 8 / 6). Encadrement : Institut Montaigne (2022) : 14,8 Md€ pour la même mesure au seuil de 1 063 € ; ≈ 1,2 million de 18-24 ans vivant seuls ou en couple hors du foyer parental avec des revenus faibles (Insee, DREES, enquête nationale sur les ressources des jeunes) ; une partie est déjà comptée dans la garantie d'autonomie (jeunes en ménages ordinaires)"
-    note: "Rattachement au foyer fiscal des parents abandonné pour en bénéficier : demi-part perdue par les parents (non comptée, prudent)."
+    note: "Rattachement au foyer fiscal des parents abandonné pour en bénéficier : demi-part perdue par les parents (non comptée, prudent). Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 13.74 (avant 11.7), autres scénarios à la même proportion."
   aah_smic:
     valeur: {id: LFI-PRE-03, instrument: transferts_actifs, libelle: "AAH portée au niveau du SMIC (1 700 € net)", poste: aah_invalidite, moteur: "bloc:aah_invalidite", debut: 2028, plein: 2029,
              montant: {crise: 12.0, prudent: 11.5, median: 10.5, optimiste: 9.5}}

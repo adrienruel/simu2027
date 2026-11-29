@@ -139,10 +139,12 @@ def test_point_fixe_baisse_ecart_taux():
     a = noyau.simuler(q, noyau.charger("retailleau"), scenarios=("prudent", "optimiste"))
     b = noyau.simuler(p, noyau.charger("retailleau"), scenarios=("prudent", "optimiste"))
     assert all(a["prudent"][t]["deficit"] == b["prudent"][t]["deficit"] for t in a["prudent"])
+    # 29/11/2026 : 2,475 et 4,417 (productivité médiane du COR, recalages sur la micro, résidence) ; garde contre les
+    # cycles (noyau._deux_passes), 8 passes sans cycle
     # valeurs mesurées le 27/11/2026 (nuit) : nouveau nucléaire et prix de l'électricité, BCE hors du calcul, 2027-2028
     # projetées, barème commun de l'assurance chômage (avant, le même jour : 2,939 et 4,853 ; 26/11 : 2,618 et 4,575)
-    assert b["optimiste"][2073]["deficit"] == pytest.approx(3.502, abs=1e-3)
-    assert a["optimiste"][2073]["deficit"] == pytest.approx(5.201, abs=1e-3)
+    assert b["optimiste"][2073]["deficit"] == pytest.approx(2.475, abs=1e-3)
+    assert a["optimiste"][2073]["deficit"] == pytest.approx(4.417, abs=1e-3)
     passes = b["optimiste"][2073]["passes_ecart_taux"]
     # 27/11/2026 (nuit) : dans la variante, l'optimiste de Retailleau atteint la borne de 10 passes (oscillation de la
     # baisse gagnée, dernière passe gardée) ; ouvert dans docs/journal.md

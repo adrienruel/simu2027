@@ -102,7 +102,7 @@ def test_canaux_declares_par_les_programmes():
         # IA et école : rien en crise (la fraude, le logement et le solde migratoire jouent dans tous les scénarios)
         assert all(abs(v) < 1e-9 for x in m["crise"]
                    if x.nom.startswith(("Canal déclaré : adoption de l'IA", "Canal déclaré : école")) for v in x.valeurs.values())
-    assert ia > 0 and avec_ia == {"attal", "glucksmann", "philippe", "zemmour", "retailleau", "lisnard"}
+    assert ia > 0 and avec_ia == {"glucksmann", "philippe", "zemmour", "retailleau", "lisnard"}  # Attal : par la recherche (29/11/2026)
     # phase B6 : l'école déclarée seulement pour des réformes d'organisation sans budget (les mesures budgétaires passent
     # par le canal d'offre de l'éducation)
     assert avec_ecole == {"zemmour"}

@@ -67,8 +67,9 @@ def _part_retraites(p, t, productivite=None):
 
 
 def test_retraites_calees_sur_le_cor(p):
-    """Seul paramètre calé : l'érosion relative, sur 15,3 % du PIB en 2070 (productivité 0,7 %)."""
-    assert _part_retraites(p, 2070) == pytest.approx(15.3, abs=0.1)
+    """Seul paramètre calé : l'érosion relative, sur 15,3 % du PIB en 2070 (productivité 0,7 %, sans IA). Depuis le
+    29/11/2026, le prudent est à 0,4 % (COR) : la productivité de la référence du COR est donnée explicitement."""
+    assert _part_retraites(p, 2070, 0.007) == pytest.approx(15.3, abs=0.1)
 
 
 def test_retraites_controles_hors_calage(p):
@@ -78,8 +79,8 @@ def test_retraites_controles_hors_calage(p):
     faisait baisser la pension moyenne pendant le remplacement d'un stock uniforme. Corrigé (1,0, noria nulle) :
     14,24 %, tolérance ramenée à 0,15 point. 19/11/2026 (phase P) : emploi des seniors selon l'Insee, érosion recalée
     (0,453 %) : 2045 à 13,99 % ; tolérance de 0,25 point (écart de chômage avec le COR, 7 % contre 8 %)."""
-    assert _part_retraites(p, 2030) == pytest.approx(14.1, abs=0.15)
-    assert _part_retraites(p, 2045) == pytest.approx(14.2, abs=0.25)
+    assert _part_retraites(p, 2030, 0.007) == pytest.approx(14.1, abs=0.15)
+    assert _part_retraites(p, 2045, 0.007) == pytest.approx(14.2, abs=0.25)
     assert _part_retraites(p, 2070, 0.004) == pytest.approx(16.1, abs=0.3)
     assert _part_retraites(p, 2070, 0.010) == pytest.approx(14.5, abs=0.3)
     assert _part_retraites(p, 2070, 0.004) > _part_retraites(p, 2070, 0.007) > _part_retraites(p, 2070, 0.010)
@@ -208,7 +209,7 @@ def test_validation_hcfp_et_cour_des_comptes(p, res):
 def test_retraites_entre_commission_europeenne_et_cor(res):
     """Commission européenne (rapport sur le vieillissement 2024, démographie plus ancienne : fécondité plus haute) :
     13,6 % du PIB en 2070 ; COR 2026 (même démographie que le modèle) : 15,3 %. Le statu quo suit le COR."""
-    r = res["prudent"]
+    r = res["median"]  # médian : productivité du COR (0,7 %) depuis le 29/11/2026
     assert 13.6 < r[2070]["retraites_pib"] <= 15.4
 
 
