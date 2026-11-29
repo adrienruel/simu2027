@@ -110,6 +110,8 @@ consommation:
     unite: sans_unite
     statut: SOURCE
     source: "Ajusté sur Insee Première n° 1815, voir consommation.coefficient"
+    url: "https://www.insee.fr/fr/statistiques/4764600"
+    page: "figures 1 (revenu disponible par UC) et 4 (consommation par UC), par quintile, 2017"
   eviction_epargne_volontaire:
     valeur: {crise: 0.20, prudent: 0.175, median: 0.15, optimiste: 0.10}
     unite: taux

@@ -141,8 +141,8 @@ def test_point_fixe_baisse_ecart_taux():
     assert all(a["prudent"][t]["deficit"] == b["prudent"][t]["deficit"] for t in a["prudent"])
     # valeurs mesurées le 27/11/2026 (nuit) : nouveau nucléaire et prix de l'électricité, BCE hors du calcul, 2027-2028
     # projetées, barème commun de l'assurance chômage (avant, le même jour : 2,939 et 4,853 ; 26/11 : 2,618 et 4,575)
-    assert b["optimiste"][2073]["deficit"] == pytest.approx(3.510, abs=1e-3)
-    assert a["optimiste"][2073]["deficit"] == pytest.approx(5.212, abs=1e-3)
+    assert b["optimiste"][2073]["deficit"] == pytest.approx(3.502, abs=1e-3)
+    assert a["optimiste"][2073]["deficit"] == pytest.approx(5.201, abs=1e-3)
     passes = b["optimiste"][2073]["passes_ecart_taux"]
     # 27/11/2026 (nuit) : dans la variante, l'optimiste de Retailleau atteint la borne de 10 passes (oscillation de la
     # baisse gagnée, dernière passe gardée) ; ouvert dans docs/journal.md

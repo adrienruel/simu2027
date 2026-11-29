@@ -35,7 +35,6 @@ collectivites_detail.masse_salariale_agents
 collectivites_detail.ressources_perdues_fixes
 consommation.coefficient
 consommation.eviction_epargne_volontaire
-consommation.exposant
 deces.reperes
 demographie.cout_place_accueil
 demographie.fecondite_variantes

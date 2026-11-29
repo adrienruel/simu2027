@@ -60,14 +60,14 @@ Le Pen (Rassemblement national) — partiel,Optimiste,2032,centrale,Calcul publi
 Le Pen (Rassemblement national) — partiel,Optimiste,2037,centrale,Calcul publié,6.797,141.75,0.893,-0.641,6.72
 Le Pen (Rassemblement national) — partiel,Optimiste,2050,centrale,Calcul publié,7.977,175.71,1.324,-0.651,17.02
 Lisnard (Nouvelle Énergie),Crise,2032,centrale,Calcul publié,11.793,155.95,4.005,-3.628,13.62
-Lisnard (Nouvelle Énergie),Crise,2037,centrale,Calcul publié,14.677,209.17,5.333,-3.939,39.09
+Lisnard (Nouvelle Énergie),Crise,2037,centrale,Calcul publié,14.677,209.17,5.333,-3.94,39.09
 Lisnard (Nouvelle Énergie),Crise,2050,centrale,Calcul publié,25.654,423.32,11.273,-5.563,148.81
 Lisnard (Nouvelle Énergie),Prudent,2032,centrale,Calcul publié,8.729,140.3,2.251,-2.092,5.65
 Lisnard (Nouvelle Énergie),Prudent,2037,centrale,Calcul publié,10.274,170.02,2.993,-2.299,20.16
 Lisnard (Nouvelle Énergie),Prudent,2050,centrale,Calcul publié,16.349,284.55,6.293,-3.368,78.29
 Lisnard (Nouvelle Énergie),Médian,2032,centrale,Calcul publié,7.518,134.23,1.439,-1.356,2.86
 Lisnard (Nouvelle Énergie),Médian,2037,centrale,Calcul publié,7.671,150.09,1.464,-1.085,10.49
-Lisnard (Nouvelle Énergie),Médian,2050,centrale,Calcul publié,9.355,200.78,2.559,-1.239,34.25
+Lisnard (Nouvelle Énergie),Médian,2050,centrale,Calcul publié,9.355,200.79,2.559,-1.239,34.25
 Lisnard (Nouvelle Énergie),Optimiste,2032,centrale,Calcul publié,5.203,122.92,-0.693,0.501,-6.66
 Lisnard (Nouvelle Énergie),Optimiste,2037,centrale,Calcul publié,4.514,123.94,-1.39,0.994,-11.08
 Lisnard (Nouvelle Énergie),Optimiste,2050,centrale,Calcul publié,4.407,132.12,-2.245,1.201,-26.58
@@ -124,7 +124,7 @@ Tondelier (Les Écologistes),Crise,2037,centrale,Calcul publié,15.691,210.98,6.
 Tondelier (Les Écologistes),Crise,2050,centrale,Calcul publié,25.769,413.49,11.387,-6.072,138.97
 Tondelier (Les Écologistes),Prudent,2032,centrale,Calcul publié,8.586,137.5,2.107,-2.04,2.84
 Tondelier (Les Écologistes),Prudent,2037,centrale,Calcul publié,10.65,163.09,3.369,-2.943,13.23
-Tondelier (Les Écologistes),Prudent,2050,centrale,Calcul publié,16.434,269.55,6.378,-4.045,63.29
+Tondelier (Les Écologistes),Prudent,2050,centrale,Calcul publié,16.434,269.55,6.379,-4.045,63.29
 Tondelier (Les Écologistes),Médian,2032,centrale,Calcul publié,6.652,128.66,0.573,-0.666,-2.72
 Tondelier (Les Écologistes),Médian,2037,centrale,Calcul publié,7.624,140.19,1.417,-1.428,0.58
 Tondelier (Les Écologistes),Médian,2050,centrale,Calcul publié,9.636,187.84,2.84,-2.056,21.31
@@ -348,7 +348,7 @@ Le Pen (Rassemblement national) — partiel,Optimiste,2032,taux_long_3_3,"Taux l
 Le Pen (Rassemblement national) — partiel,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.997,138.15,0.845,-0.641,6.52
 Le Pen (Rassemblement national) — partiel,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.28,158.84,1.171,-0.651,15.73
 Lisnard (Nouvelle Énergie),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.338,155.05,3.936,-3.628,13.49
-Lisnard (Nouvelle Énergie),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.45,203.88,5.069,-3.939,38.06
+Lisnard (Nouvelle Énergie),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.45,203.88,5.069,-3.94,38.06
 Lisnard (Nouvelle Énergie),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",21.788,387.63,9.968,-5.563,137.87
 Lisnard (Nouvelle Énergie),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.333,139.52,2.216,-2.092,5.58
 Lisnard (Nouvelle Énergie),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.302,165.73,2.856,-2.299,19.63
@@ -492,14 +492,14 @@ Le Pen (Rassemblement national) — partiel,Optimiste,2032,economie_2026_en_2029
 Le Pen (Rassemblement national) — partiel,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.889,144.27,0.893,-0.641,6.72
 Le Pen (Rassemblement national) — partiel,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.093,178.59,1.325,-0.651,17.03
 Lisnard (Nouvelle Énergie),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.882,158.72,4.006,-3.628,13.64
-Lisnard (Nouvelle Énergie),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.791,212.23,5.336,-3.939,39.19
-Lisnard (Nouvelle Énergie),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.828,427.72,11.29,-5.563,149.23
+Lisnard (Nouvelle Énergie),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.791,212.23,5.336,-3.94,39.19
+Lisnard (Nouvelle Énergie),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.828,427.72,11.29,-5.563,149.24
 Lisnard (Nouvelle Énergie),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.809,142.9,2.25,-2.092,5.61
 Lisnard (Nouvelle Énergie),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.369,172.73,2.994,-2.299,20.17
-Lisnard (Nouvelle Énergie),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),16.48,287.97,6.3,-3.368,78.48
+Lisnard (Nouvelle Énergie),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),16.48,287.97,6.301,-3.368,78.48
 Lisnard (Nouvelle Énergie),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.597,136.76,1.437,-1.356,2.81
 Lisnard (Nouvelle Énergie),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.762,152.65,1.463,-1.085,10.46
-Lisnard (Nouvelle Énergie),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.474,203.81,2.562,-1.239,34.32
+Lisnard (Nouvelle Énergie),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.475,203.81,2.562,-1.239,34.32
 Lisnard (Nouvelle Énergie),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.279,125.34,-0.697,0.501,-6.8
 Lisnard (Nouvelle Énergie),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.601,126.34,-1.395,0.994,-11.22
 Lisnard (Nouvelle Énergie),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.518,134.86,-2.25,1.201,-26.69
