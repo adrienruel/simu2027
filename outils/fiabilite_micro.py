@@ -104,6 +104,8 @@ def reunir() -> None:
             lignes += list(csv.DictReader(g))
     lignes.sort(key=lambda l: (l["programme"], l["mesure"]))
     _ecrire(SORTIE, lignes)
+    from outils import trace
+    trace.enregistrer(SORTIE, "outils.fiabilite_micro --reunir")
     print(f"{SORTIE} : {len(lignes)} mesures")
 
 

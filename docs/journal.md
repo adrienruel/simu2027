@@ -2317,3 +2317,11 @@ supprimé du dépôt (il reste dans l'historique git : étiquette `ref-2026-11-2
 - **Monte Carlo (6.1)** : centre = colonne médiane ; la littérature donne les centiles 10 et 90 (lois à écrire : IA, tendance de productivité, réformes de structure, prime de dette).
 - **Lectures validées (DÉCISION)** : réformes de structure de Mélenchon, Lisnard et Glucksmann ; solde migratoire de Lisnard et Zemmour ; fraude de Roussel (40 %) ; logement de Retailleau (1). Roussel : réformes de structure −1,0 (transports à 0). Attal : IA proportionnelle au budget, sans palier, avec une source du rendement (à faire).
 - Bertrand gardé comme programme de test. Ordre : appliquer tout ça, régénérer, puis les 35 lectures légères.
+
+## 29/11/2026 (soir) — Régénération après les décisions du matin
+
+- Régénération complète avec la productivité tendancielle médiane à 0,7 % (DÉCISION), la micro ramenée aux masses officielles et les 9 recalages. Le conteneur a redémarré pendant le Monte Carlo (tirage 214 sur 600 de la série ρ = 1) : reprise sur les tirages déjà écrits (suite.sh ne les efface plus).
+- Médian 2037, déficit aux taux du statu quo : statu quo 6,8 % (prudent 7,9) ; Retailleau 6,6, Philippe 6,6, Attal 7,2, Lisnard 8,2, Zemmour 8,3, Tondelier 8,4, Le Pen 8,9, Glucksmann 9,3, Arthaud 10,1, Roussel 15,0, Mélenchon 17,8. Classement inchangé à l'exception de Retailleau, qui passe à égalité avec Philippe ; Philippe et Retailleau restent sous le statu quo.
+- Contrôle micro/macro : LIS-ECO-03b, RET-IMM-03, PHI-SOC-01 et LFI-PRE-01 recalés, leurs explications retirées de ecarts_micro_macro.yaml.
+- fiabilite_micro.csv inscrit au manifeste (l'outil appelle maintenant trace.enregistrer) : coûts OpenFisca vérifiés identiques à ceux de la micro régénérée.
+- Comparateur : 19 jeux de données remplacés ; résumés réécrits avec les chiffres médians du soir ; à l'ouverture, page d'accueil, scénario médian et programmes tirés au hasard (plus d'ordre alphabétique, plus de choix repris d'une visite précédente).

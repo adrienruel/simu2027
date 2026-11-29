@@ -122,20 +122,20 @@
    "parametres": "0c69f263f62957df"
   },
   "comparaison_incertitude.csv": {
-   "sha256": "1b306700224a093d1b3ff134639df5799e9dbc9cdbd4ec3865c6e38ca8c02e99",
+   "sha256": "bda959a7450906ed7b3bbd073785b72fcf797486627bc5fffd9e5246b7231549",
    "script": "outils.export_incertitude",
-   "date": "2026-11-29T03:33:36Z",
-   "commit": "700a5b7",
-   "code_non_commite": true,
-   "parametres": "81710443da6cd2a8"
+   "date": "2026-11-29T22:13:38Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
+   "parametres": "0c69f263f62957df"
   },
   "comparaison_incertitude_fonds.csv": {
-   "sha256": "97db3391148c63a613e0aad4864a61276c658a0b7c71da3e3917c719530a3acb",
+   "sha256": "668b3dc3aa6358fa6383b01ab7980aca1d430c8260ed9b9ed532ba1d3f84669d",
    "script": "outils.export_incertitude",
-   "date": "2026-11-29T03:33:38Z",
-   "commit": "700a5b7",
-   "code_non_commite": true,
-   "parametres": "81710443da6cd2a8"
+   "date": "2026-11-29T22:13:39Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
+   "parametres": "0c69f263f62957df"
   },
   "comparaison_incidence_entreprises.csv": {
    "sha256": "0cc2f095a27d22f32781a77470ff3e24e1839ba694fe189325f2eaf5add7769f",
@@ -226,12 +226,12 @@
    "parametres": "0c69f263f62957df"
   },
   "comparateur.html": {
-   "sha256": "6e58abccdcc04748cab3fbf8fbb6b7473124666d4607b8cb2d3de7079c84d9fa",
+   "sha256": "fa8c82dd66130f3cab7841944a5a45e6c9f04db205bf415863afc93371f23399",
    "script": "outils.page_comparateur",
-   "date": "2026-11-29T03:33:41Z",
-   "commit": "700a5b7",
-   "code_non_commite": true,
-   "parametres": "81710443da6cd2a8"
+   "date": "2026-11-29T22:13:43Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
+   "parametres": "0c69f263f62957df"
   },
   "controle_micro_macro.csv": {
    "sha256": "3fdf49d036ef013523c34e19ea41f6dbee09f2ebfdb1e447700f6950773da4e4",
@@ -240,6 +240,15 @@
    "commit": "60a367e",
    "code_non_commite": true,
    "parametres": "0c69f263f62957df"
+  },
+  "fiabilite_micro.csv": {
+   "sha256": "f9a88bce17200b9474d47ec48d10fa7b229ab3f7e6b89f499ef534087eba9c37",
+   "script": "outils.fiabilite_micro --reunir",
+   "date": "2026-11-29T22:39:30Z",
+   "commit": "c010a97",
+   "code_non_commite": true,
+   "parametres": "0c69f263f62957df",
+   "note": "Produit le 29/11 à 10 h 42 ; coûts OpenFisca vérifiés identiques à la micro régénérée le 29/11 au soir (les recalages ne changent que le moteur)."
   },
   "fiches_mesures.csv": {
    "sha256": "1cdc52a6beca66b86286f9826b5122a8b2e7d7b38d517f9ee9f50df0b132b100",
@@ -252,34 +261,34 @@
   "incertitude_rho0.json": {
    "sha256": "351fe303ed6d547023679acaefb690c6f700dd23ede45683de2c699caefa4343",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T16:17:59Z",
-   "commit": "60a367e",
-   "code_non_commite": true,
+   "date": "2026-11-29T21:54:24Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
    "parametres": "0c69f263f62957df"
   },
   "incertitude_rho1.json": {
-   "sha256": "38841772c5c48c9472faf427a619550fd1e57e70b4275ad03f4e806e51f209c3",
+   "sha256": "58ef99ce28de2a1e9df978ad10ee87fa1451634700dba8b13da6a9fad1c00774",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T03:33:27Z",
-   "commit": "700a5b7",
-   "code_non_commite": true,
-   "parametres": "81710443da6cd2a8"
+   "date": "2026-11-29T22:13:29Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
+   "parametres": "0c69f263f62957df"
   },
   "incertitude_tirages_rho0_graine2029.jsonl": {
    "sha256": "b092b9d6b95a75987614b056aa0b301a9c625406ce8c0aec6e95ebebe76d6d80",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T16:17:59Z",
-   "commit": "60a367e",
-   "code_non_commite": true,
+   "date": "2026-11-29T21:54:24Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
    "parametres": "0c69f263f62957df"
   },
   "incertitude_tirages_rho1_graine2029.jsonl": {
-   "sha256": "adbd11b5a98295199a1746c5fc33900c49086a5b1f6a17737048d737d7025a2e",
+   "sha256": "56a692646ea06d9f55d64eba6acca67c8595ba45e4acdaac9e839baefdc351d3",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T03:33:27Z",
-   "commit": "700a5b7",
-   "code_non_commite": true,
-   "parametres": "81710443da6cd2a8"
+   "date": "2026-11-29T22:13:29Z",
+   "commit": "c010a97",
+   "code_non_commite": false,
+   "parametres": "0c69f263f62957df"
   },
   "micro/arthaud_deciles.csv": {
    "sha256": "e7f6120fc4d41a91cb27657c282fe13cd31c74f6f5d207bc5adec995c2f11d75",
