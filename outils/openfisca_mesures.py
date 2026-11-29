@@ -534,7 +534,8 @@ class Base:
         cout_m = np.bincount(s["menage"], weights=cout_i, minlength=s["n_menages"])
         # coût des agents publics : payé par les administrations (une hausse est une dépense, pas une recette)
         cout_pub = float((self.pp * cout_i * self.public).sum()) / 1e9
-        return {"rd": rd, "uc": uc, "cout_m": cout_m, "cout": float((self.wm * cout_m).sum()) / 1e9, "cout_public": cout_pub,
+        pub_m = np.bincount(s["menage"], weights=cout_i * self.public, minlength=s["n_menages"])  # outils/fiabilite_micro
+        return {"rd": rd, "uc": uc, "cout_m": cout_m, "pub_m": pub_m, "cout": float((self.wm * cout_m).sum()) / 1e9, "cout_public": cout_pub,
                 "rd_total": float((self.wm * rd).sum()) / 1e9, "comp": comp, "fonds": fonds}
 
     def gain_consommation(self, rd: np.ndarray, uc: np.ndarray, x: dict) -> np.ndarray:

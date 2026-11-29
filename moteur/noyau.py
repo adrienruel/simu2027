@@ -575,11 +575,24 @@ def _deux_passes(p: Parametres, s: str, fabrique, ref: dict[int, dict]) -> dict[
         # ne dépend que du nombre d'années où la dette recule : elle se stabilise en quelques passes (6 au plus au
         # 25/11/2026) ; au-delà de 10, la dernière passe est gardée et le nombre de passes le dit.
         passes = 2
+        vus = [sup]
         while passes < 10:
             nouveau = baisse_ecart_taux(p, s, res, ref) or {t: 0.0 for t in ANNEES}
             if all(nouveau[t] == sup[t] for t in ANNEES):
                 break
+            if any(all(nouveau[t] == v[t] for t in ANNEES) for v in vus):
+                # cycle (29/11/2026) : la baisse gagnée revient à une baisse déjà essayée ; on garde, année par
+                # année, la plus petite baisse du cycle (côté prudent) et on s'arrête après une dernière passe
+                cycle = vus[next(i for i, v in enumerate(vus) if all(nouveau[t] == v[t] for t in ANNEES)):]
+                sup = {t: min(v[t] for v in cycle) if all(v[t] >= 0 for v in cycle) else max(v[t] for v in cycle)
+                       for t in ANNEES}
+                res = passe(sup)
+                passes += 1
+                for t in ANNEES:
+                    res[t]["cycle_ecart_taux"] = len(cycle)
+                break
             sup = nouveau
+            vus.append(sup)
             res = passe(sup)
             passes += 1
         for t in ANNEES:

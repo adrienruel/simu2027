@@ -158,3 +158,12 @@ Limite : les 2,3 Md€ sont en euros de 2019-2021, les économies des programmes
 Critère de la roadmap 5.1 (« signe et ordre de grandeur retrouvés ; tout écart de plus de 30 % expliqué ») :
 rempli. Les écarts tiennent au calage sur Mésange (impôts) et au poids des transferts ciblés (prestations).
 
+
+## Validation FR-BDF au-delà de 3 ans (29/11/2026, point clos)
+
+Depuis le 27/11/2026, le calcul publié est à taux constants (ni la BCE ni les marchés ne réagissent au programme,
+décision d'Adrien) : il suit Mésange, lui aussi à taux constants (consommation publique : 0,80 point de PIB à 5 ans,
+Mésange 0,83). FR-BDF (WP 1045) fait réagir la politique monétaire : son multiplicateur baisse plus vite (0,61 à
+5 ans). L'écart à 5 ans vient donc de la règle de taux, pas d'un défaut du noyau ; la comparaison à 25 % près ne vaut
+que pour 1 à 3 ans, quand la réaction des taux pèse encore peu (`tests/test_variantes_frbdf.py`). La fourchette
+Mésange – FR-BDF de l'effet des impôts reste tirée dans le Monte Carlo (G9).
