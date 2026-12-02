@@ -2,8 +2,8 @@
 
 Sources : contre-budget et « trajectoire financière du quinquennat » présentés le 6 octobre 2026 (Public Sénat,
 Acteurs publics, AFP), mesures recensées par votons-2027.fr (site rassemblementnational.fr), FranceBudget, chiffrages
-de l'Institut Montaigne (2022 et 2024) ; fiche : mesures.yaml. Programme partiel : le document du contre-budget n'est
-pas publié en ligne. Les économies annoncées (140 Md€ nets en 2032, dont 29 Md€ sur l'immigration, 20,7 sur l'État,
+de l'Institut Montaigne (2022 et 2024) ; fiche : mesures.yaml. Contre-budget du 06/10/2026 intégré le 02/12/2026
+(docs/le_pen_contre_budget.md : 125 lignes revues, mesures RN-CB-xxx). Les économies annoncées (140 Md€ nets en 2032, dont 29 Md€ sur l'immigration, 20,7 sur l'État,
 9 sur l'Union européenne) ne sont pas reprises : chaque mesure nommée est estimée, le reste passe par l'enveloppe
 d'économies déduite du programme domaine par domaine (règle commune).
 

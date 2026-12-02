@@ -45,10 +45,11 @@ def test_sens_des_scenarios(prog):
 
 
 def test_economies_annoncees_non_reprises(p, prog):
-    """140 Md€ annoncés : jamais repris ; les économies nommées sont estimées, l'enveloppe est le reste plafonné."""
+    """140 Md€ nets annoncés (244 Md€ d'économies et de recettes brutes en 2031, contre-budget du 06/10/2026) : jamais
+    repris ; chaque ligne est estimée par le modèle (≈ 50 Md€ bruts au prudent en 2032, postes publics compris)."""
     b = noyau.bilan_mesures(prog, p, "prudent", (2032,))
     economies = sum(x[2032] for x in b if x[2032] > 0 and x["nature"] == "mesure")
-    assert economies < 40
+    assert economies < 60
 
 
 def test_retour_a_62_ans_comme_glucksmann(p, prog):

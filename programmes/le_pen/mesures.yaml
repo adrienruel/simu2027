@@ -3,10 +3,10 @@
 programme:
   candidat: Marine Le Pen
   parti: Rassemblement national
-  document: contre-budget et trajectoire financière du quinquennat (06/10/2026, non publié en ligne), site rassemblementnational.fr
+  document: contre-budget et trajectoire financière du quinquennat (dossier de presse du 06/10/2026, 41 pages, détail des mesures p. 24-26 ; reçu le 02/12/2026), site rassemblementnational.fr
   recensement: votons-2027.fr (programmes-2027.fr inaccessible depuis l'outil le 11/11/2026), candidats-presidentielle-2027.fr (illustratif), swipetonvote.fr, FranceBudget
   date_lecture: '2026-11-11'
-  avertissement: programme partiel ; à refaire à la publication du programme complet et du document du contre-budget
+  avertissement: programme partiel ; contre-budget intégré le 02/12/2026 (docs/le_pen_contre_budget.md) ; à refaire à la publication du programme présidentiel complet
 mesures:
 - id: RN-ECO-00
   intitule: "140 Md€ d'économies nettes en 2032 par rapport à 2026 (dont 30 Md€ de baisses d'impôts et 15 Md€ de droits nouveaux)"
@@ -169,13 +169,13 @@ mesures:
   source: "candidats-presidentielle-2027.fr"
   traitement: "tonnes : le_pen_ecologie.eolien ; budget : pas d'effet compté (soutien public des parcs existants déjà engagé)"
 - id: RN-ENE-03
-  intitule: "Composante carbone ramenée au niveau de 2017"
-  source: "FranceBudget"
-  traitement: "le_pen_mesures.carbone_2017 ; tonnes : le_pen_ecologie.carbone_2017"
+  intitule: "TICPE ramenée au niveau de 2017"
+  source: "FranceBudget ; contre-budget du 06/10/2026 (3,9 Md€ en 2027, rien de 2028 à 2031)"
+  traitement: "non chiffré : limitée à 2027 dans le contre-budget, avant la première loi de finances du quinquennat (calendrier commun : 2028)"
 - id: RN-LOG-01
   intitule: "« 100 % Rénov' »"
   source: "FranceBudget"
-  traitement: "le_pen_mesures.renovation ; tonnes : le_pen_ecologie.renovation"
+  traitement: "le_pen_mesures.renovation (prêt à taux zéro à la place de MaPrimeRénov' : économie) ; tonnes : le_pen_ecologie.renovation"
 - id: RN-REC-01
   intitule: "Recherche publique relevée (+9 Md€)"
   source: "FranceBudget"
@@ -204,3 +204,275 @@ mesures:
   intitule: "Concessions autoroutières reprises, audiovisuel public privatisé en partie"
   source: "FranceBudget"
   traitement: "non chiffré : modalités non précisées (rachat ou fin des concessions, recettes de cession)"
+- id: RN-CB-000
+  intitule: "Contre-budget du 06/10/2026 : 125 lignes chiffrées de 2027 à 2031"
+  source: "Dossier de presse du RN, p. 24-26 ; transcription : programmes/le_pen/contre_budget_2026-10-06.csv"
+  traitement: "revue ligne par ligne : docs/le_pen_contre_budget.md ; lignes nouvelles : RN-CB-xxx (numéro de ligne de la transcription)"
+- id: RN-CB-002
+  intitule: "FCTVA « optimisé » (assiette des dépenses éligibles resserrée)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 2"
+  traitement: "le_pen_mesures.cb_fctva"
+- id: RN-CB-006
+  intitule: "Subventions des collectivités aux associations « ne relevant pas de l'intérêt général » réduites"
+  source: "Contre-budget du 06/10/2026, ligne(s) 6"
+  traitement: "le_pen_mesures.cb_associations_collectivites"
+- id: RN-CB-008
+  intitule: "Fraction de TVA des régions et des intercommunalités écrêtée puis rebudgétisée"
+  source: "Contre-budget du 06/10/2026, ligne(s) 8"
+  traitement: "le_pen_mesures.cb_tva_collectivites"
+- id: RN-CB-120
+  intitule: "Barème de l'APA plus dégressif"
+  source: "Contre-budget du 06/10/2026, ligne(s) 120"
+  traitement: "le_pen_mesures.cb_apa"
+- id: RN-CB-065
+  intitule: "Part de la taxe sur les conventions d'assurance versée aux SDIS, compensée à la Sécurité sociale par l'État"
+  source: "Contre-budget du 06/10/2026, ligne(s) 65"
+  traitement: "le_pen_mesures.cb_sdis"
+- id: RN-CB-009
+  intitule: "Pacte Dutreil : conditions modifiées (fin de la reprise d'impôt après dix ans de détention)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 9"
+  traitement: "le_pen_mesures.cb_dutreil"
+- id: RN-CB-013
+  intitule: "Prix national de l'électricité (−30 % pour les entreprises) et dividendes d'EDF sur l'export"
+  source: "Contre-budget du 06/10/2026, ligne(s) 13, 15"
+  traitement: "le_pen_mesures.cb_edf"
+- id: RN-CB-016
+  intitule: "Fonds vert transformé et augmenté (risques climatiques)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 16"
+  traitement: "le_pen_mesures.cb_fonds_vert"
+- id: RN-CB-064
+  intitule: "Suramortissement industriel et agricole (robotisation, numérique)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 64"
+  traitement: "le_pen_mesures.cb_suramortissement"
+- id: RN-CB-082
+  intitule: "Compensation des coûts indirects du carbone des industries électro-intensives supprimée"
+  source: "Contre-budget du 06/10/2026, ligne(s) 82"
+  traitement: "le_pen_mesures.cb_compensation_carbone"
+- id: RN-CB-017
+  intitule: "Cartels des marchés publics combattus"
+  source: "Contre-budget du 06/10/2026, ligne(s) 17"
+  traitement: "le_pen_mesures.cb_cartel_marches"
+- id: RN-CB-018
+  intitule: "TVA prélevée à la source (paiement scindé)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 18"
+  traitement: "le_pen_mesures.cb_tva_source"
+- id: RN-CB-019
+  intitule: "Autorité de la concurrence renforcée (amendes des ententes)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 19"
+  traitement: "le_pen_mesures.cb_concurrence"
+- id: RN-CB-020
+  intitule: "Correction de l'IS des grands groupes d'après le chiffre d'affaires réalisé en France"
+  source: "Contre-budget du 06/10/2026, ligne(s) 20"
+  traitement: "le_pen_mesures.cb_is_ca"
+- id: RN-CB-045
+  intitule: "Taxe sur les rachats d'actions"
+  source: "Contre-budget du 06/10/2026, ligne(s) 45"
+  traitement: "le_pen_mesures.cb_rachats"
+- id: RN-CB-046
+  intitule: "Taxe sur les superdividendes (une année)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 46"
+  traitement: "le_pen_mesures.cb_superdividendes"
+- id: RN-CB-023
+  intitule: "Politique de l'asile réformée"
+  source: "Contre-budget du 06/10/2026, ligne(s) 23"
+  traitement: "le_pen_mesures.cb_asile"
+- id: RN-CB-024
+  intitule: "« Visa pour soins » supprimé (titres de séjour pour soins)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 24"
+  traitement: "le_pen_mesures.cb_visa_soins"
+- id: RN-CB-026
+  intitule: "Départ des étrangers sans emploi qui ne peuvent subvenir à leurs besoins"
+  source: "Contre-budget du 06/10/2026, ligne(s) 26"
+  traitement: "le_pen_mesures.cb_depart_sans_emploi"
+- id: RN-CB-027
+  intitule: "Frais de scolarité des étudiants étrangers relevés (hors conventions)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 27"
+  traitement: "le_pen_mesures.cb_etudiants_etrangers"
+- id: RN-CB-029
+  intitule: "Taxe de 1 000 € par an sur l'emploi d'un salarié extra-européen"
+  source: "Contre-budget du 06/10/2026, ligne(s) 29"
+  traitement: "le_pen_mesures.cb_taxe_embauche"
+- id: RN-CB-030
+  intitule: "Taxe de 14 % sur les transferts d'argent vers les pays tiers"
+  source: "Contre-budget du 06/10/2026, ligne(s) 30"
+  traitement: "le_pen_mesures.cb_transferts_argent"
+- id: RN-CB-031
+  intitule: "Prélèvement forfaitaire unique ramené à 30 % (hausse de CSG de 1,4 point annulée)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 31"
+  traitement: "le_pen_mesures.cb_pfu_30"
+- id: RN-CB-051
+  intitule: "Demi-part des veuves et veufs généralisée"
+  source: "Contre-budget du 06/10/2026, ligne(s) 51"
+  traitement: "le_pen_mesures.cb_demi_part_veuves"
+- id: RN-CB-094
+  intitule: "Part fiscale pleine dès le deuxième enfant"
+  source: "Contre-budget du 06/10/2026, ligne(s) 94"
+  traitement: "le_pen_mesures.cb_part_fiscale"
+- id: RN-CB-034
+  intitule: "Petites recettes : casseur-payeur, rapatriés fiscaux, aides des délocalisations, redevance électricité et gaz, éolien, visas, accessibilité bancaire, justice, numérique, mécénat, niche des journalistes"
+  source: "Contre-budget du 06/10/2026, ligne(s) 34-42, 44, 92"
+  traitement: "le_pen_mesures.cb_recettes_diverses"
+- id: RN-CB-047
+  intitule: "Malus automobile calculé sur toute la chaîne de fabrication"
+  source: "Contre-budget du 06/10/2026, ligne(s) 47"
+  traitement: "le_pen_mesures.cb_malus"
+- id: RN-CB-061
+  intitule: "Octroi de mer réformé (perte compensée aux collectivités d'outre-mer)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 61"
+  traitement: "le_pen_mesures.cb_octroi_mer"
+- id: RN-CB-062
+  intitule: "TVA des frais vétérinaires : 0 % pour les refuges, 10 % pour les particuliers"
+  source: "Contre-budget du 06/10/2026, ligne(s) 62"
+  traitement: "le_pen_mesures.cb_tva_veterinaires"
+- id: RN-CB-093
+  intitule: "Cumul emploi-retraite des soignants favorisé"
+  source: "Contre-budget du 06/10/2026, ligne(s) 93"
+  traitement: "le_pen_mesures.cb_cumul_soignants"
+- id: RN-CB-123
+  intitule: "Accises sur le tabac et l'alcool harmonisées en Europe"
+  source: "Contre-budget du 06/10/2026, ligne(s) 123"
+  traitement: "le_pen_mesures.cb_tabac_alcool"
+- id: RN-CB-110
+  intitule: "Contrôles renforcés : travail dissimulé détecté dans la DSN"
+  source: "Contre-budget du 06/10/2026, ligne(s) 110"
+  traitement: "le_pen_mesures.cb_controles_dsn"
+- id: RN-CB-085
+  intitule: "Logement social : exonérations de taxe foncière des bailleurs sociaux supprimées, aides réduites"
+  source: "Contre-budget du 06/10/2026, ligne(s) 85"
+  traitement: "le_pen_mesures.cb_hlm_tf"
+- id: RN-CB-072
+  intitule: "Autoroutes nationalisées : recettes de péage"
+  source: "Contre-budget du 06/10/2026, ligne(s) 72"
+  traitement: "le_pen_mesures.cb_autoroutes"
+- id: RN-CB-075
+  intitule: "Aide publique au développement et action extérieure rationalisées"
+  source: "Contre-budget du 06/10/2026, ligne(s) 75"
+  traitement: "le_pen_mesures.cb_apd"
+- id: RN-CB-076
+  intitule: "Subventions de l'État aux associations « ne relevant pas de l'intérêt général » réduites"
+  source: "Contre-budget du 06/10/2026, ligne(s) 76"
+  traitement: "le_pen_mesures.cb_associations_etat"
+- id: RN-CB-077
+  intitule: "Dotation de l'audiovisuel public réduite puis privatisation (sauf franceinfo, Arte, outre-mer)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 77"
+  traitement: "le_pen_mesures.cb_audiovisuel"
+- id: RN-CB-078
+  intitule: "Aides à la presse réduites (hors aide postale)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 78"
+  traitement: "le_pen_mesures.cb_presse"
+- id: RN-CB-079
+  intitule: "Politique de la ville et « Quartiers 2030 » réformés"
+  source: "Contre-budget du 06/10/2026, ligne(s) 79"
+  traitement: "le_pen_mesures.cb_politique_ville"
+- id: RN-CB-080
+  intitule: "Aides à l'apprentissage réservées aux formations avant la licence"
+  source: "Contre-budget du 06/10/2026, ligne(s) 80"
+  traitement: "le_pen_mesures.cb_apprentissage"
+- id: RN-CB-084
+  intitule: "Gestion du parc immobilier de l'État"
+  source: "Contre-budget du 06/10/2026, ligne(s) 84"
+  traitement: "le_pen_mesures.cb_immobilier_etat"
+- id: RN-CB-086
+  intitule: "Subvention d'équilibre à France compétences supprimée"
+  source: "Contre-budget du 06/10/2026, ligne(s) 86"
+  traitement: "le_pen_mesures.cb_france_competences"
+- id: RN-CB-088
+  intitule: "Train de vie de l'État réduit (Élysée, Parlement, CESE, CESER)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 88"
+  traitement: "le_pen_mesures.cb_train_de_vie"
+- id: RN-CB-067
+  intitule: "Crédits budgétaires de l'outre-mer augmentés"
+  source: "Contre-budget du 06/10/2026, ligne(s) 67"
+  traitement: "le_pen_mesures.cb_outre_mer"
+- id: RN-CB-063
+  intitule: "CVEC supprimée, compensée aux universités"
+  source: "Contre-budget du 06/10/2026, ligne(s) 63"
+  traitement: "le_pen_mesures.cb_cvec"
+- id: RN-CB-055
+  intitule: "Prime d'activité pour les étudiants qui réussissent leurs examens"
+  source: "Contre-budget du 06/10/2026, ligne(s) 55"
+  traitement: "le_pen_mesures.cb_prime_activite_etudiante"
+- id: RN-CB-056
+  intitule: "Prêt « jeunes ménages français » transformé en subvention à la naissance du troisième enfant"
+  source: "Contre-budget du 06/10/2026, ligne(s) 56"
+  traitement: "le_pen_mesures.cb_troisieme_enfant"
+- id: RN-CB-069
+  intitule: "Mesure de soutien aux familles de travailleurs"
+  source: "Contre-budget du 06/10/2026, ligne(s) 69"
+  traitement: "le_pen_mesures.cb_familles_travailleurs"
+- id: RN-CB-096
+  intitule: "Congés de proche aidant revalorisés"
+  source: "Contre-budget du 06/10/2026, ligne(s) 96"
+  traitement: "le_pen_mesures.cb_aidants"
+- id: RN-CB-095
+  intitule: "AAH toujours au-dessus du seuil de pauvreté"
+  source: "Contre-budget du 06/10/2026, ligne(s) 95"
+  traitement: "le_pen_mesures.cb_aah"
+- id: RN-CB-112
+  intitule: "Entretien systématique des primo-demandeurs de l'AAH 2"
+  source: "Contre-budget du 06/10/2026, ligne(s) 112"
+  traitement: "le_pen_mesures.cb_aah_entretien"
+- id: RN-CB-109
+  intitule: "Prestations familiales suspendues pour les parents de mineurs délinquants"
+  source: "Contre-budget du 06/10/2026, ligne(s) 109"
+  traitement: "le_pen_mesures.cb_prestations_delinquants"
+- id: RN-CB-081
+  intitule: "Aides au logement plafonnées à 90 % du loyer"
+  source: "Contre-budget du 06/10/2026, ligne(s) 81"
+  traitement: "le_pen_mesures.cb_apl_90"
+- id: RN-CB-032
+  intitule: "Pointage mensuel à France Travail pour être indemnisé"
+  source: "Contre-budget du 06/10/2026, ligne(s) 32"
+  traitement: "le_pen_mesures.cb_pointage"
+- id: RN-CB-071
+  intitule: "Une rupture conventionnelle au plus tous les dix ans"
+  source: "Contre-budget du 06/10/2026, ligne(s) 71"
+  traitement: "le_pen_mesures.cb_rupture_conv"
+- id: RN-CB-097
+  intitule: "Soins dentaires remboursés à 100 %"
+  source: "Contre-budget du 06/10/2026, ligne(s) 97"
+  traitement: "le_pen_mesures.cb_dentaire"
+- id: RN-CB-099
+  intitule: "Postes administratifs des hôpitaux publics réduits de 10 %"
+  source: "Contre-budget du 06/10/2026, ligne(s) 99"
+  traitement: "le_pen_mesures.cb_postes_admin_hopitaux"
+- id: RN-CB-100
+  intitule: "Accès direct au kinésithérapeute et aux autres spécialistes"
+  source: "Contre-budget du 06/10/2026, ligne(s) 100"
+  traitement: "le_pen_mesures.cb_kine"
+- id: RN-CB-101
+  intitule: "Systèmes d'information et gouvernance de la Sécurité sociale rationalisés"
+  source: "Contre-budget du 06/10/2026, ligne(s) 101"
+  traitement: "le_pen_mesures.cb_si_secu"
+- id: RN-CB-102
+  intitule: "Remboursements transférés aux complémentaires santé"
+  source: "Contre-budget du 06/10/2026, ligne(s) 102"
+  traitement: "le_pen_mesures.cb_mutuelles"
+- id: RN-CB-103
+  intitule: "Structures et aides aux professionnels de santé rationalisées (CPTS, DPC)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 103"
+  traitement: "le_pen_mesures.cb_structures_pro"
+- id: RN-CB-104
+  intitule: "Coûts hospitaliers réduits, parcours fluidifiés"
+  source: "Contre-budget du 06/10/2026, ligne(s) 104"
+  traitement: "le_pen_mesures.cb_hopitaux"
+- id: RN-CB-105
+  intitule: "Dépenses indues de santé combattues (prescription, contrôle automatique des factures)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 105"
+  traitement: "le_pen_mesures.cb_depenses_indues"
+- id: RN-CB-106
+  intitule: "Produits de santé, biologie, imagerie, délivrance à l'unité, salles de consommation"
+  source: "Contre-budget du 06/10/2026, ligne(s) 106-107, 111, 113-114, 118"
+  traitement: "le_pen_mesures.cb_produits_sante"
+- id: RN-CB-115
+  intitule: "Carte Vitale biométrique ; cartes inactives désactivées"
+  source: "Contre-budget du 06/10/2026, ligne(s) 115-116"
+  traitement: "le_pen_mesures.cb_carte_vitale"
+- id: RN-CB-117
+  intitule: "Affections de longue durée rationalisées"
+  source: "Contre-budget du 06/10/2026, ligne(s) 117"
+  traitement: "le_pen_mesures.cb_ald"
+- id: RN-CB-058
+  intitule: "Plan « 100 % Clim' » (climatisation des logements)"
+  source: "Contre-budget du 06/10/2026, ligne(s) 58"
+  traitement: "le_pen_mesures.cb_clim"

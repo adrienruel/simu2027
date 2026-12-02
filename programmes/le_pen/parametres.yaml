@@ -54,11 +54,11 @@ le_pen_mesures:
     note: "Calcul : dépense des ménages TTC ≈ 50 Md€ de carburants, 40 Md€ d'électricité (TVA à 20 % sur tout depuis 2025), 12 Md€ de gaz, 3 Md€ de fioul ; 14,5 points de TVA sur la base hors taxe ≈ 6,0 + 4,8 + 1,45 + 0,4 ≈ 12,7 Md€ ; un peu plus avec les acheteurs qui ne déduisent pas la TVA (administrations, banques, santé), un peu moins si une partie de la baisse est captée par les marges. Recette : la perte la plus forte en crise."
   tva_produits:
     valeur: {id: RN-FIS-02, instrument: consommation, libelle: "TVA à 0 % sur une centaine de produits de première nécessité", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
-             montant: {crise: -3.0, prudent: -2.5, median: -2.0, optimiste: -1.5}}
+             montant: {crise: -3.5, prudent: -3.0, median: -2.5, optimiste: -2.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "rassemblementnational.fr ; contre-budget 2026 (taux zéro sur une liste de produits essentiels) ; liste non publiée"
+    source: "Contre-budget du 06/10/2026 : 3,5 Md€ par an (coût annoncé, repris en crise) ; rassemblementnational.fr ; contre-budget 2026 (taux zéro sur une liste de produits essentiels) ; liste non publiée"
     note: "Encadrement : une centaine de produits alimentaires de base (≈ 25 Md€ de dépense à 5,5 %) et d'hygiène (≈ 5 Md€ à 20 %) : ≈ 1,3 + 0,8 Md€, plus si la liste est large. Exige une modification de la directive TVA (taux zéro limité) : comptée comme appliquée."
   ir_jeunes:
     valeur: {id: RN-FIS-03, instrument: travail, incidence: ir, libelle: "Impôt sur le revenu supprimé pour les moins de 30 ans (jusqu'à quatre SMIC)", poste: recettes, moteur: "recette:salaires_prive", debut: 2028, plein: 2028,
@@ -92,13 +92,13 @@ le_pen_mesures:
     source: "swipetonvote.fr (programme RN) : impôt sur la fortune financière à la place de l'IFI, sans barème ; IFI ≈ 2,3 Md€ (Voies et moyens, PLF 2026)"
     note: "Barème non donné. L'immobilier sort de l'assiette, les placements financiers y entrent (assiette plus mobile, biens professionnels sans doute exonérés) : rendement incertain, entre la perte de l'IFI et un léger gain."
   successions:
-    valeur: {id: RN-FIS-06, instrument: successions, libelle: "Successions directes des familles modestes exonérées, donations de 100 000 € par enfant tous les dix ans, pacte Dutreil renforcé", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2028,
-             montant: {crise: -2.2, prudent: -1.7, median: -1.3, optimiste: -0.9}}
+    valeur: {id: RN-FIS-06, instrument: successions, libelle: "Successions : immobilier transmis exonéré jusqu'à 300 000 € ; donations de 100 000 € par enfant tous les dix ans, grands-parents alignés sur les parents", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2028,
+             montant: {crise: -4.5, prudent: -3.8, median: -3.0, optimiste: -2.2}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Institut Montaigne, législatives 2024 : supprimer les impôts sur l'héritage pour les classes populaires et moyennes, 1 Md€ ; transmission des TPE, PME et ETI exonérée sous engagement de dix ans, 5,3 Md€ ; FranceBudget : « pacte Dutreil renforcé » (2026)"
-    note: "Classes modestes et donations ≈ 1 Md€ ; pacte Dutreil renforcé (et non la suppression totale de 2024) : 0,3 à 1 Md€ selon son contenu."
+    note: "Revu le 02/12/2026 d'après le contre-budget du 06/10/2026 (immobilier 1,2 Md€, donations 0,5 Md€ annoncés ; Dutreil : cb_dutreil). Droits de succession ≈ 16 Md€ ; l'immobilier ≈ 35 à 40 % des patrimoines transmis ; exonérer 300 000 € d'immobilier par succession retire l'essentiel de l'immobilier des successions moyennes : ≈ 2 à 4 Md€ (ordre de grandeur à recouper par une microsimulation des successions), plus 0,2 à 0,5 Md€ de donations. Le RN sous-estime le coût."
   hausses_salaires:
     valeur: {id: RN-EMP-01, deductible_is: 0.9, instrument: cout_travail, libelle: "Hausses de salaire de 10 % jusqu'à trois SMIC exonérées de cotisations patronales pendant cinq ans", poste: recettes, moteur: pib, debut: 2028, plein: 2029, fin: 2033,
              montant: {crise: -6.0, prudent: -5.0, median: -3.5, optimiste: -2.0}}
@@ -115,14 +115,7 @@ le_pen_mesures:
     statut: HYPOTHESE
     source: "candidats-presidentielle-2027.fr (programme RN) ; heures supplémentaires déjà exonérées d'impôt jusqu'à 7 500 € et de cotisations salariales (statu quo)"
     note: "Extension au-delà du dispositif actuel, sans précision : quelques centaines de millions."
-  carbone_2017:
-    valeur: {id: RN-ENE-03, instrument: consommation, libelle: "Composante carbone ramenée à son niveau de 2017", poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
-             montant: {crise: -2.8, prudent: -2.6, median: -2.4, optimiste: -2.2}}
-    unite: md_eur
-    annee_euros: 2026
-    statut: HYPOTHESE
-    source: "FranceBudget (scénario RN 2027) : composante carbone ramenée à son niveau de 2017 ; composante de 30,5 € par tonne en 2017 contre 44,6 € depuis 2018 ; recette de la composante carbone ≈ 8 à 9 Md€"
-    note: "−14 € par tonne sur 44,6 ≈ −31 % de la composante carbone : ≈ 2,5 Md€ ; un peu moins si les volumes montent (effet en tonnes : le_pen_ecologie.carbone_2017)."
+
   # ---------------------------------------------------------------- retraites et social
   petites_retraites:
     valeur: {id: RN-RET-02, hors_prelevements: true, libelle: "Petites retraites revalorisées (minimum vieillesse à 1 000 € déjà atteint)", poste: retraites, moteur: pib, debut: 2028, plein: 2029,
@@ -155,7 +148,7 @@ le_pen_mesures:
     annee_euros: 2026
     statut: DECISION
     source: "Contre-budget du 6/10/2026 : immigration 15 Md€ en 2027 et 29 Md€ en année pleine (non repris) ; candidats-presidentielle-2027.fr : prestations conditionnées à des années de cotisation ; référendum prévu sur l'immigration et la priorité nationale"
-    note: "Estimation propre : étrangers hors UE ≈ 10 à 15 % des allocataires du RSA, des aides au logement et des prestations familiales (Drees, Cnaf) ; une condition de durée de résidence ou de cotisation en exclut une partie. Crise : zéro (la mesure contrevient au principe d'égalité et au droit de l'UE ; elle suppose une révision constitutionnelle par référendum, incertaine) ; 2 à 6 Md€ sinon. Les effets sur l'emploi et les recettes d'une immigration plus faible ne sont pas comptés. DÉCISION d'Adrien du 29/11/2026 : fourchette gardée (périmètre plus large que la condition de cinq ans de RET-IMM-03)."
+    note: "Estimation propre : étrangers hors UE ≈ 10 à 15 % des allocataires du RSA, des aides au logement et des prestations familiales (Drees, Cnaf) ; une condition de durée de résidence ou de cotisation en exclut une partie. Crise : zéro (la mesure contrevient au principe d'égalité et au droit de l'UE ; elle suppose une révision constitutionnelle par référendum, incertaine) ; 2 à 6 Md€ sinon. Les effets sur l'emploi et les recettes d'une immigration plus faible ne sont pas comptés. DÉCISION d'Adrien du 29/11/2026 : fourchette gardée (périmètre plus large que la condition de cinq ans de RET-IMM-03). Contre-budget du 06/10/2026 (02/12/2026) : prestations de solidarité réservées aux étrangers ayant cinq ans de travail à temps plein (7,5 puis 12,2 Md€) et prestations familiales réservées aux foyers dont un parent est français (5,9 Md€), 18,1 Md€ en tout : couverts par cette fourchette, à revoir par Adrien (droit de l'UE : règlement 883/2004 pour les prestations familiales)."
   ame:
     valeur: {id: RN-IMM-02, libelle: "AME remplacée par une aide médicale d'urgence", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
              montant: {crise: -0.3, prudent: -0.4, median: -0.6, optimiste: -0.8}}
@@ -210,7 +203,7 @@ le_pen_mesures:
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Contre-budget : 9 Md€ (contribution nette ramenée à ≈ 5 Md€, annonce non reprise) ; décision relative aux ressources propres : contribution fixée à l'unanimité pour 2028-2034 (cadre financier pluriannuel), une baisse unilatérale serait une infraction"
+    source: "Contre-budget du 06/10/2026 : baisse de la contribution 8,9 puis 13,1 Md€, pondération climatique 1,2 Md€, droits de douane gardés 2,2 Md€ (annonces non reprises) ; prélèvement sur recettes 30,9 Md€ au PLF 2027 (Sénat) ; décision relative aux ressources propres : contribution fixée à l'unanimité pour 2028-2034 (cadre financier pluriannuel), une baisse unilatérale serait une infraction"
     note: "Obstacle juridique documenté : zéro en crise et en prudent ; une baisse négociée (rabais) de 1 à 2 Md€ en médian et en optimiste."
   recherche:
     valeur: {id: RN-REC-01, instrument: recherche, libelle: "Recherche publique : crédits relevés", poste: etat_missions, moteur: pib, debut: 2028, plein: 2032,
@@ -220,12 +213,13 @@ le_pen_mesures:
     statut: HYPOTHESE
     source: "FranceBudget (scénario RN 2027, d'après le contre-budget) : +9 Md€ de recherche publique ; montant de la mesure, à vérifier dans le document du contre-budget"
   renovation:
-    valeur: {id: RN-LOG-01, libelle: "« 100 % Rénov' » : rénovation des logements", poste: logement, moteur: pib, debut: 2028, plein: 2030,
-             montant: {crise: 3.8, prudent: 3.8, median: 3.5, optimiste: 3.2}}
+    valeur: {id: RN-LOG-01, libelle: "« 100 % Rénov' » : prêt à taux zéro à la place de MaPrimeRénov'", poste: logement, moteur: pib, debut: 2028, plein: 2030,
+             montant: {crise: -0.8, prudent: -1.2, median: -1.6, optimiste: -2.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "FranceBudget (scénario RN 2027) : « 100 % Rénov' », +3,8 Md€ ; contenu non détaillé (aides à la rénovation, sans doute à la place d'une partie de MaPrimeRénov')"
+    source: "Contre-budget du 06/10/2026 : « remplacement de MaPrimeRénov' par le 100 % Rénov' », gain de 5,1 Md€ en 2027 puis 2,9 Md€ en 2031 ; proposition du groupe RN (Effy, 2025) : prêt à taux zéro qui « divise par 10 » le coût de MaPrimeRénov' ; dotation de l'État à l'Anah 1,2 Md€ en 2027 (annexe au PLF 2027), aides de l'Anah 4,4 Md€ en 2026 dont 3,6 Md€ de MaPrimeRénov' (financées aussi par les CEE et les quotas carbone)"
+    note: "Revu le 02/12/2026 : c'était une dépense de 3,8 Md€ (FranceBudget), c'est une économie. Économie pour les administrations publiques : dotation de l'État et quotas carbone affectés à l'Anah, moins le coût du prêt à taux zéro (≈ 10 % de MaPrimeRénov') ; la part financée par les CEE n'est pas une dépense publique. 0,8 à 2 Md€ ; le RN (2,9 à 5,1) compte aussi des ressources hors administrations publiques."
   securite:
     valeur: {id: RN-SEC-01, libelle: "Policiers et gendarmes recrutés par dizaines de milliers", poste: etat_missions, moteur: "bloc:autres", debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: 1.4, prudent: 1.1, median: 0.9, optimiste: 0.7}}
@@ -235,13 +229,13 @@ le_pen_mesures:
     source: "candidats-presidentielle-2027.fr : « dizaines de milliers » de policiers et de gendarmes (nombre non précisé)"
     note: "≈ 20 000 postes en plus du statu quo × 55 000 € ≈ 1,1 Md€ ; 13 000 à 25 000 selon le scénario."
   prisons:
-    valeur: {id: RN-SEC-02, libelle: "85 000 places de prison", poste: investissement, moteur: pib, debut: 2028, plein: 2029,
-             montant: {crise: 0.8, prudent: 0.6, median: 0.5, optimiste: 0.4}}
+    valeur: {id: RN-SEC-02, libelle: "30 000 places de prison construites", poste: investissement, moteur: pib, debut: 2028, plein: 2029,
+             montant: {crise: 2.0, prudent: 1.6, median: 1.3, optimiste: 1.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "rassemblementnational.fr (votons-2027.fr, sécurité) : 85 000 places en 2027 ; programme « 15 000 places » du statu quo (≈ 75 000 places visées) ; coût d'une place ≈ 150 000 à 200 000 € (Cour des comptes)"
-    note: "≈ 10 000 places de plus que le statu quo sur cinq ans (≈ 0,35 Md€ d'investissement par an) plus leur fonctionnement (≈ 40 000 € par détenu et par an, montée progressive)."
+    note: "Revu le 02/12/2026 d'après le contre-budget (30 000 places, 1 Md€ par an d'investissement). Investissement ≈ 1 Md€ par an (≈ 6 000 places par an × 170 000 €), plus le fonctionnement des places ouvertes (≈ 40 000 € par détenu et par an), en partie après 2032 : 1 à 2 Md€ par an. Le RN ne compte pas le fonctionnement."
   sante:
     valeur: {id: RN-SAN-01, libelle: "Fin des fermetures de lits et de maternités, soignants revalorisés, maisons médicales de garde", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2030,
              montant: {crise: 2.0, prudent: 1.5, median: 1.2, optimiste: 0.8}}
@@ -259,6 +253,546 @@ le_pen_mesures:
     source: "candidats-presidentielle-2027.fr (programme RN, éducation) ; montants non précisés"
     note: "Revalorisation non chiffrée : la moitié environ de celles d'Attal et de Retailleau (4,8 à 6,5 Md€), plus le soutien scolaire (≈ 0,3 Md€)."
 
+  # ---------------------------------------------------------------- contre-budget du 6 octobre 2026 (détail des mesures, p. 24-26)
+  # Ajout du 02/12/2026 : chaque ligne du document est estimée par le modèle (annonces non reprises) ; revue ligne par
+  # ligne : docs/le_pen_contre_budget.md ; transcription : programmes/le_pen/contre_budget_2026-10-06.csv.
+  cb_fctva:
+    valeur: {id: RN-CB-002, libelle: "FCTVA « optimisé » (assiette des dépenses éligibles resserrée)", poste: investissement, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.2, prudent: -0.3, median: -0.4, optimiste: -0.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,4 Md€ par an ; FCTVA ≈ 7 Md€ (PLF 2027) ; PLF 2025 : resserrement de l'assiette proposé pour ≈ 0,8 Md€"
+    note: "Transfert entre l'État et les collectivités : l'effet sur le solde des administrations publiques passe par l'investissement local en moins (précédent de la baisse de la DGF de 2014-2017, absorbée surtout par l'investissement). Crédible."
+  cb_associations_collectivites:
+    valeur: {id: RN-CB-006, libelle: "Subventions des collectivités aux associations « ne relevant pas de l'intérêt général » réduites", poste: collectivites, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.3, prudent: -0.6, median: -1.0, optimiste: -1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2 puis 3 Md€ par an ; même barème que zemmour_mesures.subventions (critère non défini)"
+    note: "Le critère d'intérêt général n'est pas défini et la décision appartient aux collectivités : un tiers de l'annonce au mieux. Surestimé."
+  cb_tva_collectivites:
+    valeur: {id: RN-CB-008, libelle: "Fraction de TVA des régions et des intercommunalités écrêtée puis rebudgétisée", poste: investissement, moteur: "pib", debut: 2028, plein: 2029,
+             montant: {crise: -1.0, prudent: -1.7, median: -2.4, optimiste: -3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3,4 Md€ par an ; baisse de la DGF de 2014-2017 (≈ 11 Md€) absorbée surtout par l'investissement local (Cour des comptes, rapports sur les finances locales)"
+    note: "Transfert interne aux administrations publiques : seule la dépense que les collectivités coupent en retour améliore le solde (30 à 90 % selon le scénario, surtout de l'investissement). Surestimé."
+  cb_apa:
+    valeur: {id: RN-CB-120, libelle: "Barème de l'APA plus dégressif", poste: collectivites, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.2, prudent: -0.3, median: -0.4, optimiste: -0.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,5 Md€ par an ; APA ≈ 6,7 Md€ (Drees, 2024)"
+    note: "Hausse du ticket modérateur des bénéficiaires aisés : crédible."
+  cb_sdis:
+    valeur: {id: RN-CB-065, libelle: "Part de la taxe sur les conventions d'assurance versée aux SDIS, compensée à la Sécurité sociale par l'État", poste: collectivites, moteur: "pib", debut: 2028, plein: 2031,
+             montant: {crise: 1.2, prudent: 1.2, median: 1.0, optimiste: 0.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,4 puis 1,2 Md€ par an"
+    note: "Coût de l'État compté comme dépense en plus des SDIS (le transfert finance des moyens nouveaux). Crédible."
+  cb_dutreil:
+    valeur: {id: RN-CB-009, instrument: successions, libelle: "Pacte Dutreil : conditions modifiées (fin de la reprise d'impôt après dix ans de détention)", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2028,
+             montant: {crise: -1.75, prudent: -1.4, median: -1.0, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,75 Md€ par an ; dépense fiscale du pacte Dutreil ≈ 5,5 Md€ (Cour des comptes, 2025) ; glucksmann_mesures.dutreil (réforme en sens inverse) : 0,3 à 1 Md€"
+    note: "Coût annoncé repris comme borne haute (crise) ; contenu exact non publié. Crédible."
+  cb_edf:
+    valeur: {id: RN-CB-013, instrument: capital_entreprises, libelle: "Prix national de l'électricité (−30 % pour les entreprises) et dividendes d'EDF sur l'export", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -2.5, prudent: -1.5, median: -0.5, optimiste: 0.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : prix national 5,6 puis 9,3 Md€ d'« économies », dividendes de l'export 3,7 Md€ ; EDF hors administrations publiques (comptabilité nationale) ; dividendes au-delà du résultat = opération financière (règle d'Eurostat sur les superdividendes)"
+    note: "Aucune dépense publique n'est identifiée derrière les 9,3 Md€ d'« économies » ; un prix plus bas pour les entreprises est un transfert d'EDF vers elles, qui réduit son résultat, donc l'IS et les dividendes versés à l'État, ce qui contredit les 3,7 Md€ de dividendes en plus. Retenu : recettes d'EDF en moins (crise à médian), léger gain en optimiste ; effet d'offre par l'instrument « fiscalité des entreprises » (sous-estime l'effet d'un prix plus bas). Non crédible tel qu'annoncé ; lecture à arbitrer."
+  cb_fonds_vert:
+    valeur: {id: RN-CB-016, libelle: "Fonds vert transformé et augmenté (risques climatiques)", poste: investissement, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.1, prudent: 0.1, median: 0.1, optimiste: 0.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,1 Md€ par an"
+    note: "Coût annoncé repris. Crédible."
+  cb_suramortissement:
+    valeur: {id: RN-CB-064, instrument: capital_entreprises, libelle: "Suramortissement industriel et agricole (robotisation, numérique)", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2028,
+             montant: {crise: -2.5, prudent: -2.1, median: -1.8, optimiste: -1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2,1 Md€ par an ; suramortissement de 40 % de 2015-2017 : ≈ 1 à 1,3 Md€ par an (rapports budgétaires)"
+    note: "Coût annoncé repris au prudent (plus large que le dispositif de 2015). Crédible."
+  cb_compensation_carbone:
+    valeur: {id: RN-CB-082, instrument: capital_entreprises, libelle: "Compensation des coûts indirects du carbone des industries électro-intensives supprimée", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.6, prudent: 0.7, median: 0.8, optimiste: 0.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,81 Md€ par an ; compensation ≈ 1 Md€ par an (programme 134)"
+    note: "Économie crédible, mais hausse du coût de l'électricité pour l'industrie exposée : effet d'offre négatif par l'instrument « fiscalité des entreprises »."
+  cb_cartel_marches:
+    valeur: {id: RN-CB-017, libelle: "Cartels des marchés publics combattus", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2031,
+             montant: {crise: 0.0, prudent: -0.3, median: -0.8, optimiste: -1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,2 puis 5,8 Md€ par an ; commande publique ≈ 170 Md€"
+    note: "5,8 Md€ supposent 3,4 % de toute la commande publique ; aucun précédent ni méthode. Surestimé."
+  cb_tva_source:
+    valeur: {id: RN-CB-018, libelle: "TVA prélevée à la source (paiement scindé)", poste: recettes, moteur: "recette:tva", debut: 2029, plein: 2031,
+             montant: {crise: 0.0, prudent: 1.0, median: 2.5, optimiste: 4.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 5 puis 18 Md€ par an ; manque à gagner de TVA ≈ 12 Md€ en 2023 selon l'Institut de l'Entreprise (note du 06/10/2026), 20,8 Md€ selon la Commission européenne (rapport du Sénat, 2019) ; rapport du Gouvernement de 2019 sur la sécurisation du recouvrement de la TVA : paiement scindé « disproportionné » ; facturation électronique de 2026-2027 déjà au statu quo"
+    note: "18 Md€ dépasseraient le manque à gagner total mesuré par l'Institut de l'Entreprise ; la facturation électronique (statu quo) en capte déjà une partie ; une part de la fraude (ventes non déclarées aux particuliers) échappe au dispositif ; zéro en crise (coût de trésorerie pour les entreprises, mise en œuvre). Très surestimé."
+  cb_concurrence:
+    valeur: {id: RN-CB-019, libelle: "Autorité de la concurrence renforcée (amendes des ententes)", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: 0.1, median: 0.3, optimiste: 0.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,2 Md€ par an ; amendes de l'Autorité de la concurrence ≈ 0,5 à 1,8 Md€ selon les années"
+    note: "Recette très irrégulière ; un supplément durable de 1,2 Md€ n'a pas de précédent. Surestimé."
+  cb_is_ca:
+    valeur: {id: RN-CB-020, instrument: capital_entreprises, libelle: "Correction de l'IS des grands groupes d'après le chiffre d'affaires réalisé en France", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2030,
+             montant: {crise: 1.0, prudent: 1.5, median: 3.0, optimiste: 5.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3,75 puis 7,5 Md€ par an ; même barème que tondelier_mesures.is_minimal (impôt minimal des groupes au prorata de l'activité en France)"
+    note: "Mesure du même type que celle de Tondelier, même barème ; risque de conventions fiscales et de droit de l'UE. Surestimé."
+  cb_rachats:
+    valeur: {id: RN-CB-045, instrument: capital_entreprises, libelle: "Taxe sur les rachats d'actions", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.1, prudent: 0.3, median: 0.5, optimiste: 0.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 11,35 Md€ en 2027 puis 0,34 Md€ par an ; rachats du CAC 40 ≈ 35 Md€ en 2025 (Roland Lescure, 06/10/2026)"
+    note: "Le contre-budget lui-même prévoit l'effondrement de l'assiette après la première année (0,34 Md€) : les 11,35 Md€ de 2027 supposent des rachats maintenus l'année de l'annonce. Retenu : le régime permanent, de 2028. Non crédible pour 2027."
+  cb_superdividendes:
+    valeur: {id: RN-CB-046, instrument: capital_entreprises, libelle: "Taxe sur les superdividendes (une année)", poste: recettes, moteur: "pib", debut: 2028, plein: 2028, fin: 2028,
+             montant: {crise: 0.0, prudent: 0.2, median: 0.4, optimiste: 0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,75 Md€ en 2027, rien ensuite"
+    note: "Recette d'une année, décalée en 2028 (calendrier commun). Assiette non définie. Surestimé."
+  cb_asile:
+    valeur: {id: RN-CB-023, libelle: "Politique de l'asile réformée", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.3, prudent: -0.5, median: -0.8, optimiste: -1.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,9 puis 1,7 Md€ par an ; dépenses d'asile ≈ 2 Md€ (ADA et hébergement, PLF 2027) ; même barème que zemmour_mesures.asile"
+    note: "1,7 Md€, c'est 85 % de toute la dépense d'asile ; les obligations de la convention de Genève et du droit de l'UE demeurent. Surestimé."
+  cb_visa_soins:
+    valeur: {id: RN-CB-024, libelle: "« Visa pour soins » supprimé (titres de séjour pour soins)", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.2, median: -0.4, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1 Md€ par an"
+    note: "Article 3 de la Convention européenne des droits de l'homme : zéro en crise. Surestimé."
+  cb_depart_sans_emploi:
+    valeur: {id: RN-CB-026, libelle: "Départ des étrangers sans emploi qui ne peuvent subvenir à leurs besoins", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.1, median: -0.3, optimiste: -0.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,1 puis 0,9 Md€ par an"
+    note: "Prestations en moins ; effets sur la population non comptés (pas de chiffre de départs). Plausible."
+  cb_etudiants_etrangers:
+    valeur: {id: RN-CB-027, libelle: "Frais de scolarité des étudiants étrangers relevés (hors conventions)", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.4, prudent: -0.6, median: -1.0, optimiste: -1.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,1 Md€ par an ; même barème que zemmour_mesures.etudiants_etrangers (× 0,8 : conventions entre États exclues)"
+    note: "Crédible ; les étudiants européens ne peuvent pas être visés."
+  cb_taxe_embauche:
+    valeur: {id: RN-CB-029, instrument: cout_travail, libelle: "Taxe de 1 000 € par an sur l'emploi d'un salarié extra-européen", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: 0.5, median: 0.7, optimiste: 0.9}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1 Md€ par an ; ≈ 1 million de salariés de nationalité extra-européenne (Insee, enquête Emploi)"
+    note: "Discrimination fondée sur la nationalité (Constitution, conventions de l'OIT) : zéro en crise ; hausse du coût du travail, qui détruit des emplois (instrument coût du travail). Surestimé."
+  cb_transferts_argent:
+    valeur: {id: RN-CB-030, libelle: "Taxe de 14 % sur les transferts d'argent vers les pays tiers", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: 0.3, median: 0.6, optimiste: 1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,92 Md€ par an ; transferts sortants des ménages ≈ 16 Md€ en 2023 (Eurostat, d'après l'Observatoire de l'immigration et de la démographie)"
+    note: "Le RN taxe toute l'assiette sans réaction ; une taxe de 14 % déplace les envois vers des circuits informels ; libre circulation des capitaux avec les pays tiers (art. 63 TFUE) : zéro en crise. Surestimé."
+  cb_pfu_30:
+    valeur: {id: RN-CB-031, instrument: capital_menages, libelle: "Prélèvement forfaitaire unique ramené à 30 % (hausse de CSG de 1,4 point annulée)", poste: recettes, moteur: "recette:capital_dividendes_ifi", debut: 2028, plein: 2028,
+             montant: {crise: -1.6, prudent: -1.5, median: -1.4, optimiste: -1.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,5 Md€ par an"
+    note: "Coût crédible."
+  cb_demi_part_veuves:
+    valeur: {id: RN-CB-051, libelle: "Demi-part des veuves et veufs généralisée", poste: recettes, moteur: "recette:retraites", debut: 2028, plein: 2028,
+             montant: {crise: -1.7, prudent: -1.5, median: -1.3, optimiste: -1.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1 Md€ par an ; même barème que roussel_mesures.demi_part_veuves (suppression de 2009-2014 ≈ 1,5 Md€ par an)"
+    note: "Coût sous-estimé par le RN."
+  cb_part_fiscale:
+    valeur: {id: RN-CB-094, instrument: travail, incidence: ir, enfants: true, libelle: "Part fiscale pleine dès le deuxième enfant", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -4.0, prudent: -3.6, median: -3.3, optimiste: -3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3,5 Md€ par an ; plafond de la demi-part ≈ 1 800 € (barème 2026) ; ≈ 3,5 millions de foyers imposables avec deux enfants ou plus"
+    note: "Coût crédible."
+  cb_recettes_diverses:
+    valeur: {id: RN-CB-034, libelle: "Petites recettes : casseur-payeur, rapatriés fiscaux, aides des délocalisations, redevance électricité et gaz, éolien, visas, accessibilité bancaire, justice, numérique, mécénat, niche des journalistes", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.8, prudent: 1.5, median: 2.3, optimiste: 3.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2,9 Md€ par an en 2031 pour ces onze lignes"
+    note: "Somme de onze estimations : mécénat d'entreprise passé en déduction (0,3 à 0,6), accessibilité bancaire à la charge des banques (0,2 à 0,3), rapatriés fiscaux (0,1 à 0,5, recette qui décroît), éolien (0,1 à 0,2), visas (barème de zemmour_mesures.visas), le reste ≤ 0,3 chacun ; la contribution des géants du numérique aux réseaux irait surtout aux opérateurs, pas aux administrations publiques. Plausible dans l'ensemble."
+  cb_malus:
+    valeur: {id: RN-CB-047, libelle: "Malus automobile calculé sur toute la chaîne de fabrication", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.15, prudent: -0.1, median: -0.1, optimiste: -0.05}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,1 Md€ par an"
+    note: "Crédible."
+  cb_octroi_mer:
+    valeur: {id: RN-CB-061, instrument: consommation, libelle: "Octroi de mer réformé (perte compensée aux collectivités d'outre-mer)", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -1.9, prudent: -1.8, median: -1.7, optimiste: -1.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,8 Md€ par an ; octroi de mer ≈ 1,6 Md€ (collectivités d'outre-mer)"
+    note: "Coût crédible."
+  cb_tva_veterinaires:
+    valeur: {id: RN-CB-062, instrument: consommation, libelle: "TVA des frais vétérinaires : 0 % pour les refuges, 10 % pour les particuliers", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
+             montant: {crise: -0.5, prudent: -0.42, median: -0.4, optimiste: -0.35}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,42 Md€ par an"
+    note: "Coût crédible."
+  cb_cumul_soignants:
+    valeur: {id: RN-CB-093, libelle: "Cumul emploi-retraite des soignants favorisé", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.25, prudent: -0.2, median: -0.2, optimiste: -0.15}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,2 Md€ par an"
+    note: "Crédible."
+  cb_tabac_alcool:
+    valeur: {id: RN-CB-123, libelle: "Accises sur le tabac et l'alcool harmonisées en Europe", poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2029, plein: 2030,
+             montant: {crise: 0.0, prudent: 0.0, median: 0.5, optimiste: 1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3 Md€ par an ; directive sur les accises : unanimité au Conseil"
+    note: "Dépend d'un accord des 27 : zéro en crise et en prudent, comme la contribution à l'UE. Surestimé."
+  cb_controles_dsn:
+    valeur: {id: RN-CB-110, libelle: "Contrôles renforcés : travail dissimulé détecté dans la DSN", poste: recettes, moteur: "pib", debut: 2028, plein: 2031,
+             montant: {crise: 0.0, prudent: 0.2, median: 0.5, optimiste: 1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1 puis 2 Md€ par an ; redressements de l'Urssaf pour travail dissimulé ≈ 1,6 Md€ en 2024 ; plan de lutte contre la fraude déjà au statu quo"
+    note: "Au-delà du plan du statu quo : surestimé."
+  cb_hlm_tf:
+    valeur: {id: RN-CB-085, libelle: "Logement social : exonérations de taxe foncière des bailleurs sociaux supprimées, aides réduites", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.3, prudent: 0.6, median: 1.0, optimiste: 1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3,2 Md€ par an ; exonération de longue durée des logements sociaux neufs (compensée en partie par l'État)"
+    note: "Les bailleurs sociaux sont hors administrations publiques : la taxe foncière qu'ils paieraient est une recette des communes ; elle réduit leur capacité à construire. Les autres « économies » ne sont pas détaillées. Surestimé."
+  cb_autoroutes:
+    valeur: {id: RN-CB-072, libelle: "Autoroutes nationalisées : recettes de péage", poste: recettes, moteur: "pib", debut: 2032, plein: 2036,
+             montant: {crise: 0.0, prudent: 1.0, median: 2.5, optimiste: 3.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 4,4 Md€ par an dès 2028 (50 % des recettes actuelles) ; concessions historiques jusqu'en 2031-2036"
+    note: "Lecture : reprise à l'échéance des concessions (un rachat anticipé coûterait des dizaines de milliards, sans effet sur le déficit mais sur la dette) ; recettes nettes de l'entretien et de l'IS que versaient les sociétés. À arbitrer : rachat ou échéance. Surestimé."
+  cb_apd:
+    valeur: {id: RN-CB-075, libelle: "Aide publique au développement et action extérieure rationalisées", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -1.5, prudent: -1.8, median: -2.0, optimiste: -2.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2,1 Md€ par an ; mission Aide publique au développement ≈ 5 Md€ (PLF 2027) ; zemmour_mesures.aide_developpement (suppression) : 2,5 à 4 Md€"
+    note: "Choix de dépense, crédible."
+  cb_associations_etat:
+    valeur: {id: RN-CB-076, libelle: "Subventions de l'État aux associations « ne relevant pas de l'intérêt général » réduites", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.3, prudent: -0.6, median: -1.0, optimiste: -1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2 puis 3,7 Md€ par an ; même barème que zemmour_mesures.subventions"
+    note: "Critère non défini. Surestimé."
+  cb_audiovisuel:
+    valeur: {id: RN-CB-077, libelle: "Dotation de l'audiovisuel public réduite puis privatisation (sauf franceinfo, Arte, outre-mer)", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2029,
+             montant: {crise: -1.7, prudent: -2.1, median: -2.5, optimiste: -3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,15 puis 3,5 Md€ par an ; audiovisuel public ≈ 3,9 Md€ ; zemmour_mesures.audiovisuel (privatisation totale) × 0,85"
+    note: "Crédible à terme, moins les chaînes gardées et les coûts de transition."
+  cb_presse:
+    valeur: {id: RN-CB-078, libelle: "Aides à la presse réduites (hors aide postale)", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2031,
+             montant: {crise: -0.1, prudent: -0.15, median: -0.18, optimiste: -0.18}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,03 puis 0,18 Md€ par an"
+    note: "Crédible."
+  cb_politique_ville:
+    valeur: {id: RN-CB-079, libelle: "Politique de la ville et « Quartiers 2030 » réformés", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.4, prudent: -0.5, median: -0.65, optimiste: -0.65}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,65 Md€ par an ; zemmour_mesures.politique_ville (fin totale) : 1 à 1,5 Md€"
+    note: "Crédible."
+  cb_apprentissage:
+    valeur: {id: RN-CB-080, instrument: cout_travail, libelle: "Aides à l'apprentissage réservées aux formations avant la licence", poste: recettes, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.8, prudent: 1.1, median: 1.4, optimiste: 1.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,6 Md€ par an ; apprentis du supérieur ≈ 40 % des contrats"
+    note: "Économie crédible ; moins d'apprentis du supérieur : hausse du coût du travail (instrument coût du travail)."
+  cb_immobilier_etat:
+    valeur: {id: RN-CB-084, libelle: "Gestion du parc immobilier de l'État", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2031,
+             montant: {crise: 0.0, prudent: -0.3, median: -0.6, optimiste: -1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1 puis 5,1 Md€ par an ; dépenses immobilières de l'État ≈ 10 Md€"
+    note: "Une économie de moitié est sans précédent ; les cessions sont des opérations financières, sans effet sur le déficit. Très surestimé."
+  cb_france_competences:
+    valeur: {id: RN-CB-086, libelle: "Subvention d'équilibre à France compétences supprimée", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.2, prudent: -0.25, median: -0.27, optimiste: -0.27}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,27 Md€ par an"
+    note: "Crédible."
+  cb_train_de_vie:
+    valeur: {id: RN-CB-088, libelle: "Train de vie de l'État réduit (Élysée, Parlement, CESE, CESER)", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: -0.1, prudent: -0.15, median: -0.25, optimiste: -0.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,54 Md€ par an ; budgets de ces institutions ≈ 1,9 Md€"
+    note: "Plus d'un quart de leurs budgets : surestimé."
+  cb_outre_mer:
+    valeur: {id: RN-CB-067, libelle: "Crédits budgétaires de l'outre-mer augmentés", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2032,
+             montant: {crise: 3.0, prudent: 3.0, median: 3.0, optimiste: 3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,6 puis 3 Md€ par an"
+    note: "Coût annoncé repris."
+  cb_cvec:
+    valeur: {id: RN-CB-063, libelle: "CVEC supprimée, compensée aux universités", poste: etat_missions, moteur: "pib", debut: 2028, plein: 2028,
+             montant: {crise: 0.2, prudent: 0.19, median: 0.19, optimiste: 0.18}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,19 Md€ par an"
+    note: "Crédible."
+  cb_prime_activite_etudiante:
+    valeur: {id: RN-CB-055, instrument: transferts_actifs, libelle: "Prime d'activité pour les étudiants qui réussissent leurs examens", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2028,
+             montant: {crise: 0.8, prudent: 0.6, median: 0.5, optimiste: 0.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,6 Md€ par an"
+    note: "Coût annoncé repris au prudent."
+  cb_troisieme_enfant:
+    valeur: {id: RN-CB-056, libelle: "Prêt « jeunes ménages français » transformé en subvention à la naissance du troisième enfant", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2032,
+             montant: {crise: 4.5, prudent: 3.9, median: 3.5, optimiste: 3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,6 puis 3,9 Md€ par an ; ≈ 115 000 naissances de rang trois ou plus par an (Insee)"
+    note: "Coût annoncé repris au prudent ; soutien aux enfants (canal commun des naissances)."
+  cb_familles_travailleurs:
+    valeur: {id: RN-CB-069, libelle: "Mesure de soutien aux familles de travailleurs", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2030,
+             montant: {crise: 5.3, prudent: 5.3, median: 5.3, optimiste: 5.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3 puis 5,3 Md€ par an ; contenu non publié"
+    note: "Coût annoncé repris (règle des coûts non détaillés)."
+  cb_aidants:
+    valeur: {id: RN-CB-096, instrument: transferts_actifs, enfants: false, libelle: "Congés de proche aidant revalorisés", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2028,
+             montant: {crise: 2.0, prudent: 2.0, median: 1.2, optimiste: 0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2 Md€ par an ; glucksmann_mesures.aidants : 0,5 à 1 Md€"
+    note: "2 Md€ supposent une forte hausse du recours ; repris en crise et en prudent. Plausible."
+  cb_aah:
+    valeur: {id: RN-CB-095, libelle: "AAH toujours au-dessus du seuil de pauvreté", poste: aah_invalidite, moteur: "bloc:aah_invalidite", debut: 2028, plein: 2028,
+             montant: {crise: 4.5, prudent: 3.8, median: 1.0, optimiste: 1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,95 Md€ par an ; tondelier_mesures.aah (+250 € par mois) : 3,78 Md€"
+    note: "Au seuil de 60 % du niveau de vie médian (définition principale de l'Insee), il faut ≈ +250 à 300 € par mois : 3,8 à 4,5 Md€ ; 0,95 Md€ ne correspond qu'au seuil de 50 % (médian et optimiste). Sous-estimé ; lecture à arbitrer."
+  cb_aah_entretien:
+    valeur: {id: RN-CB-112, libelle: "Entretien systématique des primo-demandeurs de l'AAH 2", poste: aah_invalidite, moteur: "bloc:aah_invalidite", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.1, median: -0.2, optimiste: -0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,5 Md€ par an"
+    note: "Surestimé."
+  cb_prestations_delinquants:
+    valeur: {id: RN-CB-109, enfants: false, libelle: "Prestations familiales suspendues pour les parents de mineurs délinquants", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.02, median: -0.05, optimiste: -0.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,22 Md€ par an ; dispositif de suspension de 2010-2013 : quelques centaines de cas par an"
+    note: "Très surestimé."
+  cb_apl_90:
+    valeur: {id: RN-CB-081, instrument: transferts_actifs, libelle: "Aides au logement plafonnées à 90 % du loyer", poste: logement, moteur: "bloc:logement", debut: 2028, plein: 2028,
+             montant: {crise: -0.4, prudent: -0.6, median: -0.8, optimiste: -1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1 Md€ par an ; aides au logement ≈ 15 Md€"
+    note: "Plausible (touche les ménages les plus pauvres)."
+  cb_pointage:
+    valeur: {id: RN-CB-032, libelle: "Pointage mensuel à France Travail pour être indemnisé", poste: chomage, moteur: "bloc:chomage", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.05, median: -0.1, optimiste: -0.15}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,15 Md€ par an"
+    note: "Plausible."
+  cb_rupture_conv:
+    valeur: {id: RN-CB-071, instrument: transferts_actifs, libelle: "Une rupture conventionnelle au plus tous les dix ans", poste: chomage, moteur: "bloc:chomage", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.1, median: -0.2, optimiste: -0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,9 Md€ par an ; ≈ 500 000 ruptures conventionnelles par an"
+    note: "Peu de salariés en signent deux en dix ans. Surestimé."
+  cb_dentaire:
+    valeur: {id: RN-CB-097, libelle: "Soins dentaires remboursés à 100 %", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: 1.8, prudent: 1.5, median: 1.4, optimiste: 1.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,4 Md€ par an ; PLFSS 2027 : soins dentaires et transports sanitaires transférés aux complémentaires (1,2 Md€)"
+    note: "Coût crédible."
+  cb_postes_admin_hopitaux:
+    valeur: {id: RN-CB-099, fp: true, postes: true, libelle: "Postes administratifs des hôpitaux publics réduits de 10 %", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2031,
+             montant: {crise: -0.3, prudent: -0.5, median: -0.7, optimiste: -0.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,16 puis 0,8 Md€ par an"
+    note: "Crédible par départs non remplacés."
+  cb_kine:
+    valeur: {id: RN-CB-100, libelle: "Accès direct au kinésithérapeute et aux autres spécialistes", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: 0.0, median: -0.1, optimiste: -0.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,4 Md€ par an d'économies"
+    note: "Moins de consultations de médecin, plus d'actes de spécialistes : effet net incertain (zéro en crise et en prudent). Très surestimé."
+  cb_si_secu:
+    valeur: {id: RN-CB-101, libelle: "Systèmes d'information et gouvernance de la Sécurité sociale rationalisés", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: 0.0, prudent: -0.2, median: -0.4, optimiste: -0.7}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2 Md€ par an ; frais de gestion des régimes obligatoires ≈ 7 Md€"
+    note: "Surestimé."
+  cb_mutuelles:
+    valeur: {id: RN-CB-102, libelle: "Remboursements transférés aux complémentaires santé", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: -1.5, prudent: -2.0, median: -2.5, optimiste: -3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3 Md€ par an dès 2028 ; précédent : transfert du PLFSS 2027 (1,2 Md€)"
+    note: "Transfert de charge crédible ; payé par les ménages (cotisations des complémentaires)."
+  cb_structures_pro:
+    valeur: {id: RN-CB-103, libelle: "Structures et aides aux professionnels de santé rationalisées (CPTS, DPC)", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: -0.1, prudent: -0.2, median: -0.3, optimiste: -0.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 0,42 Md€ par an"
+    note: "Plausible."
+  cb_hopitaux:
+    valeur: {id: RN-CB-104, libelle: "Coûts hospitaliers réduits, parcours fluidifiés", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2031,
+             montant: {crise: 0.0, prudent: -0.5, median: -1.0, optimiste: -2.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3,2 puis 8,25 Md€ par an ; dépense hospitalière ≈ 110 Md€ ; régulation de l'Ondam déjà au statu quo"
+    note: "Mesure non détaillée, 7,5 % de la dépense hospitalière. Très surestimé."
+  cb_depenses_indues:
+    valeur: {id: RN-CB-105, libelle: "Dépenses indues de santé combattues (prescription, contrôle automatique des factures)", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2031,
+             montant: {crise: 0.0, prudent: -0.5, median: -1.2, optimiste: -2.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2,2 puis 9,5 Md€ par an ; fraude à l'assurance maladie détectée ≈ 0,6 Md€ en 2024 (Cnam) ; plan de lutte contre la fraude au statu quo"
+    note: "Très surestimé."
+  cb_produits_sante:
+    valeur: {id: RN-CB-106, libelle: "Produits de santé, biologie, imagerie, délivrance à l'unité, salles de consommation", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: -0.4, prudent: -0.9, median: -1.45, optimiste: -2.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 2,8 Md€ par an pour ces six lignes ; protocoles de la biologie et de l'imagerie déjà au statu quo ; délivrance à l'unité : expérimentation de 2014-2015, gains faibles"
+    note: "Somme de six estimations (biologie 0,1 à 0,7 ; imagerie 0,2 à 0,6 ; optique 0,1 à 0,4 ; délivrance à l'unité 0 à 0,4). Surestimé."
+  cb_carte_vitale:
+    valeur: {id: RN-CB-115, libelle: "Carte Vitale biométrique ; cartes inactives désactivées", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2030,
+             montant: {crise: 0.0, prudent: -0.02, median: -0.25, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3,2 Md€ par an ; usurpation de carte : part faible de la fraude (Cnam ; rapports parlementaires de 2023)"
+    note: "Gains faibles (l'usurpation de carte pèse peu dans la fraude) ; le coût de déploiement des cartes et des lecteurs n'est pas compté (zéro en crise). Très surestimé."
+  cb_ald:
+    valeur: {id: RN-CB-117, libelle: "Affections de longue durée rationalisées", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2028,
+             montant: {crise: -0.5, prudent: -1.0, median: -1.5, optimiste: -2.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3 Md€ par an ; dépenses des patients en ALD ≈ 2/3 de l'assurance maladie (Cnam, Charges et produits)"
+    note: "Plausible si le périmètre est resserré ; à la charge des patients. Surestimé."
+
+  cb_clim:
+    valeur: {id: RN-CB-058, libelle: "Plan « 100 % Clim' » (climatisation des logements)", poste: logement, moteur: "pib", debut: 2030, plein: 2031,
+             montant: {crise: 1.0, prudent: 0.87, median: 0.6, optimiste: 0.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Contre-budget du 06/10/2026 : gain de 0,84 Md€ en 2027, puis coût de 0,87 Md€ en 2031 ; contenu non publié"
+    note: "Le gain des premières années n'est pas expliqué (TVA sur les ventes d'appareils ?) ; retenu : le coût de régime permanent, repris au prudent. Plausible."
 # ---------------------------------------------------------------- effets en tonnes (phase 3, 11/11/2026)
 # Même méthode que tondelier_ecologie (moteur/ecologie/emissions.profil, lu par ProgrammeSimple.mesures_ecologie).
 # Négatif : émissions évitées. Prudence : dans le prudent, l'effet favorable au climat est le plus faible.
@@ -269,11 +803,7 @@ le_pen_ecologie:
     statut: HYPOTHESE
     source: "Labandeira et al. (Energy Policy, 2017, méta-analyse) : élasticité-prix de long terme de l'énergie ≈ −0,3 à −0,6 (−0,6 dans ecologie.reponse_prix) ; Citepa, Secten 2026 : voitures particulières ≈ 64 Mt, chauffage au gaz et au fioul des logements ≈ 35 Mt"
     note: "Prix TTC −12 % pour les ménages (la TVA des entreprises est déductible). Voitures : +3,6 à +7 % de consommation, soit +2,3 à +4,5 Mt ; logements : +1,3 à +2,5 Mt. Total ≈ +3,5 à +7 Mt : 6 (crise), 5 (prudent), 3,5 (médian), 2,5 (optimiste). Classé dans les transports (majorité de l'effet)."
-  carbone_2017:
-    valeur: {id: RN-ENE-03, libelle: "Composante carbone ramenée à son niveau de 2017", secteur: transports, debut: 2028, plein: 2032, effet_mt: {crise: 0.8, prudent: 0.6, median: 0.5, optimiste: 0.4}}
-    unite: mt_co2e
-    statut: HYPOTHESE
-    source: "Même élasticité que tva_energie ; −14 € par tonne ≈ −3,5 c par litre de carburant (≈ −2 %)"
+
   eolien:
     valeur: {id: RN-ENE-02, libelle: "Moratoire sur l'éolien terrestre et démontage progressif des parcs", secteur: energie, debut: 2029, plein: 2037, suit_intensite: false, effet_mt: {crise: 6.0, prudent: 4.0, median: 2.0, optimiste: 1.0}}
     unite: mt_co2e
@@ -281,11 +811,11 @@ le_pen_ecologie:
     source: "RTE, Bilan prévisionnel 2023-2035 : éolien terrestre ≈ 50 TWh en 2025, ≈ 90 TWh visés en 2035 par la PPE3 ; nouveaux réacteurs pas avant la fin des années 2030"
     note: "Production perdue (parcs démontés et non construits) : ≈ 60 à 90 TWh vers 2035, compensée surtout par moins d'exportations (émissions évitées à l'étranger, non comptées) et par du gaz en France en pointe : 1 à 6 Mt vers 2037, jusqu'à l'arrivée des réacteurs neufs (non modélisée : effet gardé constant). Plus fort que la seule fin du soutien aux renouvelables de Retailleau et Lisnard (0,3 à 2,5 Mt)."
   renovation:
-    valeur: {id: RN-LOG-01, libelle: "« 100 % Rénov' »", secteur: batiments, debut: 2028, plein: 2050, effet_mt: {crise: -1.05, prudent: -1.26, median: -2.24, optimiste: -3.85}}
+    valeur: {id: RN-LOG-01, libelle: "« 100 % Rénov' » : prêt à taux zéro à la place de MaPrimeRénov'", secteur: batiments, debut: 2028, plein: 2050, effet_mt: {crise: 1.0, prudent: 0.7, median: 0.4, optimiste: 0.2}}
     unite: mt_co2e
     statut: HYPOTHESE
     source: "Même méthode que glucksmann_ecologie.maprimerenov (Anah 2024, ≈ 25 000 € d'aide par rénovation d'ampleur)"
-    note: "3,8 Md€ par an ≈ 150 000 rénovations de plus par an, ≈ 3,5 millions en 2050 × 0,3 / 0,36 / 0,64 / 1,1 t (tonne par rénovation × part additionnelle)."
+    note: "Revu le 02/12/2026 : le dispositif remplace MaPrimeRénov' par un prêt ; un prêt déclenche moins de rénovations d'ampleur qu'une subvention (ménages modestes) : ≈ 30 000 à 50 000 rénovations de moins par an, ≈ 0,7 à 1,1 million en 2050 × 0,3 à 0,9 t. Émissions en plus : 1 (crise), 0,7 (prudent), 0,4 (médian), 0,2 (optimiste)."
 
 # --- Canaux déclarés (moteur/canaux_declares.py) : effets ouverts à tous les programmes, barème commun -----------
 le_pen_canaux:

@@ -1,0 +1,126 @@
+n,theme,mesure,type,a2027,a2028,a2029,a2030,a2031
+1,Collectivités territoriales,Application des 35 h dans la fonction publique territoriale,baisse_depenses,0.50,1.00,1.30,1.30,1.30
+2,Collectivités territoriales,Optimisation du FCTVA,baisse_depenses,0.40,0.40,0.40,0.40,0.40
+3,Collectivités territoriales,Ajustement des effectifs à la suite de la rationalisation des compétences des collectivités,baisse_depenses,0.80,1.52,2.25,2.99,3.75
+4,Collectivités territoriales,Suppression des EPCI et des métropoles,baisse_depenses,-0.25,0.05,0.40,1.15,1.25
+5,Collectivités territoriales,Application stricte des compétences pour les collectivités territoriales,baisse_depenses,0.30,0.65,1.35,1.90,2.10
+6,Collectivités territoriales,Baisser les dépenses des collectivités à destination des associations ne relevant pas de l'intérêt général,baisse_depenses,2.00,3.00,3.00,3.00,3.00
+7,Collectivités territoriales,Sécuriser la hausse d'un point par an de la cotisation employeur de la FPT jusqu'en 2028 et prolonger,gains_fiscaux,1.00,2.00,2.40,2.80,3.20
+8,Collectivités territoriales,Écrêtement puis rebudgétisation de la TVA transférée aux collectivités (régions et EPCI),gains_fiscaux,3.40,3.40,3.40,3.40,3.40
+9,Compétitivité,Modifier les conditions du pacte Dutreil (annulation de la taxation contre détention de 10 ans),baisse_recettes,-1.75,-1.75,-1.75,-1.75,-1.75
+10,Compétitivité,Baisse de l'impôt de production : suppression de la CFE,baisse_recettes,-8.10,-8.10,-8.10,-8.10,-8.10
+11,Compétitivité,Baisse de l'impôt de production : suppression totale de la CVAE,baisse_recettes,-3.70,-3.70,-3.70,-3.70,-3.70
+12,Compétitivité,Baisse de l'impôt de production : suppression de la C3S,baisse_recettes,-5.30,-5.30,-5.30,-5.30,-5.30
+13,Compétitivité,Création d'un prix national de l'électricité,baisse_depenses,5.60,7.10,9.34,9.34,9.34
+14,Compétitivité,Retour d'IS lié à la baisse des impôts de production,gains_fiscaux,3.65,4.03,4.59,4.59,4.59
+15,Compétitivité,Exporter en Europe le surplus de production d'électricité (via dividendes EDF),gains_fiscaux,3.70,3.70,3.70,3.70,3.70
+16,Environnement,Transformation et augmentation du fonds vert pour la lutte contre les risques climatiques,hausse_depenses,-0.10,-0.10,-0.10,-0.10,-0.10
+17,Fraude,Réforme du cartel des marchés publics,baisse_depenses,1.20,2.33,3.50,4.66,5.80
+18,Fraude,Mise en place du prélèvement de la TVA à la source,gains_fiscaux,-0.10,5.00,10.00,15.00,18.00
+19,Fraude,Renforcer l'Autorité de la concurrence contre les ententes et cartels,gains_fiscaux,1.20,1.20,1.20,1.20,1.20
+20,Fraude,Mécanisme de correction de l'IS assis sur le chiffre d'affaires et non sur le bénéfice,hausse_impots,3.75,4.33,5.10,6.35,7.50
+21,Immigration,Réserver les prestations de solidarité aux étrangers ayant au moins 5 ans ETP travaillés en France,baisse_depenses,7.50,11.00,12.20,12.20,12.20
+22,Immigration,Remplacement de l'AME par l'AMU,baisse_depenses,1.10,1.30,1.30,1.30,1.30
+23,Immigration,Réformer la politique de l'asile,baisse_depenses,0.90,1.40,1.70,1.70,1.70
+24,Immigration,Suppression du visa pour soins,baisse_depenses,1.00,1.00,1.00,1.00,1.00
+25,Immigration,Réserver les prestations familiales aux foyers dont au moins un des parents est français,baisse_depenses,0.00,5.90,5.90,5.90,5.90
+26,Immigration,Départ des étrangers sans emploi depuis [3 mois x année de résidence] ne pouvant subvenir à leurs besoins,baisse_depenses,0.10,0.40,0.70,0.80,0.90
+27,Immigration,Hausse des frais de scolarité des étudiants étrangers (sauf conventions interétatiques),baisse_depenses,1.10,1.10,1.10,1.10,1.10
+28,Immigration,Mesures indirectes : baisse des dépenses liées à l'insécurité (effet de la baisse de l'immigration),baisse_depenses,0.50,1.00,1.50,2.00,2.00
+29,Immigration,Taxe de 1000 €/an à l'embauche d'un extra-européen,hausse_impots,1.00,1.00,1.00,1.00,1.00
+30,Immigration,Taxation à 14 % des transferts d'argent vers les pays tiers,hausse_impots,1.92,1.92,1.92,1.92,1.92
+31,Justice fiscale et sociale,Revenir sur la hausse du taux PFU de 1.4 point pour le fixer à 30 %,baisse_recettes,-1.50,-1.50,-1.50,-1.50,-1.50
+32,Justice fiscale et sociale,Devoir pointer à France Travail une fois par mois pour toucher le chômage,baisse_depenses,0.15,0.15,0.15,0.15,0.15
+33,Justice fiscale et sociale,Economie sur le coût de la dette,baisse_depenses,1.30,2.04,2.67,2.89,3.04
+34,Justice fiscale et sociale,Application du principe de casseur-payeur,gains_fiscaux,0.20,0.15,0.10,0.10,0.10
+35,Justice fiscale et sociale,Régularisation des rapatriés fiscaux,gains_fiscaux,0.90,0.80,0.50,0.30,0.30
+36,Justice fiscale et sociale,Récupération des aides pour les entreprises qui délocalisent,gains_fiscaux,0.20,0.20,0.20,0.20,0.20
+37,Justice fiscale et sociale,Redevance d'accès au marché historique électrique et gazier français,hausse_impots,0.80,0.40,0.20,0.10,0.10
+38,Justice fiscale et sociale,Supprimer l'exonération de taxe foncière sur l'éolien et augmenter la taxe éolienne en mer,hausse_impots,0.20,0.20,0.20,0.20,0.20
+39,Justice fiscale et sociale,Timbre sur les visas touristiques,hausse_impots,0.10,0.10,0.10,0.10,0.10
+40,Justice fiscale et sociale,Transfert aux banques du financement de l'accessibilité bancaire,hausse_impots,0.30,0.30,0.30,0.30,0.30
+41,Justice fiscale et sociale,Augmenter le ticket modérateur d'accès à la justice prévu par le Gouvernement,hausse_impots,0.15,0.15,0.15,0.15,0.15
+42,Justice fiscale et sociale,Financement d'une part des réseaux numériques par les géants du numérique,hausse_impots,0.30,0.60,0.80,0.80,0.80
+43,Justice fiscale et sociale,IFF en remplacement de l'IFI,hausse_impots,5.00,5.00,5.00,5.00,5.00
+44,Justice fiscale et sociale,Passer du mécénat d'entreprise à un régime de déductibilité fiscale,hausse_impots,0.52,0.52,0.52,0.52,0.52
+45,Justice fiscale et sociale,Taxe sur les rachats d'actions,hausse_impots,11.35,0.34,0.34,0.34,0.34
+46,Justice fiscale et sociale,Taxe sur les superdividendes,hausse_impots,0.75,0.00,0.00,0.00,0.00
+47,Pouvoir d'achat,Réforme du malus automobile (calcul sur l'ensemble de la chaîne de fabrication),baisse_recettes,-0.10,-0.10,-0.10,-0.10,-0.10
+48,Pouvoir d'achat,Suppression de la TVA sur 100 produits de première nécessité,baisse_recettes,-3.50,-3.50,-3.50,-3.50,-3.50
+49,Pouvoir d'achat,Baisse de la TVA sur les énergies (gaz électricité carburants bois fioul),baisse_recettes,-12.20,-12.20,-12.20,-12.20,-12.20
+50,Pouvoir d'achat,Retour de la TICPE au niveau de 2017,baisse_recettes,-3.90,0.00,0.00,0.00,0.00
+51,Pouvoir d'achat,Généralisation de la demi-part pour les veuves et veufs,baisse_recettes,-1.00,-1.00,-1.00,-1.00,-1.00
+52,Pouvoir d'achat,Exonérer d'IR les jeunes actifs jusqu'à 30 ans jusqu'à 4 SMIC,baisse_recettes,-2.00,-2.00,-2.00,-2.00,-2.00
+53,Pouvoir d'achat,Successions : exonération de l'immobilier transmis à hauteur de 300 k€,baisse_recettes,-1.20,-1.20,-1.20,-1.20,-1.20
+54,Pouvoir d'achat,Donations : alignement grands-parents/parents ; 100 k€/enfant tous les 10 ans,baisse_recettes,-0.50,-0.50,-0.50,-0.50,-0.50
+55,Pouvoir d'achat,Prime d'activité étudiante pour ceux réussissant leurs examens,hausse_depenses,-0.60,-0.60,-0.60,-0.60,-0.60
+56,Pouvoir d'achat,Prêt jeunes ménages français transformé en subvention à la naissance du 3e enfant,hausse_depenses,-1.60,-2.21,-2.82,-3.43,-3.90
+57,Pouvoir d'achat,Remplacement de MaPrimeRénov par le 100 % Rénov',gains_fiscaux,5.10,4.50,3.90,3.40,2.90
+58,Pouvoir d'achat,Plan 100% Clim',gains_fiscaux,0.84,0.47,-0.21,-0.47,-0.87
+59,Pouvoir d'achat,Retour de TVA lié à la baisse des dépenses contraintes,gains_fiscaux,0.97,0.82,0.61,0.48,0.33
+60,Programme présidentiel,Suppression taxes à faible rendement,baisse_recettes,-0.20,-0.20,-0.10,0.00,0.00
+61,Programme présidentiel,Réforme de l'octroi de mer,baisse_recettes,-1.80,-1.80,-1.80,-1.80,-1.80
+62,Programme présidentiel,Baisse de la TVA sur les frais vétérinaires (0 % refuges et 10 % particuliers),baisse_recettes,-0.42,-0.42,-0.42,-0.42,-0.42
+63,Programme présidentiel,Suppression de la CVEC compensée aux universités,baisse_recettes,-0.19,-0.19,-0.19,-0.19,-0.19
+64,Programme présidentiel,Dispositif industriel et agricole de suramortissement (robotisation et numérique),baisse_recettes,-2.10,-2.10,-2.10,-2.10,-2.10
+65,Programme présidentiel,Versement d'une part de la TSCA aux SDIS et compensation à la Sécurité sociale par l'Etat,hausse_depenses,-0.40,-0.60,-0.80,-1.00,-1.20
+66,Programme présidentiel,Investissement public dans la recherche,hausse_depenses,-1.80,-3.60,-5.40,-7.20,-9.00
+67,Programme présidentiel,Augmentation des crédits budgétaires outre-mer,hausse_depenses,-0.60,-1.20,-1.80,-2.40,-3.00
+68,Programme présidentiel,Permis de conduire gratuit pour les jeunes avec casier judiciaire vierge,hausse_depenses,-0.70,-0.70,-0.70,-0.70,-0.70
+69,Programme présidentiel,Mesure de soutien aux familles de travailleurs,hausse_depenses,0.00,-3.00,-5.00,-5.30,-5.30
+70,Programme présidentiel,Construction de 30 000 places de prison,hausse_depenses,-1.00,-1.00,-1.00,-1.00,-1.00
+71,Programme présidentiel,Limiter à une rupture conventionnelle tous les 10 ans,baisse_depenses,0.90,0.90,0.90,0.90,0.90
+72,Programme présidentiel,Rendement des autoroutes nationalisées (50 % des recettes actuelles),gains_fiscaux,0.00,4.40,4.40,4.40,4.40
+73,Programme présidentiel,Grand plan d'accès à la propriété via la vente de HLM,gains_fiscaux,0.00,0.21,0.42,0.62,0.83
+74,Rationalisation des dépenses,Mesures sectorielles du programme présidentiel,hausse_depenses,-3.00,-6.00,-9.00,-12.00,-15.00
+75,Rationalisation des dépenses,Rationalisation de l'aide publique au développement et de l'action extérieure de l'Etat,baisse_depenses,2.10,2.10,2.10,2.10,2.10
+76,Rationalisation des dépenses,Baisser les subventions de l'Etat aux associations ne relevant pas de l'intérêt général,baisse_depenses,2.00,3.70,3.70,3.70,3.70
+77,Rationalisation des dépenses,Baisse de la dotation à l'audiovisuel public puis privatisation (sauf FranceInfo Arte OM etc.),baisse_depenses,0.15,3.50,3.50,3.50,3.50
+78,Rationalisation des dépenses,Diminution et rationalisation des aides à la presse (hors avantage postal),baisse_depenses,0.03,0.06,0.09,0.12,0.18
+79,Rationalisation des dépenses,Réforme de la politique de la ville + Quartiers 2030,baisse_depenses,0.65,0.65,0.65,0.65,0.65
+80,Rationalisation des dépenses,Réserver les chèques apprentissage aux étudiants avant la licence,baisse_depenses,1.60,1.60,1.60,1.60,1.60
+81,Rationalisation des dépenses,Plafonner les aides au logement à part de loyer à 90 % du loyer,baisse_depenses,1.00,1.00,1.00,1.00,1.00
+82,Rationalisation des dépenses,Suppression des coûts indirects du carbone pour les activités électro-intensives,baisse_depenses,0.81,0.81,0.81,0.81,0.81
+83,Rationalisation des dépenses,Réforme de la gestion des BTF à taux fixe et intérêt précompté,baisse_depenses,4.20,4.20,4.20,4.20,4.20
+84,Rationalisation des dépenses,Meilleure gestion du parc immobilier de l'Etat,baisse_depenses,1.00,2.00,3.00,4.00,5.10
+85,Rationalisation des dépenses,Economies sur la politique de logement social dont fin d'exonération de TF des bailleurs sociaux,baisse_depenses,3.20,3.20,3.20,3.20,3.20
+86,Rationalisation des dépenses,Fin de la subvention d'équilibre à France Compétences,baisse_depenses,0.27,0.27,0.27,0.27,0.27
+87,Rationalisation des dépenses,Suppressions et réinternalisations d'agences et d'opérateurs,baisse_depenses,3.40,5.70,7.40,8.80,10.10
+88,Rationalisation des dépenses,Baisse du train de vie de l'État (Élysée AN Sénat CESE CESER etc.),baisse_depenses,0.54,0.54,0.54,0.54,0.54
+89,Rationalisation des dépenses,Rebudgétisation des certificats d'économie d'énergie,gains_fiscaux,8.00,8.00,8.00,8.00,8.00
+90,Rationalisation des dépenses,Économies sur le TURPE,gains_fiscaux,2.00,2.00,2.00,2.00,2.00
+91,Rationalisation des dépenses,Rebudgétisation des certificats de production de biogaz,gains_fiscaux,0.25,0.52,0.65,1.01,1.26
+92,Rationalisation des dépenses,Suppression de la niche journalistes / conseillers régionaux,hausse_impots,0.10,0.10,0.10,0.10,0.10
+93,Sécurité sociale,Favoriser le cumul emploi-retraite des soignants contre les déserts médicaux,baisse_recettes,-0.20,-0.20,-0.20,-0.20,-0.20
+94,Sécurité sociale,Part fiscale pleine dès le deuxième enfant,baisse_recettes,-3.50,-3.50,-3.50,-3.50,-3.50
+95,Sécurité sociale,Garantir que l'AAH soit toujours au-dessus du seuil de pauvreté,hausse_depenses,-0.95,-0.95,-0.95,-0.95,-0.95
+96,Sécurité sociale,Revalorisation des congés proche aidant,hausse_depenses,-2.00,-2.00,-2.00,-2.00,-2.00
+97,Sécurité sociale,Remboursement à 100 % des soins dentaires,hausse_depenses,-1.40,-1.40,-1.40,-1.40,-1.40
+98,Sécurité sociale,Retraite : réforme de Marine Le Pen,hausse_depenses,-1.90,-3.80,-5.70,-7.60,-9.50
+99,Sécurité sociale,Diminuer de 10 % les postes administratifs dans les hôpitaux publics,baisse_depenses,0.16,0.32,0.48,0.64,0.80
+100,Sécurité sociale,Supprimer le passage obligé par le médecin avant le kiné et autres spécialistes,baisse_depenses,1.40,1.40,1.40,1.40,1.40
+101,Sécurité sociale,Rationalisation des systèmes d'information et de la gouvernance de la Sécurité sociale (rapport Mélin),baisse_depenses,2.00,2.00,2.00,2.00,2.00
+102,Sécurité sociale,Transfert de remboursements sanitaires aux mutuelles financé par la suppression de leurs dépenses,baisse_depenses,0.00,3.00,3.00,3.00,3.00
+103,Sécurité sociale,Rationaliser les structures et aides aux professionnels (supprimer les CPTS usage du DPC etc.),baisse_depenses,0.42,0.42,0.42,0.42,0.42
+104,Sécurité sociale,Réduire les coûts hospitaliers et fluidifier les parcours,baisse_depenses,3.21,4.35,6.05,7.15,8.25
+105,Sécurité sociale,Lutter contre les dépenses indues (juste prescription contrôle automatisé des factures),baisse_depenses,2.20,2.75,6.43,8.17,9.51
+106,Sécurité sociale,Réduire le coût des produits de santé (recentrage du 100 % Santé optique),baisse_depenses,0.26,0.26,0.41,0.41,0.41
+107,Sécurité sociale,Suppression des salles de shoot et autres politiques contestables,baisse_depenses,0.01,0.01,0.01,0.01,0.01
+108,Sécurité sociale,Fusion URSSAF-DGFiP mutualiser les achats de la CNSA et autres mesures de modernisation dont IA,baisse_depenses,0.27,0.27,0.72,1.72,1.72
+109,Sécurité sociale,Suspendre les prestations familiales des parents d'enfants délinquants ou criminels,baisse_depenses,0.22,0.22,0.22,0.22,0.22
+110,Sécurité sociale,Renforcer les contrôles et le retour à l'emploi (travail dissimulé par analyse de la DSN),baisse_depenses,0.98,1.22,1.47,1.71,1.96
+111,Sécurité sociale,Mesures de freinage des dépenses de biologie médicale,baisse_depenses,0.39,0.64,0.89,0.89,0.89
+112,Sécurité sociale,Systématiser un entretien pour l'ensemble des primo-demandeurs d'AAH 2,baisse_depenses,0.50,0.50,0.50,0.50,0.50
+113,Sécurité sociale,Réduction des forfaits techniques d'IRM et scanners à hauteur des coûts estimés,baisse_depenses,0.39,0.39,0.39,0.39,0.39
+114,Sécurité sociale,Conversion en radiographie des IRM des membres inférieurs,baisse_depenses,0.25,0.25,0.25,0.25,0.25
+115,Sécurité sociale,Mise en place de la carte vitale biométrique,baisse_depenses,0.00,2.00,3.00,3.00,3.00
+116,Sécurité sociale,Désactiver les cartes vitales après 2 ans d'inactivité,baisse_depenses,0.20,0.20,0.20,0.20,0.20
+117,Sécurité sociale,Rationalisation des ALD,baisse_depenses,3.00,3.00,3.00,3.00,3.00
+118,Sécurité sociale,Généraliser la délivrance à l'unité des médicaments,baisse_depenses,0.85,0.85,0.85,0.85,0.85
+119,Sécurité sociale,Retraite : mesures de réparation du système actuel,baisse_depenses,3.00,6.00,9.00,12.00,15.00
+120,Sécurité sociale,Réformer le barème de l'APA pour renforcer la dégressivité,baisse_depenses,0.50,0.50,0.50,0.50,0.50
+121,Union européenne,Instauration d'une pondération climatique dans la contribution à l'UE,baisse_depenses,0.00,1.18,1.18,1.18,1.18
+122,Union européenne,Baisse de la contribution de la France à l'Union européenne,baisse_depenses,8.90,10.12,14.12,13.12,13.12
+123,Union européenne,Harmoniser au niveau européen la fiscalité sur les tabacs et l'alcool,gains_fiscaux,0.00,3.00,3.00,3.00,3.00
+124,Union européenne,Rendre à la France sa part des droits de douane collectés par l'UE,gains_fiscaux,2.20,2.20,2.20,2.20,2.20
+125,Mesures validées,Mesures du Gouvernement PLF 2027 acceptées par le RN,baisse_depenses,3.60,3.60,3.60,3.60,3.60

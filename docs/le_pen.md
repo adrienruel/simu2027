@@ -5,11 +5,14 @@ Code : `programmes/le_pen/` ; fiche des mesures : `mesures.yaml` (49 mesures et 
 
 ## Sources
 
-Le contre-budget et la « trajectoire financière du quinquennat » du 6 octobre 2026 ne sont pas publiés en ligne. Le
-chiffrage repose sur les comptes rendus (Public Sénat, Acteurs publics, AFP, LCP), les mesures recensées par
-votons-2027.fr d'après rassemblementnational.fr, candidats-presidentielle-2027.fr (illustratif), swipetonvote.fr,
-FranceBudget, et les chiffrages de l'Institut Montaigne (2022, 2024). programmes-2027.fr n'était pas accessible
-depuis l'outil. **À refaire** quand le document du contre-budget ou le programme complet sera publié.
+**2 décembre 2026 : dossier de presse du contre-budget du 6 octobre 2026 intégré** (125 lignes chiffrées de 2027 à
+2031) : revue ligne par ligne dans `docs/le_pen_contre_budget.md`, transcription dans
+`programmes/le_pen/contre_budget_2026-10-06.csv`, 66 mesures nouvelles (RN-CB-xxx). Les résultats ci-dessous sont ceux
+du 11 novembre, avant cette intégration.
+
+Avant : comptes rendus (Public Sénat, Acteurs publics, AFP, LCP), mesures recensées par votons-2027.fr d'après
+rassemblementnational.fr, candidats-presidentielle-2027.fr (illustratif), swipetonvote.fr, FranceBudget, et les
+chiffrages de l'Institut Montaigne (2022, 2024). **À refaire** quand le programme présidentiel complet sera publié.
 
 ## Méthode
 
