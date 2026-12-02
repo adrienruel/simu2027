@@ -14,12 +14,12 @@ lecture, sans elle, et son poids. Une lecture est la traduction d'une mesure flo
 | Lisnard (Nouvelle Énergie) | canal déclaré : solde migratoire | -1.10 | -0.93 | -0.18 | DECISION |
 | Zemmour (Reconquête) | canal déclaré : solde migratoire | -1.13 | -0.99 | -0.14 | DECISION |
 | Glucksmann (Place publique) | canal déclaré : reformes structurelles | -2.04 | -1.92 | -0.12 | DECISION |
-| Le Pen (Rassemblement national) — partiel | canal déclaré : reformes structurelles | -1.61 | -1.49 | -0.12 | DECISION |
+| Le Pen (Rassemblement national) — partiel | canal déclaré : reformes structurelles | -1.29 | -1.18 | -0.12 | DECISION |
 | Roussel (Parti communiste français) | canal déclaré : fraude | -6.39 | -6.51 | +0.12 | DECISION |
 | Retailleau (Les Républicains) | canal déclaré : logement | +0.18 | +0.07 | +0.11 | DECISION |
 | Retailleau (Les Républicains) | canal déclaré : reformes structurelles | +0.18 | +0.08 | +0.10 | HYPOTHESE |
 | Philippe (Horizons) | canal déclaré : solde migratoire | +0.16 | +0.26 | -0.09 | HYPOTHESE |
-| Le Pen (Rassemblement national) — partiel | canal déclaré : solde migratoire | -1.61 | -1.53 | -0.08 | HYPOTHESE |
+| Le Pen (Rassemblement national) — partiel | canal déclaré : solde migratoire | -1.29 | -1.22 | -0.07 | HYPOTHESE |
 | Mélenchon (La France insoumise) | canal déclaré : fraude | -8.74 | -8.81 | +0.07 | HYPOTHESE |
 | Retailleau (Les Républicains) | canal déclaré : solde migratoire | +0.18 | +0.24 | -0.06 | HYPOTHESE |
 | Lisnard (Nouvelle Énergie) | canal déclaré : logement | -1.10 | -1.16 | +0.05 | HYPOTHESE |
@@ -36,7 +36,7 @@ lecture, sans elle, et son poids. Une lecture est la traduction d'une mesure flo
 | Philippe (Horizons) | canal déclaré : logement | +0.16 | +0.14 | +0.03 | HYPOTHESE |
 | Retailleau (Les Républicains) | canal déclaré : adoption ia | +0.18 | +0.15 | +0.03 | HYPOTHESE |
 | Attal (Renaissance) | canal déclaré : solde migratoire | -0.29 | -0.26 | -0.03 | HYPOTHESE |
-| Le Pen (Rassemblement national) — partiel | canal déclaré : fraude | -1.61 | -1.64 | +0.03 | HYPOTHESE |
+| Le Pen (Rassemblement national) — partiel | canal déclaré : fraude | -1.29 | -1.32 | +0.03 | HYPOTHESE |
 | Philippe (Horizons) | canal déclaré : nucleaire | +0.16 | +0.19 | -0.02 | DECISION |
 | Retailleau (Les Républicains) | canal déclaré : nucleaire | +0.18 | +0.20 | -0.02 | DECISION |
 | Attal (Renaissance) | canal déclaré : nucleaire | -0.29 | -0.27 | -0.02 | DECISION |
@@ -44,7 +44,7 @@ lecture, sans elle, et son poids. Une lecture est la traduction d'une mesure flo
 | Glucksmann (Place publique) | canal déclaré : logement | -2.04 | -2.02 | -0.02 | HYPOTHESE |
 | Attal (Renaissance) | canal déclaré : reformes structurelles | -0.29 | -0.27 | -0.02 | DECISION |
 | Tondelier (Les Écologistes) | canal déclaré : fraude | -1.44 | -1.45 | +0.01 | HYPOTHESE |
-| Le Pen (Rassemblement national) — partiel | canal déclaré : nucleaire | -1.61 | -1.60 | -0.01 | DECISION |
+| Le Pen (Rassemblement national) — partiel | canal déclaré : nucleaire | -1.29 | -1.28 | -0.01 | DECISION |
 | Philippe (Horizons) | canal déclaré : formation superieure | +0.16 | +0.16 | +0.00 | HYPOTHESE |
 | Philippe (Horizons) | canal déclaré : reformes structurelles | +0.16 | +0.16 | +0.00 | HYPOTHESE |
 | Zemmour (Reconquête) | canal déclaré : ecole | -1.13 | -1.13 | +0.00 | HYPOTHESE |

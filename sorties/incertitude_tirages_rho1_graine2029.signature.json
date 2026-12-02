@@ -1,0 +1,18 @@
+{
+ "graine": 2029,
+ "rho": 1.0,
+ "programmes": [
+  "arthaud",
+  "attal",
+  "glucksmann",
+  "le_pen",
+  "lisnard",
+  "melenchon",
+  "philippe",
+  "retailleau",
+  "roussel",
+  "tondelier",
+  "zemmour"
+ ],
+ "calcul": "3ed7b9952c7b6575"
+}

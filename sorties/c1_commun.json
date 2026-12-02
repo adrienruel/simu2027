@@ -174,6 +174,18 @@
   "note": "Années pour que l'effet sur les naissances soit plein, à partir de 2030 (premières naissances conçues après l'entrée en vigueur des mesures)."
  },
  {
+  "cle": "alertes_annonces.seuils/surestime",
+  "deficit_2037": 0.0,
+  "deficit_2050": 0.0,
+  "note": "Ajouté le 02/12/2026 (demande d'Adrien : signaler dans le comparateur les mesures dont le chiffrage annoncé est surestimé, pour tous les programmes). Règle commune, appliquée aux seules mesures pour lesquelles le candidat donne un montant (champ `annonce` de la mesure : Md€ par an, même signe que le"
+ },
+ {
+  "cle": "alertes_annonces.seuils/tres_surestime",
+  "deficit_2037": 0.0,
+  "deficit_2050": 0.0,
+  "note": "Ajouté le 02/12/2026 (demande d'Adrien : signaler dans le comparateur les mesures dont le chiffrage annoncé est surestimé, pour tous les programmes). Règle commune, appliquée aux seules mesures pour lesquelles le candidat donne un montant (champ `annonce` de la mesure : Md€ par an, même signe que le"
+ },
+ {
   "cle": "programme_commun.smic_part_marge_absorbee",
   "deficit_2037": 0.0,
   "deficit_2050": 0.0,

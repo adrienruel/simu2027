@@ -16,7 +16,7 @@ Mêmes règles que pour les autres programmes :
   indépendante ou le barème déjà appliqué aux autres candidats pour la même mesure (demi-part des veuves comme Roussel,
   impôt sur le chiffre d'affaires comme Tondelier, asile, audiovisuel, étudiants étrangers et subventions comme
   Zemmour…) ;
-- un coût non détaillé est repris à son montant (familles de travailleurs, outre-mer) ; un coût que le RN
+- un coût non détaillé est repris à son montant (outre-mer) ; une mesure dont le contenu n'est pas publié et qui n'est pas une économie est retirée (familles de travailleurs, DÉCISION d'Adrien du 02/12) ; un coût que le RN
   sous-estime est relevé (AAH, demi-part, impôt des jeunes, successions, retraites) ;
 - obstacle juridique documenté : zéro en crise et en prudent (contribution à l'UE, accises européennes, taxe sur les
   transferts vers les pays tiers, taxe sur l'emploi des étrangers) ;
@@ -34,7 +34,7 @@ l'apprentissage ; fiscalité des entreprises : suramortissement, impôt sur le c
 compensation carbone, prix de l'électricité ; capital des ménages ; travail : part fiscale ; transferts aux actifs :
 prime d'activité étudiante, aides au logement, aidants, ruptures conventionnelles), capital public (investissement
 local en moins quand l'État reprend la TVA ou le FCTVA des collectivités), postes publics (prélèvements et éviction
-d'emplois), naissances (troisième enfant, familles de travailleurs, part fiscale : canal commun). Hors modèle : la
+d'emplois), naissances (troisième enfant, part fiscale : canal commun). Hors modèle : la
 trésorerie que le paiement scindé de la TVA retire aux entreprises, l'effet d'un prix de l'électricité plus bas au-delà
 de ce que perd EDF, l'effet sur l'emploi d'une immigration plus faible au-delà du canal migratoire commun.
 
@@ -84,7 +84,7 @@ tous les scénarios : le document nomme plus que la capacité de chaque domaine.
 
 Verdicts (125 lignes) : crédible : 31, surestimé : 29, plausible : 17, très surestimé : 12, sous-estimé : 7, sans effet sur le déficit : 6, coût repris : 4, non crédible : 3, calculé par le moteur : 3, obstacle juridique : 3, déjà compté : 2, obstacle juridique, surestimé : 2, non compté : 1, hors période : 1, non chiffré : 1, coût non détaillé : 1, non détaillé : 1, déjà au statu quo : 1.
 
-## Lectures à arbitrer (Adrien)
+## Lectures arbitrées (Adrien, 02/12/2026)
 
 1. **Priorité nationale** (lignes 21 et 25, 18,1 Md€ annoncés) : fourchette de ta décision du 29/11 gardée (0 à
    6 Md€). Le document sépare les prestations familiales (parent français), que le règlement européen 883/2004 rend
@@ -184,7 +184,7 @@ mesure et ses suites directes, hors effets économiques. Les quatre scénarios s
 | 66 | Investissement public dans la recherche | -9.00 | -9.2 / -8.3 | crédible | `le_pen_mesures.recherche` | Même montant que FranceBudget (9 Md€) ; effet sur la productivité par l'instrument recherche. |
 | 67 | Augmentation des crédits budgétaires outre-mer | -3.00 | -3.1 / -3.1 | coût repris | `le_pen_mesures.cb_outre_mer` | Coût annoncé repris. |
 | 68 | Permis de conduire gratuit pour les jeunes avec casier judiciaire vierge | -0.70 | -1.3 / -1.1 | sous-estimé | `le_pen_mesures.permis` | ≈ 700 000 à 800 000 jeunes par an × ≈ 1 800 €, moins les aides existantes. |
-| 69 | Mesure de soutien aux familles de travailleurs | -5.30 | -5.1 / -5.1 | coût repris | `le_pen_mesures.cb_familles_travailleurs` | Coût annoncé repris (règle des coûts non détaillés). |
+| 69 | Mesure de soutien aux familles de travailleurs | -5.30 | — | retirée | — | DÉCISION d'Adrien du 02/12 : contenu non publié, donc retirée (coût et effet sur les naissances) ; le coût annoncé serait de 5,3 Md€ par an. |
 | 70 | Construction de 30 000 places de prison | -1.00 | -1.6 / -1.3 | sous-estimé | `le_pen_mesures.prisons` | Le RN ne compte pas le fonctionnement des places ouvertes. |
 | 71 | Limiter à une rupture conventionnelle tous les 10 ans | +0.90 | +0.1 / +0.2 | surestimé | `le_pen_mesures.cb_rupture_conv` | Peu de salariés en signent deux en dix ans. Surestimé. |
 | 72 | Rendement des autoroutes nationalisées (50 % des recettes actuelles) | +4.40 | +0.2 / +0.5 | surestimé | `le_pen_mesures.cb_autoroutes` | Lecture : reprise à l'échéance des concessions (un rachat anticipé coûterait des dizaines de milliards, sans effet sur le déficit mais sur la dette) ; recettes nettes de l'entretien et de l'IS que versaient les sociétés. À arbitrer : rachat ou échéance. Surestimé. |
@@ -260,3 +260,6 @@ fraude, solde migratoire, réformes de structure (éolien).
   passent aujourd'hui par le seul canal macro.
 - Successions : l'exonération de 300 000 € d'immobilier est un ordre de grandeur (2 à 4 Md€), à recouper par une
   microsimulation des successions.
+
+
+Toutes ces lectures ont été arbitrées par Adrien le 02/12/2026 selon les options retenues ci-dessus (seuils d'alerte 1,5 et 3 conservés ; mesures du PLF 2027 rejetées non comptées ; mesures du programme absentes du contre-budget conservées ; « familles de travailleurs » retirée faute de détail).

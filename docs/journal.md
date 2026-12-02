@@ -1506,3 +1506,10 @@ Roadmap : `claude/Roadmap_simulation_globale_2026-11-20.md` (projet). Point de d
 - **Règle commune** (`alertes_annonces.seuils`, `moteur/alertes.py`, à valider) : économies et recettes seulement ; effet annoncé / effet estimé au médian, à plein effet ; surestimé ≥ 1,5, très surestimé ≥ 3 ou effet estimé nul ou contraire. Indicateur seulement : aucun chiffre ne change.
 - **Comparateur** : colonnes `alerte`, `annonce_md`, `estime_md` dans `comparaison_mesures.csv` ; signe ⚠ orange ou rouge avant la mesure, info-bulle avec les deux montants, légende, filtre « Chiffrage annoncé ».
 - Médian 2032 : Le Pen 26 très surestimées et 11 surestimées, Zemmour 5 et 15, Retailleau 4 surestimées, Philippe 2, Glucksmann et Tondelier 1, Roussel 1 très surestimée.
+
+## 02/12/2026 — Le Pen : arbitrages d'Adrien et régénération complète des sorties
+
+- **Décisions** : priorité nationale 0 à 6 Md€ ; AAH à 60 % (crise, prudent) et 50 % (médian, optimiste) ; EDF perte de 0,5 à 2,5 Md€ ; autoroutes reprises à l'échéance ; composante carbone retirée ; « 100 % Rénov' » en économie ; mesures du PLF 2027 rejetées non comptées ; seuils d'alerte 1,5 et 3 conservés ; « familles de travailleurs » (RN-CB-069, 5,3 Md€, contenu non publié) retirée (66 mesures nouvelles).
+- **Régénération réelle** de toutes les sorties (Monte-Carlo 600 tirages par borne, micro de 11 programmes, ménages types, comparaison) ; Mélenchon et Tondelier calculés en 4 parties (mémoire). Fichiers orphelins `tondelier_20xx_vieillissement*` supprimés. Bertrand reste hors des sorties publiées.
+- **Le Pen** (déficit 2037) : médian 8,6 % du PIB (statu quo 6,8), prudent 11,3 % (7,9) ; dette 2037 médian 159 %, prudent 179 % ; emploi 2037 médian −563 k, prudent −866 k.
+- Tests : 382 passés ; vérification de traçabilité vide.

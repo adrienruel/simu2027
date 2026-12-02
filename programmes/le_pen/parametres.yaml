@@ -632,14 +632,6 @@ le_pen_mesures:
     statut: HYPOTHESE
     source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 1,6 puis 3,9 Md€ par an ; ≈ 115 000 naissances de rang trois ou plus par an (Insee)"
     note: "Coût annoncé repris au prudent ; soutien aux enfants (canal commun des naissances)."
-  cb_familles_travailleurs:
-    valeur: {id: RN-CB-069, annonce: {md: 5.3, annee: 2031, source: "Contre-budget du RN (06/10/2026), lignes 69"}, libelle: "Mesure de soutien aux familles de travailleurs", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2030,
-             montant: {crise: 5.3, prudent: 5.3, median: 5.3, optimiste: 5.3}}
-    unite: md_eur
-    annee_euros: 2026
-    statut: HYPOTHESE
-    source: "Contre-budget du RN, 06/10/2026, détail des mesures (p. 24-26) : 3 puis 5,3 Md€ par an ; contenu non publié"
-    note: "Coût annoncé repris (règle des coûts non détaillés)."
   cb_aidants:
     valeur: {id: RN-CB-096, annonce: {md: 2.0, annee: 2031, source: "Contre-budget du RN (06/10/2026), lignes 96"}, instrument: transferts_actifs, enfants: false, libelle: "Congés de proche aidant revalorisés", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2028,
              montant: {crise: 2.0, prudent: 2.0, median: 1.2, optimiste: 0.6}}

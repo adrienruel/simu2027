@@ -396,10 +396,6 @@ mesures:
   intitule: "Prêt « jeunes ménages français » transformé en subvention à la naissance du troisième enfant"
   source: "Contre-budget du 06/10/2026, ligne(s) 56"
   traitement: "le_pen_mesures.cb_troisieme_enfant"
-- id: RN-CB-069
-  intitule: "Mesure de soutien aux familles de travailleurs"
-  source: "Contre-budget du 06/10/2026, ligne(s) 69"
-  traitement: "le_pen_mesures.cb_familles_travailleurs"
 - id: RN-CB-096
   intitule: "Congés de proche aidant revalorisés"
   source: "Contre-budget du 06/10/2026, ligne(s) 96"
