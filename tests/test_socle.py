@@ -1,8 +1,4 @@
-"""Premiers tests : paramètres, unités, barème.
-
-Valeurs de référence : État du programme (v232), profils types « Détail SMIC » et
-« Détail médian » (impôt unique mensuel).
-"""
+"""Premiers tests : paramètres et unités."""
 import pytest
 
 from moteur.parametres import ErreurParametre, Parametres

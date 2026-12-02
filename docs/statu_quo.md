@@ -1,8 +1,8 @@
 # Scénario sans réforme (statu quo projeté), 2029-2073 (4 novembre 2026)
 
 `moteur/statu_quo.py`, paramètres `parametres/commun/statu_quo.yaml`, tests `tests/test_statu_quo.py`.
-`python -m moteur.statu_quo` (sorties/statu_quo.json) ; `python -m moteur.statu_quo --ecart` ajoute l'écart avec le
-programme chiffré.
+`python -m moteur.statu_quo` (sorties/statu_quo.json) ; `python -m moteur.statu_quo --ecart <programme>` ajoute l'écart
+avec un programme.
 
 Première étape de la feuille de route multi-programmes : la référence commune. Chaque programme se lit comme un
 écart à ce scénario.
@@ -10,7 +10,7 @@ Première étape de la feuille de route multi-programmes : la référence commun
 ## Règles
 
 - **Noyau commun** : le module ne lit que `parametres/commun/` (un test le vérifie avec un programme vide). Aucun
-  effet d'un programme : ni sur la natalité, ni sur l'inflation (carbone, effort de 2029), ni sur les taux
+  effet d'un programme : ni sur la natalité, ni sur l'inflation, ni sur les taux
   (`macro.baisse_spread`), ni mesures de 2028.
 - **Mêmes hypothèses que les programmes** : démographie de l'Insee (2026) par scénario de fécondité, taux d'emploi
   et de chômage par âge de 2025, productivité (`macro.tendance`) et IA, inflation de base, taux d'intérêt
@@ -70,9 +70,8 @@ CASA et impôt sur le revenu sur la distribution des pensions de la DREES, perso
 pension du conjoint à 62 %) : 51,2 Md€ en 2029 (29,4 de prélèvements sociaux, 21,8 d'impôt sur le revenu), contre
 51,2 dans la répartition (−0,1 %). Le calcul est refait chaque année sur la pension moyenne du statu quo.
 Convention (`statu_quo.baremes_retraites`, DÉCISION d'Adrien du 4/11/2026 : la loi actuelle) : barèmes sur les
-**prix** (taux moyen stable vers 12 % des pensions), plutôt que sur les salaires ou sur les **salaires** (comme les barèmes des programmes :
-le taux tombe à 7,5 % en 2073 quand les pensions baissent par rapport aux salaires, 0,7 point de PIB de recettes en
-moins).
+**prix** (taux moyen stable vers 12 % des pensions), plutôt que sur les **salaires** (le taux tomberait à 7,5 % en 2073 quand les
+pensions baissent par rapport aux salaires, 0,7 point de PIB de recettes en moins).
 
 **TVA par source de revenu** (`statu_quo.tva`) : la consommation est calculée avec la fonction de consommation du
 moteur (Insee) sur les revenus disponibles actuels : salariés et agents (OpenFisca, aides comprises), retraités
@@ -93,7 +92,7 @@ sert surtout de base aux mesures : une mesure d'un programme agit sur un impôt 
 
 ## Retraites
 
-Génération par génération, comme l'ancien système du programme, mais pour toutes les générations : survivants
+Génération par génération, pour toutes les générations : survivants
 (Insee), part partie à chaque âge (âge légal réel de chaque génération), pension liquidée = salaire moyen de quinze
 ans plus tôt (droits revalorisés sur les prix) × érosion relative de 0,595 % par an, puis revalorisée sur les prix.
 Les nouveaux retraités ont la même pension que le stock de 2029 (noria nulle) : jusqu'au 11/11/2026, ils partaient
@@ -141,46 +140,7 @@ Ce qui bouge de 2029 à 2073 (prudent, points de PIB de dépense primaire) : san
 (salaires × population, pour moins d'actifs) +0,9 ; prestations indexées sur les prix −1,4 (famille −0,9) ;
 enseignement −0,2.
 
-## Écart programme « Écologie de droite » − statu quo (prudent)
-
-| | 2029 | 2032 | 2037 | 2045 | 2050 | 2060 |
-|---|---|---|---|---|---|---|
-| Solde primaire, sans la règle (points de PIB, + = mieux) | +0,6 | +1,2 | +2,7 | +3,4 | +1,9 | +5,6 |
-| Solde primaire, règle comprise | +2,5 | +3,2 | +3,8 | +3,4 | +3,4 | +5,9 |
-| Déficit : programme sans règle / statu quo | 5,0 / 5,6 | 5,2 / 6,7 | 4,0 / 8,5 | 3,0 / 11,7 | 4,9 / 16,4 | 3,2 / 44 |
-| Chômage : programme / statu quo | 9,3 / 8,3 | 8,5 / 8,4 | 7,4 / 8,3 | 7,3 / 8,2 | 7,4 / 8,1 | 7,2 / 8,1 |
-| PIB (écart, %) | −1,9 | +0,1 | +3,0 | +3,3 | +3,2 | +3,5 |
-
-Lecture : l'écart de solde primaire est la mesure propre aux politiques ; l'écart de déficit et de dette grossit
-surtout par les intérêts (la dette du statu quo fait boule de neige). En 2029, le programme fait plus de chômage
-(récession de l'effort de bascule) et 1,9 % de PIB en moins ; à partir de 2037, moins de chômage et plus de PIB.
-
-**Périmètre aligné (4 novembre 2026)** : le programme sort les collectivités de son budget (financées par l'impôt
-local unique) ; elles y sont remises, dépenses et ressources propres pour le même montant (230 Md€ de dépenses en
-2029, dont 16 Md€ de besoin de financement déjà au budget), solde inchangé. L'écart de départ, hors effets macro,
-se lit alors poste par poste (prudent, Md€, + = améliore le solde) :
-
-| | 2029 | 2037 | 2050 |
-|---|---|---|---|
-| Recettes (impôt unique, TVA écologique, IS à 45 %… contre impôts actuels) | −163 | −215 | −256 |
-| Retraites (socle, transition, ancien système) | +31 | +93 | +100 |
-| Santé | −12 | −8 | −9 |
-| Revenu universel et AAH (contre chômage, famille, logement, pauvreté, AAH) | +68 | +63 | +65 |
-| Investissement et autres dépenses (ministères, collectivités, fonds) | +138 | +168 | +190 |
-| **Total (points de PIB)** | **+2,0** | **+3,1** | **+2,6** |
-
-L'écart de recettes de 2029 retrouve celui que la v235 calculait elle-même entre son nouveau et son ancien système
-(environ −180 Md€ en euros de 2024) : l'écart vient des mesures, pas d'une différence de méthode. Investissement et
-autres dépenses sont regroupés : le programme compte l'investissement dans ses missions et ses collectivités, et sort
-une partie de l'investissement public vers le fonds (transports, énergie, France 2030, investissements locaux
-rentables), le statu quo le compte dans un bloc à part.
-
-**Fonds hors budget** (DÉCISION d'Adrien, 4/11/2026) : le fonds, qui reprend des investissements publics et des
-participations de l'État, reste hors des administrations publiques. À noter : en comptabilité nationale, un fonds
-contrôlé par l'État qui finance des infrastructures publiques pourrait être classé parmi les administrations
-(Eurostat) ; ses dépenses compteraient alors dans le déficit.
-
-## Feuille de route du statu quo (priorité d'Adrien, 4/11/2026 : chiffrer le statu quo avant de refaire le programme)
+## Feuille de route du statu quo (4/11/2026)
 
 1. Prélèvements sur les revenus d'activité par OpenFisca : contrôle fait (privé, public) ; reste les ménages réels
    (couples, enfants) et les indépendants.
@@ -195,17 +155,17 @@ contrôlé par l'État qui finance des infrastructures publiques pourrait être 
    (Sécurité sociale hors blocs, opérateurs), positif comme il se doit (un reste négatif signalerait un double compte).
 7. Validation : faite (section « Validation »).
 
-## Même méthode que le programme : cohortes et cellules
+## Cohortes et cellules
 
 - **Retraités** : génération par génération (survivants de l'Insee, départs par âge, pension liquidée, revalorisation),
   pour toutes les générations ; prélèvements par OpenFisca sur la distribution de chaque année.
 - **Salariés** (`statu_quo.cellules_salaries`) : cellules par âge (18-69 ans) et par tranche de coût de 2026 (privé, et
-  public à son coût actuel), profil de salaire par âge de l'Insee, comme `moteur/cohortes.py` ; prélèvements et TVA de
+  public à son coût actuel), profil de salaire par âge de l'Insee ; prélèvements et TVA de
   chaque cellule par OpenFisca (législation 2026) ; effet du salaire moyen par âge retiré dans le prudent et la crise,
   gardé dans le médian et l'optimiste (`cohortes.effet_composition_salaires`). En 2029, les cellules retrouvent le
   calcul OpenFisca sur les distributions (517 et 203 Md€).
-- **Chômeurs** : par âge (taux de 2025), même calcul que le chômage tendanciel du programme.
-- **Indépendants** : comme dans le programme, sans cellules (suivent la masse salariale).
+- **Chômeurs** : par âge (taux de 2025).
+- **Indépendants** : sans cellules (suivent la masse salariale).
 - Seule différence voulue : la population du statu quo n'a pas d'effet d'un programme sur les naissances.
 
 ## Indexation des prestations (DÉCISION d'Adrien, 4/11/2026)
@@ -216,11 +176,6 @@ revalorise sur les prix ; appliquée pendant 45 ans, elle leur ferait perdre env
 (variante « prix » : environ 0,9 point de PIB de dépense en moins en 2060). Solde primaire du prudent : −2,3 % du PIB en
 2029, −2,5 % en 2037, −3,2 % en 2050, −5,1 % en 2060 (sur les prix : −2,3 ; −2,3 ; −2,6 ; −4,3).
 
-Différence assumée avec le programme (DÉCISION d'Adrien, 4/11/2026) : « Écologie de droite » revalorise son revenu
-universel au minimum de l'inflation et de la croissance nominale, donc en pratique sur les prix ; il diminue ainsi,
-dans le temps, le niveau de ces prestations par rapport aux salaires. C'est un objectif du programme, pas une
-convention : l'écart avec le statu quo le compte comme une économie, et il doit être présenté comme une mesure à part
-entière (« revenu universel revalorisé sur les prix ») quand le programme sera codé mesure par mesure.
 
 ## Validation (4 novembre 2026)
 
@@ -242,12 +197,12 @@ de la Cour des comptes (non publiée sans mesures).
 
 ## Limites
 
-- **Taux d'emploi par âge figés à 2025** (comme le programme) : la fin de la montée à 64 ans n'augmente pas l'emploi
+- **Taux d'emploi par âge figés à 2025** : la fin de la montée à 64 ans n'augmente pas l'emploi
   des seniors ; chômage à 8 % environ, contre 7 % dans le COR à partir de 2040. Le PIB est donc un peu plus bas que
   celui du COR ; l'érosion calée sur le COR en porte une partie.
 - **Santé** : la pente commune fait suivre la santé aux salaires (et à sa part du PIB selon PROMEDE), le PIB suivant
   les actifs ; avec moins d'actifs, la part de la santé monte de 4 points d'ici 2073. PROMEDE compte déjà une partie
-  du vieillissement : un recouvrement possible, commun au programme. DÉCISION d'Adrien (4/11/2026) : la trajectoire
+  du vieillissement : un recouvrement possible, commun à tous les programmes. DÉCISION d'Adrien (4/11/2026) : la trajectoire
   des dépenses de santé est gardée telle quelle (sujet important ; mieux vaut ne pas la sous-estimer).
 - **Blocs encadrés, pas sourcés** : famille, logement, pauvreté, défense et missions, enseignement (parts de la DREES
   et d'Eurostat, tous financeurs ou années anciennes). Une erreur de répartition entre blocs indexés sur les prix et

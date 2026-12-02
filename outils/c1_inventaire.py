@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 from moteur import noyau
-from moteur.parametres import ErreurParametre, Parametres
+from moteur.parametres import Parametres
 from moteur.sensibilite import _cibles, _numerique, _variante
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -38,22 +38,15 @@ def _est_une_date(valeur, chemin: tuple) -> bool:
         isinstance(v, int) and 1990 <= v <= 2100)
 
 
-def _sans_clause(p: Parametres) -> Parametres:
-    try:
-        return p.avec({"clause.active": False})
-    except ErreurParametre:  # pas de règle de trajectoire dans ces paramètres
-        return p
-
-
 def inventaire(programme: str | None, statut: str = "HYPOTHESE") -> list[dict]:
     """statut="HYPOTHESE" : hypothèses sans source (phase C1) ; statut="SOURCE" : paramètres sourcés, pour classer
     ceux dont la source doit être vérifiable en premier (phase 3.4, outils/sources_poids.py)."""
     a_part = programme is not None and hasattr(noyau.charger(programme), "pt")
     if a_part:  # le moteur tourne sur les paramètres communs, le programme lit les siens (pt)
-        p, q = _sans_clause(Parametres()), Parametres(programme=programme)
+        p, q = Parametres(), Parametres(programme=programme)
     else:
         # paramètres communs seuls
-        p, q = _sans_clause(Parametres(programme=programme)), None
+        p, q = Parametres(programme=programme), None
     base = _deficit(p, programme, q)
     cibles = q if a_part else p
     out = []

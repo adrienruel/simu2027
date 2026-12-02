@@ -6,7 +6,7 @@ cohérent. `moteur/depenses/ministeres.py`, paramètres `ministeres.*`, tests `t
 ## Règles
 
 Chaque mission de l'État (et les autres dépenses courantes : collectivités, Sécurité sociale hors santé, concours
-aux outre-mer) part de son coût de 2029 dans le nouveau système, puis suit :
+aux outre-mer) part de son coût de 2029, puis suit :
 
 | Règle | Missions | Pourquoi |
 |---|---|---|

@@ -1,7 +1,7 @@
 """Sensibilité : quels paramètres pèsent le plus sur le solde ? (pour décider quoi sourcer d'abord)
 
 Chaque hypothèse numérique est augmentée de 10 % ; on mesure l'écart de solde (Md€) et de déficit
-(points de PIB) dans le prudent, sans clause de trajectoire. Une valeur par scénario est augmentée dans
+(points de PIB) dans le prudent, sans règle de trajectoire. Une valeur par scénario est augmentée dans
 tous les scénarios ; une valeur structurée (dictionnaire) l'est champ par champ (« cle/champ »), sauf
 une liste, augmentée d'un bloc. Les années, les booléens et les textes sont laissés de côté.
 

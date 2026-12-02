@@ -9,7 +9,7 @@
   "cle": "inactifs.etudiants",
   "deficit_2037": 0.000971355532927376,
   "deficit_2050": 0.0027339450558976353,
-  "note": "RUI!A5, à sourcer."
+  "note": "Valeur sans source, à sourcer."
  },
  {
   "cle": "budget_etat.cas_pensions_2026",
@@ -171,7 +171,7 @@
   "cle": "demographie.natalite_montee",
   "deficit_2037": 0.0,
   "deficit_2050": 0.0,
-  "note": "Années pour que l'effet sur les naissances soit plein, à partir de 2030 (premières naissances conçues sous le nouveau système)."
+  "note": "Années pour que l'effet sur les naissances soit plein, à partir de 2030 (premières naissances conçues après l'entrée en vigueur des mesures)."
  },
  {
   "cle": "programme_commun.smic_part_marge_absorbee",

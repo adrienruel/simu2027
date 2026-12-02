@@ -8,7 +8,7 @@ de taux liée à la dette).
 Points d'entrée d'un programme :
 - **mesures** : montants (Md€ de 2026, par scénario et par année) qui s'ajoutent à un poste : « recettes », un bloc
   de dépense du statu quo (statu_quo.BLOCS), un bloc nouveau (« nouveau:<nom> », dépense que le système actuel n'a
-  pas, comme un revenu universel), ou « participations » (flux de dette hors solde, par exemple des
+  pas, comme une nouvelle allocation), ou « participations » (flux de dette hors solde, par exemple des
   participations de l'État remises à un fonds) ;
 - **contexte** : ce que le programme change dans l'économie : PIB, inflation, taux d'intérêt en plus ou en moins
   (points), chômage, dette au 31 décembre 2028 (mesures de 2027-2028). La prime de dette est calculée par le noyau seul.
@@ -103,7 +103,7 @@ class Levier:
     ecritures(t, x) : [(poste, montant)] écrits dans les comptes pour x unités, mêmes conventions que les mesures
     (défaut : x × rendement de recettes) ;
     appliquer(t, x, etat) : suite propre au levier (historique, créances, retrait du capital d'un fonds…) ;
-    detail(t, x, etat) : grandeurs à publier avec le levier (points de contribution, euros de revenu universel…)."""
+    detail(t, x, etat) : grandeurs à publier avec le levier (points de contribution, montants versés…)."""
     nom: str
     capacite: Callable
     rendement: float = 1.0

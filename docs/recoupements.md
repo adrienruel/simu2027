@@ -304,8 +304,8 @@ Constats :
 
 ## Roadmap 4.3 : bénéfices déplacés par les groupes (22/11/2026)
 
-- **Avant :** aucun canal. Les paramètres `macro.semi_elasticite_transfert` et `macro.part_grandes_entreprises` ne
-  servaient plus depuis le retrait d'Écologie de droite.
+- **Avant :** aucun canal. Les paramètres `macro.semi_elasticite_transfert` et `macro.part_grandes_entreprises` n'étaient
+  lus par aucun programme.
 - **Règle commune :** une mesure qui change le taux de l'IS (drapeau `taux_is` dans `parametres.yaml`) déplace la base
   des groupes. Recette regagnée (baisse) ou perdue (hausse) = − semi-élasticité × taux de référence (25 %) × part des
   groupes (0,56) × montant statique. Semi-élasticité ≈ 1 (Beer, de Mooij et Liu, 2020) : 1,5 / 1,25 / 1 / 0,8 de la

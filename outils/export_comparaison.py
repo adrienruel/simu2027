@@ -27,9 +27,9 @@ ANNEES_MESURES = (2029, 2032, 2037, 2045, 2050, 2060, 2073)
 # grand poste de chaque mesure (poste du noyau → groupe affiché)
 GROUPES = {
     "recettes": "Recettes", "retraites": "Retraites", "sante": "Santé",
-    "chomage": "Prestations et revenu universel", "famille": "Prestations et revenu universel",
-    "logement": "Prestations et revenu universel", "pauvrete": "Prestations et revenu universel",
-    "aah_invalidite": "Prestations et revenu universel",
+    "chomage": "Prestations sociales", "famille": "Prestations sociales",
+    "logement": "Prestations sociales", "pauvrete": "Prestations sociales",
+    "aah_invalidite": "Prestations sociales",
     "etat_missions": "État et défense", "defense_ue": "État et défense",
     "collectivites": "Collectivités", "investissement": "Investissement", "autres": "Autres dépenses",
 }
@@ -52,7 +52,7 @@ def groupe(m: noyau.Mesure) -> str:
         return "Participations (fonds)"
     if m.poste.startswith("nouveau:"):
         base = m.poste.split(":", 1)[1]
-        return {"rui_aah": "Prestations et revenu universel"}.get(base, GROUPES.get(base, "Autres dépenses"))
+        return {"rui_aah": "Prestations sociales"}.get(base, GROUPES.get(base, "Autres dépenses"))
     return GROUPES.get(m.poste, "Autres dépenses")
 
 

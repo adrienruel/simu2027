@@ -16,14 +16,12 @@ chiffres sont ceux de 2037 au scénario prudent.
 |---|---|---|---|
 | 1 | Un gain de PIB venu de la productivité rapporte 52 % au solde, alors que le statu quo lui-même n'en garde que 12 % | Haute | Tous, dans les deux sens |
 | 2 | Barème de productivité : grille appliquée de façon inégale, hors du champ de l'indicateur de l'OCDE | Haute | Tous |
-| 3 | Écologie de droite : le déficit de 3 % repose sur un emprunt aux ménages compté en recette | Haute | Écologie de droite |
 | 4 | 32 heures : une embauche rapporte 83 000 € au solde, un emploi perdu en coûte 21 000 | Haute | Roussel, Arthaud, Mélenchon |
-| 5 | Écologie de droite : hypothèses sans source, fraude à la TVA, logement, mesures « méthode » | Moyenne | Écologie de droite |
 | 6 | Baisse de l'écart de taux : gagnée par des trajectoires qui divergent | Moyenne | Attal, Bertrand, Lisnard, Philippe, Retailleau, Tondelier, Zemmour |
 | 7 | PIB publié : un poste public ne produit rien après cinq ans | Moyenne | Gauche (PIB trop bas), droite (trop haut) |
 | 8 | Zemmour sans émissions ; baisse de l'immigration sans effet sur l'emploi | Moyenne | Zemmour, Le Pen, Philippe, Retailleau |
 | 9 | Fiscalité des entreprises : ordre des scénarios rompu | Moyenne | Tous ceux qui touchent à l'IS et aux impôts de production |
-| 10 | Comparateur : sept chiffres ou formulations à corriger | Moyenne | Écologie de droite, Philippe, Zemmour, Tondelier, Arthaud |
+| 10 | Comparateur : sept chiffres ou formulations à corriger | Moyenne | Philippe, Zemmour, Tondelier, Arthaud |
 | 11 à 16 | Enveloppe d'économies, canaux IA et école, licenciements, sources manquantes, documentation, statu quo | Faible | — |
 
 Les quatre premiers points déplacent le déficit de 2037 de 0,2 à 1,7 point de PIB selon le programme. Aucun ne
@@ -33,9 +31,8 @@ change le sens du classement d'ensemble ; le point 1 fait passer Philippe au-des
 
 ## 1. Un gain de productivité rapporte 52 % au solde ; le statu quo du modèle n'en garde que 12 %
 
-Réponse à la question du brief : des deux conventions, c'est celle d'Écologie de droite (dividende de croissance)
-qui est cohérente avec le modèle, pour les gains de productivité. Celle des programmes simples les surestime
-d'un facteur quatre, dans les deux sens.
+Réponse à la question du brief : la convention des programmes simples surestime les gains de productivité d'un
+facteur quatre, dans les deux sens ; un dividende de croissance est cohérent avec le modèle.
 
 **Ce que fait le modèle.** Un PIB en plus dû à un canal déclaré ou au canal d'offre rapporte « la part des recettes
 dans le PIB du statu quo », soit 52 % (`moteur/canaux_declares.py:65-72`, `moteur/offre.py:375-377`). Les dépenses
@@ -57,8 +54,7 @@ reste au solde primaire, en part du PIB gagné :
 | Dépenses en plus | 24 % | 37 % | 39 % | 54 % |
 | **Reste au solde** | **25 %** | **12,5 %** | **10 %** | **≈ 0 %** |
 
-Le résultat est le même dans les quatre scénarios. Écologie de droite applique son propre dividende (≈ 8 %,
-`programmes/ecologie_de_droite/effets.py:44-69`, lignes 266, 276 et 280) : il est proche du bon ordre de grandeur.
+Le résultat est le même dans les quatre scénarios.
 
 **Ce qui est concerné.** Les gains de type productivité : réformes de structure, IA, école, et dans le canal
 d'offre la fiscalité des entreprises, l'éducation, la recherche et l'investissement public (le salaire monte avec
@@ -104,7 +100,7 @@ paramètres `<nom>_canaux.reformes_structurelles` :
 | Préférence dans la commande publique (−0,5) | Glucksmann, Tondelier | Le Pen (« priorité nationale dans les marchés publics », `le_pen/mesures.yaml:136`) | Le Pen −8,6 Md€ |
 | Prix réglementés ou bloqués (−0,5) | Mélenchon (énergie), Roussel (carburant) | Tondelier (« prix encadrés », ligne 1134), Glucksmann (prix planchers, ligne 162), Attal (prix planchers, interdiction de vendre à perte, lignes 139 et 147) | −8,6 Md€ chacun |
 | Fin des surtranspositions (+0,5) | Zemmour, Lisnard | Bertrand (`bertrand/mesures.yaml:38`), Philippe et Retailleau (non comptée à part) | Bertrand +4,3 Md€ |
-| Logement | Attal (+0,5 : « construction simplifiée et statut du bailleur privé ») | Écologie de droite, Retailleau, Mélenchon (exclu : « absent du cadre de l'OCDE ») | Attal −4,3 Md€ |
+| Logement | Attal (+0,5 : « construction simplifiée et statut du bailleur privé ») | Retailleau, Mélenchon (exclu : « absent du cadre de l'OCDE ») | Attal −4,3 Md€ |
 | Contrats de travail | Mélenchon (licenciements boursiers, −0,5) | Mélenchon (quota de contrats précaires, LFI-EMP-08) | — |
 | Normes nouvelles | — (aucune) | Tondelier, Glucksmann (interdictions de produits, de vols courts) alors que les moratoires de la droite valent +0,5 | à trancher |
 
@@ -143,40 +139,6 @@ accises ».
    le point 1 (dividende de productivité), et écrire dans le comparateur « barème du modèle, d'après une étude de
    l'OCDE » : l'OCDE n'a noté aucun programme.
 
-## 3. Écologie de droite : le déficit de 3 % repose sur un emprunt aux ménages compté en recette
-
-Le brief demande la même sévérité pour ce programme. Trois constats.
-
-**a. La contribution prise par la règle est un emprunt.** Elle est rendue à 67 ans avec le rendement du fonds
-(`clause.restitution`). Le noyau la compte en recette et publie les créances à part (expérience 6, prudent) :
-
-| | 2029 | 2032 | 2037 | 2050 | 2073 |
-|---|---|---|---|---|---|
-| Déficit publié | 3,00 | 3,38 | 3,00 | 3,17 | 3,00 |
-| Contribution d'épargne prise (Md€) | 35,0 | 35,7 | 37,0 | 39,9 | 27,6 |
-| En points de PIB | 1,17 | 1,15 | 1,12 | 1,14 | 0,74 |
-| Baisse du revenu universel (Md€) | 19,0 | 20,1 | 3,2 | 19,3 | 0 |
-| Déficit sans la règle | 4,83 | 5,32 | 5,23 | 6,08 | 10,64 |
-| Dette publiée (% du PIB) | 129 | 128 | 124 | 124 | 132 |
-| Dette et créances des ménages | 130 | 133 | 134 | 142 | 149 |
-
-La contribution est à son plafond (5 points d'épargne sur 10) chaque année de 2029 à 2037 au moins. En 2029, le
-revenu universel baisse de 132 € par mois. Si la contribution est classée en emprunt, ce que ferait sans doute un
-comptable national pour un prélèvement remboursable, le déficit de 2037 est de 4,1 % et non de 3,0 %.
-
-**b. Le classement du fonds.** Avec les investissements du fonds comptés en dépense publique
-(`sorties/variante_fonds_apu.json`), le déficit prudent est de 5,4 % en 2029, 6,1 % en 2037 et 10,1 % en 2050. Le
-comparateur le dit sans chiffre (« sensiblement plus élevé »), alors que les faiblesses des autres sont chiffrées.
-
-**c. Le comparateur classe ce programme après règle, les autres sans.** Le tableau de synthèse trie sur le déficit
-publié : 3,0 %. La fourchette honnête pour 2037 va de 3,0 % (publié) à 4,1 % (contribution en emprunt), 5,2 % (sans
-règle) et 6,1 % (fonds dans les administrations).
-
-**Correction proposée.** Afficher pour ce programme le déficit sans règle en premier, ou compter la contribution
-remboursable comme un financement ; afficher « dette et créances » à côté de la dette ; chiffrer la variante du
-fonds dans le résumé. Régénérer `variante_fonds_apu.json`, qui date d'avant les dernières corrections (dette de 2037 :
-122,6 % contre 123,9 % publié).
-
 ## 4. 32 heures : une embauche rapporte 83 000 € au solde, un emploi perdu en coûte 21 000
 
 **Fichier** : `moteur/programme_simple.py:196-232` (`trente_deux_heures`) et lignes 385-396.
@@ -214,26 +176,6 @@ chômage évitée. Évaluer les emplois perdus au salaire moyen du privé, pas a
 (31,8 heures) restent des lectures, comme le dit le brief ; je n'ai pas relu Sumer en ligne.
 
 ---
-
-## 5. Écologie de droite : sources, fraude à la TVA, logement, mesures « méthode »
-
-- **Sources.** 135 des 161 hypothèses du programme n'ont pas de champ `source`, et 78 n'ont ni source ni note. Les
-  autres programmes en ont 1 à 4 sans source, sauf Mélenchon (34) et Tondelier (31). Parmi les 78 : les paramètres du
-  carbone importé (`carbone_importe.*`), `macro.part_capital_nouveau`,
-  `is_investissement.part_investissement_concernee`.
-- **Fraude à la TVA** (`macro.fraude_tva`, `parametres.yaml:466`) : 2,25 Md€ au prudent, sans source ni note. Les
-  autres programmes reçoivent 0,5 à 0,6 Md€ pour la lutte contre la fraude (Tondelier, Mélenchon, Roussel). La règle
-  « chaque économie saisie est sourcée » n'est pas tenue ici.
-- **Logement.** Le programme compte 2,7 Md€ de recettes et 9 000 emplois pour le droit à construire, par un canal
-  propre. Les mesures de logement des autres (Retailleau, Attal, Lisnard, Mélenchon) n'ont ni canal ni barème.
-- **Mesures « méthode ».** Au médian, elles ajoutent 33,6 Md€ au solde de 2037 (santé 14,0 ; IA 7,5 ; tendance 6,5 ;
-  économies du registre 5,6). Le journal du 12/11 mesure l'écart avec un registre par scénario : +4 Md€ au médian,
-  +26 Md€ à l'optimiste en 2037, en faveur du programme. Arbitrage « plus tard » : le biais reste dans les chiffres
-  publiés.
-
-**Correction proposée.** Sourcer ou ramener au barème commun la fraude à la TVA ; ouvrir un canal logement commun ou
-retirer celui du programme ; bâtir le registre par scénario avant toute publication de l'optimiste ; lancer sur ce
-programme la même revue des sources que sur les autres.
 
 ## 6. Baisse de l'écart de taux : gagnée par des trajectoires qui divergent
 
@@ -294,7 +236,7 @@ les recettes des régularisations tant que l'autre sens n'est pas compté.
 **Fichiers** : `parametres/commun/economie.yaml:302-304` (`macro.elasticite_invest` : 0,37 / 0,335 / 0,30 / 0,37),
 `moteur/offre.py:281-291`.
 
-**Constat.** Ce paramètre a été réglé pour Écologie de droite, qui relève l'IS : la crise y prend la valeur haute.
+**Constat.** Ce paramètre a été réglé pour une hausse de l'IS : la crise y prend la valeur haute.
 Le canal d'offre commun le réutilise dans les deux sens. Effet de long terme d'un point de PIB d'IS en moins :
 crise 0,505 % de PIB, prudent 0,457, médian 0,410, optimiste 0,505. Pour une baisse d'impôt, la crise est aussi
 favorable que l'optimiste, et le prudent plus favorable que le médian. Pour une hausse (scénario miroir), le prudent
@@ -314,9 +256,6 @@ scénarios et années). À corriger :
 
 | Programme | Texte | Sorties |
 |---|---|---|
-| Écologie de droite | « environ 19 Mt […] contre 8 à 9 pour La France insoumise et les Écologistes » (2050) | Mélenchon 8,5 ; Tondelier 5,3 |
-| Écologie de droite | « le déficit est tenu à 3 % du PIB dès 2029 » | 3,5 en 2030, 3,4 en 2032, 3,2 en 2050 |
-| Écologie de droite | rien sur les créances des ménages | dette et créances : 134 % en 2037, 142 % en 2050 (dette : 124 %) |
 | Philippe | « solde primaire 0,2 point au-dessus du statu quo » | 0,12 point |
 | Zemmour | « plus de 80 [Md€ d'économies] dans le médian » | 77,9 |
 | Tondelier, Glucksmann, Le Pen | « environ 260 000 seniors » | 277 000 en 2037 (Roussel est cité à sa valeur de 2037) |
@@ -363,9 +302,6 @@ Mélenchon ont le même montant dans les quatre scénarios.
 **15. Documentation et rangement.**
 - `README.md` cite `moteur/trajectoire.py` et `outils.cibles_crise`, supprimés ou sans objet depuis le 12/11.
 - `docs/statu_quo.md` indexe les prestations sur les prix ; le code les indexe sur les salaires.
-- `macro.baisse_spread` et `macro.annees_baisse_spread`, lus par la règle commune du noyau, sont dans le fichier
-  d'Écologie de droite. Ce sont les deux seuls paramètres de ce fichier lus quand on simule un autre programme
-  (expérience 2).
 
 **16. Statu quo, pour mémoire.** Le solde primaire du statu quo est stable (−2,6 % en 2029, −2,7 % en 2037). Toute
 la dérive vient des intérêts : 3,4 % du PIB en 2029, 6,8 % en 2037, 17 % en 2050. Les déficits publiés mêlent donc
@@ -389,8 +325,7 @@ que celle du COR (2,1 points de PIB par point de productivité contre 2,7). Acce
   programmes) ; postes non remplacés sur la règle commune ; abrogation des réformes de l'assurance chômage
   190 000 chômeurs (quatre programmes) ; SMIC par la même fonction.
 - **Aucune économie annoncée reprise** : les annonces ne servent que de plafond à l'enveloppe.
-- **Isolation des programmes** : simuler un autre programme ne lit aucun paramètre d'Écologie de droite, sauf les
-  deux du point 15.
+- **Isolation des programmes** : simuler un programme ne lit aucun paramètre d'un autre programme.
 - **Source du barème** : taille des réformes typiques (−0,31 et −0,30) et effet à cinq ans de l'ETCR (≈ 0,7 %)
   retrouvés dans des présentations de l'OCDE et du Trésor. Les effets à dix ans et à long terme ne sont pas
   vérifiés : le document n'était pas accessible depuis cette session.
@@ -399,8 +334,7 @@ que celle du COR (2,1 points de PIB par point de productivité contre 2,7). Acce
 ## Ce que je n'ai pas fait
 
 - La suite complète des tests (un fichier prend 40 minutes).
-- La relecture ligne à ligne de `programmes/tondelier/programme.py`, de `programmes/ecologie_de_droite/budget.py` et
-  des modules propres à Écologie de droite (cohortes, épargne, impôt unique, entreprises).
+- La relecture ligne à ligne de `programmes/tondelier/programme.py`.
 - La vérification en ligne des sources, sauf deux (OCDE, 35 heures).
 - La comparaison des fichiers de données de l'artefact avec le commit : seul le texte est lu.
 - `moteur/ecologie/emissions.py` : lu en partie ; les tonnes de la phase 2 ne sont vérifiées que sur l'ordre des
@@ -413,10 +347,8 @@ que celle du COR (2,1 points de PIB par point de productivité contre 2,7). Acce
 |---|---|
 | `audit_params.py` | Ordre des scénarios, sources, statuts des paramètres |
 | `run_all.py` | Recalcul des quatorze trajectoires, comparaison aux CSV |
-| `exp2.py` | Paramètres d'Écologie de droite lus par un autre programme |
 | `exp3.py` | Canal d'offre par instrument et par scénario |
 | `exp4.py` | Dividende de productivité du statu quo, variantes A et B |
-| `exp6.py` | Leviers de la règle de trajectoire d'Écologie de droite, année par année |
 
 ## Sources
 

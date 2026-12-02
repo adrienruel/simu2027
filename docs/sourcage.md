@@ -77,7 +77,7 @@ Déficit publié du prudent après ces décisions : 5,31 % / 4,70 % / 3,73 % en 
 
 ## Contrôle global
 
-Avec la TVA des retraités recalculée, le modèle reconstitue une TVA actuelle d'environ 202 Md€, contre 206 Md€ perçus en 2024 (Fipeco) : l'écart (−2 %) va dans le sens prudent, puisque les recettes du nouveau système sont calées sur cette TVA actuelle.
+Avec la TVA des retraités recalculée, le modèle reconstitue une TVA actuelle d'environ 202 Md€, contre 206 Md€ perçus en 2024 (Fipeco) : écart de −2 %.
 
 ## Reste à reprendre
 

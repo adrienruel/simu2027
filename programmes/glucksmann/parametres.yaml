@@ -536,7 +536,7 @@ glucksmann_canaux:
     valeur: {budget_md: {crise: 0.6, prudent: 0.5, median: 0.4, optimiste: 0.3}}
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Rattrapage de l'adoption de l'IA par les entreprises. Mesure du programme : GLU-NUM-02 (agence industrielle du numérique et de l'IA) et GLU-NUM-05 (IA dans les services publics). Barème commun (12/11/2026, décision d'Adrien : canaux ouverts à tous) : même valeur que pour Écologie de droite dès qu'une mesure du programme porte sur le même objet, quelle que soit son ampleur. À affiner mesure par mesure. Phase B6 (12/11/2026, nuit) : effet proportionnel au budget engagé (adoption_ia.budget) ; budget lu : GLU-NUM-02, agence industrielle du numérique et de l'IA (glucksmann_mesures, investissement)."
+    note: "Rattrapage de l'adoption de l'IA par les entreprises. Mesure du programme : GLU-NUM-02 (agence industrielle du numérique et de l'IA) et GLU-NUM-05 (IA dans les services publics). Barème commun (12/11/2026, décision d'Adrien : canaux ouverts à tous) : même valeur pour tout programme dont une mesure porte sur le même objet, quelle que soit son ampleur. À affiner mesure par mesure. Phase B6 (12/11/2026, nuit) : effet proportionnel au budget engagé (adoption_ia.budget) ; budget lu : GLU-NUM-02, agence industrielle du numérique et de l'IA (glucksmann_mesures, investissement)."
 
 glucksmann_chomage:
   reforme:

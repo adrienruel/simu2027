@@ -160,8 +160,7 @@ pour tous les programmes : `programme_simple.multiplicateur`, repris par Tondeli
 ne passaient pas au scénario miroir quand l'impulsion est une relance, alors que l'éviction et le canal d'offre le
 font. L'optimiste gardait 0,5 (valeur choisie pour qu'un ajustement budgétaire coûte peu) et donnait donc moins de
 relance à un programme qui dépense ou baisse les impôts. Désormais, chaque impulsion annuelle prend son scénario si
-c'est un resserrement, le scénario miroir si c'est une relance. Écologie de droite (moteur propre, ajustement) ne
-change pas.
+c'est un resserrement, le scénario miroir si c'est une relance.
 
 | Déficit (% du PIB), avant → après | 2029 | 2032 | 2037 |
 |---|---|---|---|

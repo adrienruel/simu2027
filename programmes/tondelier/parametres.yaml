@@ -805,8 +805,8 @@ tondelier_ecologie:
 
 # --- Effets des mesures sur l'emploi et le chômage (05/11/2026) ------------------------------------------------------
 # Question d'Adrien : « les écolos proposent des choses pour baisser le chômage (garantie d'emploi, réduction du temps
-# de travail) : sont-elles intégrées ? » Leur coût l'était, pas leur effet sur l'emploi. Même règle que le moteur
-# d'Écologie de droite : un emploi n'est compté qu'une fois ; ce qu'il rapporte ou coûte passe au solde.
+# de travail) : sont-elles intégrées ? » Leur coût l'était, pas leur effet sur l'emploi. Règle : un emploi n'est
+# compté qu'une fois ; ce qu'il rapporte ou coûte passe au solde.
 tondelier_emploi:
   postes:
     valeur: {sante_scolaire: 0.8, hopital: 1.0, grand_age: 1.0, classes: 1.0, aesh: 0.5, justice: 1.0, autres_postes: 1.0, voie_pro: 0.7, trente_deux_heures: 1.0}
