@@ -41,8 +41,7 @@ Dépense publique 56,9 % du PIB, intérêts 2,9 %, déficit 5,0 % (PLF 2027, avi
 | Reste (Sécurité sociale hors blocs, opérateurs) | 106 | salaires × population | dépense primaire − blocs |
 
 Recettes impôt par impôt : le niveau du PLF 2027 (51,9 % du PIB), dont 6,3 % de recettes non fiscales (Insee 2025),
-réparti entre impôts selon la reconstitution du système actuel de la v235 (colonne « Ancien », à 0,27 % des comptes de
-l'Insee pour 2024). Chaque impôt suit son assiette, barèmes à législation constante (élasticité 1) :
+réparti entre impôts selon l'ancienne reconstitution du système actuel (à 0,27 % des comptes de l'Insee pour 2024). Chaque impôt suit son assiette, barèmes à législation constante (élasticité 1) :
 
 | Impôt (% du PIB en 2029) | 2029 | Assiette |
 |---|---|---|
@@ -209,7 +208,7 @@ de la Cour des comptes (non publiée sans mesures).
   blocs indexés sur les salaires pèse environ 0,2 point de PIB en 2073 par demi-point mal classé.
 - **Recettes impôt par impôt, mais à barème constant** : pas d'effet du barème de l'impôt sur le revenu indexé sur
   les prix (convention), pas de recettes qui baissent avec la part des salaires ; la répartition entre impôts vient
-  de la v235 (2024), à remplacer par OpenFisca et les comptes détaillés de l'Insee.
+  de l'ancienne reconstitution (2024), à remplacer par OpenFisca et les comptes détaillés de l'Insee.
 - **Pas encore validé contre les projections de long terme de la Commission européenne** (rapport sur le
   vieillissement) ni contre une projection de la Cour des comptes.
 

@@ -1,6 +1,6 @@
 # Journal des décisions et des écarts
 
-Les entrées du 28 au 30 octobre 2026 (portage de l'ancien classeur de chiffrage) et celles qui ne concernaient que le programme de test retiré le 20/11/2026 ont été retirées le 02/12/2026 ; elles restent dans l'historique git.
+Les entrées du 28 au 30 octobre 2026 et celles qui ne concernaient que le programme de test retiré le 20/11/2026 ont été retirées le 02/12/2026 ; elles restent dans l'historique git.
 
 ## 4 novembre 2026 — Dépenses des ministères par règle
 
@@ -30,7 +30,7 @@ statu quo est le programme vide.
 ## 4 novembre 2026 — Recettes du statu quo impôt par impôt ; périmètres alignés
 
 Question d'Adrien : le statu quo refait-il toute la fiscalité actuelle ? Non (un agrégat) : désormais, recettes impôt
-par impôt (niveau du PLF 2027, répartition de la colonne « Ancien » de la v235, à 0,27 % de l'Insee), chacune avec son
+par impôt (niveau du PLF 2027, répartition de l'ancienne reconstitution des recettes de 2024, à 0,27 % de l'Insee), chacune avec son
 assiette (masse salariale, pensions, PIB, décès).
 
 DÉCISIONS d'Adrien (4 novembre 2026) : le fonds reste hors des administrations publiques ; priorité au chiffrage complet
@@ -128,7 +128,7 @@ architecture « mesures seules » pour les autres programmes (C3).
   de prix réduit le volume taxé (fuite hors réseau comprise) et la consommation ; la baisse de consommation réduit les
   soins avec délai. Plafonds de hausse de prix : tabac +100 %, alcool +50 %, sucrés +30 %. Prudent 2073 : surplus
   102 Md€, recette 47 Md€, soins évités 5 Md€, **50 Md€ non couverts** (les plafonds sont atteints vers 2058) ;
-  médian : 12 Md€ non couverts. Remplace le garde-fou de la v235.
+  médian : 12 Md€ non couverts.
 - **Crise (point 3).** Productivité 0,4 % (bas des variantes du COR), chômage +2 points durables en trois ans
   (`chomage.hausse_crise`), taux de marché +0,5 point (`macro.ecart_taux_scenario`), pour le statu quo et les
   programmes. Test : déficit du statu quo rangé crise ≥ prudent ≥ médian ≥ optimiste chaque année.
@@ -557,7 +557,7 @@ Déficit 2037 au prudent (avant → après) : Retailleau 10,59 → 10,46 ; Attal
 
 - Quatorze hypothèses sans source passent en DECISION, motif en tête de note (liste dans `docs/sources_c1.md`).
 - Besoin de financement des collectivités : toutes les administrations publiques locales (17,8 Md€ en 2024, Insee),
-  au prorata des deux blocs du classeur ; apprentissage : 8 Md€ encadrés par le budget de l'alternance de France
+  répartis entre les deux blocs ; apprentissage : 8 Md€ encadrés par le budget de l'alternance de France
   compétences (8,2 Md€ en 2026).
 
 ## 13/11/2026 (soir) — Plancher du chômage commun
@@ -1487,5 +1487,6 @@ Roadmap : `claude/Roadmap_simulation_globale_2026-11-20.md` (projet). Point de d
 
 - **Reprise des tirages** (`moteur/incertitude.py`) : une signature (graine, rho, programmes, `trace.empreinte_calcul` : valeurs des paramètres, autres fichiers de `parametres/`, code du moteur et des programmes) est écrite à côté du fichier de tirages. Sans signature ou avec une autre signature, le fichier est recalculé en entier. Avant, la reprise complétait le fichier avec des tirages d'un ancien état du modèle, et le manifeste les réinscrivait avec l'empreinte des paramètres courants. Les tirages actuels n'ont pas de signature : le prochain `python -m moteur.incertitude` repart de zéro.
 - **Rangs de Spearman** : rang moyen pour les ex æquo. À rho = 1, les coefficients de sensibilité bougent à la 4e décimale ; rien à rho = 0.
-- **Programme de test** : plus aucune mention dans le dépôt (code, paramètres, tests, sorties, documentation, ce journal). Retirés du journal : les entrées du 28 au 30 octobre et celles qui ne concernaient que lui. Lanceur Windows refait pour le comparateur ; `docs/demographie.md`, `docs/entreprises.md` et `docs/ecologie.md` réduits à ce qui sert au comparateur ; groupe de mesures des prestations renommé « Prestations sociales » ; groupe de paramètres `successions` retiré (rien ne le lisait) ; `note_v235` devient un champ documentaire. Test de garde : `tests/test_independance.py::test_aucune_mention_du_programme_de_test`.
+- **Programme de test** : plus aucune mention dans le dépôt (code, paramètres, tests, sorties, documentation, ce journal). Retirés du journal : les entrées du 28 au 30 octobre et celles qui ne concernaient que lui. Lanceur Windows refait pour le comparateur ; `docs/demographie.md`, `docs/entreprises.md` et `docs/ecologie.md` réduits à ce qui sert au comparateur ; groupe de mesures des prestations renommé « Prestations sociales » ; groupe de paramètres `successions` retiré (rien ne le lisait) ; les notes historiques des paramètres deviennent un champ documentaire. Test de garde : `tests/test_independance.py::test_aucune_mention_du_programme_de_test`.
 - Photo du moteur identique au bit près (139 475 valeurs, dont 6 tirages). Sorties régénérées : `comparaison_ecarts.csv`, `comparaison_mesures.csv` et `comparateur.html` (libellé seulement), `c1_commun.json` (notes seulement). Empreinte des paramètres reportée au manifeste pour les autres sorties.
+- **Ancien classeur de chiffrage** : plus aucune mention dans le dépôt. Les valeurs anciennes que rien ne lisait (champ `v235` des paramètres) sont retirées ; les notes anciennes deviennent le champ documentaire `note_historique` ; les renvois à des cellules du classeur sont remplacés par la source qu'ils désignaient ou retirés. `docs/sourcage.md` réduit à ses règles et aux sources vérifiables. Photo du moteur identique au bit près ; `sources_poids.csv`, `c1_commun.json` et `comparateur.html` régénérés (textes seulement). Le classeur reste lisible hors du dépôt, dans une Sheet de Claude (« Classeur de chiffrage v235 »).

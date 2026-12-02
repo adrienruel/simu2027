@@ -33,7 +33,7 @@
   "cle": "systeme_actuel.exoneration_taxe_fonciere_prive",
   "deficit_2037": 5.378993590277048e-05,
   "deficit_2050": 0.0001870308234952489,
-  "note": "Dans la v235, la taxe foncière des sept premières classes du privé (net avant aides jusqu'à 17 956 €) est saisie à 0 au lieu d'être calculée. Seuil reconstitué entre 17 956 et 18 978 €. Rien d'équivalent pour les agents publics."
+  "note": "Seuil reconstitué entre 17 956 et 18 978 € de revenu net. Rien d'équivalent pour les agents publics."
  },
  {
   "cle": "systeme_actuel.taxe_fonciere/coef_prive",
@@ -111,7 +111,7 @@
   "cle": "macro.annees_effet_ajustement",
   "deficit_2037": 0.0,
   "deficit_2050": 0.0,
-  "note": "Note de la v235 : L’effet décroît linéairement. | v198, DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : effet récessif dissipé en trois ans, ancien optimiste (avant : 3.5)."
+  "note": "Historique : L’effet décroît linéairement. | DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : effet récessif dissipé en trois ans, ancien optimiste (avant : 3.5)."
  },
  {
   "cle": "macro.usure_capital",

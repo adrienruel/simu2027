@@ -35,7 +35,7 @@ def test_facteur_salaire_prive_2024():
 
 
 def test_facteur_recettes_2024():
-    assert facteur(P, 2024, "recettes") == pytest.approx(1.039456425, abs=1e-9)  # Total!B124
+    assert facteur(P, 2024, "recettes") == pytest.approx(1.039456425, abs=1e-9)
 
 
 def test_aucun_montant_converti_deux_fois():

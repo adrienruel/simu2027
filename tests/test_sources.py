@@ -11,7 +11,7 @@ RACINE = Path(__file__).resolve().parents[1]
 # Parmi les vingt paramètres sourcés qui pèsent le plus, ceux dont la source n'a pas d'adresse en ligne, et pourquoi
 SANS_ADRESSE_ADMISE = {
     "roussel_smic.smic_net_programme": "université d'été du PCF (août 2026) : pas de texte publié retrouvé",
-    "macro.taux_apparent_2029": "cellule du classeur (Effets macro!B211), source primaire à retrouver",
+    "macro.taux_apparent_2029": "charge d'intérêts des APU rapportée à la dette, source primaire à retrouver",
     "sante_trajectoire.depenses_2024": "cartographie de l'Assurance maladie : rapport Charges et produits 2027 sans adresse stable retrouvée",
 }
 

@@ -94,7 +94,7 @@ Méthode : lecture du code (`moteur/`, `programmes/`, `outils/export_comparaison
 | Zemmour | 2 | 1,6 Md€ | – | – |
 | Bertrand | 2 | 0,7 Md€ | – | – |
 
-  Exemples : `tondelier_mesures.services_publics_divers` 2,1 Md€, `melenchon_mesures.services_publics` 2,5 Md€ sans note. Par ailleurs, 10 paramètres communs au statut SOURCE ne renvoient qu'à une cellule de classeur ou à la v235 : `macro.taux_apparent_2029` (« Effets macro!B211 », alors que c'est la valeur de départ de tout le calcul des intérêts), `statu_quo.apul_depenses_2026`, `sante.ondam_2026`, `budget_etat.lpm_2030_courants`… Enfin, 121 paramètres SOURCE sur 154 n'ont pas d'URL.
+  Exemples : `tondelier_mesures.services_publics_divers` 2,1 Md€, `melenchon_mesures.services_publics` 2,5 Md€ sans note. Par ailleurs, 10 paramètres communs au statut SOURCE ne renvoient à aucun document vérifiable : `macro.taux_apparent_2029` (alors que c'est la valeur de départ de tout le calcul des intérêts), `statu_quo.apul_depenses_2026`, `sante.ondam_2026`, `budget_etat.lpm_2030_courants`… Enfin, 121 paramètres SOURCE sur 154 n'ont pas d'URL.
 - **Effet.** Ces montants pèsent 1,7 point de PIB pour Mélenchon et 0,7 point pour Tondelier, sans trace vérifiable.
 - **Correction.** Rendre obligatoires, dans le validateur, `source` ou `note` pour toute HYPOTHÈSE qui a un `montant` au-dessus de 0,5 Md€. Ajouter un test. Effort : 2 h, plus la rédaction des sources (1 journée).
 

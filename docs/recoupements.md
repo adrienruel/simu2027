@@ -116,9 +116,9 @@ du travail programme par programme.
 **1.1, répartition impôt par impôt** (22/11/2026, tableaux 3.216 et 3.217 de l'Insee fournis par Adrien) :
 - `statu_quo.structure_impots` est tirée des comptes de 2025 : prélèvements obligatoires 1 305,07 Md€, plus
   52,41 Md€ de cotisations imputées. La correspondance ligne par ligne est dans la note du paramètre. L'ancienne clé
-  de la v235 est gardée dans `v_avant_1_1`.
+  (2024) est gardée dans `v_avant_1_1`.
 
-| Catégorie | v235 (2024) | Insee 2025 |
+| Catégorie | Ancienne clé (2024) | Insee 2025 |
 |---|---|---|
 | TVA | 213,6 | 208,8 |
 | Accises et taxes sur produits (avec remises pharmaceutiques) | 103,8 | 123,0 |
@@ -130,7 +130,7 @@ du travail programme par programme.
 | Revenus des personnes (cotisations, CSG, CRDS, IR, autres D291) | 835,3 | 839,4 |
 
 - Les revenus des personnes restent répartis entre salaires, indépendants, retraités et capital selon les parts de
-  la v235. Les tableaux ne ventilent ni la CSG ni l'impôt sur le revenu par revenu. Contrôle d'OpenFisca : 516 Md€
+  l'ancienne clé. Les tableaux ne ventilent ni la CSG ni l'impôt sur le revenu par revenu. Contrôle d'OpenFisca : 516 Md€
   sur les salaires du privé, contre 508,8.
 - **Effet :** déficit du statu quo en 2037 au prudent 7,95 → 7,93 % ; écarts des programmes au plus 0,012 point.
 - **Critère :** chaque grand impôt hors revenus des personnes est à 0,5 % près de l'Insee 2025 (test
@@ -159,7 +159,7 @@ contre le droit actuel :
 | Collectivités | 230,3 | salaires × population | — |
 | Autres (résidu) | 101,2 | salaires × population | — |
 
-La « défense 2026 » de la v235 (57,1 Md€), qui n'était plus lue, est retirée.
+L'ancienne « défense 2026 » (57,1 Md€), qui n'était plus lue, est retirée.
 
 ## Roadmap 2.1 : une seule voie d'emploi par mesure (21/11/2026)
 

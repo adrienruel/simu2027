@@ -44,7 +44,7 @@ def fichiers_parametres() -> list[Path]:
 
 # Champs documentaires des paramètres : ils ne changent aucun calcul (27/11/2026 : compléter une source ou une note ne
 # périme plus les sorties).
-DOCUMENTAIRES = frozenset({"source", "note", "note_v235", "url", "page", "citation", "a_fixer", "commentaire"})
+DOCUMENTAIRES = frozenset({"source", "note", "note_historique", "url", "page", "citation", "a_fixer", "commentaire"})
 
 
 def _sans_documentation(x):

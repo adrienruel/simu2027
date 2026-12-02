@@ -129,7 +129,7 @@ def test_ecart_avec_un_programme(p, res):
 
 def test_prelevements_sur_les_salaires_controles_par_openfisca(p):
     """Deux calculs indépendants : OpenFisca sur les distributions de salaires de 2026, et la répartition des
-    recettes (reconstitution de la v235, calée sur le PLF 2027). Écart sous 3 %."""
+    recettes (reconstitution des recettes de 2024, calée sur le PLF 2027). Écart sous 3 %."""
     a = sq.prelevements_activite(p)
     r = sq.recettes_par_impot(p, "prudent")[2029]
     assert a["prive"]["prelevements"] == pytest.approx(r["salaires_prive"], rel=0.03)
@@ -138,7 +138,7 @@ def test_prelevements_sur_les_salaires_controles_par_openfisca(p):
 
 def test_prelevements_sur_les_pensions_par_openfisca(p):
     """CSG, CRDS, CASA et impôt sur le revenu des retraités : OpenFisca sur la distribution de la DREES retrouve la
-    répartition des recettes (reconstitution de la v235) à 2 % près ; à barèmes sur les prix, taux moyen stable ;
+    répartition des recettes (reconstitution des recettes de 2024) à 2 % près ; à barèmes sur les prix, taux moyen stable ;
     à barèmes sur les salaires, il baisse quand les pensions baissent par rapport aux salaires."""
     pr = sq.prelevements_retraites(p, "prudent")
     r = sq.recettes_par_impot(p, "prudent")
@@ -155,7 +155,7 @@ def test_prelevements_sur_les_pensions_par_openfisca(p):
 
 def test_tva_par_source_de_revenu(p):
     """TVA du statu quo calée sur la répartition des recettes ; le calcul par source de revenu (fonction de
-    consommation, revenus OpenFisca) en explique au moins 85 % ; la TVA des retraités recoupe le calcul de la v235
+    consommation, revenus OpenFisca) en explique au moins 85 % ; la TVA des retraités recoupe l'ancien calcul
     (recettes.autres.tva_retraites_actuelle, Md€ de 2024)."""
     tv = sq.tva(p, "prudent")
     assert tv[2029]["total"] == pytest.approx(sq.recettes_par_impot(p, "prudent")[2029]["tva"])
