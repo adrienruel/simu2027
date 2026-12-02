@@ -1,6 +1,6 @@
 """Distributions de salaires par classe et passage en euros de 2026.
 
-Reproduit la feuille « Passage en euros de 2026 » de la v235 : chaque classe d'origine
+Passage en euros de 2026 : chaque classe d'origine
 est relevée par le facteur de salaire, puis son effectif est réparti entre les deux
 classes de 2026 qui l'encadrent, par interpolation sur le logarithme du salaire.
 Les effectifs sont conservés ; sous la première classe ou au-delà de la dernière,

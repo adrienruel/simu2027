@@ -1024,7 +1024,7 @@ mesures:
     citation: "Élaborer une nouvelle Loi de programmation militaire (LPM) prenant en compte nos moyens budgétaires"
     statut: hypothese
     poids: lourd
-    a_fixer: ["aucun montant ; le pacte fiscal vert respecte les « engagements européens – y compris sur les dépenses militaires » (p. 66) : proposé = LPM actualisée du statu quo, comme pour « Écologie de droite »"]
+    a_fixer: ["aucun montant ; le pacte fiscal vert respecte les « engagements européens – y compris sur les dépenses militaires » (p. 66) : proposé = LPM actualisée du statu quo"]
 
   # ------------------------------------------------------------------ COLLECTIVITÉS
   - id: COL-01

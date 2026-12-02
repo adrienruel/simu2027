@@ -313,8 +313,7 @@ mesures marquées `deductible_is` (`true`, ou la part de la mesure qui porte sur
 une mesure mêle cotisations salariales et patronales ou des particuliers employeurs) : impôts de production (Attal,
 Lisnard, Philippe, Le Pen, Retailleau, Mélenchon, Tondelier), cotisations et exonérations (Attal, Le Pen, Lisnard,
 Retailleau, Philippe, Tondelier : fin des allègements au-delà de 1,6 SMIC), part employeur de la capitalisation de
-Retailleau, et au SMIC, dont le taux d'IS vient maintenant du même paramètre. Écologie de droite, qui refond tout le
-système, garde son calcul propre. À long terme, une partie des cotisations passe dans les salaires : non modélisé.
+Retailleau, et au SMIC, dont le taux d'IS vient maintenant du même paramètre. À long terme, une partie des cotisations passe dans les salaires : non modélisé.
 
 ## Crédit d'impôt recherche (15/11/2026)
 

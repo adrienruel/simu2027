@@ -1,11 +1,11 @@
-# Ménages types : comparés dans le système actuel (OpenFisca-France) et dans le nouveau système (moteur).
+# Ménages types du comparateur : revenu disponible dans le système actuel et avec les mesures de chaque programme
+# (OpenFisca-France, outils/export_menages_types.py).
 #
 # Revenus d'activité donnés en coût employeur annuel (euros de 2026) ; le brut du système actuel en est
 # déduit par la table OpenFisca du privé. Âges des enfants au 1er janvier 2026. Locataires du parc privé
 # en zone 2 (loyer 550 € par mois pour une personne seule, 800 € pour une famille).
 # Couples mariés (imposition commune dans les deux systèmes).
-# « retraite:N » : retraité de l'ancien système, pension brute de N € par mois (gardée telle quelle, imposée
-# au barème de l'impôt unique, sans impôt local ni RUI).
+# « retraite:N » : retraité, pension brute de N € par mois.
 
 menages:
   - id: seul_smic

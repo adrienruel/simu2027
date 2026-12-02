@@ -202,11 +202,11 @@ microsimulation:
     source: "OVE, Conditions de vie des étudiants 2023 : 24,0 % des étudiants vivent chez leurs deux parents, 7,3 % chez leur mère, 1,6 % chez leur père ; 25,6 % louent seuls ; vie-publique.fr : environ 780 000 étudiants perçoivent une aide au logement (2022)"
     note: "Part des étudiants de 18 à 24 ans qui vivent hors du logement de leurs parents : ils forment un ménage d'une personne locataire du privé (surface 20 m², zone 1 ou 2), restent rattachés au foyer fiscal des parents et partagent leur poids de calage."
   allocation_soutien_familial:
-    valeur: 0.98
+    valeur: {familles: 0.98, masse_md: 3.47}
     unite: sans_unite
     statut: HYPOTHESE
-    source: "Cnaf, Analyses statistiques n° 7 : 909 000 familles bénéficiaires de l'ASF en 2024 (+ 3,7 % sur un an), 3,1 Md€"
-    note: "En millions de familles en 2026 (909 000 × 1,037²). OpenFisca suppose l'ASF due à tout parent isolé (il ne sait pas si l'autre parent verse une pension) : ce nombre de familles éligibles, tirées au hasard, la perçoivent."
+    source: "Cnaf, Analyses statistiques n° 7 : 909 000 familles bénéficiaires de l'ASF en 2024 (+ 3,7 % sur un an), 3 120 M€ (286 € par famille et par mois, ≈ 1,44 enfant au taux partiel) ; BMAF : + 4,6 % au 1er avril 2024, + 1,7 % en 2025, + 0,8 % en 2026 (instruction DSS/2B/2026/46 du 20 mars 2026)"
+    note: "familles : millions de familles en 2026 (909 000 × 1,037²), pour information. masse_md : Md€ de 2026, 3 120 M€ × 1,037² (bénéficiaires) × 1,0345 (BMAF moyenne 2026 sur 2024) ; c'est la cible du tirage (28/11/2026, avant : le nombre de familles). OpenFisca suppose l'ASF due à tout parent isolé pour tous ses enfants de moins de 20 ans (il ne sait pas si l'autre parent verse une pension) : des familles éligibles, tirées au hasard, la perçoivent jusqu'à atteindre la masse de la Cnaf. Caler sur le nombre de familles donnait 4,5 Md€ : une famille bénéficiaire ne la touche pas pour tous ses enfants (1,44 enfant payé, 1,73 enfant de moins de 20 ans par famille monoparentale dans la population, 1,8 au recensement 2020)."
   familles_enfants_mineurs:
     valeur: {total: 7.75, "1": 0.448, "2": 0.387, "3": 0.127, "4": 0.038}
     unite: sans_unite

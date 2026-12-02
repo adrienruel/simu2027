@@ -17,7 +17,7 @@ from outils import vieillissement as v
 @pytest.fixture(scope="module")
 def base():
     p = Parametres()
-    return p, op.lire(), sq.simuler(p)["prudent"][2029]["emploi"]
+    return p, op.lire(), sq.simuler(p)["median"][2029]["emploi"]
 
 
 def _tot(lg, f):
@@ -32,7 +32,7 @@ def _occupe(l):
 def test_retraites_et_emploi_seniors_suivent_le_moteur(base, nom):
     p, lignes, emploi_ref = base
     prog = noyau.charger(nom)
-    traj = noyau.simuler(p, prog, scenarios=("prudent",))["prudent"]
+    traj = noyau.simuler(p, prog, scenarios=("median",))["median"]
     ec = v.ecart_seniors(prog, p)
     assert ec is not None
     an = 2037
@@ -54,5 +54,5 @@ def test_retraites_et_emploi_seniors_suivent_le_moteur(base, nom):
 def test_sans_changement_d_age_pas_d_ecart(base):
     p, _, _ = base
     prog = noyau.charger("attal")  # pas de mesure d'âge de départ
-    noyau.simuler(p, prog, scenarios=("prudent",))
+    noyau.simuler(p, prog, scenarios=("median",))
     assert v.ecart_seniors(prog, p) is None

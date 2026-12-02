@@ -1,7 +1,7 @@
 # Réformes de structure : barème commun restreint au champ de l'OCDE (12 novembre 2026)
 
 Source : Égert et Gal (2017), OCDE, document de travail n° 1354. Paramètres : `macro.reformes_structurelles`
-(commun), `<nom>_canaux.reformes_structurelles` (chaque programme), `macro.reformes_programme` (Écologie de droite).
+(commun), `<nom>_canaux.reformes_structurelles` (chaque programme).
 Code : `moteur/reformes_structurelles.py`.
 
 DÉCISION d'Adrien du 12/11/2026, après la seconde relecture neutre (docs/relecture_neutre_2_rapport.md, point 2) :
@@ -40,7 +40,6 @@ ne compter que ce que mesurent les deux indicateurs de l'article, avec la même 
 | Zemmour | 0 | 0,75 | 0 | 0 | — |
 | Retailleau | 0 | 0,5 | 0,5 | 0,75 | code du travail refondé (les seuils sociaux ne comptent plus) |
 | Lisnard | 0 | 1,75 | 1 | 1 | contrat de travail unique |
-| Écologie de droite | 0,5 | 1 | 0,5 | 0,5 | permis rapide pour la production d'énergie ; contrat de travail assoupli |
 
 ## Lectures confirmées par Adrien (12/11/2026, soir, roadmap B1)
 
@@ -49,8 +48,7 @@ ne compter que ce que mesurent les deux indicateurs de l'article, avec la même 
   de Mélenchon.
 - Tondelier : le tarif progressif de l'électricité et l'interdiction des vols courts comptent ; la sortie du
   nucléaire, choix de technique, ne compte pas.
-- Le Pen et Écologie de droite : l'entrée sur la production d'électricité compte dans les deux sens (moratoire
-  éolien −0,5, permis rapide +0,5).
+- Le Pen : l'entrée sur la production d'électricité compte dans les deux sens (moratoire éolien −0,5).
 - La décote de la protection de l'emploi (trois quarts de l'effet) reste ; elle ne vient pas de l'article.
 
 ## Ce que rapporte le gain

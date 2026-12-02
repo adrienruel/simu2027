@@ -8,7 +8,7 @@ de taux liée à la dette).
 Points d'entrée d'un programme :
 - **mesures** : montants (Md€ de 2026, par scénario et par année) qui s'ajoutent à un poste : « recettes », un bloc
   de dépense du statu quo (statu_quo.BLOCS), un bloc nouveau (« nouveau:<nom> », dépense que le système actuel n'a
-  pas, comme un revenu universel), ou « participations » (flux de dette hors solde, par exemple des
+  pas, comme une nouvelle allocation), ou « participations » (flux de dette hors solde, par exemple des
   participations de l'État remises à un fonds) ;
 - **contexte** : ce que le programme change dans l'économie : PIB, inflation, taux d'intérêt en plus ou en moins
   (points), chômage, dette au 31 décembre 2028 (mesures de 2027-2028). La prime de dette est calculée par le noyau seul.
@@ -37,6 +37,9 @@ from typing import Any, Callable
 from .parametres import Parametres
 
 ANNEES = list(range(2029, 2074))
+# scénario de référence des sorties à un seul scénario et du comparateur (DÉCISION d'Adrien du 28/11/2026 : le
+# médian ; avant, le prudent)
+SCENARIO_REFERENCE = "median"
 POSTES = ("recettes", "participations")  # en plus des blocs de dépense du statu quo
 CONTEXTE = ("pib", "inflation", "taux_supplementaire", "chomage", "dette_depart", "emploi", "emplois_canaux",
             "pib_hors_consommation", "inflation_taux", "taux_marche", "inflation_bouclage", "prix_bouclage", "facture_energie",
@@ -100,7 +103,7 @@ class Levier:
     ecritures(t, x) : [(poste, montant)] écrits dans les comptes pour x unités, mêmes conventions que les mesures
     (défaut : x × rendement de recettes) ;
     appliquer(t, x, etat) : suite propre au levier (historique, créances, retrait du capital d'un fonds…) ;
-    detail(t, x, etat) : grandeurs à publier avec le levier (points de contribution, euros de revenu universel…)."""
+    detail(t, x, etat) : grandeurs à publier avec le levier (points de contribution, montants versés…)."""
     nom: str
     capacite: Callable
     rendement: float = 1.0
@@ -572,11 +575,24 @@ def _deux_passes(p: Parametres, s: str, fabrique, ref: dict[int, dict]) -> dict[
         # ne dépend que du nombre d'années où la dette recule : elle se stabilise en quelques passes (6 au plus au
         # 25/11/2026) ; au-delà de 10, la dernière passe est gardée et le nombre de passes le dit.
         passes = 2
+        vus = [sup]
         while passes < 10:
             nouveau = baisse_ecart_taux(p, s, res, ref) or {t: 0.0 for t in ANNEES}
             if all(nouveau[t] == sup[t] for t in ANNEES):
                 break
+            if any(all(nouveau[t] == v[t] for t in ANNEES) for v in vus):
+                # cycle (29/11/2026) : la baisse gagnée revient à une baisse déjà essayée ; on garde, année par
+                # année, la plus petite baisse du cycle (côté prudent) et on s'arrête après une dernière passe
+                cycle = vus[next(i for i, v in enumerate(vus) if all(nouveau[t] == v[t] for t in ANNEES)):]
+                sup = {t: min(v[t] for v in cycle) if all(v[t] >= 0 for v in cycle) else max(v[t] for v in cycle)
+                       for t in ANNEES}
+                res = passe(sup)
+                passes += 1
+                for t in ANNEES:
+                    res[t]["cycle_ecart_taux"] = len(cycle)
+                break
             sup = nouveau
+            vus.append(sup)
             res = passe(sup)
             passes += 1
         for t in ANNEES:

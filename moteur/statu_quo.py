@@ -23,7 +23,7 @@ La dépense primaire est découpée en blocs, chacun avec ce qui le fait vivre �
 | Autres dépenses (reste) | salaires × population (loi de Baumol) |
 
 Recettes impôt par impôt (recettes_par_impot) : niveau du PLF 2027, réparti selon la reconstitution du système actuel
-(colonne « Ancien » de la v235, à 0,27 % des comptes de l'Insee) ; chaque impôt suit son assiette (masse salariale,
+(ancienne reconstitution des recettes de 2024, à 0,27 % des comptes de l'Insee) ; chaque impôt suit son assiette (masse salariale,
 pensions, PIB, décès), barèmes à législation constante (élasticité 1). Intérêts : même mécanique que le
 module macro (taux apparent qui rejoint le taux de marché, effet de Fisher, prime de taux liée à la dette), sans
 effet d'un programme sur les taux.
@@ -709,7 +709,7 @@ def prelevements_activite(p: Parametres) -> dict[str, dict[str, float]]:
     (RSA, prime d'activité, aides au logement), sur les distributions de salaires de 2026 (privé : Insee ;
     public : DGAFP, tables de chaque versant pondérées par statu_quo.versants_fonction_publique).
 
-    Sert de contrôle de la répartition des recettes (structure_impots, reconstitution de la v235) : deux calculs
+    Sert de contrôle de la répartition des recettes (structure_impots, reconstitution des recettes de 2024) : deux calculs
     indépendants. Cas type d'OpenFisca : personne seule (l'impôt sur le revenu des couples n'est pas représenté)."""
     from .recettes.impot_salaires import effectifs_prive_2026, effectifs_public_2026
     from .systeme_actuel import _interp, _table_openfisca

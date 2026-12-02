@@ -50,10 +50,10 @@ lisnard_retraites:
     unite: sans_unite
     statut: DECISION
   desindexation_part:
-    valeur: {crise: 0.3, prudent: 0.35, median: 0.4, optimiste: 0.45}
+    valeur: {crise: 0.65, prudent: 0.65, median: 0.65, optimiste: 0.65}
     unite: taux
-    statut: HYPOTHESE
-    source: "Fiche « Questions » (03/10/2026) : amorçage de la capitalisation par la désindexation des pensions au-delà d'environ 2 000 € par mois ; encadrement : pensions de droit propre au-dessus de 2 000 € brut ≈ 35 à 45 % de la masse des pensions (DREES, Les retraités et les retraites, 2025)"
+    statut: DECISION
+    source: "Fiche « Questions » (03/10/2026) : amorçage de la capitalisation par la désindexation des pensions au-delà d'environ 2 000 € par mois. Part de la masse des pensions versée aux retraités au-delà de 2 000 € brut : 65 % (DÉCISION d'Adrien du 28/11/2026, contrôle micro/macro : 71 % dans la population synthétique, qui a un peu trop de hautes pensions ; Drees, Les retraités et les retraites 2025, fiche 5 : pension moyenne de droit direct 1 666 € fin 2023, 8 % au-delà de 3 000 € fin 2020). Avant le 28/11 : 0,30 à 0,45, encadrement non retrouvé dans les publications de la Drees"
     note: "Économie non chiffrée par le candidat : estimée. Lecture : les pensions de plus de 2 000 € ne sont pas revalorisées de 2028 à 2032 (le quinquennat), puis le sont de nouveau ; la perte de niveau s'éteint avec les retraités concernés (durée moyenne ≈ 18 ans). Le fonds de capitalisation amorcé est public (comme le Fonds de réserve pour les retraites) : l'économie reste dans les comptes publics."
   desindexation_annees:
     valeur: 5
@@ -195,11 +195,12 @@ lisnard_mesures:
     source: "Fiche « Questions » (03/10/2026) et Fiche « Questions » (16/10/2026) ; encadrement : RSA, prime d'activité, aides au logement ≈ 43 Md€ ; plafond en pourcentage du SMIC : ménages au-dessus du plafond (familles nombreuses, aides au logement en zone chère) ; non-recours réduit en sens inverse"
   prestations_etranger:
     valeur: {id: LIS-ECO-03b, instrument: transferts_actifs, libelle: "Prestations non contributives réservées aux résidents depuis cinq ans, plus versées à l'étranger", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2029,
-             montant: {crise: -1.1, prudent: -2.2, median: -3.3, optimiste: -4.4}}
+             montant: {crise: -0.55, prudent: -1.1, median: -1.75, optimiste: -2.4}}
     unite: md_eur
     annee_euros: 2026
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Encadrement : condition de cinq ans de la loi immigration de 2024 (censurée) ≈ 1 à 2 Md€ ; même chiffrage que retailleau_mesures.prestations_residence, plus ≈ 0,1 à 0,4 Md€ de prestations exportées"
+    note: "DÉCISION d'Adrien du 29/11/2026 : même calage que RET-IMM-03 (étude d'impact : 0,5 / 1,0 / 1,5 / 2,0 Md€), plus les prestations exportées (0,05 / 0,1 / 0,25 / 0,4) ; avant 3,3 au médian."
   ame:
     valeur: {id: LIS-IMM-03, libelle: "AME remplacée par une aide médicale d'urgence", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
              montant: {crise: -0.2, prudent: -0.4, median: -0.6, optimiste: -0.8}}
@@ -342,17 +343,17 @@ lisnard_canaux:
   solde_migratoire:
     valeur: {titres_en_moins: 336200, debut: 2028, montee: 3}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Premiers titres de séjour de 2025 (DGEF, 27/01/2026) ; conversion commune demographie.titres_vers_solde"
-    note: "Variante migratoire commune (phase B2, DÉCISION d'Adrien du 12/11/2026, soir : canal emploi pour tous les programmes qui changent le solde migratoire). Lecture : LIS-IMM-01 « titres de séjour divisés par huit » : 7/8 des 384 230 premiers titres de 2025. Montée de 2028 à 2030. À valider par Adrien."
+    note: "Variante migratoire commune (phase B2, DÉCISION d'Adrien du 12/11/2026, soir : canal emploi pour tous les programmes qui changent le solde migratoire). Lecture : LIS-IMM-01 « titres de séjour divisés par huit » : 7/8 des 384 230 premiers titres de 2025. Montée de 2028 à 2030. À valider par Adrien. Lecture validée par Adrien le 29/11/2026 (DÉCISION)."
   reformes_structurelles:
     valeur: {pmr: 0, epl: 1, debut: 2028}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Égert et Gal (2017), OCDE, document de travail n° 1354"
-    note: "Marchés de produits : aucune mesure dans le champ (moratoire sur les normes, « silence vaut accord », assurance maladie en concurrence, France 2 : hors champ ; 1,75 avant le 12/11/2026). Protection de l'emploi : contrat de travail unique (LIS-EMP-01, 1). Barème restreint au champ des deux indicateurs de l'OCDE (relecture neutre n° 2, point 2 ; DÉCISION d'Adrien du 12/11/2026, docs/reformes_structurelles.md) : marchés de produits = réglementation de l'électricité, du gaz, des télécommunications, de la poste, du rail, de l'aérien et du fret routier (indicateur ETCR : entrée, propriété publique, structure du marché, prix réglementés) ; protection de l'emploi = règles du licenciement des contrats réguliers. Hors champ, donc non comptés pour aucun programme : normes générales, simplification, commande publique, banques et assurances, autoroutes, aéroports, audiovisuel, santé, logement, commerce extérieur, prix de détail. Grille : 1 = un secteur entier du champ (nationalisation, refonte, interdiction des licenciements), 0,5 = mesure ciblée dans un secteur du champ (une grande entreprise, prix réglementés, entrée interdite ou facilitée sur un segment) ; positif = libéralise, négatif = réglemente ; plafond ±2."
+    note: "Marchés de produits : aucune mesure dans le champ (moratoire sur les normes, « silence vaut accord », assurance maladie en concurrence, France 2 : hors champ ; 1,75 avant le 12/11/2026). Protection de l'emploi : contrat de travail unique (LIS-EMP-01, 1). Barème restreint au champ des deux indicateurs de l'OCDE (relecture neutre n° 2, point 2 ; DÉCISION d'Adrien du 12/11/2026, docs/reformes_structurelles.md) : marchés de produits = réglementation de l'électricité, du gaz, des télécommunications, de la poste, du rail, de l'aérien et du fret routier (indicateur ETCR : entrée, propriété publique, structure du marché, prix réglementés) ; protection de l'emploi = règles du licenciement des contrats réguliers. Hors champ, donc non comptés pour aucun programme : normes générales, simplification, commande publique, banques et assurances, autoroutes, aéroports, audiovisuel, santé, logement, commerce extérieur, prix de détail. Grille : 1 = un secteur entier du champ (nationalisation, refonte, interdiction des licenciements), 0,5 = mesure ciblée dans un secteur du champ (une grande entreprise, prix réglementés, entrée interdite ou facilitée sur un segment) ; positif = libéralise, négatif = réglemente ; plafond ±2. Lecture validée par Adrien le 29/11/2026 (DÉCISION)."
   adoption_ia:
     valeur: {budget_md: non_chiffre}
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Rattrapage de l'adoption de l'IA par les entreprises. Mesure du programme : LIS-NUM-01 (IA souveraine dans l'action publique). Barème commun (12/11/2026, décision d'Adrien : canaux ouverts à tous) : même valeur que pour Écologie de droite dès qu'une mesure du programme porte sur le même objet, quelle que soit son ampleur. À affiner mesure par mesure. Phase B6 (12/11/2026, nuit) : effet proportionnel au budget engagé (adoption_ia.budget) ; budget lu : LIS-NUM-01, IA dans l'action publique, sans montant."
+    note: "Rattrapage de l'adoption de l'IA par les entreprises. Mesure du programme : LIS-NUM-01 (IA souveraine dans l'action publique). Barème commun (12/11/2026, décision d'Adrien : canaux ouverts à tous) : même valeur pour tout programme dont une mesure porte sur le même objet, quelle que soit son ampleur. À affiner mesure par mesure. Phase B6 (12/11/2026, nuit) : effet proportionnel au budget engagé (adoption_ia.budget) ; budget lu : LIS-NUM-01, IA dans l'action publique, sans montant."

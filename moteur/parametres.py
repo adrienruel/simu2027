@@ -156,7 +156,7 @@ class Parametres:
         return Parametre(
             cle=cle, valeur=c["valeur"], unite=c["unite"], statut=c["statut"],
             annee_euros=c.get("annee_euros"), source=c.get("source"),
-            note=" | ".join(x for x in (c.get("note"), ("Note de la v235 : " + c["note_v235"]) if c.get("note_v235") else None) if x) or None,
+            note=" | ".join(x for x in (c.get("note"), ("Historique : " + c["note_historique"]) if c.get("note_historique") else None) if x) or None,
             par_scenario=par_scenario,
             url=c.get("url"), page=(str(c["page"]) if c.get("page") is not None else None),
         )

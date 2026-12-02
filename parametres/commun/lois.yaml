@@ -3,6 +3,11 @@
 # (« prudent », côté défavorable) et 90 (« optimiste ») tirées de la littérature, et leur source ; le centre reste la
 # colonne médiane du paramètre, sauf « median » écrit. Une loi ne change que les tirages, pas les scénarios publiés.
 # Classement des paramètres par poids : outils/poids_incertitude.py, docs/incertitude.md (section « Roadmap 6.1 »).
-# Aucune loi n'est encore écrite : les premières (IA, tendance de productivité, poids des réformes de structure,
-# prime de dette) attendent l'arbitrage d'Adrien (centre du Monte Carlo).
-{}
+# DÉCISION d'Adrien du 29/11/2026 : centre = colonne médiane. Réformes de structure : pas de loi (la littérature ne
+# donne pas d'intervalle utilisable pour le barème d'Égert et Gal ; tirage entre les colonnes). Prime de dette : pas de
+# loi (le calcul principal n'en a plus depuis le 27/11 ; seule la variante avec réaction des marchés l'utilise).
+macro.ia_productivite:
+  prudent: 0.0007
+  optimiste: 0.0065
+  source: "Centile 10 : Acemoglu (2024), 0,07 point de productivité du travail par an sur dix ans. Centile 90 : Filippucci, Gal, Laengle et Schief, OCDE, Artificial Intelligence Papers n° 41 (juin 2025) : 0,4 à 1,3 point par an dans les pays du G7 les plus exposés (États-Unis, Royaume-Uni), jusqu'à moitié moins ailleurs ; 0,65 = moitié du haut de la fourchette (la France n'y est pas chiffrée à part dans le résumé)"
+  url: "https://econpapers.repec.org/RePEc:oec:comaaa:41-en"

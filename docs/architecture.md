@@ -1,8 +1,6 @@
 # Architecture : un noyau commun, un dossier par programme
 
-Réécrit le 20/11/2026, après la suppression d'« Écologie de droite » (programme de test d'Adrien, à refaire un jour
-sur le noyau commun comme un programme ordinaire, sans code ni paramètre propre). L'historique des étapes est dans
-`docs/journal.md`.
+Réécrit le 20/11/2026. L'historique des étapes est dans `docs/journal.md`.
 
 ## Règles
 
@@ -42,16 +40,3 @@ sur le noyau commun comme un programme ordinaire, sans code ni paramètre propre
 
 Outils (`outils/`) : population synthétique, OpenFisca (ménages, entreprises, vieillissement), exports du
 comparateur, audits, variantes, traçabilité des sorties (`trace.py`).
-
-## Suppression d'Écologie de droite (20/11/2026)
-
-Supprimés : `programmes/ecologie_de_droite/` (paramètres, mesures, budget, effets, modules propres), ses sorties,
-ses tests (marqueur `edd`), le classeur v235 et ses outils (`reference/v235`, recalcul, extraction des cibles), ses
-leviers et son tableau de bord, et le code du noyau qui ne servait qu'à lui :
-- modules : `collectivites`, `emploi`, `epargne`, `impot_unique`, `is_bareme`, `tva`, `recettes/entreprises`,
-  `recettes/retraites_croisiere`, et les 26 modules sortis de `moteur/` le même jour ;
-- fonctions jamais exécutées par la suite de tests ni par aucun outil publié (mesure de couverture du 20/11/2026),
-  dans les modules mêlés (`ancien_systeme`, `demographie`, `emploi_canaux`, `menages_types`, `offre`, `tva_menages`,
-  `impot_salaires`, `ministeres`, `systeme_actuel`, `sensibilite`, `calendrier`, `bouclage`, `emissions`, `statu_quo`).
-
-Critère : les sorties publiées se recalculent à l'identique (`tests/test_independance.py`).

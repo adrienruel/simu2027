@@ -2,7 +2,7 @@
 
     python -m outils.export_incidence     # sorties/comparaison_incidence_entreprises.csv
 
-Une ligne par programme, année et décile (scénario prudent) : Md€ laissés aux entreprises (+) ou pris (−), arrivés
+Une ligne par programme, année et décile (scénario médian) : Md€ laissés aux entreprises (+) ou pris (−), arrivés
 aux ménages en salaires, en prix et en revenus des actionnaires (moteur/incidence_entreprises.py). Sans effet sur le
 solde publié."""
 from __future__ import annotations
@@ -23,10 +23,10 @@ def main() -> None:
     lignes = []
     for nom in noyau.programmes_disponibles()[1:]:
         prog = noyau.charger(nom)
-        mont = ie.montant_entreprises(p, prog, "prudent")
+        mont = ie.montant_entreprises(p, prog, noyau.SCENARIO_REFERENCE)
         for t in ANNEES:
-            for x in ie.par_decile(p, prog, "prudent", t, pop):
-                lignes.append({"programme": nom, "scenario": "prudent", "annee": t, "decile": x["decile"],
+            for x in ie.par_decile(p, prog, noyau.SCENARIO_REFERENCE, t, pop):
+                lignes.append({"programme": nom, "scenario": noyau.SCENARIO_REFERENCE, "annee": t, "decile": x["decile"],
                                "entreprises_md": round(mont.get(t, 0.0), 3),
                                **{k: round(v, 4) if k.endswith("_md") else round(v, 2) for k, v in x.items() if k != "decile"}})
     chemin = RACINE / "sorties" / "comparaison_incidence_entreprises.csv"

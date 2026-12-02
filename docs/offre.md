@@ -1,8 +1,6 @@
 # Effets économiques communs : demande, offre et seniors (6 novembre 2026)
 
-Pour tous les programmes chiffrés sur le noyau. (Note du 16/11/2026 : cette note date du 6/11 ; depuis le 13/11, le
-canal d'offre est commun à tous les programmes, et Écologie de droite, programme de test mis de côté le 16/11, n'est
-plus publié.)
+Pour tous les programmes chiffrés sur le noyau : le canal d'offre est commun à tous les programmes.
 
 ```
 moteur/offre.py ; outils/openfisca_offre.py (tables OpenFisca) ; paramètres : parametres/commun/economie.yaml,
@@ -13,9 +11,8 @@ groupes offre, demande et seniors ; tests : tests/test_offre.py
 
 - **Avant** : un seul multiplicateur (1 en prudent) sur le coût net des mesures, quel qu'il soit, et aucun effet
   durable. Une baisse de CSG relançait autant qu'une dépense publique, puis l'effet s'effaçait.
-- **Cohortes d'entreprises** : elles calculent l'investissement par taille et la localisation, mais seulement dans le
-  moteur d'Écologie de droite. Le statu quo et les autres programmes n'avaient pas d'effet de croissance du tout. Le
-  canal des entreprises utilise désormais la même élasticité de l'investissement (macro.elasticite_invest).
+- Le statu quo et les programmes n'avaient pas d'effet de croissance du tout. Le canal des entreprises utilise
+  l'élasticité de l'investissement macro.elasticite_invest.
 
 ## Demande : un multiplicateur par instrument
 

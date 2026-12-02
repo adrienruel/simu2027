@@ -25,6 +25,7 @@ import math
 import numpy as np
 import yaml
 
+from moteur.noyau import SCENARIO_REFERENCE
 from moteur.parametres import Parametres
 from outils import openfisca_population as op
 
@@ -203,7 +204,7 @@ def age_depart(lg: list[dict], x: dict) -> None:
       (microsimulation.taux_remplacement_brut) × leur revenu d'activité ; sinon la pension médiane des retraités de
       62 à 66 ans de la population.
     - Âge relevé (Δ < 0) : une part (r − r') / r des retraités de chaque âge ne l'est plus ; ils sont en emploi,
-      au chômage ou inactifs selon le partage des seniors maintenus en activité (seniors.devenir, prudent), salaire
+      au chômage ou inactifs selon le partage des seniors maintenus en activité (seniors.devenir, scénario de référence), salaire
       = pension / taux de remplacement, allocation de chômage = microsimulation.taux_are × ce salaire.
     Tirages fixés (graine par personne), mêmes ménages."""
     import random
@@ -211,7 +212,7 @@ def age_depart(lg: list[dict], x: dict) -> None:
     p = Parametres()
     tr = p.val("microsimulation.taux_remplacement_brut")
     are = p.val("microsimulation.taux_are")
-    emp, cho = p.val("seniors.devenir", "prudent")
+    emp, cho = p.val("seniors.devenir", SCENARIO_REFERENCE)
     delta = float(x["age_actuel"]) - float(x["age_cible"])
     if abs(delta) < 1e-9:
         return
@@ -360,7 +361,7 @@ class Base:
         m = (pr > 0) & (pr < 1)
         self.c["aspa"] = float(np.median(pr[m] / r[m])) if m.any() else 1.0
         asf = self.sim.calculate_add("asf", "2026")
-        self.c["asf"] = Parametres().val("microsimulation.allocation_soutien_familial") * 1e6 / float((self.wf * (asf > 0)).sum())
+        self.c["asf"] = op.part_asf(asf, self.wf, self.u["asf"])  # tirage calé sur la masse de la Cnaf
         # travailleurs : en emploi, de 18 à 64 ans, avec un revenu d'activité
         self.travaille = np.array([l["statut"] in EMPLOI and 18 <= l["age"] <= 64
                                    and l["salaire_brut"] + max(l["revenu_independant"], 0) > 0 for l in self.lignes])
@@ -533,7 +534,8 @@ class Base:
         cout_m = np.bincount(s["menage"], weights=cout_i, minlength=s["n_menages"])
         # coût des agents publics : payé par les administrations (une hausse est une dépense, pas une recette)
         cout_pub = float((self.pp * cout_i * self.public).sum()) / 1e9
-        return {"rd": rd, "uc": uc, "cout_m": cout_m, "cout": float((self.wm * cout_m).sum()) / 1e9, "cout_public": cout_pub,
+        pub_m = np.bincount(s["menage"], weights=cout_i * self.public, minlength=s["n_menages"])  # outils/fiabilite_micro
+        return {"rd": rd, "uc": uc, "cout_m": cout_m, "pub_m": pub_m, "cout": float((self.wm * cout_m).sum()) / 1e9, "cout_public": cout_pub,
                 "rd_total": float((self.wm * rd).sum()) / 1e9, "comp": comp, "fonds": fonds}
 
     def gain_consommation(self, rd: np.ndarray, uc: np.ndarray, x: dict) -> np.ndarray:
@@ -669,7 +671,7 @@ class Base:
             gc.collect()
         return out
 
-    def participation(self, e, cf, s: str = "prudent") -> dict:
+    def participation(self, e, cf, s: str = SCENARIO_REFERENCE) -> dict:
         """Gain à travailler et valeur publique de chaque travailleur, dans un état et ses contrefactuels."""
         m = self.s["menage"]
         g = np.zeros(len(self.lignes))
@@ -679,7 +681,7 @@ class Base:
             v[choix] = (e["cout_m"] - cf[nom]["cout_m"])[m[choix]] - g[choix]
         return {"gain": g, "valeur": v}
 
-    def emploi_effet(self, e1, cf1, s: str = "prudent", releves=None, exclus=None) -> dict:
+    def emploi_effet(self, e1, cf1, s: str = SCENARIO_REFERENCE, releves=None, exclus=None) -> dict:
         """Emplois en plus (personnes) et effet sur le solde (Md€) de la variation du gain à travailler : élasticité
         de participation de la tranche de salaire (offre.travail_participation) × facteur propre aux transferts
         (offre.participation_transferts), appliquée aux personnes en emploi (Immervoll et al., 2007). Rend le
@@ -775,7 +777,7 @@ class Base:
                     # pensions revalorisées comme le salaire moyen depuis 2029 (ou leur liquidation, ancienneté moyenne
                     # de 12 ans) au lieu des prix : gain relatif w(t) / w(max(2029, t - 12)), même calcul que le moteur
                     from moteur import statu_quo as sq
-                    w = sq.salaires(Parametres(), "prudent")
+                    w = sq.salaires(Parametres(), SCENARIO_REFERENCE)
                     fac = w[annee] / w[max(2029, annee - 12)] if annee > 2029 else 1.0
                     for l in lg:
                         l["pension_brute"] *= fac
@@ -849,7 +851,7 @@ class Base:
         return out
 
 
-def montant_moteur(nom: str, ident: str, s: str = "prudent") -> float:
+def montant_moteur(nom: str, ident: str, s: str = SCENARIO_REFERENCE) -> float:
     """Effet sur le solde (Md€ de 2026, + = l'améliore) des mesures de cet identifiant dans le moteur, à plein effet."""
     p = Parametres(programme=nom)
     tot = 0.0

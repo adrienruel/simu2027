@@ -1,6 +1,6 @@
 @echo off
 rem ============================================================================
-rem  Simulation du programme " Ecologie de droite " - lanceur Windows
+rem  simu2027, comparateur des programmes - lanceur Windows
 rem  Double-cliquer sur ce fichier. Premiere fois : installe un environnement
 rem  Python local (dossier .venv) et les bibliotheques necessaires.
 rem ============================================================================
@@ -50,63 +50,57 @@ rem --- 3. Menu ----------------------------------------------------------------
 :menu
 cls
 echo ============================================================
-echo   Simulation du programme - que voulez-vous lancer ?
+echo   simu2027 - que voulez-vous lancer ?
 echo ============================================================
 echo.
-echo   1. Resume rapide : deficits des quatre scenarios   (~30 s)
-echo   2. Tableau de bord : recalculer et l'ouvrir       (~5 min)
-echo   3. Tout recalculer : sensibilite, incertitude, leviers,
-echo      IS progressif, puis tableau de bord            (~1 h)
+echo   1. Un programme contre le statu quo               (~30 s)
+echo   2. Comparateur : recalculer les sorties et la page (~2 min)
+echo   3. Incertitude : Monte Carlo, 600 tirages         (~2 h)
 echo   4. Verifier le moteur : lancer les tests          (~10 min)
-echo   5. Ouvrir le dernier tableau de bord (sans recalcul)
-echo   6. Installer OpenFisca (facultatif : regenerer les tables
-echo      du systeme actuel ; gros telechargement)
+echo   5. Ouvrir la page du comparateur (sans recalcul)
+echo   6. Installer OpenFisca (facultatif : micro des menages ;
+echo      gros telechargement)
 echo   0. Quitter
 echo.
 set "CHOIX="
 set /p CHOIX="Votre choix : "
 
-if "%CHOIX%"=="1" goto resume
-if "%CHOIX%"=="2" goto tableau
-if "%CHOIX%"=="3" goto tout
+if "%CHOIX%"=="1" goto programme
+if "%CHOIX%"=="2" goto comparateur
+if "%CHOIX%"=="3" goto incertitude
 if "%CHOIX%"=="4" goto tests
 if "%CHOIX%"=="5" goto ouvrir
 if "%CHOIX%"=="6" goto openfisca
 if "%CHOIX%"=="0" exit /b 0
 goto menu
 
-:resume
-"%VPY%" -m moteur.noyau
+:programme
+set "PROG="
+set /p PROG="Programme (attal, melenchon, le_pen...) : "
+"%VPY%" -m moteur.noyau %PROG%
 goto fin
 
-:tableau
-echo Calcul du tableau de bord...
-"%VPY%" -m outils.tableau_de_bord
-if errorlevel 1 goto erreur
+:comparateur
+echo [1/2] Sorties du comparateur...
+"%VPY%" -m outils.export_comparaison || goto erreur
+echo [2/2] Page du comparateur...
+"%VPY%" -m outils.page_comparateur || goto erreur
 goto ouvrir
 
-:tout
-echo [1/5] Sensibilite...
-"%VPY%" -m moteur.sensibilite || goto erreur
-echo [2/5] Incertitude...
-"%VPY%" -m moteur.incertitude || goto erreur
-echo [3/5] Leviers...
-"%VPY%" -m outils.leviers || goto erreur
-echo [4/5] IS progressif...
-"%VPY%" -m outils.is_progressif || goto erreur
-echo [5/5] Tableau de bord...
-"%VPY%" -m outils.tableau_de_bord || goto erreur
-goto ouvrir
+:incertitude
+"%VPY%" -m moteur.incertitude 600 || goto erreur
+"%VPY%" -m outils.export_incertitude || goto erreur
+goto fin
 
 :tests
 "%VPY%" -m pytest -q
 goto fin
 
 :ouvrir
-if exist "sorties\tableau_de_bord.html" (
-    start "" "sorties\tableau_de_bord.html"
+if exist "sorties\comparateur.html" (
+    start "" "sorties\comparateur.html"
 ) else (
-    echo Pas encore de tableau de bord : lancez le choix 2.
+    echo Pas encore de page du comparateur : lancez le choix 2.
 )
 goto fin
 

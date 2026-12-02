@@ -13,7 +13,6 @@ arthaud_mesures.pensions_indexees
 attal_enveloppe.annonce
 attal_mesures.geothermie
 attal_mesures.per_naissance
-bertrand_enveloppe.annonce
 bouclage.emplois_mesange
 bouclage.energie_importee
 bouclage.exterieur
@@ -36,7 +35,6 @@ collectivites_detail.masse_salariale_agents
 collectivites_detail.ressources_perdues_fixes
 consommation.coefficient
 consommation.eviction_epargne_volontaire
-consommation.exposant
 deces.reperes
 demographie.cout_place_accueil
 demographie.fecondite_variantes
@@ -136,8 +134,6 @@ statu_quo.recettes_production_hors_apul_part_pib
 statu_quo.retraites_ratio_conjoint
 statu_quo.structure_impots
 statu_quo.versants_fonction_publique
-successions.base_nouveau_systeme
-successions.exoneration_entreprises
 systeme_actuel.prime_activite
 systeme_actuel.rsa_forfait_logement
 systeme_actuel.rsa_personne_seule

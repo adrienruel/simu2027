@@ -3,7 +3,7 @@
 sorties/micro_mesures.csv ne compare au moteur que les mesures codées en montant (`*_mesures.*`) : pour les mesures
 calculées par une fonction (SMIC, âge de départ, cotisations…), `moteur_md` vaut 0 et l'écart est vide. Ce script
 prend le montant du moteur dans `noyau.bilan_mesures` (toutes les lignes dont le nom commence par l'identifiant, donc
-avec les prélèvements induits), scénario prudent, et écrit sorties/controle_micro_macro.csv.
+avec les prélèvements induits), scénario de référence (médian), et écrit sorties/controle_micro_macro.csv.
 
 Comparaison : OpenFisca chiffre la mesure à plein effet sur l'économie de 2026, que le moteur place en 2029. Le
 montant du moteur retenu est le plus grand en valeur absolue entre 2029 et 2037 ramené à l'économie de 2029 (divisé
@@ -25,7 +25,7 @@ SORTIE = RACINE / "sorties" / "controle_micro_macro.csv"
 SEUIL = 0.30  # écart relatif admis sans explication
 PLANCHER_MD = 0.5  # en dessous, l'écart relatif n'a pas de sens
 ANNEES = range(2029, 2038)
-S = "prudent"
+S = noyau.SCENARIO_REFERENCE  # médian depuis le 28/11/2026
 
 
 def montants_moteur(nom: str) -> dict[str, float]:

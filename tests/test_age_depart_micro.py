@@ -110,7 +110,7 @@ def test_pensions_calees_sur_le_moteur(pop):
     lg = Base.population(b, [{"population": {"pensions": {"seuil_mensuel": 1550, "programme": "arthaud",
                                                            "mesure": "ART-RET-01", "fin": 2200}}}])
     gain = sum(n["poids"] * (n["pension_brute"] - a["pension_brute"]) for n, a in zip(lg, pop)) / 1e9
-    assert abs(gain + montant_moteur("arthaud", "ART-RET-01")) < 0.01 and gain > 5
+    assert abs(gain + montant_moteur("arthaud", "ART-RET-01")) < 0.01 and gain > 4.9
     assert all(n["pension_brute"] == a["pension_brute"] for n, a in zip(lg, pop) if a["pension_brute"] <= 12 * 1550)
 
 

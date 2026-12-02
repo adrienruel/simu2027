@@ -13,14 +13,8 @@ La trajectoire de chaque programme porte `emploi` et `emplois_canaux`.
 
 ## Programmes
 
-- **Écologie de droite** : emploi = statu quo + somme des canaux du module macro (`chomage_detail`, qui publie
-  désormais aussi la conjoncture et les emplois venus de l'inactivité) : chômeurs repris par les réformes, venus de
-  l'inactivité (seniors, cumul, inactifs, jeunes), emplois du fonds, conjoncture (ajustement budgétaire). On ne prend
-  pas actifs − chômeurs du module macro : sa base d'actifs est calée autrement que le statu quo (environ 850 000
-  personnes en emploi de plus, écart constant trouvé le 05/11/2026), ce qui aurait été publié comme un effet du
-  programme. Non compté : l'effet du programme sur les naissances (actifs en moins après 2048).
 - **Tondelier** : emplois perdus du SMIC à 2 000 €, et **conjoncture** : l'impulsion budgétaire change l'emploi selon la
-  même règle que le moteur d'Écologie de droite (`macro.emplois_par_point_pib`, loi d'Okun : 0,45 % d'emploi pour 1 %
+  règle commune (`macro.emplois_par_point_pib`, loi d'Okun : 0,45 % d'emploi pour 1 %
   de PIB dans le prudent). Avant ce jour, son multiplicateur faisait monter le PIB sans créer d'emplois ni baisser le
   chômage : une asymétrie entre programmes, corrigée.
 
@@ -49,10 +43,3 @@ de l'assurance chômage était chiffré, mais pas leur effet sur l'emploi et le 
   de France, Bulletin n° 264 : ces réformes l'ont baissé de 0,2 et 0,4 point). Chaque chômeur en plus coûte au
   solde.
 
-Relevé en passant : la source des réformes d'Écologie de droite (`emploi.reformes_directes`) cite « −0,4 et −0,6
-point » pour les réformes de 2021 et 2023, alors que le Bulletin n° 264 donne −0,2 et −0,4 (−0,6 au total). La
-valeur retenue (0,4 point dans le prudent pour l'allocation remplacée par le RUI) reste dans la fourchette ; la note
-est à corriger.
-
-Les emplois des réformes d'Écologie de droite sont ventilés mesure par mesure (`emploi_canaux.emplois_par_mesure`,
-au prorata des emplois à terme).

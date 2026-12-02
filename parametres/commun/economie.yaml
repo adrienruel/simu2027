@@ -15,7 +15,7 @@ unites:
     unite: taux
     statut: SOURCE
     source: Insee Première n° 2105 (croissance du PIB en valeur 2025)
-    note: Sert au passage des montants de 2024 en euros de 2026 (Total!B124), recettes calées sur 2024 seulement.
+    note: Sert au passage des montants de 2024 en euros de 2026, recettes calées sur 2024 seulement.
   pib_volume_2026:
     valeur: 0.005
     unite: taux
@@ -77,14 +77,13 @@ profils:
     unite: eur_an
     annee_euros: 2026
     statut: SOURCE
-    source: État du programme v232 (coût employeur du SMIC, profil type)
-    note: L'audit v235 cite 1 930 €/mois (juin 2026) ; écart avec 1 979 €/mois à éclaircir à l'étape 1.
+    source: Coût employeur annuel d'un SMIC à temps plein en 2026 (profil type)
   cout_median_annuel:
     valeur: 42500
     unite: eur_an
     annee_euros: 2026
     statut: SOURCE
-    source: État du programme v232 (salarié médian, profil type)
+    source: Coût employeur annuel du salarié médian en 2026 (profil type)
 
 # --- Retraités d'aujourd'hui (système actuel) ------------------------------------
 retraites_actuels:
@@ -93,23 +92,23 @@ retraites_actuels:
     unite: sans_unite
     statut: SOURCE
     source: "DREES, Les retraités et les retraites, édition 2025, vue d'ensemble : 17,2 millions de retraités de droit direct fin 2023, dont environ 900 000 à l'étranger ; pension moyenne avec réversion 1 827 € bruts, 1 692 € après prélèvements sociaux. Revalorisation des pensions de base au 1er janvier 2024 : 5,3 %."
-    note: "taux_ir_moyen (impôt sur le revenu moyen des retraités, 6 % de la pension nette) reste une HYPOTHÈSE sans source ; une valeur haute est prudente ici (elle réduit la TVA actuelle, donc la recette du nouveau système calée dessus)."
+    note: "taux_ir_moyen (impôt sur le revenu moyen des retraités, 6 % de la pension nette) reste une HYPOTHÈSE sans source."
 
 # --- Consommation des ménages ---------------------------------------------------
 consommation:
   coefficient:
     valeur: 7.184
-    v235: 2.05
     unite: sans_unite
     statut: SOURCE
     source: "Ajusté sur Insee Première n° 1815 (septembre 2020), consommation et revenu disponible par unité de consommation, par quintile, 2017 : régression log-log de la consommation TTC sur le revenu, convertie en hors taxe avec le taux moyen de 13 %"
-    note: "Consommation HT = coefficient × (revenu disponible HT)^exposant. DÉCISION d'Adrien du 29/10/2026 : recalée sur l'Insee maintenant, à recaler sur des ménages à l'étape OpenFisca. Épargne implicite : −2 % à 13 000 €, 12 % à 26 000 €, 25 % à 56 000 € (Insee : 2,7 % ; 9,7 % ; 28,4 %). v235 : 2,05 × revenu^0,92 (3 % à 17 %)."
+    note: "Consommation HT = coefficient × (revenu disponible HT)^exposant. DÉCISION d'Adrien du 29/10/2026 : recalée sur l'Insee maintenant, à recaler sur des ménages à l'étape OpenFisca. Épargne implicite : −2 % à 13 000 €, 12 % à 26 000 €, 25 % à 56 000 € (Insee : 2,7 % ; 9,7 % ; 28,4 %)."
   exposant:
     valeur: 0.7914
-    v235: 0.92
     unite: sans_unite
     statut: SOURCE
     source: "Ajusté sur Insee Première n° 1815, voir consommation.coefficient"
+    url: "https://www.insee.fr/fr/statistiques/4764600"
+    page: "figures 1 (revenu disponible par UC) et 4 (consommation par UC), par quintile, 2017"
   eviction_epargne_volontaire:
     valeur: {crise: 0.20, prudent: 0.175, median: 0.15, optimiste: 0.10}
     unite: taux
@@ -122,23 +121,21 @@ inactifs:
     valeur: 3012800
     unite: sans_unite
     statut: HYPOTHESE
-    note: RUI!A5, à sourcer.
+    note: Valeur sans source, à sourcer.
   chomeurs_bit:
     valeur: 2700000
     unite: sans_unite
     statut: SOURCE
     source: "Insee, Informations rapides n° 192 (7 août 2026) : 2,7 millions de chômeurs au sens du BIT au 2e trimestre 2026, taux de 8,3 %"
-    note: RUI!B23.
 
 # --- Système actuel (approximation par classe, remplacée par OpenFisca à l'étape 3) ---
 systeme_actuel:
   taux_tva_moyen:
     valeur: 0.125
-    v235: 0.13
     unite: taux
     statut: HYPOTHESE
     source: "Encadrement : IPP (cité par Fipeco) : 11,5 à 12 % de la consommation des ménages hors loyers (2005) ; TVA nette 2024 : 206 Md€ (Fipeco)"
-    note: "Total!B140. Contrôle : avec 13 %, le modèle reconstitue une TVA actuelle de 209 Md€ (salariés, agents, retraités, inactifs, TVA non déductible des entreprises), contre 206 Md€ en 2024 ; 12,5 % donnerait le montant exact. Le taux de 11,5 à 12 % de l'IPP est ancien. Ramené à 12,5 % le 29/10/2026 (question d’Adrien sur la TVA) : il reconstitue les 206 Md€ de 2024 ; 13 % gonflait l’ancienne TVA, donc l’accise de transition qui cale le nouveau système sur les recettes actuelles (prudent : plus bas). v235 : 13 %."
+    note: "Contrôle : avec 13 %, le modèle reconstitue une TVA actuelle de 209 Md€ (salariés, agents, retraités, inactifs, TVA non déductible des entreprises), contre 206 Md€ en 2024 ; 12,5 % donnerait le montant exact. Le taux de 11,5 à 12 % de l'IPP est ancien. Ramené à 12,5 % le 29/10/2026 (question d’Adrien sur la TVA) : il reconstitue les 206 Md€ de 2024."
   rsa_personne_seule: {valeur: 651.69, unite: eur_mois, annee_euros: 2026, statut: SOURCE, source: "RSA au 1er avril 2026"}
   rsa_forfait_logement: {valeur: 78.2, unite: eur_mois, annee_euros: 2026, statut: SOURCE, source: "RSA, forfait logement 12 %"}
   prime_activite:
@@ -162,10 +159,7 @@ systeme_actuel:
     unite: eur_an
     annee_euros: 2024
     statut: HYPOTHESE
-    note: >-
-      Dans la v235, la taxe foncière des sept premières classes du privé (net avant aides jusqu'à
-      17 956 €) est saisie à 0 au lieu d'être calculée. Seuil reconstitué entre 17 956 et 18 978 €.
-      Rien d'équivalent pour les agents publics.
+    note: Seuil reconstitué entre 17 956 et 18 978 € de revenu net. Rien d'équivalent pour les agents publics.
 
 # --- Entreprises ----------------------------------------------------------------
 entreprises:
@@ -210,25 +204,24 @@ entreprises:
     source: "Encadrement : bénéfice d'un entrepreneur individuel au barème de l'impôt sur le revenu et aux cotisations des indépendants (≈ 45 % de prélèvements au total au revenu moyen) ; en société : IS (15 à 25 %), puis PFU sur la part distribuée ou cotisations sur la rémunération du dirigeant"
     note: "Roadmap 4.4 (22/11/2026) : prélèvement en moins par euro de bénéfice qui passe de l'entreprise individuelle à la société."
   retour_is_charges: {valeur: {taux_is_effectif: 0.20, part_marge: 0.5, part_employeurs_is: 0.9}, unite: sans_unite, statut: HYPOTHESE, source: "Taux effectif : population synthétique d'entreprises (outils/entreprises_mesures.py, 15/11/2026), IS retrouvé quand un impôt de production baisse, rapporté à la baisse, pertes de l'année calées sur la DGFiP 2025 (111,3 Md€, DGFiP Statistiques n° 51) : C3S et CFE 0,20 ; C3S et CFE industrielle 0,21 ; C3S, CFE et taxe foncière 0,20 ; CVAE 0,22 (0,25 avant le calage des pertes). Part prise sur les marges : 0,5, la valeur des programmes qui relèvent le SMIC (part_marge_absorbee)", note: "Impôts de production et cotisations patronales sont des charges déductibles : quand ils changent, la part prise sur les marges (le reste passe dans les prix) change le bénéfice imposable, donc l'IS, en sens inverse. Retour sur le solde = taux effectif × part des marges = 10 % de la variation. Même règle pour tous les programmes : mesures marquées deductible_is (true ou part de la mesure qui porte sur des charges des entreprises à l'IS), et hausses du SMIC (bibliotheque.smic). Cotisations patronales : 0,9 (0,45 si la mesure mêle cotisations salariales et patronales ou des particuliers employeurs), les associations (9,0 % de l'emploi privé) ne payant pas d'IS ; la micro compte déjà les entreprises individuelles à l'impôt sur le revenu. Impôts assis sur les salaires (taxe sur les salaires 15 Md€, versement mobilité 11 Md€, part des employeurs publics déjà retirée par les programmes) : part payée par des entreprises à l'IS 0,67 = (15 × 0,5 + 11 × 0,9) / 26 (DÉCISION) ; versement mobilité : associations 9,0 % de l'emploi privé (Recherches & Solidarités d'après l'Urssaf, 2022), d'où 0,9 ; taxe sur les salaires : produit venant largement des banques et assurances (réponses ministérielles), environ la moitié après retrait des employeurs publics d'après les impôts de production par secteur (DGFiP Statistiques n° 35 : finance 10,0 Md€, administrations, enseignement, santé et action sociale 17,4 Md€), le reste par des associations, cliniques et professions libérales hors IS. Constat du 15/11/2026 : le moteur ne comptait ce retour que pour le SMIC. À long terme, une partie des cotisations passe dans les salaires : non modélisé ici (le retour reste celui de court terme)."}
-  impots_production_2023: {valeur: 92.7, unite: md_eur, annee_euros: 2023, note: "Traité comme euros de 2024 par la v235 (ligne 2 de Total × facteur 2024)", statut: SOURCE, source: "DGFiP Statistiques n° 35 (2025)"}
+  impots_production_2023: {valeur: 92.7, unite: md_eur, annee_euros: 2023, note: "Traité comme des euros de 2024", statut: SOURCE, source: "DGFiP Statistiques n° 35 (2025)"}
   impots_production_hors_marchand: {valeur: 17.4, unite: md_eur, annee_euros: 2023, statut: SOURCE, source: "DGFiP Statistiques n° 35 (2025)"}
 
-# --- Indépendants (feuille Indépendants, v193) ------------------------------------
+# --- Indépendants ------------------------------------------------------------------
 independants:
   classiques: {valeur: 1851000, unite: sans_unite, statut: SOURCE, source: "Insee, non-salariés hors micro, fin 2023"}
   agriculteurs: {valeur: 408000, unite: sans_unite, statut: SOURCE, source: "Insee, non-salariés agricoles fin 2023"}
   passage_2023_2026:
-    v235: 1.0395
     valeur: 1.0706
     unite: sans_unite
     statut: SOURCE
     source: "2024 : revenu moyen des non-salariés classiques +0,7 % en euros constants, inflation 2,0 %, soit +2,7 % (Insee Première n° 2114, 30 juin 2026) ; 2025 et 2026 : comme le salaire moyen du privé, +2,0 % et +2,2 % (unites.salaire_prive_2025 et _2026). 1,027 × 1,020 × 1,022 = 1,0706"
-    note: "Passage des revenus 2023 des indépendants classiques en euros de 2026 (Indépendants!B40). Corrigé le 29/10/2026 (v235 : 1,0395 saisi sans source). 2025 et 2026 supposés suivre les salaires, faute de donnée sur les non-salariés."
+    note: "Passage des revenus 2023 des indépendants classiques en euros de 2026. Corrigé le 29/10/2026. 2025 et 2026 supposés suivre les salaires, faute de donnée sur les non-salariés."
   part_percue: {valeur: {classiques: 0.978, micro: 0.58, agriculteurs: 0.978}, unite: sans_unite, statut: SOURCE, source: "Fraude estimée : 1,1 à 2,2 % des cotisations ; 42 % éludées chez les micro (Urssaf)"}
 
 # --- Autres recettes de la feuille Total ------------------------------------------
 dividendes:
-  revenus_capitaux_mobiliers_2023: {valeur: 53, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "DGFiP Statistiques n° 41 (revenus de 2023)", note: "Traité en euros de 2024 par la v235."}
+  revenus_capitaux_mobiliers_2023: {valeur: 53, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "DGFiP Statistiques n° 41 (revenus de 2023)", note: "Traité en euros de 2024."}
   pfu_actuel: {valeur: 0.314, unite: taux, statut: SOURCE, source: "PFU 2026"}
   elasticite_taux_net: {valeur: 2, unite: sans_unite, statut: SOURCE, source: "Ordre de grandeur : dividendes déclarés +65 % après la flat tax de 2018"}
   bases_2026:
@@ -267,45 +260,39 @@ revenus_capital:
   taux_actuel: {valeur: 0.314, unite: taux, statut: SOURCE, source: "Prélèvement forfaitaire et prélèvements sociaux 2026"}
   elasticite: {valeur: 0.77, unite: sans_unite, statut: SOURCE, source: "Feuille Hauts revenus, B53 (à reprendre du registre)"}
 
-successions:
-  base_nouveau_systeme: {valeur: 16.6, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Droits de succession 2023 : 16,6 Md€ (sur 20,8 Md€ de droits de mutation à titre gratuit, dont 4,3 Md€ de donations) ; Fipeco, F. Écalle, 12 novembre 2024", note: "Montant de 2023 compté comme des euros de 2024 : léger sous-chiffrage (≈ 2 %), dans le sens prudent."}
-  exoneration_entreprises: {valeur: 1.5, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Cour des comptes 2025 (pacte Dutreil), recoupé v170"}
-
 accises_entreprises:
   ancienne_tva_entreprises: {valeur: 76.00990116, unite: md_eur, annee_euros: 2024, statut: HYPOTHESE, source: "Encadrement : Fipeco, fiche TVA : TVA nette 2024 de 206 Md€ ; emplois taxables : consommation des ménages ≈ 60 %, logements neufs ≈ 8 %, achats des entreprises non assujetties ≈ 15 %, achats des administrations ≈ 16 % ; soit ≈ 80 Md€ de TVA hors consommation des ménages", note: "TVA non déductible actuelle, somme de la colonne U (à reprendre en données). Ordre de grandeur cohérent avec Fipeco."}
-  autres_impots_produits_actuels: {valeur: 103.834, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Total!C13 (TICPE, tabac, alcool, assurances, jeux, électricité)"}
+  autres_impots_produits_actuels: {valeur: 103.834, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Accises et taxes sur les produits de 2024 (TICPE, tabac, alcool, assurances, jeux, électricité)"}
 
 # --- Budget de l'État 2026 (feuille Budget État 2026) ----------------------------
 budget_etat:
   cas_pensions_2026: {valeur: 50.4, unite: md_eur, annee_euros: 2026, statut: HYPOTHESE, note: "45,5 Md€ en 2024 + 4 points de taux (B6)."}
-  lpm_2030_courants: {valeur: 76.3, unite: md_eur, annee_euros: 2030, statut: SOURCE, source: "Actualisation de la LPM : 76,3 Md€ en 2030 hors pensions (Total!B78)", url: "https://www.senat.fr/leg/pjl25-778.html", page: "Projet de loi actualisant la programmation militaire 2024-2030, article 2, tableau de la trajectoire (colonne 2030 : 76,3 Md€)"}
-  inflation_2026_2030: {valeur: 0.074, unite: taux, statut: HYPOTHESE, source: "Encadrement : inflation prévue à 1,8 % en 2027 (PLF 2027, 01/10/2026) ; 1,018^4 = 1,074 de 2026 à 2030", note: "Total!B79."}
-  contribution_ue_courants: {valeur: 30.9, unite: md_eur, annee_euros: 2027, statut: SOURCE, source: "Prélèvement sur recettes au profit de l'UE (PLF), v222"}
+  lpm_2030_courants: {valeur: 76.3, unite: md_eur, annee_euros: 2030, statut: SOURCE, source: "Actualisation de la LPM : 76,3 Md€ en 2030 hors pensions", url: "https://www.senat.fr/leg/pjl25-778.html", page: "Projet de loi actualisant la programmation militaire 2024-2030, article 2, tableau de la trajectoire (colonne 2030 : 76,3 Md€)"}
+  inflation_2026_2030: {valeur: 0.074, unite: taux, statut: HYPOTHESE, source: "Encadrement : inflation prévue à 1,8 % en 2027 (PLF 2027, 01/10/2026) ; 1,018^4 = 1,074 de 2026 à 2030"}
+  contribution_ue_courants: {valeur: 30.9, unite: md_eur, annee_euros: 2027, statut: SOURCE, source: "Prélèvement sur recettes au profit de l'UE (PLF)"}
   deflateur_contribution_ue: {valeur: 1.018, unite: sans_unite, statut: HYPOTHESE, source: "Encadrement : inflation 2027 prévue à 1,9 % (IPCH, Banque de France, septembre 2026)", note: "Passage de la contribution de 2027 en euros de 2026 (B66 : 30,9/1,018). La contribution de 30,9 Md€ est confirmée par le PLF 2027 (rapport de Nicole Le Peih, Banque des territoires, 15/10/2026 ; 28,4 Md€ en LFI 2026)."}
 
 # --- Dépenses statiques (feuille Total, lignes 23 à 44) -----------------------------
 sante:
-  ondam_2026: {valeur: 274.4, unite: md_eur, annee_euros: 2026, statut: SOURCE, source: "LFSS 2026 (Total!N20)", url: "https://www.vie-publique.fr/dossierlegislatif/JORFDOLE000052390039", page: "Loi n° 2025-1403 du 30 décembre 2025 (LFSS 2026), article fixant l'ONDAM 2026 ; classeur : Total!N20"}
-  pensions_invalidite_2024: {valeur: 8.6, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Hors objectif de dépenses, 2024 (Total!B138)"}
-  aide_sociale_autonomie_2024: {valeur: 20.2, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Drees 2024 (écrit dans la formule Santé!B103)"}
+  ondam_2026: {valeur: 274.4, unite: md_eur, annee_euros: 2026, statut: SOURCE, source: "LFSS 2026", url: "https://www.vie-publique.fr/dossierlegislatif/JORFDOLE000052390039", page: "Loi n° 2025-1403 du 30 décembre 2025 (LFSS 2026), article fixant l'ONDAM 2026"}
+  pensions_invalidite_2024: {valeur: 8.6, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Hors objectif de dépenses, 2024"}
+  aide_sociale_autonomie_2024: {valeur: 20.2, unite: md_eur, annee_euros: 2024, statut: SOURCE, source: "Drees 2024"}
   heures_mensuelles_temps_plein: {valeur: 151.67, unite: sans_unite, statut: SOURCE, source: "Durée légale (35 h)"}
 
 # --- Effets macroéconomiques (feuille Effets macro), un jeu par scénario ----------------
-# Crise : valeurs de la feuille « Scénario de crise » de la v235 (anciennes valeurs « prudent ») ; à défaut, celles du prudent.
 macro:
   multiplicateur:
     source: "Encadrement : Auclert, Philippon et Ragot (CAE, Focus n° 108, 2024) : 1 ; FMI (2012) : 0,5 avant crise, 0,9 à 1,7 en crise"
     valeur: {crise: 1.3, prudent: 1.0, median: 1.0, optimiste: 0.5}
-    v235: {crise: 1, prudent: 0.75, median: 0.5, optimiste: 0.3}
-    note: "DÉCISION d'Adrien du 29/10/2026 : se caler sur les experts. Prudent et médian : 1, valeur du CAE (Auclert, Philippon et Ragot, Focus n° 108, 2024) ; crise : 1,3, milieu de la fourchette du FMI en période de crise (0,9 à 1,7, Perspectives de l'économie mondiale, octobre 2012) ; optimiste : 0,5, valeur des prévisionnistes avant 2008 (FMI). La v235 retenait 0,3 en optimiste, sans source transposable."
+    note: "DÉCISION d'Adrien du 29/10/2026 : se caler sur les experts. Prudent et médian : 1, valeur du CAE (Auclert, Philippon et Ragot, Focus n° 108, 2024) ; crise : 1,3, milieu de la fourchette du FMI en période de crise (0,9 à 1,7, Perspectives de l'économie mondiale, octobre 2012) ; optimiste : 0,5, valeur des prévisionnistes avant 2008 (FMI)."
     unite: sans_unite
     statut: HYPOTHESE
-    note_v235: "Prudent : multiplicateur de 1, valeur retenue par Auclert, Philippon et Ragot (CAE, Focus n° 108, juillet 2024). Médian : 0,5, valeur que les prévisionnistes retenaient avant la crise de 2008 (FMI, Perspectives de l’économie mondiale, octobre 2012, qui trouve ensuite 0,9 à 1,7 dans les années de crise ; revue d’É. Heyer, OFCE). Optimiste : 0,3, HYPOTHÈSE, pour un ajustement portant surtout sur la dépense (Alesina et Ardagna, 2009, sans valeur transposable). En temps normal, la dépense a un effet plus fort que l’impôt (Gechert, Hughes Hallett et Rannenberg, 2015). | v198, DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : multiplicateur de 0,3, valeur optimiste de la note : la confiance compense l'ajustement (avant : 0.4)."
+    note_historique: "Prudent : multiplicateur de 1, valeur retenue par Auclert, Philippon et Ragot (CAE, Focus n° 108, juillet 2024). Médian : 0,5, valeur que les prévisionnistes retenaient avant la crise de 2008 (FMI, Perspectives de l’économie mondiale, octobre 2012, qui trouve ensuite 0,9 à 1,7 dans les années de crise ; revue d’É. Heyer, OFCE). Optimiste : 0,3, HYPOTHÈSE, pour un ajustement portant surtout sur la dépense (Alesina et Ardagna, 2009, sans valeur transposable). En temps normal, la dépense a un effet plus fort que l’impôt (Gechert, Hughes Hallett et Rannenberg, 2015). | DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : multiplicateur de 0,3, valeur optimiste de la note : la confiance compense l'ajustement (avant : 0.4)."
   annees_effet_ajustement:
     valeur: {crise: 5, prudent: 4.5, median: 4, optimiste: 3}
     unite: sans_unite
     statut: HYPOTHESE
-    note_v235: "L’effet décroît linéairement. | v198, DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : effet récessif dissipé en trois ans, ancien optimiste (avant : 3.5)."
+    note_historique: "L’effet décroît linéairement. | DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : effet récessif dissipé en trois ans, ancien optimiste (avant : 3.5)."
   eviction:
     valeur: {crise: 0.2, prudent: 0.175, median: 0.15, optimiste: 0.1}
     unite: sans_unite
@@ -317,26 +304,26 @@ macro:
     valeur: {crise: 0.022, prudent: 0.032, median: 0.042, optimiste: 0.052}
     unite: sans_unite
     statut: HYPOTHESE
-    note_v235: "v215 (22 octobre 2026) — SOURCÉ. Usure du capital des sociétés non financières : ≈ 10 % par an (9,3 % en 1999, 10 % en 2016, plus d'immatériel ; Banque de France, Bloc-notes Éco n° 64, Sicsic, 2018) ; consommation de capital fixe ≈ 20 % de la valeur ajoutée (même auteur, billet n° 59), soit ≈ 309 Md€ pour 1 545 Md€ de valeur ajoutée (Insee 2025). Rendement net : (excédent brut 497,5 − usure 309) / (actifs fixes 3 084 + terrains bâtis 1 596 Md€, Insee) ≈ 4,0 % réel, terrains rémunérés au même taux (≈ 65 Md€ de rente, au lieu de 48 supposés). Actifs régulés ≈ 3,2 % réel (CRE, TURPE 7). Mélange du fonds : ≈ 3,6 %, ≈ 3,2 % après rendements décroissants. Repère : taux d'actualisation public de 3,2 % pour un bêta de 1 (avis Guesnerie, 2021). Prudent 3,2 %, médian 4,2 % (effets d'entraînement des réseaux et de l'énergie, hypothèse), optimiste 5,2 %. Avant : 5 / 6 / 7 %, avec une usure supposée de 6,4 %. | Avant : v213 (22 octobre 2026) — RECOUPÉ À PARTIR DE SOURCES. Rendement des entreprises : excédent brut d’exploitation des sociétés non financières de 497,5 Md€ (Insee, 2025), moins ≈ 48 Md€ de rente des terrains bâtis (1 596 Md€ × ≈ 3 %, HYPOTHÈSE), pour 3 084 Md€ d’actifs fixes produits (Insee, patrimoine national 2024) : ≈ 14,6 % brut ; usure ≈ 6,4 % par an (bâtiments 2,5 %, machines 12 %, autres actifs 20 %, HYPOTHÈSES, pondérées par les stocks de l’Insee), soit ≈ 8,2 % net. Actifs régulés : rémunération de RTE de 5 % nominal avant impôt (CRE, TURPE 7), ≈ 3,2 % réel. Le capital nouveau du fonds est pour moitié régulé ou à rendement faible (nucléaire, réseaux, renouvelables, logement : feuille Fonds, lignes 32 à 38), pour moitié industrie et IA : ≈ 0,5 × 3,2 % + 0,5 × 8,2 % ≈ 5,7 %, ≈ 5,1 % après les rendements décroissants (capital des entreprises en hausse d’environ un tiers en 2050). Prudent 5 %, médian 6 % (effets d’entraînement des réseaux et de l’énergie), optimiste 7 % : inchangés, désormais recoupés."
+    note_historique: "SOURCÉ. Usure du capital des sociétés non financières : ≈ 10 % par an (9,3 % en 1999, 10 % en 2016, plus d'immatériel ; Banque de France, Bloc-notes Éco n° 64, Sicsic, 2018) ; consommation de capital fixe ≈ 20 % de la valeur ajoutée (même auteur, billet n° 59), soit ≈ 309 Md€ pour 1 545 Md€ de valeur ajoutée (Insee 2025). Rendement net : (excédent brut 497,5 − usure 309) / (actifs fixes 3 084 + terrains bâtis 1 596 Md€, Insee) ≈ 4,0 % réel, terrains rémunérés au même taux (≈ 65 Md€ de rente, au lieu de 48 supposés). Actifs régulés ≈ 3,2 % réel (CRE, TURPE 7). Mélange du fonds : ≈ 3,6 %, ≈ 3,2 % après rendements décroissants. Repère : taux d'actualisation public de 3,2 % pour un bêta de 1 (avis Guesnerie, 2021). Prudent 3,2 %, médian 4,2 % (effets d'entraînement des réseaux et de l'énergie, hypothèse), optimiste 5,2 %. Avant : 5 / 6 / 7 %, avec une usure supposée de 6,4 %. | Avant : RECOUPÉ À PARTIR DE SOURCES. Rendement des entreprises : excédent brut d’exploitation des sociétés non financières de 497,5 Md€ (Insee, 2025), moins ≈ 48 Md€ de rente des terrains bâtis (1 596 Md€ × ≈ 3 %, HYPOTHÈSE), pour 3 084 Md€ d’actifs fixes produits (Insee, patrimoine national 2024) : ≈ 14,6 % brut ; usure ≈ 6,4 % par an (bâtiments 2,5 %, machines 12 %, autres actifs 20 %, HYPOTHÈSES, pondérées par les stocks de l’Insee), soit ≈ 8,2 % net. Actifs régulés : rémunération de RTE de 5 % nominal avant impôt (CRE, TURPE 7), ≈ 3,2 % réel. Le capital nouveau du fonds est pour moitié régulé ou à rendement faible (nucléaire, réseaux, renouvelables, logement : feuille Fonds, lignes 32 à 38), pour moitié industrie et IA : ≈ 0,5 × 3,2 % + 0,5 × 8,2 % ≈ 5,7 %, ≈ 5,1 % après les rendements décroissants (capital des entreprises en hausse d’environ un tiers en 2050). Prudent 5 %, médian 6 % (effets d’entraînement des réseaux et de l’énergie), optimiste 7 % : inchangés, désormais recoupés."
   emplois_par_point_pib:
     source: "Encadrement : Loi d'Okun : fourchette usuelle 0,3 à 0,5"
     valeur: {crise: 0.5, prudent: 0.45, median: 0.4, optimiste: 0.3}
     unite: sans_unite
     statut: HYPOTHESE
-    note_v235: "Loi d’Okun : fourchette usuelle de 0,3 à 0,5. Chaque emploi détruit coûte un RUI plein. | v198, DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : 0,3, bas de la fourchette d'Okun (avant : 0.35)."
+    note_historique: "Loi d’Okun : fourchette usuelle de 0,3 à 0,5. DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : 0,3, bas de la fourchette d'Okun (avant : 0.35)."
   tendance:
-    valeur: {crise: 0.004, prudent: 0.007, median: 0.01, optimiste: 0.01}
-    v235: {crise: 0.007, prudent: 0.007, median: 0.01, optimiste: 0.01}
+    valeur: {crise: 0.004, prudent: 0.004, median: 0.007, optimiste: 0.01}
+    v_avant_29_11: {crise: 0.004, prudent: 0.007, median: 0.01, optimiste: 0.01}
     unite: sans_unite
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Encadrement : COR, rapport annuel de juin 2026, productivité horaire de long terme 0,4 % / 0,7 % (référence) / 1,0 % (cibles atteintes en 2040)"
-    note: "Prudent : 0,7 % (COR, juin 2026) ; médian et optimiste : 1 % ; crise : 0,4 %, le bas des variantes de productivité du COR (05/11/2026, décision d'Adrien après la relecture : la crise était meilleure que le prudent jusqu'en 2045, avec la même productivité)."
+    note: "DÉCISION d'Adrien du 29/11/2026 (médian devenu le scénario de référence) : comme le COR, prudent 0,4 %, médian 0,7 % (référence du COR), optimiste 1,0 % ; crise 0,4 %. Avant : prudent : 0,7 % (COR, juin 2026) ; médian et optimiste : 1 % ; crise : 0,4 %, le bas des variantes de productivité du COR (05/11/2026, décision d'Adrien après la relecture : la crise était meilleure que le prudent jusqu'en 2045, avec la même productivité)."
   croissance_par_ecart_type:
     source: "Encadrement : Heller-Sahlgren et Jordahl (IFN, 2023) ; Hanushek et Woessmann"
     valeur: {crise: 0, prudent: 0.00305, median: 0.0061, optimiste: 0.0096}
     unite: sans_unite
     statut: HYPOTHESE
-    note_v235: "SOURCÉ : 1,3 point de croissance par habitant par écart-type de niveau, 49 pays, 1960-2016 ; 0,61 point au lycée sur 1990-2016, 21 pays (Heller-Sahlgren et Jordahl, IFN, 2023, mise à jour plus prudente de Hanushek et Woessmann, qui trouvaient jusqu’à 2 points). Médian : 0,61 ; optimiste : 1,3. Lien très discuté (causalité, poids de quelques pays) : c’est pourquoi le prudent ne le compte pas."
+    note_historique: "SOURCÉ : 1,3 point de croissance par habitant par écart-type de niveau, 49 pays, 1960-2016 ; 0,61 point au lycée sur 1990-2016, 21 pays (Heller-Sahlgren et Jordahl, IFN, 2023, mise à jour plus prudente de Hanushek et Woessmann, qui trouvaient jusqu’à 2 points). Médian : 0,61 ; optimiste : 1,3. Lien très discuté (causalité, poids de quelques pays) : c’est pourquoi le prudent ne le compte pas."
   reformes_structurelles:
     valeur:
       pmr: {cinq_ans: 0.0072, dix_ans: 0.0102, long_terme: 0.0209}
@@ -353,19 +340,18 @@ macro:
   ia_productivite:
     source: "Encadrement : Acemoglu (2024) : 0,07 point par an ; Aghion et Bunel (2024) : 0,27 à 0,4 (fourchette 0,07 à 1,24)"
     valeur: {crise: 0.0007, prudent: 0.0007, median: 0.0027, optimiste: 0.00475}
-    v235: {crise: 0.001, prudent: 0.00185, median: 0.0027, optimiste: 0.00475}
-    note: "DÉCISION d'Adrien du 29/10/2026 : crise et prudent prennent la source la plus prudente, Acemoglu (2024), 0,07 point par an pendant dix ans ; médian 0,27 (Aghion et Bunel, bas de leur fourchette) ; optimiste 0,475. v235 : 0,10 en crise et 0,185 en prudent (milieu crise-médian)."
+    note: "DÉCISION d'Adrien du 29/10/2026 : crise et prudent prennent la source la plus prudente, Acemoglu (2024), 0,07 point par an pendant dix ans ; médian 0,27 (Aghion et Bunel, bas de leur fourchette) ; optimiste 0,475."
     unite: sans_unite
     statut: HYPOTHESE
-    note_v235: "SOURCÉ : Acemoglu (2024) ≈ 0,07 point par an sur dix ans (prudent) ; Aghion et Bunel (2024) : 0,27 à 0,4 point selon les gains mesurés tâche par tâche (médian : 0,27), médiane de leur fourchette 0,68 point (optimiste), fourchette 0,07 à 1,24. Repères de la Commission de l’IA (2024) : électricité en Europe +1,3 point pendant dix ans, numérique aux États-Unis +0,8 point de 1995 à 2006. Le COR (0,7 %) ne compte pas cet effet à part. | v209 (22 octobre 2026), DEMANDE d’Adrien : compter la hausse de la demande d’IA due à la baisse des coûts. SOURCÉ : le coût d’une requête de niveau GPT-3.5 a été divisé par 280 entre novembre 2022 et octobre 2024 (Stanford, AI Index 2025) ; l’usage de l’IA par les entreprises françaises a triplé de 2023 à 2025 (Insee). L’estimation basse d’Acemoglu (0,07 point) suppose que seuls 23 % des tâches exposées sont rentables à automatiser au coût actuel (Svanberg et al., MIT, 2024). Ces auteurs montrent que si le coût des systèmes baisse de 50 % par an, la moitié des tâches devient rentable en trois ans ; s’il baisse de 10 % par an, moins de la moitié en 2042. Crise : baisse de 10 % par an, part rentable portée à ≈ un tiers en moyenne sur la décennie, soit 0,07 × 33 / 23 ≈ 0,10 point. Prudent : milieu entre crise et médian, 0,185 point (avant : 0,17). Médian et optimiste inchangés : Aghion et Bunel comptent déjà une diffusion large."
+    note_historique: "SOURCÉ : Acemoglu (2024) ≈ 0,07 point par an sur dix ans (prudent) ; Aghion et Bunel (2024) : 0,27 à 0,4 point selon les gains mesurés tâche par tâche (médian : 0,27), médiane de leur fourchette 0,68 point (optimiste), fourchette 0,07 à 1,24. Repères de la Commission de l’IA (2024) : électricité en Europe +1,3 point pendant dix ans, numérique aux États-Unis +0,8 point de 1995 à 2006. Le COR (0,7 %) ne compte pas cet effet à part. | DEMANDE d’Adrien : compter la hausse de la demande d’IA due à la baisse des coûts. SOURCÉ : le coût d’une requête de niveau GPT-3.5 a été divisé par 280 entre novembre 2022 et octobre 2024 (Stanford, AI Index 2025) ; l’usage de l’IA par les entreprises françaises a triplé de 2023 à 2025 (Insee). L’estimation basse d’Acemoglu (0,07 point) suppose que seuls 23 % des tâches exposées sont rentables à automatiser au coût actuel (Svanberg et al., MIT, 2024). Ces auteurs montrent que si le coût des systèmes baisse de 50 % par an, la moitié des tâches devient rentable en trois ans ; s’il baisse de 10 % par an, moins de la moitié en 2042. Crise : baisse de 10 % par an, part rentable portée à ≈ un tiers en moyenne sur la décennie, soit 0,07 × 33 / 23 ≈ 0,10 point. Prudent : milieu entre crise et médian, 0,185 point (avant : 0,17). Médian et optimiste inchangés : Aghion et Bunel comptent déjà une diffusion large."
   elasticite_invest:
     source: "Encadrement : France, long terme : −0,24 (OFCE, 2026) à −0,37 (Mésange, 2017)"
     valeur: {crise: 0.24, prudent: 0.3, median: 0.335, optimiste: 0.37}
     v_avant_a4: {crise: 0.37, prudent: 0.335, median: 0.3, optimiste: 0.37}
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Phase A4 (12/11/2026, relecture neutre n° 2, point 9) : série croissante, ordonnée pour une baisse d'impôt (la crise gagne le moins : bas de la fourchette de l'OFCE) ; une hausse prend le scénario miroir, dans le canal d'offre commun (moteur/offre.py) comme dans les cohortes d'entreprises d'Écologie de droite (moteur/entreprises_cellules.py, tranche par tranche selon le sens du coût du capital). Avant : 0,37 / 0,335 / 0,30 / 0,37, réglé pour la seule hausse d'IS d'Écologie de droite, qui rendait la crise aussi favorable que l'optimiste pour une baisse."
-    note_v235: "SOURCÉ (v176) pour la France, long terme : −0,24 (OFCE, Daudignon, avril 2026, 1993-2023), −0,22 à −0,28 (Heyer, 2023), −0,3 (Ducoudré, Plane et Villemot, 2015), −0,37 (Bardaji et al., modèle Mésange, 2017). Prudent et optimiste : 0,37, le haut de la fourchette (le pire si le coût monte, le meilleur s’il baisse) ; médian : 0,3. Avant : 0,5 sans source, trop élevé. | v198, DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : 0,37, haut de la fourchette sourcée (Mésange), le plus favorable quand le coût du capital baisse (avant : 0.335)."
+    note: "Phase A4 (12/11/2026, relecture neutre n° 2, point 9) : série croissante, ordonnée pour une baisse d'impôt (la crise gagne le moins : bas de la fourchette de l'OFCE) ; une hausse prend le scénario miroir, dans le canal d'offre commun (moteur/offre.py). Avant : 0,37 / 0,335 / 0,30 / 0,37, réglé pour une hausse d'IS, qui rendait la crise aussi favorable que l'optimiste pour une baisse."
+    note_historique: "SOURCÉ pour la France, long terme : −0,24 (OFCE, Daudignon, avril 2026, 1993-2023), −0,22 à −0,28 (Heyer, 2023), −0,3 (Ducoudré, Plane et Villemot, 2015), −0,37 (Bardaji et al., modèle Mésange, 2017). Prudent et optimiste : 0,37, le haut de la fourchette (le pire si le coût monte, le meilleur s’il baisse) ; médian : 0,3. Avant : 0,5 sans source, trop élevé. | DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : 0,37, haut de la fourchette sourcée (Mésange), le plus favorable quand le coût du capital baisse (avant : 0.335)."
   usure_capital:
     valeur: {crise: 0.1, prudent: 0.1, median: 0.1, optimiste: 0.1}
     unite: sans_unite
@@ -379,7 +365,7 @@ macro:
     unite: sans_unite
     statut: HYPOTHESE
     source: "Beer, de Mooij et Liu, « International Corporate Tax Avoidance: A Review of the Channels, Magnitudes, and Blind Spots », Journal of Economic Surveys, 2020 (FMI WP 18/168, 2018) : méta-analyse, semi-élasticité des bénéfices déclarés à l'écart de taux ≈ 1 (estimations récentes 1 à 1,5)"
-    note: "Roadmap 4.3 (22/11/2026) : lu depuis le retrait d'Écologie de droite par les mesures qui changent le taux de l'IS (drapeau taux_is, moteur/programme_simple.py). Ordonné pour une hausse (la crise perd le plus de base) ; une baisse prend le scénario miroir (moteur/incertitude.MIROIR_CLES)."
+    note: "Roadmap 4.3 (22/11/2026) : lu par les mesures qui changent le taux de l'IS (drapeau taux_is, moteur/programme_simple.py). Ordonné pour une hausse (la crise perd le plus de base) ; une baisse prend le scénario miroir (moteur/incertitude.MIROIR_CLES)."
   part_grandes_entreprises:
     valeur: {crise: 0.56, prudent: 0.56, median: 0.56, optimiste: 0.56}
     unite: sans_unite
@@ -391,12 +377,11 @@ macro:
     unite: sans_unite
     statut: SOURCE
     source: "Taux normal de l'IS, article 219 du code général des impôts (25 % depuis 2022)"
-  taux_apparent_2029: {valeur: 0.027, unite: taux, statut: SOURCE, source: "Charge d'intérêts des APU ≈ 3,2 % du PIB (Effets macro!B211)"}
-  taux_long_terme: {valeur: 0.04, v235: 0.033, unite: taux, statut: SOURCE, source: "OAT à 10 ans à 4,01 % le 24 juillet 2026, plus haut depuis 2008 (Banque de France, cité par ABC Bourse, 29/07/2026)", note: "Taux nominal de long terme de la dette avant tout effet des réformes, pris au niveau du marché. L'effet attendu des réformes sur les taux est porté par macro.baisse_spread, selon le scénario. Corrigé le 29/10/2026 (v235 : 3,3 %).", url: "https://www.abcbourse.com/analyses/chronique-l_oat_a_10_ans_repasse_la_barre_des_4__un_seuil_inedit_depuis_2009-1592", page: "Chronique du 29/07/2026 (OAT 10 ans 4,014 %, Bund 3,22 % le 24 juillet ; données mensuelles de la Banque de France)"}
+  taux_apparent_2029: {valeur: 0.027, unite: taux, statut: SOURCE, source: "Charge d'intérêts des APU ≈ 3,2 % du PIB"}
+  taux_long_terme: {valeur: 0.04, unite: taux, statut: SOURCE, source: "OAT à 10 ans à 4,01 % le 24 juillet 2026, plus haut depuis 2008 (Banque de France, cité par ABC Bourse, 29/07/2026)", note: "Taux nominal de long terme de la dette avant tout effet des réformes, pris au niveau du marché. L'effet attendu des réformes sur les taux est porté par macro.baisse_spread, selon le scénario. Corrigé le 29/10/2026.", url: "https://www.abcbourse.com/analyses/chronique-l_oat_a_10_ans_repasse_la_barre_des_4__un_seuil_inedit_depuis_2009-1592", page: "Chronique du 29/07/2026 (OAT 10 ans 4,014 %, Bund 3,22 % le 24 juillet ; données mensuelles de la Banque de France)"}
   annees_taux_long_terme: {valeur: 6, unite: sans_unite, statut: HYPOTHESE, source: "Encadrement : durée de vie moyenne de la dette négociable de l'État de 8 ans et 184 jours au 31/12/2025 (AFT, bulletin mensuel de juillet 2026)", note: "Durée de vie moyenne de la dette ≈ 8,5 ans (AFT) ; 6 ans prudent. Depuis le 21/11/2026, ne sert plus qu'à la montée de l'écart de taux du scénario de crise (macro.ecart_taux_scenario), et au taux de base si macro.taux_apparent_refinancement est faux."}
   ecart_taux_scenario:
     valeur: {crise: 0.005, prudent: 0.0, median: 0.0, optimiste: 0.0}
-    v235: {crise: 0.0, prudent: 0.0, median: 0.0, optimiste: 0.0}
     unite: taux
     statut: HYPOTHESE
     source: "Encadrement : l'écart OAT − Bund à 10 ans est passé d'environ 0,3 point (2010) à près de 2 points (novembre 2011) pendant la crise de la zone euro"
@@ -412,7 +397,6 @@ macro:
     # à la dette (statu quo et programmes) ; les valeurs d'avant sont gardées pour la variante publiée « avec la
     # réaction des marchés » (macro.prime_dette_reaction, moteur/reaction_marches.py).
     valeur: {crise: 0.0, prudent: 0.0, median: 0.0, optimiste: 0.0}
-    v235: {crise: 0.0, prudent: 0.0, median: 0.0, optimiste: 0.0}
     unite: sans_unite
     statut: HYPOTHESE
     source: "CBO, Working Paper 2019-01 (Debt and Interest Rates) : 2 à 3 points de base de taux long par point de dette/PIB (1,9 à 2,9 selon l'échantillon) ; Laubach (2009) : 2,1 à 3,5 points de base selon l'éviction compensée"
@@ -426,7 +410,7 @@ macro:
   maturite_moyenne_dette: {valeur: 8.5, unite: sans_unite, statut: SOURCE, source: "Agence France Trésor : durée de vie moyenne de la dette négociable de l'État ≈ 8,5 ans (2025)", note: "Le taux apparent rejoint le taux de marché au rythme du renouvellement de la dette (1 / 8,5 par an).", url: "https://www.aft.gouv.fr/files/medias-aft/7_Publications/7.2_BM/434_Bulletin%20mensuel%20juillet%202026.pdf", page: "Bulletin mensuel de l'AFT n° 434 (juillet 2026), p. 1-2 : 8 ans et 184 jours au 31/12/2025"}
   annees_ia: {valeur: 10, unite: sans_unite, statut: HYPOTHESE}
   premiere_annee_ia: {valeur: 2029, unite: annee, statut: HYPOTHESE}
-  # Déplacé du fichier d'Écologie de droite le 16/11/2026 : paramètre lu par le moteur commun pour tous les programmes.
+  # Paramètre lu par le moteur commun pour tous les programmes.
   baisse_spread:
     # DÉCISION d'Adrien du 27/11/2026 : pas de baisse de l'écart de taux dans le calcul principal ; valeurs d'avant
     # dans la variante « avec la réaction des marchés » (macro.baisse_spread_reaction).
@@ -447,7 +431,7 @@ macro:
     statut: HYPOTHESE
     source: "Encadrement : écart OAT − Bund à 10 ans ≈ 0,8 point le 24 juillet 2026"
     note: "Valeurs de macro.baisse_spread jusqu'au 26/11/2026, gardées pour la variante « avec la réaction des marchés »."
-  # Déplacé du fichier d'Écologie de droite le 16/11/2026 : paramètre lu par le moteur commun pour tous les programmes.
+  # Paramètre lu par le moteur commun pour tous les programmes.
   annees_baisse_spread: {valeur: 8, unite: sans_unite, statut: HYPOTHESE}
   point_fixe_baisse_spread:
     valeur: true
@@ -465,7 +449,7 @@ calendrier:
   dette_fin_2026_pib: {valeur: 1.193, unite: taux, statut: SOURCE, source: "Prévision de Bercy, septembre 2026 (119,3 % du PIB)", url: "https://www.tresor.economie.gouv.fr/Articles/2026/10/06/le-rapport-sur-la-dette-des-administrations-publiques-2027-est-publie", page: "Rapport sur la dette des administrations publiques 2027, partie I.A (119,3 % fin 2026)"}
   deficit_tendanciel_2027_2028: {valeur: 0.05, unite: taux, statut: SOURCE, source: "PLF 2027 : 5 % en 2027 ; 2028 gardé au même niveau (prudence)", url: "https://www.tresor.economie.gouv.fr/Articles/2026/10/06/le-rapport-economique-social-et-financier-resf-2027-est-publie", page: "RESF 2027 : déficit public de 5,0 % en 2027 ; 2028 : hypothèse (même niveau)"}
   croissance_2027_2028: {valeur: {2027: 0.009, 2028: 0.012}, unite: taux, statut: DECISION, source: "Banque de France, projections macroéconomiques intermédiaires du 15 septembre 2026 : 0,9 % en 2027, 1,2 % en 2028", note: "DÉCISION d'Adrien du 27/11/2026 (D3) : 2027 et 2028 projetées avec la croissance de la Banque de France dans le calcul publié ; la dette de fin 2028 est divisée par la croissance cumulée (moteur/noyau.facteur_2027_2028), pour le statu quo comme pour les programmes. L'ancienne convention (économie de 2026 placée en 2029, croissance nulle) devient la variante « 2026 placée en 2029 » (outils/variantes_dette.py)."}
-  inflation: {valeur: 0.018, unite: taux, statut: DECISION, source: "Encadrement : Banque de France, projections de septembre 2026 (IPCH 1,9 % en 2027, 1,6 % en 2028) ; cible de la BCE 2 %", note: "Objectifs!B8 ; sert au passage en euros constants de la dette et au déficit de Maastricht. DÉCISION d'Adrien du 29/10/2026 : 1,8 % gardé, entre la Banque de France (1,6 % en 2028) et la cible de la BCE (2 %). Une inflation plus basse aggraverait le déficit (1,6 % : +0,13 point en 2037)."}
+  inflation: {valeur: 0.018, unite: taux, statut: DECISION, source: "Encadrement : Banque de France, projections de septembre 2026 (IPCH 1,9 % en 2027, 1,6 % en 2028) ; cible de la BCE 2 %", note: "Sert au passage en euros constants de la dette et au déficit de Maastricht. DÉCISION d'Adrien du 29/10/2026 : 1,8 % gardé, entre la Banque de France (1,6 % en 2028) et la cible de la BCE (2 %). Une inflation plus basse aggraverait le déficit (1,6 % : +0,13 point en 2037)."}
 
 deces:
   reperes: {valeur: {2023: 639000, 2026: 650000, 2037: 752000, 2048: 840000, 2060: 840000, 2070: 819500}, unite: sans_unite, statut: SOURCE, source: "Insee, projections de population (repères de la feuille Successions)"}
@@ -473,7 +457,6 @@ deces:
 chomage:
   hausse_crise:
     valeur: {crise: 0.02, prudent: 0.0, median: 0.0, optimiste: 0.0}
-    v235: {crise: 0.0, prudent: 0.0, median: 0.0, optimiste: 0.0}
     unite: taux
     statut: HYPOTHESE
     source: "Encadrement : en France, le chômage est passé de 7,1 % (2008) à 10,5 % (2015) et n'est revenu sous 8 % qu'en 2019 ; persistance du chômage après les récessions dans l'OCDE (Ball, Long-term damage from the Great Recession in OECD countries, NBER WP 20185, 2014)"
@@ -511,14 +494,11 @@ sante_trajectoire:
     statut: SOURCE
     source: "DG Trésor, modèle PROMEDE"
   scenario_2027_2029: {valeur: regulation_volontariste, unite: sans_unite, statut: HYPOTHESE}
-  pente_phase_1: {valeur: {crise: virage_preventif, prudent: virage_preventif, median: virage_preventif, optimiste: rythme_pib}, unite: sans_unite, statut: DECISION, note: "DÉCISION du 23 octobre (v221) : le prudent prend la pente du médian."}
+  pente_phase_1: {valeur: {crise: virage_preventif, prudent: virage_preventif, median: virage_preventif, optimiste: rythme_pib}, unite: sans_unite, statut: DECISION, note: "DÉCISION du 23 octobre : le prudent prend la pente du médian."}
   pente_phase_2: {valeur: {crise: reference, prudent: reference, median: vieillissement, optimiste: vieillissement}, unite: sans_unite, statut: SOURCE, source: "DG Trésor, modèle PROMEDE"}
   derniere_annee_phase_1: {valeur: 2035, unite: annee, statut: HYPOTHESE}
 
-# --- Emploi : quatorze réformes (feuille Emploi) -------------------------------------
-# Colonnes de la v235 : crise (« ancien prudent »), médian, optimiste. Le prudent des effets macro
-# prend le milieu de la crise et du médian pour les emplois créés (Effets macro!B8), mais la valeur
-# de crise pour les emplois perdus (fin des subventions, prime d'embauche).
+# --- Emploi --------------------------------------------------------------------------
 emploi:
   chomage_incompressible: {valeur: 0.035, unite: taux, statut: SOURCE, source: "Taux les plus bas tenus durablement en Europe de l'Ouest (Allemagne, Pays-Bas)"}
   marge_plancher: {valeur: 0.01, unite: taux, statut: HYPOTHESE, note: "13/11/2026 : à moins de cette marge au-dessus du chômage incompressible, les emplois en plus des programmes ont des rendements décroissants (moteur/emploi_canaux.plancher_chomage) : le chômage tend vers le plancher sans le franchir, raccord sans cassure au-dessus. Un point : l'écart entre le plus bas allemand récent (≈ 3 %) et les 4 % souvent cités comme plein emploi."}
@@ -598,14 +578,14 @@ carbone:
   hausse_valeur_action_climat: {valeur: 0.032, unite: taux, statut: SOURCE, source: "Valeur de l'action pour le climat : progression au rythme du taux d'actualisation socioéconomique (3,2 %) jusqu'en 2060 (commission Quinet III ; avis du CS ESE de France Stratégie du 21 mai 2025)"}
   ets2: {valeur: {emissions_mt: 180, prix: 45, part_fonds_social: 0.187, dotation_france: 1.04}, unite: sans_unite, statut: SOURCE, source: "Directive ETS2 ; Fonds social pour le climat"}
 
-# --- Déduction intégrale de l'investissement (feuille IS investissement, v210-v221) -------
+# --- Déduction intégrale de l'investissement ---------------------------------------------
 is_investissement:
   investissement_snf_2025: {valeur: 364.8, unite: md_eur, annee_euros: 2025, statut: SOURCE, source: "Insee, comptes nationaux annuels 2025 (FBCF des SNF)"}
   valeur_actuelle_amortissements: {valeur: 0.742, unite: taux, statut: SOURCE, source: "Tax Foundation, Capital Allowances in Europe (2024)"}
   taux_is_actuel: {valeur: 0.25, unite: taux, statut: SOURCE, source: "CGI, art. 219"}
   interets: {valeur: {part_va: 0.04, ebe_2025: 497.5, taux_marge_2025: 0.322, part_sans_recette: 0.5, part_reactions: 0.2}, unite: sans_unite, statut: SOURCE, source: "OFCE (2025) d'après la Banque de France ; Insee, comptes de la Nation 2025 ; parts : hypothèses prudentes"}
 
-# --- Collectivités : besoin de recettes locales, impôt local unique (feuille Collectivités) ---
+# --- Collectivités : ressources et charges ---
 collectivites_detail:
   concours_etat_aujourdhui: {valeur: {communes: 32, regions: 22.7}, unite: sans_unite, statut: SOURCE, source: "54,7 Md€ en loi de finances 2026 (OFGL) ; répartition : estimation"}
   ressources_perdues_fixes:
@@ -625,17 +605,16 @@ collectivites_detail:
   masse_salariale_agents: {valeur: {communes: 59.9, regions: 19.5}, unite: sans_unite, statut: SOURCE, source: "Cour des comptes (2024)"}
   carence_poids: {valeur: {etat: 2.54, territoriale: 1.94, hospitaliere: 1.21, economie_etat_hopitaux: 0.47}, unite: sans_unite, statut: SOURCE, source: "Rapport sur le délai de carence (Budget État 2026, B112, B148-B150)"}
 
-# --- Anciennes pensions au barème (feuille Anciennes pensions, v190-v215) ---------------
+# --- Pensions du système actuel au barème ------------------------------------------------
 anciennes_pensions:
   deciles_drees_2020: {valeur: [200, 565, 833, 1048, 1270, 1490, 1735, 2030, 2460, 3700], unite: eur_mois, annee_euros: 2020, statut: SOURCE, source: "DREES, forme de la distribution des pensions brutes (2020) ; recalée chaque année sur la pension moyenne du modèle"}
   part_reversion: {valeur: 0.088, unite: taux, statut: SOURCE, source: "DREES, fin 2023 (1 827 € bruts avec réversion)"}
   couples:
     valeur: {part_en_couple: 0.6, correlation: 0.2}
-    v235: forfait
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Imposition commune des couples de retraités de l'ancien système, calculée par le moteur année par année (le gain grandit quand les pensions gelées baissent en euros constants). Hypothèses prises prudentes faute de source (elles maximisent le gain des couples, donc la perte de recette) : 60 % des retraités en couple marié ou pacsé (borne haute : environ 60 % des 65 ans ou plus vivent en couple, union libre comprise) ; corrélation des rangs de pension des conjoints 0,2. Correction obtenue : 0,92 en 2029, 0,82 vers 2050. La part du forfait « couples de retraités » du quotient conjugal qui porte sur l'ancien système est rendue, pour ne pas la compter deux fois. v235 : 0,894 fixe (forfait = reprendre independants.correction_couples)."
-  retraites_ancien_2029_millions: {valeur: [19.15, 19.3029, 19.4547, 19.6076, 19.7595, 19.9123, 20.0642, 20.217, 20.3699, 20.5218, 20.6746, 20.8265, 20.9794, 21.1312, 21.2841, 21.408, 21.5318, 21.6557, 21.7795, 21.9034, 22.0273, 22.1511, 22.275, 22.3989, 22.5227, 22.5216, 22.5205, 22.5193, 22.5182, 22.517, 22.5159, 22.5148, 22.5136, 22.5125, 22.5114, 22.5102, 22.5091, 22.508, 22.5068, 22.5057, 22.5045, 22.5034, 22.5023, 22.5011, 22.5], unite: sans_unite, statut: SOURCE, source: "COR, retraités totaux 2029-2073 (Socle actuariel, ligne 82)"}
+    note: "Imposition commune des couples de retraités de l'ancien système, calculée par le moteur année par année (le gain grandit quand les pensions gelées baissent en euros constants). Hypothèses prises prudentes faute de source (elles maximisent le gain des couples, donc la perte de recette) : 60 % des retraités en couple marié ou pacsé (borne haute : environ 60 % des 65 ans ou plus vivent en couple, union libre comprise) ; corrélation des rangs de pension des conjoints 0,2. Correction obtenue : 0,92 en 2029, 0,82 vers 2050. La part du forfait « couples de retraités » du quotient conjugal qui porte sur l'ancien système est rendue, pour ne pas la compter deux fois."
+  retraites_ancien_2029_millions: {valeur: [19.15, 19.3029, 19.4547, 19.6076, 19.7595, 19.9123, 20.0642, 20.217, 20.3699, 20.5218, 20.6746, 20.8265, 20.9794, 21.1312, 21.2841, 21.408, 21.5318, 21.6557, 21.7795, 21.9034, 22.0273, 22.1511, 22.275, 22.3989, 22.5227, 22.5216, 22.5205, 22.5193, 22.5182, 22.517, 22.5159, 22.5148, 22.5136, 22.5125, 22.5114, 22.5102, 22.5091, 22.508, 22.5068, 22.5057, 22.5045, 22.5034, 22.5023, 22.5011, 22.5], unite: sans_unite, statut: SOURCE, source: "COR, retraités totaux 2029-2073"}
 
 # --- Démographie (module de population annuel, 29 octobre 2026) -------------------------
 # Projections de population de l'Insee (juin 2026), par âge et par année ; taux d'emploi par âge ; effet du
@@ -715,14 +694,14 @@ demographie:
     unite: sans_unite
     statut: DECISION
     note: "DÉCISION d'Adrien du 20/11/2026 (phase Q) : part du coût d'un congé indemnisé (`enfants: conge`) comptée comme soutien monétaire par enfant. 0 : l'indemnité remplace un salaire, le gain net du ménage n'est pas la dépense publique, et aucune élasticité de la fécondité à la durée du congé n'est encore sourcée pour la France (pistes à vérifier : Lalive et Zweimüller, QJE 2009, Autriche ; Raute, J. Public Econ. 2019, Elterngeld). Avant : 1 (le coût entier). Le temps partiel parental payé au-dessus du temps travaillé (Philippe) reste un soutien monétaire : son coût est le gain net."
-  natalite_montee: {valeur: 3, unite: sans_unite, statut: HYPOTHESE, note: "Années pour que l'effet sur les naissances soit plein, à partir de 2030 (premières naissances conçues sous le nouveau système)."}
-  cout_place_accueil: {valeur: 19450, unite: eur_an, annee_euros: 2026, statut: SOURCE, source: "Onape, édition 2025 : prix de revient d'une place en crèche PSU", note: "Coût complet d'une place, repère pour le champ cout_place (coût public) des mesures « garde » ; depuis la phase Q (20/11/2026), le canal commun des naissances ne lit plus ce paramètre. Même valeur que famille.cout_place_fonctionnement d'Écologie de droite."}
+  natalite_montee: {valeur: 3, unite: sans_unite, statut: HYPOTHESE, note: "Années pour que l'effet sur les naissances soit plein, à partir de 2030 (premières naissances conçues après l'entrée en vigueur des mesures)."}
+  cout_place_accueil: {valeur: 19450, unite: eur_an, annee_euros: 2026, statut: SOURCE, source: "Onape, édition 2025 : prix de revient d'une place en crèche PSU", note: "Coût complet d'une place, repère pour le champ cout_place (coût public) des mesures « garde » ; depuis la phase Q (20/11/2026), le canal commun des naissances ne lit plus ce paramètre."}
   creches_effet:
     valeur: {crise: 0.0, prudent: 0.014, median: 0.028, optimiste: 0.028}
     unite: sans_unite
     statut: HYPOTHESE
     source: "Bauernschuster, Hener et Rainer (Journal of the European Economic Association, 2016) : +10 points de couverture des moins de 3 ans en accueil public → +1,2 naissance pour 1 000 femmes, soit +2,8 % ; pas un simple effet de calendrier"
-    note: "Hausse relative des naissances pour +10 points de couverture (mise à l'échelle des places créées : famille.creches_nouvelles). Médian et optimiste : l'estimation allemande ; prudent : la moitié (transposition à la France, où la couverture est déjà plus haute) ; crise : aucun effet. v235 : pas de places créées. Canal commun (moteur/naissances.py) : places = dépense / cout_place de chaque mesure (coût public, phase Q, 20/11/2026) ; une baisse de places lirait le scénario miroir."
+    note: "Hausse relative des naissances pour +10 points de couverture (mise à l'échelle des places créées : famille.creches_nouvelles). Médian et optimiste : l'estimation allemande ; prudent : la moitié (transposition à la France, où la couverture est déjà plus haute) ; crise : aucun effet. Canal commun (moteur/naissances.py) : places = dépense / cout_place de chaque mesure (coût public, phase Q, 20/11/2026) ; une baisse de places lirait le scénario miroir."
 
 # --- Ancien système : pensions génération par génération (29 octobre 2026) ---------------
 ancien_systeme:
@@ -743,7 +722,7 @@ ancien_systeme:
     unite: sans_unite
     statut: SOURCE
     source: "Loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale (âge légal porté à 64 ans)"
-    note: "Ajouté le 16/11/2026 : l'âge légal de la loi actuelle, lu par la bibliothèque commune (âge de départ d'un programme). Il était lu dans le fichier d'Écologie de droite (ancien_systeme.age_legal, champ « actuel »), qui ne doit plus peser sur les autres programmes."
+    note: "Ajouté le 16/11/2026 : l'âge légal de la loi actuelle, lu par la bibliothèque commune (âge de départ d'un programme)."
   age_legal_generation:
     url: "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047445077"
     page: "Loi n° 2023-270 du 14 avril 2023, art. 10 (âge par génération) ; suspension : LFSS 2026, loi n° 2025-1403 du 30 décembre 2025"
@@ -780,7 +759,7 @@ cohortes:
     valeur: {crise: 0.0, prudent: 0.0, median: 1.0, optimiste: 1.0}
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Part retenue de l'effet de composition : des actifs plus âgés gagnent plus en moyenne (profil de l'Insee en coupe). La croissance tendancielle de la productivité (COR, 0,7 %) est une moyenne par actif qui contient déjà une partie de cet effet : le compter en entier risque un double compte. Prudent et crise : 0 (le salaire moyen suit la seule tendance ; restent la progressivité de l'impôt, le RUI, l'épargne et le socle par cellule) ; médian et optimiste : 1."
+    note: "Part retenue de l'effet de composition : des actifs plus âgés gagnent plus en moyenne (profil de l'Insee en coupe). La croissance tendancielle de la productivité (COR, 0,7 %) est une moyenne par actif qui contient déjà une partie de cet effet : le compter en entier risque un double compte. Prudent et crise : 0 (le salaire moyen suit la seule tendance ; reste la progressivité de l'impôt) ; médian et optimiste : 1."
   part_en_couple_age:
     valeur: {"18-19": 0.02, "20-24": 0.235, "25-29": 0.55, "30-34": 0.70, "35-39": 0.735, "40-44": 0.73, "45-49": 0.735, "50-54": 0.735, "55-59": 0.74, "60-64": 0.735, "65-69": 0.715}
     unite: sans_unite
@@ -822,13 +801,12 @@ ministeres:
     valeur: 0.5
     unite: sans_unite
     statut: DECISION
-    note: "DÉCISION du 13/11/2026 (C1) : aucune estimation publiée ; la moitié, comme la règle « un départ sur deux » de la v235. Baisse des moyens de l'enseignement pour 1 % d'élèves (après 2035) ou d'étudiants en moins. Prudent : la moitié (les moyens par élève ont augmenté quand les effectifs baissaient ; c'est aussi la règle « un départ sur deux » de la v235). La baisse d'ici 2035 est déjà dans les mesures (enseignants ajustés aux élèves)."
+    note: "DÉCISION du 13/11/2026 (C1) : aucune estimation publiée ; la moitié, comme la règle « un départ sur deux ». Baisse des moyens de l'enseignement pour 1 % d'élèves (après 2035) ou d'étudiants en moins. Prudent : la moitié (les moyens par élève ont augmenté quand les effectifs baissaient ; c'est aussi la règle « un départ sur deux »). La baisse d'ici 2035 est déjà dans les mesures (enseignants ajustés aux élèves)."
 
 # --- Économies saisies par un programme (décision du 05/11/2026) --------------------------------
 economies:
   taux_realisation:
     valeur: {crise: 0.5, prudent: 0.6, median: 0.8, optimiste: 0.95}
-    v235: {crise: 1.0, prudent: 1.0, median: 1.0, optimiste: 1.0}
     unite: taux
     statut: HYPOTHESE
     source: "Encadrement : la RGPP visait 15 Md€ sur 2009-2013, dont 12,3 attendus fin 2012 ; la direction du budget estimait 11,9 Md€ réalisés (97 %), chiffre de l'administration elle-même, que le rapport des inspections générales (IGA, IGF, IGAS, septembre 2012) juge difficile à vérifier (Sénat, avis n° 154 sur le PLF 2013, mission Gestion des finances publiques)"
@@ -858,7 +836,7 @@ offre:
     valeur: true
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Interrupteur du canal d'offre (false : seul le multiplicateur de demande, comme avant le 06/11/2026). Écologie de droite n'y passe pas : son moteur a ses propres canaux d'offre (participation des inactifs, coût du travail, cohortes d'entreprises, localisation), plus détaillés."
+    note: "Interrupteur du canal d'offre (false : seul le multiplicateur de demande, comme avant le 06/11/2026)."
   travail_participation:
     valeur: {crise: [0.08, 0.04, 0.02], prudent: [0.12, 0.06, 0.03], median: [0.15, 0.075, 0.035], optimiste: [0.19, 0.095, 0.04]}
     unite: sans_unite
@@ -916,7 +894,7 @@ offre:
     unite: taux
     statut: HYPOTHESE
     source: "Part du capital dans la valeur ajoutée ≈ 0,33 à 0,35 (Insee, partage de la valeur ajoutée des sociétés non financières)"
-    note: "Fiscalité des entreprises : même élasticité de l'investissement au coût du capital que les cohortes d'entreprises d'Écologie de droite (macro.elasticite_invest, Mésange et OFCE) ; coût du capital (1 − τz)/(1 − τ) au taux d'IS de 25 %, valeur actuelle des amortissements is_investissement.valeur_actuelle_amortissements ; 1 point de PIB d'IS ≈ taux × IS / PIB du statu quo ; capital à long terme en proportion de l'investissement ; effet sur le PIB = part du capital × capital en plus (moteur/offre.py). Emplois : 30 % de l'effet, pris sur le chômage."
+    note: "Fiscalité des entreprises : élasticité de l'investissement au coût du capital macro.elasticite_invest (Mésange et OFCE) ; coût du capital (1 − τz)/(1 − τ) au taux d'IS de 25 %, valeur actuelle des amortissements is_investissement.valeur_actuelle_amortissements ; 1 point de PIB d'IS ≈ taux × IS / PIB du statu quo ; capital à long terme en proportion de l'investissement ; effet sur le PIB = part du capital × capital en plus (moteur/offre.py). Emplois : 30 % de l'effet, pris sur le chômage."
   elasticite_capital_menages:
     valeur: {crise: 0.0, prudent: 0.1, median: 0.3, optimiste: 0.6}
     unite: sans_unite
@@ -1023,6 +1001,12 @@ bouclage:
     statut: SOURCE
     source: "Mésange 2017 (Bardaji et al., Insee G2017/04, variantes analytiques à taux réels et change constants, choc de 1 % du PIB ex ante) : TVA (4.1.5, signe inversé : baisse), CSG (4.1.6, baisse), impôt sur le revenu (4.1.7, baisse), cotisations employeurs (4.1.3, baisse) ; PIB en volume et prix de consommation, écart en % à 1, 2, 3, 5, 10 ans et long terme"
     note: "Phase E (14/11/2026) : pour ces instruments, la demande bouclée prend le profil de Mésange (une BAISSE d'un point de PIB), moins ce que le canal d'offre commun compte déjà au médian pour le même choc ; mise à l'échelle par le multiplicateur du scénario (miroir pour une relance), comme la demande générique. Le canal d'offre reste structurel (offre de travail par cellule, capital). travail : incidences proportionnelles (CSG, cotisations salariés, réformes d'ensemble) ; travail_ir : incidences « ir », « haut », « bas ». Long terme atteint en 25 ans (interpolation linéaire). Remplace le poids de demande fixe de ces instruments et les prix par les coûts (bouclage.prix_offre). Cause : la forme unique sous-estimait de 40 à 50 % à moyen terme l'effet des impôts des ménages (la TVA et la CSG jouent aussi sur les salaires et la compétitivité)."
+  echelle_profils_impots:
+    valeur: {crise: 0.5, prudent: 0.6, median: 1.0, optimiste: 1.0}
+    unite: sans_unite
+    statut: DECISION
+    source: "Banque de France, WP 1045 (mai 2026), variantes de FR-BDF rejouées par outils/variantes_frbdf.py (docs/backtests.md) : pour les impôts directs et la TVA, effets sur l'activité environ deux fois plus faibles que Mésange entre 1 et 5 ans"
+    note: "G9, DÉCISION d'Adrien du 28/11/2026 : fourchette Mésange – FR-BDF dans l'incertitude seulement. Facteur appliqué à la demande bouclée des profils de Mésange (bouclage.profil_demande) et lu dans la colonne médiane : le calcul publié garde Mésange (1) dans tous les scénarios ; le Monte Carlo tire le facteur entre 0,6 au 10e centile, borné à 0,5 (FR-BDF), et Mésange (médiane et au-delà)."
   emplois_mesange:
     valeur:
       depense: [33, 94, 107, 44, -8, -42]
@@ -1120,8 +1104,8 @@ logement_offre:
     valeur: {logements: {crise: 25000, prudent: 37500, median: 50000, optimiste: 100000}, prix_moyen_ht: 250000, part_additionnelle: 0.5, montee: 5}
     unite: sans_unite
     statut: HYPOTHESE
-    source: "Greenaway-McGrevy (2025), Auckland : la libéralisation du zonage de 2016 a presque doublé les permis de construire en sept ans (+87 %) ; SDES, Sit@del (janvier 2026) : 274 600 mises en chantier en 2025. Mêmes valeurs que les logements en croisière d'Écologie de droite (macro.logements_croisiere, décisions d'Adrien du 9 et du 21 octobre)"
-    note: "Relecture neutre n° 2, point 5 : le canal logement était propre à Écologie de droite. Un programme déclare une intensité (<nom>_canaux.logement : 1 pour une réforme d'ensemble du foncier ou de l'urbanisme, 0,5 pour une mesure ciblée, négatif pour un encadrement des loyers ou un gel, qui freine l'offre) ; logements en plus par an = intensité × barème, en montée sur cinq ans ; PIB = logements × prix moyen hors taxe × part additionnelle (la moitié des chantiers se seraient faits ailleurs ou plus tard) ; recettes au taux de prélèvement du statu quo. Une baisse de l'offre prend le scénario miroir. Pas d'emplois propres : ils sont dans le PIB."
+    source: "Greenaway-McGrevy (2025), Auckland : la libéralisation du zonage de 2016 a presque doublé les permis de construire en sept ans (+87 %) ; SDES, Sit@del (janvier 2026) : 274 600 mises en chantier en 2025. Décisions d'Adrien du 9 et du 21 octobre"
+    note: "Relecture neutre n° 2, point 5 : un programme déclare une intensité (<nom>_canaux.logement : 1 pour une réforme d'ensemble du foncier ou de l'urbanisme, 0,5 pour une mesure ciblée, négatif pour un encadrement des loyers ou un gel, qui freine l'offre) ; logements en plus par an = intensité × barème, en montée sur cinq ans ; PIB = logements × prix moyen hors taxe × part additionnelle (la moitié des chantiers se seraient faits ailleurs ou plus tard) ; recettes au taux de prélèvement du statu quo. Une baisse de l'offre prend le scénario miroir. Pas d'emplois propres : ils sont dans le PIB."
 
 # --- Adoption de l'IA : effet proportionnel au budget engagé (phase B6, 12/11/2026, nuit) ------------------------
 adoption_ia:
@@ -1130,7 +1114,7 @@ adoption_ia:
     unite: sans_unite
     statut: HYPOTHESE
     source: "Stratégie nationale pour l'IA, deuxième phase : ≈ 1,5 Md€ de crédits publics sur 2021-2025, soit ≈ 0,3 Md€ par an, déjà dans le statu quo (dossier de presse du gouvernement, novembre 2021)"
-    note: "Relecture neutre n° 2, point 12 : le rattrapage de l'adoption (<nom>_canaux.adoption_ia.part, Écologie de droite macro.adoption_ia) valait la même chose pour un plan de 200 Md€ et pour un objectif sans montant. Depuis la phase B6 : part × min(1, budget annuel en plus / 1 Md€). 1 Md€ par an en plus (environ trois fois l'effort public de la stratégie nationale) obtient le barème entier ; au-delà, rien de plus (l'adoption bute sur les entreprises, pas sur le budget). Une mesure qui nomme l'IA sans montant compte pour 0,25 Md€ (une économie nommée n'est jamais mise à zéro ; ici, un objectif nommé non plus)."
+    note: "Relecture neutre n° 2, point 12 : le rattrapage de l'adoption (<nom>_canaux.adoption_ia.part) valait la même chose pour un plan de 200 Md€ et pour un objectif sans montant. Depuis la phase B6 : part × min(1, budget annuel en plus / 1 Md€). 1 Md€ par an en plus (environ trois fois l'effort public de la stratégie nationale) obtient le barème entier ; au-delà, rien de plus (l'adoption bute sur les entreprises, pas sur le budget). Une mesure qui nomme l'IA sans montant compte pour 0,25 Md€ (une économie nommée n'est jamais mise à zéro ; ici, un objectif nommé non plus)."
 
 # --- Lutte contre la fraude : barème commun (phase B5, 12/11/2026, nuit ; moteur/fraude.py) ----------------------
 fraude:
@@ -1145,7 +1129,7 @@ fraude:
     unite: sans_unite
     statut: HYPOTHESE
     source: "Commission des finances de l'Assemblée nationale, rapport de M. Feld (juillet 2026) : 2 000 emplois de contrôle en plus d'ici 2029 pour revenir au nombre de contrôles externes du début des années 2010"
-    note: "Lecture commune d'un renforcement de la lutte contre la fraude annoncé sans effectifs (Tondelier, Le Pen, Écologie de droite)."
+    note: "Lecture commune d'un renforcement de la lutte contre la fraude annoncé sans effectifs (Tondelier, Le Pen)."
 
 # --- Économies annoncées sans mesures (11 novembre 2026) ---------------------------------------------------
 enveloppe_economies:
@@ -1265,7 +1249,7 @@ programme_commun:
     unite: sans_unite
     statut: DECISION
   # Barème commun des canaux déclarés (12/11/2026), rangé ici le 16/11/2026 (phase J2) : il était recopié dans chaque
-  # programme qui déclare le canal (et repris d'Écologie de droite, programme de test mis de côté).
+  # programme qui déclare le canal.
   canaux_adoption_ia_part:
     valeur: {crise: 0, prudent: 0.05, median: 0.1, optimiste: 0.431718061674009}
     unite: sans_unite
@@ -1287,8 +1271,8 @@ indexation_programme:
     valeur: {sante: 0.6, etat_missions: 0.4, collectivites: 0.3, autres: 0.3, investissement: 0.0, defense_ue: 0.0}
     unite: sans_unite
     statut: HYPOTHESE
-    source: "Encadrement : rémunérations dans la dépense de chaque bloc. Santé : personnel des établissements (≈ 2/3 de leurs charges) et honoraires de ville, qui suivent les revenus ; État : titre 2 hors pensions ≈ 40 % des missions ; collectivités : frais de personnel ≈ 26 % de leurs dépenses (DGCL, finances locales) ; investissement et défense programmés en euros (loi de programmation militaire, puis cible en part du PIB du statu quo)"
-    note: "À sourcer ligne par ligne (chantier 1.2). Une part plus haute est prudente : plus de la croissance repart en dépenses."
+    source: "Encadrement : rémunérations dans la dépense de chaque bloc. Santé : personnel des établissements (≈ 2/3 de leurs charges) et honoraires de ville, qui suivent les revenus ; État : titre 2 hors pensions ≈ 40 % des missions ; collectivités : frais de personnel 76,4 Md€ sur 206,7 Md€ de dépenses de fonctionnement des budgets principaux en 2024, 37 % du fonctionnement, ≈ 26 à 28 % avec l'investissement (DGCL, BIS n° 211, 2026) ; État : masse salariale hors pensions ≈ 106 à 109 Md€ en 2025-2026 (Sénat, rapport général sur le PLF 2025 ; avis n° 145 sur le PLF 2026) ; investissement et défense programmés en euros (loi de programmation militaire, puis cible en part du PIB du statu quo)"
+    note: "À sourcer ligne par ligne (chantier 1.2) ; collectivités et État encadrés le 29/11/2026 (le rapport au périmètre exact des blocs du moteur reste à faire). Une part plus haute est prudente : plus de la croissance repart en dépenses."
   passage:
     valeur: {crise: 1.0, prudent: 1.0, median: 0.75, optimiste: 0.5}
     unite: sans_unite

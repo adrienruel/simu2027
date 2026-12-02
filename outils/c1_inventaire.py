@@ -1,7 +1,7 @@
 """Phase C1 de la roadmap (13/11/2026) : hypothèses sans source, classées par poids sur le déficit de 2037.
 
 Pour chaque paramètre au statut HYPOTHESE sans champ « source » : +10 % (sous-champ par sous-champ, comme
-moteur/sensibilite.py), écart de déficit (points de PIB) en 2037 et 2050 au prudent, sans règle de trajectoire.
+moteur/sensibilite.py), écart de déficit (points de PIB) en 2037 et 2050 au médian (noyau.SCENARIO_REFERENCE), sans règle de trajectoire.
 - paramètres communs : sur le statu quo ;
 - paramètres d'un programme : sur ce programme.
 
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 from moteur import noyau
-from moteur.parametres import ErreurParametre, Parametres
+from moteur.parametres import Parametres
 from moteur.sensibilite import _cibles, _numerique, _variante
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -25,7 +25,7 @@ def _deficit(p: Parametres, programme: str | None, q: Parametres | None = None) 
     prog = noyau.charger(programme) if programme else None
     if q is not None:
         prog.pt = q
-    r = noyau.simuler(p, prog, scenarios=("prudent",), contrefactuel=False)["prudent"]
+    r = noyau.simuler(p, prog, scenarios=(noyau.SCENARIO_REFERENCE,), contrefactuel=False)[noyau.SCENARIO_REFERENCE]
     return {t: r[t]["deficit"] for t in (2037, 2050)}
 
 
@@ -38,22 +38,15 @@ def _est_une_date(valeur, chemin: tuple) -> bool:
         isinstance(v, int) and 1990 <= v <= 2100)
 
 
-def _sans_clause(p: Parametres) -> Parametres:
-    try:
-        return p.avec({"clause.active": False})
-    except ErreurParametre:  # pas de règle de trajectoire dans ces paramètres
-        return p
-
-
 def inventaire(programme: str | None, statut: str = "HYPOTHESE") -> list[dict]:
     """statut="HYPOTHESE" : hypothèses sans source (phase C1) ; statut="SOURCE" : paramètres sourcés, pour classer
     ceux dont la source doit être vérifiable en premier (phase 3.4, outils/sources_poids.py)."""
     a_part = programme is not None and hasattr(noyau.charger(programme), "pt")
     if a_part:  # le moteur tourne sur les paramètres communs, le programme lit les siens (pt)
-        p, q = _sans_clause(Parametres()), Parametres(programme=programme)
+        p, q = Parametres(), Parametres(programme=programme)
     else:
         # paramètres communs seuls
-        p, q = _sans_clause(Parametres(programme=programme)), None
+        p, q = Parametres(programme=programme), None
     base = _deficit(p, programme, q)
     cibles = q if a_part else p
     out = []

@@ -377,12 +377,12 @@ philippe_mesures:
     note: "Fonds hors administrations publiques, comme le fonds du programme d'Adrien (même règle pour tous). Les 65 ans et les 45 annuités restent comptés à part : le solde montre si le travail plus long compense."
   allocation_unique:
     valeur: {id: PHI-SOC-01, instrument: transferts_actifs, libelle: "Allocation familiale unique de 350 € par mois dès le premier enfant, dégressive avec le revenu", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2029,
-             montant: {crise: 9.0, prudent: 7.0, median: 5.0, optimiste: 3.0}}
+             montant: {crise: 13.93, prudent: 10.84, median: 7.74, optimiste: 4.64}}
     unite: md_eur
     annee_euros: 2026
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Site (page Famille, 12/11/2026) : 350 € par mois dès le premier enfant, pour les plus modestes, dégressive avec le revenu, en remplacement d'aides « trop éparpillées » non nommées ; aucun coût ni coût constant (décision d'Adrien du 12/11/2026 : suivre la page). Encadrement : allocations familiales ≈ 13,4 Md€ en 2024, versées à partir du deuxième enfant (Cnaf, Analyses statistiques n° 7, 2026) ; ≈ 8 millions de familles avec un enfant mineur, dont 45 % avec un seul enfant (Cnaf, 2022) ; lecture par famille : ≈ 3,6 millions de familles à un enfant × 70 à 170 € par mois en moyenne (dégressivité), moins les pertes des familles nombreuses aisées"
-    note: "Lecture par famille, la moins coûteuse ; par enfant, le coût dépasserait 15 Md€."
+    note: "Lecture par famille, la moins coûteuse ; par enfant, le coût dépasserait 15 Md€. Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 7.74 (avant 5.0), autres scénarios à la même proportion."
   # ---- Ajouts du 12/11/2026 : programme mis à jour sur le site (15 pages thématiques) ----
   heures_sup_csg:
     valeur: {id: PHI-EMP-06, instrument: travail, libelle: "Heures au-delà de 35 h exonérées de tous impôts et cotisations du salarié (CSG-CRDS et plafond de 7 500 € compris)", poste: recettes, moteur: pib, debut: 2028, plein: 2029,
@@ -510,4 +510,4 @@ philippe_canaux:
     valeur: {budget_md: {crise: 0.5, prudent: 0.4, median: 0.3, optimiste: 0.2}}
     unite: sans_unite
     statut: HYPOTHESE
-    note: "Rattrapage de l'adoption de l'IA par les entreprises. Mesure du programme : PHI-NUM-01 (infrastructure d'IA souveraine, calcul doublé en cinq ans). Barème commun (12/11/2026, décision d'Adrien : canaux ouverts à tous) : même valeur que pour Écologie de droite dès qu'une mesure du programme porte sur le même objet, quelle que soit son ampleur. À affiner mesure par mesure. Phase B6 (12/11/2026, nuit) : effet proportionnel au budget engagé (adoption_ia.budget) ; budget lu : PHI-NUM-01, infrastructure d'IA souveraine (philippe_mesures, investissement)."
+    note: "Rattrapage de l'adoption de l'IA par les entreprises. Mesure du programme : PHI-NUM-01 (infrastructure d'IA souveraine, calcul doublé en cinq ans). Barème commun (12/11/2026, décision d'Adrien : canaux ouverts à tous) : même valeur pour tout programme dont une mesure porte sur le même objet, quelle que soit son ampleur. À affiner mesure par mesure. Phase B6 (12/11/2026, nuit) : effet proportionnel au budget engagé (adoption_ia.budget) ; budget lu : PHI-NUM-01, infrastructure d'IA souveraine (philippe_mesures, investissement)."

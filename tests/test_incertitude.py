@@ -123,3 +123,36 @@ def test_correlation_historique_taux_productivite():
     from outils.correlations_historiques import correlations
     c = correlations()["taux_reel_productivite"]
     assert c["glissant_5_ans"] > 0.7 and c["glissant_5_ans_hors_tendance"] > 0.2 and c["annuel_hors_2020_2021"] > 0.3
+
+
+def test_rangs_ex_aequo_au_rang_moyen():
+    assert inc._rangs([3.0, 1.0, 2.0]) == [2.0, 0.0, 1.0]
+    assert inc._rangs([1.0, 2.0, 2.0, 0.0]) == [1.0, 2.5, 2.5, 0.0]
+    assert inc._rangs([5.0, 5.0, 5.0]) == [1.0, 1.0, 1.0]
+
+
+def test_reprise_refusee_si_le_modele_a_change(tmp_path, monkeypatch):
+    """Les tirages déjà écrits ne sont repris que s'ils viennent du même état du modèle (02/12/2026)."""
+    monkeypatch.setattr(inc, "SORTIE", tmp_path / "incertitude.json")
+    calcules = []
+
+    def faux_tirage(i, graine, rho, noms, base, propres, listes):
+        calcules.append(i)
+        return {"statu_quo": {t: {g: float(i) for g in inc.GRANDEURS} for t in inc.ANNEES_CLES}}
+
+    monkeypatch.setattr(inc, "un_tirage", faux_tirage)
+    etat = {"calcul": "a"}
+    monkeypatch.setattr(inc, "signature", lambda noms, graine, rho: {"graine": graine, "rho": rho, **etat})
+    inc.simuler(3, rho=0.0, noms=[])
+    assert calcules == [0, 1, 2]
+    calcules.clear()
+    inc.simuler(5, rho=0.0, noms=[])          # même état : seuls les tirages manquants sont calculés
+    assert calcules == [3, 4]
+    calcules.clear()
+    etat["calcul"] = "b"                       # paramètres ou code changés : tout est recalculé
+    inc.simuler(5, rho=0.0, noms=[])
+    assert calcules == [0, 1, 2, 3, 4]
+    calcules.clear()
+    inc.fichier_signature(0.0, 2029).unlink()  # fichier sans signature (antérieur au 02/12/2026) : recalcul
+    inc.simuler(5, rho=0.0, noms=[])
+    assert calcules == [0, 1, 2, 3, 4]

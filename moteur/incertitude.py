@@ -257,7 +257,7 @@ def un_tirage(i: int, graine: int, rho: float, noms: list[str], base: Parametres
 
 
 # programmes publiés qui proposent un fonds de capitalisation (outils/variante_fonds_apu.PROGRAMMES)
-FONDS = ("philippe", "retailleau", "bertrand", "zemmour", "le_pen")
+FONDS = ("philippe", "retailleau", "zemmour", "le_pen")  # Bertrand retiré le 28/11/2026
 SUFFIXE_FONDS = "@fonds_apu"
 
 
@@ -269,10 +269,18 @@ def _quantile(xs: list[float], q: float) -> float:
 
 
 def _rangs(xs: list[float]) -> list[float]:
+    """Rangs pour la corrélation de Spearman : les ex æquo reçoivent leur rang moyen (02/12/2026 ; avant, chacun
+    recevait un rang différent selon l'ordre du tri)."""
     ordre = sorted(range(len(xs)), key=lambda k: xs[k])
     r = [0.0] * len(xs)
-    for pos, k in enumerate(ordre):
-        r[k] = pos
+    i = 0
+    while i < len(ordre):
+        j = i
+        while j + 1 < len(ordre) and xs[ordre[j + 1]] == xs[ordre[i]]:
+            j += 1
+        for pos in range(i, j + 1):
+            r[ordre[pos]] = (i + j) / 2
+        i = j + 1
     return r
 
 
@@ -361,6 +369,15 @@ def simuler(n: int = 200, graine: int = 2029, rho: float | None = None, noms: li
     # tirages écrits au fil de l'eau (reprise possible après une interruption) : une ligne JSON par tirage
     fichier = fichier_tirages(rho, graine)
     faits = {}
+    # reprise seulement si les tirages déjà écrits viennent du même état du modèle (02/12/2026) : mêmes paramètres,
+    # même code, mêmes programmes, même graine et même rho. Sinon (ou sans signature) on repart de zéro.
+    sig = signature(noms, graine, rho)
+    fsig = fichier_signature(rho, graine)
+    if fichier.exists() and not (fsig.exists() and json.loads(fsig.read_text(encoding="utf-8")) == sig):
+        if journal:
+            journal(f"{fichier.name} : tirages d'un autre état du modèle (ou sans signature), recalcul complet")
+        fichier.unlink()
+    fsig.write_text(json.dumps(sig, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     if fichier.exists():
         for ligne in fichier.read_text(encoding="utf-8").splitlines():
             if ligne.strip():
@@ -398,6 +415,16 @@ def fichier_tirages(rho: float, graine: int) -> Path:
     return SORTIE.with_name(f"incertitude_tirages_rho{rho:g}_graine{graine}.jsonl")
 
 
+def fichier_signature(rho: float, graine: int) -> Path:
+    """État du modèle qui a produit le fichier de tirages (`signature`), à côté de lui."""
+    return SORTIE.with_name(f"incertitude_tirages_rho{rho:g}_graine{graine}.signature.json")
+
+
+def signature(noms: list[str], graine: int, rho: float) -> dict:
+    from outils import trace
+    return {"graine": graine, "rho": rho, "programmes": sorted(noms), "calcul": trace.empreinte_calcul(noms)}
+
+
 def _cles_int(d: dict) -> dict:
     """Années relues en JSON : clés texte → entiers."""
     return {k: ({int(t): x for t, x in v.items()} if isinstance(v, dict) and k not in ("erreurs",) else v)
@@ -413,5 +440,6 @@ if __name__ == "__main__":
         f.parent.mkdir(exist_ok=True)
         f.write_text(json.dumps(r, ensure_ascii=False), encoding="utf-8")
         from outils import trace
-        trace.enregistrer([f, fichier_tirages(rho, 2029)], script="moteur.incertitude")
+        trace.enregistrer([f, fichier_tirages(rho, 2029), fichier_signature(rho, 2029)],
+                          script="moteur.incertitude")
         print(f"Écrit : {f}")

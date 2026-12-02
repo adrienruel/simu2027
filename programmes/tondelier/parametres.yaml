@@ -159,12 +159,12 @@ tondelier_mesures:
     source: "Encadrement : contribution exceptionnelle sur les hauts revenus (3 à 4 % au-delà de 250 000 €) ≈ 1,3 Md€ ; 15 points de plus sur la même assiette ≈ 3,5 Md€ en statique ; élasticité du revenu imposable des très hauts revenus 0,5 à 0,8 en prudent"
   ir_tranches_basses:
     valeur: {id: REC-11, instrument: travail, incidence: "openfisca:ir_tranche_11_a_9", libelle: "Impôt sur le revenu : tranche à 11 % ramenée à 9 % (arbitrage)", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
-             montant: {crise: -9.3, prudent: -9.3, median: -9.3, optimiste: -9.3}}
+             montant: {crise: -8.77, prudent: -8.77, median: -8.77, optimiste: -8.77}}
     unite: md_eur
     annee_euros: 2026
-    statut: HYPOTHESE
+    statut: DECISION
     source: "Réforme de 2020 : première tranche de 14 à 11 % (3 points), coût ≈ 5 Md€ avec un mécanisme limitant le gain des tranches supérieures (Public Sénat, juillet 2019, d’après Bercy) : 2 points ≈ 3,3 Md€ avec ce mécanisme (médian, optimiste), ≈ 4,5 Md€ sans (prudent, crise, une baisse d’impôt coûte plus en prudent). OpenFisca (personnes seules et couples, salariés seuls) donne 7,5 Md€ : il ignore la décote, les réductions et crédits d’impôt et les autres revenus, et ne sert qu’à répartir l’effet entre cellules (outils/openfisca_offre.py)"
-    note: "Montant recalé le 14/11/2026 sur la microsimulation (OpenFisca sur la population synthétique, effet statique, outils/openfisca_mesures.py, DÉCISION d'Adrien) ; crise : 75 % pour les économies (transition, contentieux). Emplois : par le gain à travailler (micro, offre.micro_emploi) pour les transferts. Ancien montant : {crise: -4.5, prudent: -4.5, median: -3.3, optimiste: -3.3}. Lecture du programme (arbitrage) : la tranche à 11 % ramenée à 9 %, même lecture pour Bertrand et Tondelier."
+    note: "Montant recalé le 14/11/2026 sur la microsimulation (OpenFisca sur la population synthétique, effet statique, outils/openfisca_mesures.py, DÉCISION d'Adrien) ; crise : 75 % pour les économies (transition, contentieux). Emplois : par le gain à travailler (micro, offre.micro_emploi) pour les transferts. Ancien montant : {crise: -4.5, prudent: -4.5, median: -3.3, optimiste: -3.3}. Lecture du programme (arbitrage) : la tranche à 11 % ramenée à 9 %, même lecture pour Bertrand et Tondelier. Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian -8.77 (avant -9.3), autres scénarios à la même proportion."
   abattement_retraites:
     valeur: {id: REC-13, libelle: "Fin de l'abattement de 10 % des retraités", poste: recettes, moteur: pensions, debut: 2028, plein: 2028,
              montant: {crise: 5.5, prudent: 5.5, median: 5.8, optimiste: 5.8}}
@@ -355,17 +355,19 @@ tondelier_mesures:
     source: "Programme, p. 119 ; aides personnelles au logement 16,7 Md€ (statu_quo.aides_logement)"
   allocations_familiales:
     valeur: {id: PRE-12, instrument: transferts_actifs, libelle: "Allocations familiales dès le premier enfant", poste: famille, moteur: bloc:famille, debut: 2028, plein: 2028,
-             montant: {crise: 2.8, prudent: 2.8, median: 2.8, optimiste: 2.8}}
+             montant: {crise: 2.97, prudent: 2.97, median: 2.97, optimiste: 2.97}}
     unite: md_eur
     annee_euros: 2026
-    statut: HYPOTHESE
+    statut: DECISION
+    note: "Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 2.97 (avant 2.8), autres scénarios à la même proportion."
     source: "Arbitrage : chaque enfant reçoit la moitié du montant de deux enfants (≈ 75 € par mois) ; ≈ 3,3 millions de familles d'un seul enfant de moins de 20 ans (Insee) ; modulation selon les revenus gardée (−10 %)"
   aah:
     valeur: {id: PRE-13, libelle: "AAH +250 € par mois", poste: aah_invalidite, moteur: bloc:aah_invalidite, debut: 2028, plein: 2028,
-             montant: {crise: 4.4, prudent: 4.4, median: 4.4, optimiste: 4.4}}
+             montant: {crise: 3.78, prudent: 3.78, median: 3.78, optimiste: 3.78}}
     unite: md_eur
     annee_euros: 2026
-    statut: HYPOTHESE
+    statut: DECISION
+    note: "Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 3.78 (avant 4.4), autres scénarios à la même proportion."
     source: "≈ 1,37 million d'allocataires (DREES, 2025) × 250 € × 12 = 4,1 Md€ ; plafond de ressources relevé d'autant : +5 % d'allocataires"
   conges_naissance:
     valeur: {id: PRE-14, enfants: conge, libelle: "Congé d'accueil de 16 semaines à 100 % pour les deux parents ; congé de naissance à 80 % et 3 mois", poste: famille, moteur: bloc:famille, debut: 2028, plein: 2029,
@@ -434,7 +436,7 @@ tondelier_mesures:
 
   # ---------------------------------------------------------------- retraites (hors âge, calculé)
   minimum_vieillesse:
-    valeur: {id: RET-03, libelle: "ASPA et minimum contributif portés au seuil de pauvreté", poste: retraites, moteur: bloc:retraites, debut: 2028, plein: 2032,
+    valeur: {id: RET-03, hors_prelevements: true, libelle: "ASPA et minimum contributif portés au seuil de pauvreté", poste: retraites, moteur: bloc:retraites, debut: 2028, plein: 2032,
              montant: {crise: 3.5, prudent: 3.5, median: 3.5, optimiste: 3.5}}
     unite: md_eur
     annee_euros: 2026
@@ -449,11 +451,11 @@ tondelier_mesures:
     note: "Programme p. 117 (« Réintroduire les 4 critères ... supprimés en 2017 » : charges lourdes, postures pénibles, vibrations, agents chimiques). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Coût = départs anticipés supplémentaires ; montée en charge lente car les droits s'acquièrent au fil des carrières."
   sous_indexation:
     valeur: {id: RET-04, libelle: "Hautes pensions sous-indexées (inflation − 0,5 point au-dessus de 2 000 €, 2028-2032)", poste: retraites, moteur: decroit_4, debut: 2028, plein: 2032,
-             montant: {crise: -3.5, prudent: -3.5, median: -3.5, optimiste: -3.5}}
+             montant: {crise: -7.0, prudent: -7.0, median: -7.0, optimiste: -7.0}}
     unite: md_eur
     annee_euros: 2026
     statut: DECISION
-    source: "Arbitrage (le programme ne donne ni seuil ni taux) : pensions au-dessus de 2 000 € ≈ 150 Md€ (DREES), 0,5 point par an pendant cinq ans"
+    source: "Arbitrage (le programme ne donne ni seuil ni taux) : 0,5 point par an pendant cinq ans (−2,5 % de niveau) sur les pensions des retraités au-delà de 2 000 € brut, 65 % de la masse des pensions (DÉCISION d'Adrien du 28/11/2026, contrôle micro/macro : 71 % dans la population synthétique, qui a un peu trop de hautes pensions ; Drees, Les retraités et les retraites 2025, fiche 5 : 8 % au-delà de 3 000 € de droit direct fin 2020) : 0,65 × 428 Md€ (pensions du statu quo en 2029) × 2,5 % ≈ 7,0 Md€. Avant le 28/11 : 150 Md€ (≈ 35 %), 3,5 Md€"
     note: "L'économie s'éteint ensuite au rythme des décès de ces retraités (−4 % par an)."
   retraites_agricoles:
     valeur: {id: RET-05, libelle: "Retraites agricoles et droits familiaux améliorés", poste: retraites, moteur: bloc:retraites, debut: 2028, plein: 2030,
@@ -803,8 +805,8 @@ tondelier_ecologie:
 
 # --- Effets des mesures sur l'emploi et le chômage (05/11/2026) ------------------------------------------------------
 # Question d'Adrien : « les écolos proposent des choses pour baisser le chômage (garantie d'emploi, réduction du temps
-# de travail) : sont-elles intégrées ? » Leur coût l'était, pas leur effet sur l'emploi. Même règle que le moteur
-# d'Écologie de droite : un emploi n'est compté qu'une fois ; ce qu'il rapporte ou coûte passe au solde.
+# de travail) : sont-elles intégrées ? » Leur coût l'était, pas leur effet sur l'emploi. Règle : un emploi n'est
+# compté qu'une fois ; ce qu'il rapporte ou coûte passe au solde.
 tondelier_emploi:
   postes:
     valeur: {sante_scolaire: 0.8, hopital: 1.0, grand_age: 1.0, classes: 1.0, aesh: 0.5, justice: 1.0, autres_postes: 1.0, voie_pro: 0.7, trente_deux_heures: 1.0}

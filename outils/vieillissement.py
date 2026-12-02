@@ -48,7 +48,7 @@ def _hors_menage(p, a):
 AGES_SENIORS = (60, 69)  # âges où l'âge de départ change le statut (âge légal et taux plein entre 60 et 67 ans)
 
 
-def ecart_seniors(prog, p: Parametres, s: str = "prudent") -> dict[int, dict[str, float]] | None:
+def ecart_seniors(prog, p: Parametres, s: str = "median") -> dict[int, dict[str, float]] | None:
     """Écart du programme à l'âge de départ du statu quo, année par année (phase O, 19/11/2026) : retraités en moins
     (toutes les personnes pas encore retraitées, comme les pensions en moins du moteur) et personnes en emploi en plus
     parmi elles (offre.seniors, même calcul que le moteur). None si le programme ne change pas l'âge de départ.
@@ -66,7 +66,7 @@ def ecart_seniors(prog, p: Parametres, s: str = "prudent") -> dict[int, dict[str
 
 
 def recaler(lignes: list[dict], prog, p: Parametres, annee: int, traj: dict, emploi_ref: float,
-            s: str = "prudent", seniors: dict[str, float] | None = None) -> list[dict]:
+            s: str = "median", seniors: dict[str, float] | None = None) -> list[dict]:
     """Lignes avec les poids recalés sur les marges du programme en `annee`.
 
     `seniors` ({"retraites", "emploi"}, personnes, ecart_seniors) : écart du programme à l'âge de départ du statu quo.
@@ -157,9 +157,9 @@ def main(noms):
         annees = (int(an),) if an else ANNEES
         prefixe = arg.replace(":", "_")
         prog = noyau.charger(nom)
-        res = sq.simuler(p) if nom == "statu_quo" else noyau.simuler(p, prog, scenarios=("prudent",))
-        traj = res["prudent"]
-        emploi_ref = sq.simuler(p)["prudent"][2029]["emploi"]
+        res = sq.simuler(p) if nom == "statu_quo" else noyau.simuler(p, prog, scenarios=(noyau.SCENARIO_REFERENCE,))
+        traj = res[noyau.SCENARIO_REFERENCE]
+        emploi_ref = sq.simuler(p)[noyau.SCENARIO_REFERENCE][2029]["emploi"]
         ec_sen = None if nom == "statu_quo" else ecart_seniors(prog, p)
         ops = [o for spec in specs.get(nom, {}).values() for o in spec["operations"]]
         out, dec, rec = [], [], []

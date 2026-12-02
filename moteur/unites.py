@@ -2,7 +2,7 @@
 
 Règle (Refonte, §5) : chaque montant d'entrée porte son année ; la conversion se fait
 une seule fois, ici. Un montant converti est marqué pour qu'une seconde conversion
-lève une erreur (cause de trois doubles conversions trouvées dans la v235).
+lève une erreur.
 """
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ class Montant:
 def facteur(p: Parametres, de: int, nature: str) -> float:
     """Facteur de passage en euros de 2026 selon la nature du montant.
 
-    nature : « recettes » (coefficient global du classeur), « salaire_prive »,
+    nature : « recettes » (coefficient global), « salaire_prive »,
     « salaire_public ».
     """
     cible = p.val("unites.annee_modele")

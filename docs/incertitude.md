@@ -98,7 +98,6 @@ types du hasard (0,12 pour 600 tirages). L'anomalie du rendement de la recherche
 disparaît : c'était le hasard.
 
 - Statu quo : `macro.ia_productivite` (−0,81); `macro.tendance` (−0,42); `macro.prime_dette` (−0,18); `inflation.long_terme` (+0,13)
-- Écologie de droite : `offre.elasticite_cout_travail` (−0,68); `macro.ia_productivite` (−0,40); `macro.baisse_spread` (−0,33); `offre.travail_part_pib` (+0,22); `macro.multiplicateur` (−0,21); `seniors.devenir` (−0,19); `logement_offre.bareme/logements` (−0,18); `macro.semi_elasticite_transfert` (−0,17); `hauts_revenus.elasticite_revenu` (−0,14)
 - Retailleau (Les Républicains) : `macro.ia_productivite` (−0,76); `macro.tendance` (−0,37); `logement_offre.bareme/logements` (−0,14); `macro.prime_dette` (−0,14); `inflation.long_terme` (+0,13); `hauts_revenus.regle_nordique` (−0,12)
 - Philippe (Horizons) : `macro.ia_productivite` (−0,69); `macro.tendance` (−0,38); `philippe_mesures.aides_entreprises_capital/montant` (−0,24); `enveloppe_economies.domaines/prestations/capacite` (−0,23); `macro.prime_dette` (−0,16); `philippe_mesures.capitalisation_collective/montant` (−0,15); `philippe_mesures.retraites_contribution/montant` (−0,14)
 - Tondelier (Les Écologistes) : `macro.ia_productivite` (−0,68); `macro.tendance` (−0,39); `tondelier_mesures.successions/montant` (−0,25); `tondelier_mesures.zucman/montant` (−0,25); `emploi_public.eviction_privee` (−0,19); `fraude.bareme/rendement_marginal` (−0,15); `tondelier_mesures.is_minimal/montant` (−0,14)
@@ -106,8 +105,7 @@ disparaît : c'était le hasard.
 - Roussel (Parti communiste français) : `roussel_mesures.nationalisations/montant` (−0,62); `macro.prime_dette` (−0,48); `macro.ia_productivite` (−0,26); `roussel_temps_travail.trente_deux_heures/gain_productivite` (−0,24); `capacite.effet_au_dela` (−0,19); `roussel_temps_travail.trente_deux_heures/part_embauches` (−0,19); `emploi_public.eviction_privee` (−0,16); `roussel_mesures.carburants/montant` (−0,15); `roussel_mesures.zucman/montant` (−0,15)
 
 Partout, l'apport de l'IA à la productivité et la tendance de productivité dominent ; la prime de risque sur la dette
-pèse le plus pour les programmes à fort déficit (Mélenchon, Roussel) ; l'élasticité de l'emploi au coût du travail pour
-Écologie de droite. Calcul du 16/11/2026 : ≈ 4,7 s par tirage, ≈ 47 min par borne.
+pèse le plus pour les programmes à fort déficit (Mélenchon, Roussel). Calcul du 16/11/2026 : ≈ 4,7 s par tirage, ≈ 47 min par borne.
 
 ## Limites
 
