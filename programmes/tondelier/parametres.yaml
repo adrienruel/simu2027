@@ -141,7 +141,7 @@ tondelier_mesures:
     source: "Encadrement : ISF 2017 ≈ 4,2 Md€, IFI ≈ 2,2 Md€ (DGFiP) ; barème de l'ISF 2017 (0,5 à 1,5 %, seuil 1,3 M€, dossier de presse p. 5)"
     note: "Gain net sur l'IFI ; composante climatique neutre en recette (modulation du barème)."
   successions:
-    valeur: {id: REC-04/05/06/07, instrument: successions, libelle: "Successions : +10 % au-delà de 4 M€, +10 % au-delà de 13 M€, Dutreil, assurance-vie, plus-values latentes", poste: recettes, moteur: successions, debut: 2028, plein: 2029,
+    valeur: {id: REC-04/05/06/07, annonce: {md: 15, annee: 2032, source: "Dossier de presse, p. 6 : ≈ 15 Md€ en régime de croisière"}, instrument: successions, libelle: "Successions : +10 % au-delà de 4 M€, +10 % au-delà de 13 M€, Dutreil, assurance-vie, plus-values latentes", poste: recettes, moteur: successions, debut: 2028, plein: 2029,
              montant: {crise: 3.0, prudent: 4.0, median: 7.0, optimiste: 10.0}}
     unite: md_eur
     annee_euros: 2026

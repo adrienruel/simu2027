@@ -60,6 +60,10 @@
   .cp tr.choisi td { background: color-mix(in srgb, var(--color-fg) 5%, transparent); }
   .cp td.bon { color: var(--color-ok); }
   .cp td.mauvais { color: var(--color-bad); }
+  .cp .alerte { font-weight: var(--cds-font-weight-medium); margin-right: .35em; cursor: help; white-space: nowrap; }
+  .cp .alerte.surestime { color: var(--color-warn, #b7791f); }
+  .cp .alerte.tres_surestime { color: var(--color-bad); }
+  .cp .leg-alerte { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
   .cp td.hors { color: var(--color-fg-muted); font-style: italic; }
   .cp .incl td:last-child, .cp .incl th:last-child { text-align: left; white-space: normal; min-width: 18rem; }
   .cp .limites summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
@@ -442,7 +446,9 @@
       <div class="barre">
         <label class="champ" for="f-cherche"><span>Chercher</span><input id="f-cherche" class="f-cherche" type="search" placeholder="retraites, SMIC, CSG…"></label>
         <label class="champ" for="f-groupe"><span>Poste</span><select id="f-groupe" class="dash-select" data-draw="f_groupe" data-source="ecarts"></select></label>
+        <label class="champ" for="f-alerte"><span>Chiffrage annoncé</span><select id="f-alerte" class="dash-select f-alerte"><option value="">Toutes les mesures</option><option value="alerte">Surestimé ou très surestimé</option><option value="tres_surestime">Très surestimé</option></select></label>
       </div>
+      <p class="note leg-alerte"><span><span class="alerte surestime">&#9888;&#xFE0E;</span>chiffrage annoncé surestimé : l'effet annoncé par le candidat vaut au moins 1,5 fois l'estimation du modèle (scénario médian)</span><span><span class="alerte tres_surestime">&#9888;&#xFE0E;</span>très surestimé : au moins 3 fois, ou effet nul ou de sens contraire selon le modèle</span><span>Seules les économies et recettes dont le candidat donne le montant sont comparées ; survolez le signe pour les chiffres.</span></p>
       <div class="scroll">
         <table class="mes" data-source="mesures" data-row-key="cle">
           <thead><tr><th data-field="mesure">Mesure</th><th data-field="groupe">Poste</th><th data-field="nature">Nature</th><th data-field="md">Md€</th><th data-field="part_pib">Points de PIB</th></tr></thead>

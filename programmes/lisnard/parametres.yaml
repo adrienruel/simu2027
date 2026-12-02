@@ -202,7 +202,7 @@ lisnard_mesures:
     source: "Encadrement : condition de cinq ans de la loi immigration de 2024 (censurée) ≈ 1 à 2 Md€ ; même chiffrage que retailleau_mesures.prestations_residence, plus ≈ 0,1 à 0,4 Md€ de prestations exportées"
     note: "DÉCISION d'Adrien du 29/11/2026 : même calage que RET-IMM-03 (étude d'impact : 0,5 / 1,0 / 1,5 / 2,0 Md€), plus les prestations exportées (0,05 / 0,1 / 0,25 / 0,4) ; avant 3,3 au médian."
   ame:
-    valeur: {id: LIS-IMM-03, libelle: "AME remplacée par une aide médicale d'urgence", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
+    valeur: {id: LIS-IMM-03, annonce: {md: -0.75, annee: 2032, source: "Le livre noir (22/04/2026), p. 9 : 600 à 900 M€"}, libelle: "AME remplacée par une aide médicale d'urgence", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
              montant: {crise: -0.2, prudent: -0.4, median: -0.6, optimiste: -0.8}}
     unite: md_eur
     annee_euros: 2026

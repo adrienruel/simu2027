@@ -7,7 +7,8 @@ ici.
 - comparaison_trajectoire.csv : déficit, dette, solde primaire, intérêts, recettes, dépenses primaires… par
   programme, scénario et année ;
 - comparaison_ecarts.csv : écart avec le statu quo par grand poste (+ = améliore le solde), Md€ de 2026 et % du PIB ;
-- comparaison_mesures.csv : chaque mesure, à quelques années (même signe) ;
+- comparaison_mesures.csv : chaque mesure, à quelques années (même signe), avec l'alerte de chiffrage annoncé surestimé
+  (moteur/alertes.py) ;
 - comparaison_annonces.csv : montants annoncés par les candidats (programmes/annonces.yaml, jamais repris) et ce que
   le modèle retient en 2032, par scénario.
 """
@@ -18,7 +19,7 @@ import csv
 import yaml
 
 from moteur import annonces as annonces_mod
-from moteur import decomposition, migrations, noyau
+from moteur import alertes, decomposition, migrations, noyau
 from moteur import statu_quo as sq
 from moteur.parametres import RACINE, Parametres
 
@@ -120,6 +121,7 @@ def main() -> None:
         res = base if nom == "statu_quo" else noyau.simuler(p, prog)
         res_r = base_r if nom == "statu_quo" else noyau.simuler(p_r, prog)
         tout = prog.mesures(p)
+        alertes_prog = {} if nom == "statu_quo" else alertes.par_mesure(p, prog)
         if nom != "statu_quo" and any(x["programme"] == nom for x in liste_annonces):
             var = noyau.charger(nom)
             var.variante_annonces = True
@@ -215,9 +217,13 @@ def main() -> None:
                     continue
                 for t in ANNEES_MESURES:
                     val = signe(m) * m.valeurs.get(t, 0.0)
+                    al = alertes_prog.get(m.nom, {})
                     mesures.append({"cle": f"{lib}|{SCENARIOS[s]}|{t}|{i}", "programme": lib, "scenario": SCENARIOS[s], "annee": t, "groupe": groupe(m),
                                     "mesure": m.nom, "nature": m.nature, "md": round(val, 2),
-                                    "part_pib": round(val / v[t]["pib"] * 100, 3)})
+                                    "part_pib": round(val / v[t]["pib"] * 100, 3),
+                                    # chiffrage annoncé surestimé (moteur/alertes.py, 02/12/2026) : indicateur seulement
+                                    "alerte": al.get("alerte", ""), "annonce_md": al.get("annonce_md", ""),
+                                    "estime_md": al.get("estime_md", "")})
         ecologie.extend(lignes_ecologie(p, lib, None if nom == "statu_quo" else prog))
         if nom != "statu_quo":
             for s_, liste in tout.items():

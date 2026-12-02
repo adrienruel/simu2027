@@ -1498,3 +1498,11 @@ Roadmap : `claude/Roadmap_simulation_globale_2026-11-20.md` (projet). Point de d
 - **Mesures revues** : « 100 % Rénov' » devient une économie (prêt à la place de MaPrimeRénov'), composante carbone retirée (limitée à 2027 dans le document), successions (immobilier jusqu'à 300 000 €), Dutreil à part, prisons (30 000 places), TVA des produits essentiels.
 - **Résultat** (effet sur le solde en 2032, Md€) : prudent −76,1 (avant −67,7), médian −46,2 (−50,6), optimiste −6,9 (−27,0). Le document affiche +140 Md€ nets en 2031.
 - **Lectures à arbitrer** : priorité nationale, AAH (seuil de 50 ou 60 %), EDF, autoroutes, composante carbone, « 100 % Rénov' », mesures du PLF 2027 rejetées, mesures du programme absentes du document. Sorties non régénérées (après arbitrage).
+
+## 02/12/2026 — Chiffrages annoncés surestimés signalés dans le comparateur (tous les programmes)
+
+- Demande d'Adrien : marquer les mesures dont le chiffrage annoncé est surestimé (orange) ou très surestimé (rouge).
+- **Donnée** : champ `annonce` ({md, annee, source}) dans la valeur de 120 mesures dont le candidat donne le montant : Le Pen 75 (contre-budget, année de l'effet annoncé le plus fort), Zemmour 23 (plan Knafo et parti), Retailleau 5, Philippe 2, Attal, Glucksmann, Lisnard, Roussel, Tondelier 1 chacun ; Mélenchon et Arthaud n'en chiffrent aucune.
+- **Règle commune** (`alertes_annonces.seuils`, `moteur/alertes.py`, à valider) : économies et recettes seulement ; effet annoncé / effet estimé au médian, à plein effet ; surestimé ≥ 1,5, très surestimé ≥ 3 ou effet estimé nul ou contraire. Indicateur seulement : aucun chiffre ne change.
+- **Comparateur** : colonnes `alerte`, `annonce_md`, `estime_md` dans `comparaison_mesures.csv` ; signe ⚠ orange ou rouge avant la mesure, info-bulle avec les deux montants, légende, filtre « Chiffrage annoncé ».
+- Médian 2032 : Le Pen 26 très surestimées et 11 surestimées, Zemmour 5 et 15, Retailleau 4 surestimées, Philippe 2, Glucksmann et Tondelier 1, Roussel 1 très surestimée.

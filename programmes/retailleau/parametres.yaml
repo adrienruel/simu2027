@@ -173,7 +173,7 @@ retailleau_mesures:
     note: "Montant recalé le 14/11/2026 sur la microsimulation (OpenFisca sur la population synthétique, effet statique, outils/openfisca_mesures.py, DÉCISION d'Adrien) ; crise : 75 % pour les économies (transition, contentieux). Emplois : par le gain à travailler (micro, offre.micro_emploi) pour les transferts. Ancien montant : {crise: -0.5, prudent: -1.0, median: -1.5, optimiste: -2.0}."
     source: "Le travail gagnant (09/01/2026), p. 29 ; encadrement : ménages sans activité dont les aides cumulées dépassent ≈ 1 000 € : quelques centaines de milliers (familles nombreuses, aides au logement)"
   assurance_chomage:
-    valeur: {id: RET-EMP-03, instrument: transferts_actifs, libelle: "Assurance chômage resserrée (ruptures conventionnelles, dégressivité au-dessus de 3 000 €, fin au troisième refus) et règles de juin 2024", poste: chomage, moteur: "bloc:chomage", debut: 2028, plein: 2029,
+    valeur: {id: RET-EMP-03, annonce: {md: -8, annee: 2032, source: "Le travail gagnant (09/01/2026), p. 32 : 8 Md€ (plus 4 à 5 Md€ d'une seconde étape, non comptés ici)"}, instrument: transferts_actifs, libelle: "Assurance chômage resserrée (ruptures conventionnelles, dégressivité au-dessus de 3 000 €, fin au troisième refus) et règles de juin 2024", poste: chomage, moteur: "bloc:chomage", debut: 2028, plein: 2029,
              montant: {crise: -3.0, prudent: -4.5, median: -6.0, optimiste: -7.0}}
     unite: md_eur
     annee_euros: 2026
@@ -181,28 +181,28 @@ retailleau_mesures:
     source: "Le travail gagnant (09/01/2026), p. 32 ; encadrement : 8 Md€ plus 4 à 5 Md€ annoncés (non repris) ; règles de juin 2024 : 3,6 Md€ selon le gouvernement ; dégressivité de 2021 ≈ 0,4 Md€ ; ruptures conventionnelles ≈ 25 % des entrées (Unédic)"
     note: "Effet sur l'emploi : retailleau_chomage.reforme."
   ij_maladie:
-    valeur: {id: RET-SAN-01, libelle: "Arrêts maladie : jour de carence d'ordre public, réforme des indemnités journalières", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
+    valeur: {id: RET-SAN-01, annonce: {md: -4, annee: 2032, source: "Public Sénat (12/10/2026) : 4 Md€"}, libelle: "Arrêts maladie : jour de carence d'ordre public, réforme des indemnités journalières", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2029,
              montant: {crise: -1.0, prudent: -1.5, median: -2.0, optimiste: -2.5}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Public Sénat (12/10/2026) : 4 Md€ annoncés (non repris) ; encadrement : indemnités journalières maladie ≈ 11 Md€ ; jour de carence d'ordre public et plafond abaissé ≈ 1 à 1,5 Md€ (IGF-IGAS, 2024)"
   postes_etat:
-    valeur: {id: RET-TER-01, libelle: "400 000 départs de fonctionnaires non remplacés d'ici 2032 : État", poste: etat_missions, moteur: "bloc:autres", debut: 2028, plein: 2032, fp: true, postes: true,
+    valeur: {id: RET-TER-01, annonce: {md: -11.25, annee: 2032, source: "Public Sénat (12/10/2026) : 25 Md€ pour 400 000 postes (État 45 %)"}, libelle: "400 000 départs de fonctionnaires non remplacés d'ici 2032 : État", poste: etat_missions, moteur: "bloc:autres", debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -2.97, prudent: -4.95, median: -7.43, optimiste: -9.9}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Public Sénat (12/10/2026) : 400 000 postes (25 Md€ annoncés, non repris) ; réalisés (règle commune depuis la relecture neutre du 11/11/2026 : précédent de la RGPP, ≈ 150 000 postes de l'État en cinq ans, Cour des comptes 2012) : 120 000 (crise), 200 000 (prudent), 300 000 (médian), 400 000 (optimiste) ; 55 000 € par poste ; 45 % à l'État, 35 % dans les collectivités, 20 % dans les hôpitaux"
   postes_collectivites:
-    valeur: {id: RET-TER-01, libelle: "400 000 départs non remplacés : collectivités", poste: collectivites, moteur: pib, debut: 2028, plein: 2032, fp: true, postes: true,
+    valeur: {id: RET-TER-01, annonce: {md: -8.75, annee: 2032, source: "Idem (collectivités 35 %)"}, libelle: "400 000 départs non remplacés : collectivités", poste: collectivites, moteur: pib, debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -2.31, prudent: -3.85, median: -5.78, optimiste: -7.7}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Même encadrement (35 %)"
   postes_hopitaux:
-    valeur: {id: RET-TER-01, libelle: "400 000 départs non remplacés : hôpitaux", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2032, fp: true, postes: true,
+    valeur: {id: RET-TER-01, annonce: {md: -5, annee: 2032, source: "Idem (hôpitaux 20 %)"}, libelle: "400 000 départs non remplacés : hôpitaux", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -1.32, prudent: -2.2, median: -3.3, optimiste: -4.4}}
     unite: md_eur
     annee_euros: 2026

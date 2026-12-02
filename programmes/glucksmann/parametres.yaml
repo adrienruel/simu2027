@@ -72,7 +72,7 @@ glucksmann_service_civique:
 
 glucksmann_mesures:
   grosses_successions:
-    valeur: {id: GLU-FIS-01, instrument: successions, libelle: "Successions : taxation accrue des très gros héritages (au-delà de ≈ 2 M€ reçus)", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2029,
+    valeur: {id: GLU-FIS-01, annonce: {md: 15, annee: 2032, source: "Débat LCP du 05/10/2026 : ≈ 15 Md€"}, instrument: successions, libelle: "Successions : taxation accrue des très gros héritages (au-delà de ≈ 2 M€ reçus)", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2029,
              montant: {crise: 3, prudent: 4, median: 6, optimiste: 8}}
     unite: md_eur
     annee_euros: 2026

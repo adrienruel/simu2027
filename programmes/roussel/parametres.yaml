@@ -106,7 +106,7 @@ roussel_mesures:
     source: "Même source"
     note: "Même lecture que melenchon_mesures.ir_bas_revenus (11 → 9 %) : − 9,3 Md€ par OpenFisca (recalage du 15/11/2026 ; l'ancien − 3,5 / − 2,5 sous-estimait la mesure)."
   revenus_financiers:
-    valeur: {id: PCF-FIS-04, instrument: capital_entreprises, libelle: "Cotisations sur les revenus financiers et les dividendes ; contribution sur les revenus financiers des banques et assurances", poste: recettes, moteur: "pib", debut: 2028, plein: 2029,
+    valeur: {id: PCF-FIS-04, annonce: {md: 60, annee: 2032, source: "pcf.fr, « 10 propositions » : 60 Md€"}, instrument: capital_entreprises, libelle: "Cotisations sur les revenus financiers et les dividendes ; contribution sur les revenus financiers des banques et assurances", poste: recettes, moteur: "pib", debut: 2028, plein: 2029,
              montant: {crise: 1.0, prudent: 3.0, median: 6.0, optimiste: 10.0}}
     unite: md_eur
     annee_euros: 2026

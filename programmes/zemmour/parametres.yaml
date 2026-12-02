@@ -63,7 +63,7 @@ zemmour_mesures:
 
   # ---------------------------------------------------------------- préférence nationale et immigration
   preference_famille:
-    valeur: {id: ZEM-IMM-04, instrument: transferts_actifs, libelle: "Préférence nationale : allocations familiales réservées aux Français", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2029,
+    valeur: {id: ZEM-IMM-04, annonce: {md: -7.81, annee: 2032, source: "Parti : 15 à 20 Md€ pour toutes les prestations non contributives, réparti au prorata des trois lignes de préférence nationale"}, instrument: transferts_actifs, libelle: "Préférence nationale : allocations familiales réservées aux Français", poste: famille, moteur: "bloc:famille", debut: 2028, plein: 2029,
              montant: {crise: -1.35, prudent: -2.0, median: -2.9, optimiste: -3.6}}
     unite: md_eur
     annee_euros: 2026
@@ -71,14 +71,14 @@ zemmour_mesures:
     source: "Encadrement : étrangers ≈ 8 % de la population, ≈ 12 % des familles allocataires (CNAF) ; ressortissants européens ≈ 30 % des étrangers, protégés par le droit de l'Union (égalité de traitement) : ≈ 8 % du bloc famille en statique ≈ 2,9 Md€"
     note: "Économie annoncée par le parti (15 à 20 Md€ pour toutes les prestations non contributives) : NON SAISIE. Prudent : risque constitutionnel et conventionnel (Conseil constitutionnel, décision 2023-863 DC ; Cour européenne des droits de l'homme), naturalisations ; la mesure suppose un référendum."
   preference_logement:
-    valeur: {id: ZEM-IMM-04, instrument: transferts_actifs, libelle: "Préférence nationale : aides au logement réservées aux Français", poste: logement, moteur: "bloc:logement", debut: 2028, plein: 2029,
+    valeur: {id: ZEM-IMM-04, annonce: {md: -4.31, annee: 2032, source: "Idem"}, instrument: transferts_actifs, libelle: "Préférence nationale : aides au logement réservées aux Français", poste: logement, moteur: "bloc:logement", debut: 2028, plein: 2029,
              montant: {crise: -0.75, prudent: -1.1, median: -1.6, optimiste: -2.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : étrangers ≈ 17 % des ménages allocataires des aides au logement (CNAF) ; hors ressortissants européens ≈ 12 % du bloc ≈ 2 Md€ en statique"
   preference_pauvrete:
-    valeur: {id: ZEM-IMM-04, instrument: transferts_actifs, libelle: "Préférence nationale : RSA et prime d'activité réservés aux Français", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2029,
+    valeur: {id: ZEM-IMM-04, annonce: {md: -5.38, annee: 2032, source: "Idem"}, instrument: transferts_actifs, libelle: "Préférence nationale : RSA et prime d'activité réservés aux Français", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2029,
              montant: {crise: -0.9, prudent: -1.4, median: -2.0, optimiste: -2.4}}
     unite: md_eur
     annee_euros: 2026
@@ -109,7 +109,7 @@ zemmour_mesures:
 
   # ---------------------------------------------------------------- économies identifiées (la liste de 80 Md€ n'est pas reprise)
   aide_developpement:
-    valeur: {id: ZEM-INT-02, libelle: "Suppression de l'aide publique au développement (mission budgétaire)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-INT-02, annonce: {md: -15, annee: 2032, source: "Parti : 15 Md€"}, libelle: "Suppression de l'aide publique au développement (mission budgétaire)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -2.5, prudent: -3.0, median: -3.5, optimiste: -4.0}}
     unite: md_eur
     annee_euros: 2026
@@ -117,7 +117,7 @@ zemmour_mesures:
     source: "Encadrement : mission Aide publique au développement ≈ 3,8 Md€ (LFI 2026) ; le reste des 15 Md€ d'APD déclarée à l'OCDE (contribution européenne, frais d'écolage et d'accueil des réfugiés, annulations de dette) n'est pas une dépense que l'on peut supprimer ; engagements multilatéraux en cours"
     note: "Économie annoncée par le parti : 15 Md€, NON SAISIE."
   energies_renouvelables:
-    valeur: {id: ZEM-ENE-02, libelle: "Fin des soutiens publics aux renouvelables (nouveaux contrats)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2035,
+    valeur: {id: ZEM-ENE-02, annonce: {md: -8, annee: 2032, source: "Parti : 8 Md€"}, libelle: "Fin des soutiens publics aux renouvelables (nouveaux contrats)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2035,
              depart: -0.3, montant: {crise: -1.5, prudent: -2.0, median: -3.0, optimiste: -4.0}}
     unite: md_eur
     annee_euros: 2026
@@ -125,7 +125,7 @@ zemmour_mesures:
     source: "Encadrement : charges de service public de l'énergie pour les renouvelables ≈ 5 à 8 Md€ selon les prix de marché (CRE, délibérations 2025-2026) ; les contrats signés (obligation d'achat, complément de rémunération) courent 15 à 20 ans : l'économie vient des contrats non signés, et monte lentement"
     note: "Économie annoncée par le parti : 8 Md€, NON SAISIE. Effet sur les émissions et sur le prix de l'électricité non chiffré dans cette passe."
   subventions:
-    valeur: {id: ZEM-ECO-02, libelle: "Subventions aux syndicats, à la presse et à des associations supprimées", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-ECO-02, annonce: {md: -1.8, annee: 2032, source: "Plan Knafo : associations 1 à 2 Md€, presse 0,2, syndicats 0,1 (le tract de novembre 2025 dit 16 Md€)"}, libelle: "Subventions aux syndicats, à la presse et à des associations supprimées", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -0.4, prudent: -0.6, median: -1.0, optimiste: -1.5}}
     unite: md_eur
     annee_euros: 2026
@@ -133,7 +133,7 @@ zemmour_mesures:
     source: "Encadrement : aides à la presse ≈ 0,2 à 0,3 Md€ (directes), financement des organisations syndicales (AGFPN) ≈ 0,15 Md€, subventions de l'État aux associations ≈ 7 Md€ (jaune budgétaire), dont la part « politisée » n'est pas définie"
     note: "Annonces NON SAISIES : 16 Md€ (tract de novembre 2025) ; plan Knafo (ZEM-KNA-22 à 24) : associations 1 à 2 Md€, presse 0,2, syndicats 0,1."
   politique_ville:
-    valeur: {id: ZEM-SP-02, libelle: "Fin du soutien public à la politique de la Ville", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-SP-02, annonce: {md: -8, annee: 2032, source: "Parti : 8 Md€"}, libelle: "Fin du soutien public à la politique de la Ville", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -0.7, prudent: -1.0, median: -1.5, optimiste: -2.5}}
     unite: md_eur
     annee_euros: 2026
@@ -141,7 +141,7 @@ zemmour_mesures:
     source: "Encadrement : programme 147 Politique de la ville ≈ 0,6 Md€, État dans l'ANRU ≈ 0,3 Md€ ; le document de politique transversale (≈ 10 Md€) compte des dépenses de droit commun (écoles, police) qui ne disparaissent pas"
     note: "Économie annoncée par le parti : 8 Md€, NON SAISIE."
   audiovisuel:
-    valeur: {id: ZEM-CUL-01, libelle: "Privatisation de l'audiovisuel public", poste: etat_missions, moteur: pib, debut: 2028, plein: 2030,
+    valeur: {id: ZEM-CUL-01, annonce: {md: -4, annee: 2032, source: "Parti : 4 Md€"}, libelle: "Privatisation de l'audiovisuel public", poste: etat_missions, moteur: pib, debut: 2028, plein: 2030,
              montant: {crise: -2.0, prudent: -2.5, median: -3.0, optimiste: -3.5}}
     unite: md_eur
     annee_euros: 2026
@@ -154,7 +154,7 @@ zemmour_mesures:
   # (le plan ne cite qu'une source, pour l'IA). Les lignes déjà au programme (préférence nationale, renouvelables,
   # politique de la Ville, aide au développement, AME, audiovisuel, subventions) sont gardées plus haut.
   non_remplacement_etat:
-    valeur: {id: ZEM-KNA-01, libelle: "Départs administratifs non remplacés (État)", poste: etat_missions, moteur: "bloc:etat_missions", debut: 2028, plein: 2032, fp: true, postes: true,
+    valeur: {id: ZEM-KNA-01, annonce: {md: -20, annee: 2032, source: "Plan Knafo : 40 Md€ pour les trois versants (État 50 %)"}, libelle: "Départs administratifs non remplacés (État)", poste: etat_missions, moteur: "bloc:etat_missions", debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -3.3, prudent: -5.5, median: -8.25, optimiste: -11.0}}
     unite: md_eur
     annee_euros: 2026
@@ -162,14 +162,14 @@ zemmour_mesures:
     source: "Plan Knafo (budget2027.fr) : 800 000 des 2,3 millions de départs du quinquennat non remplacés (40 Md€ annoncés, NON SAISIS). Encadrement de la réalisation : RGPP 2007-2012 ≈ 150 000 postes de l'État en cinq ans (Cour des comptes, 2012) ; l'État ne décide pas des effectifs des collectivités ni des hôpitaux. Réalisé (règle commune depuis la relecture neutre du 11/11/2026, plafonnée à l'annonce) : 120 000 (crise), 200 000 (prudent), 300 000 (médian), 400 000 (optimiste) postes, au coût d'un recrutement évité (55 000 €), moitié État"
     note: "Les trois lignes ZEM-KNA-01 portent la même mesure, partagée entre versants : État 50 %, collectivités 40 % (par la baisse des dotations, hypothèse), hôpitaux 10 % (administratifs seulement, les 40 000 soignants de ZEM-SAN-02 sont recrutés à part). 57 % de la masse revient en prélèvements (fp). Qualité du service non modélisée."
   non_remplacement_collectivites:
-    valeur: {id: ZEM-KNA-01, libelle: "Départs administratifs non remplacés (collectivités)", poste: collectivites, moteur: "bloc:collectivites", debut: 2028, plein: 2032, fp: true, postes: true,
+    valeur: {id: ZEM-KNA-01, annonce: {md: -16, annee: 2032, source: "Plan Knafo : 40 Md€ (collectivités 40 %)"}, libelle: "Départs administratifs non remplacés (collectivités)", poste: collectivites, moteur: "bloc:collectivites", debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -2.64, prudent: -4.4, median: -6.6, optimiste: -8.8}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Voir non_remplacement_etat"
   non_remplacement_hopitaux:
-    valeur: {id: ZEM-KNA-01, libelle: "Départs administratifs non remplacés (hôpitaux)", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2032, fp: true, postes: true,
+    valeur: {id: ZEM-KNA-01, annonce: {md: -4, annee: 2032, source: "Plan Knafo : 40 Md€ (hôpitaux 10 %)"}, libelle: "Départs administratifs non remplacés (hôpitaux)", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -0.66, prudent: -1.1, median: -1.65, optimiste: -2.2}}
     unite: md_eur
     annee_euros: 2026
@@ -184,7 +184,7 @@ zemmour_mesures:
     source: "Plan Knafo : 5 Md€, d'après un rapport IGF-IGAS de 2025 (une seule source : règle du 05/11/2026, une économie doit être recoupée)"
     note: "Prudent à zéro : l'IA est le moyen du non-remplacement (ZEM-KNA-01), compter les deux ferait un double compte ; médian et optimiste : gains en plus sur les dépenses de fonctionnement."
   rsa_trois_ans:
-    valeur: {id: ZEM-KNA-04, instrument: transferts_actifs, libelle: "RSA limité à trois ans pour les bénéficiaires aptes au travail", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2031,
+    valeur: {id: ZEM-KNA-04, annonce: {md: -4.8, annee: 2032, source: "Plan Knafo : 4,8 Md€"}, instrument: transferts_actifs, libelle: "RSA limité à trois ans pour les bénéficiaires aptes au travail", poste: pauvrete, moteur: "bloc:pauvrete", debut: 2028, plein: 2031,
              montant: {crise: -1.0, prudent: -1.5, median: -2.2, optimiste: -3.0}}
     unite: md_eur
     annee_euros: 2026
@@ -192,14 +192,14 @@ zemmour_mesures:
     source: "Plan Knafo : 4,8 Md€ annoncés, NON SAISIS. Encadrement : allocation du RSA ≈ 12 Md€ ; ≈ 45 % des allocataires au RSA depuis plus de trois ans, dont ≈ 60 % sans frein reconnu (DREES, minima sociaux 2024) : ≈ 3 Md€ en statique, avant les étrangers déjà exclus (ZEM-IMM-04) ; exigence constitutionnelle de moyens convenables d'existence (Préambule de 1946, al. 11)"
     note: "Montée sur trois ans (les premières sorties en 2031). Retours à l'emploi non comptés (prudent) ; report d'une partie des sortants vers l'hébergement et l'aide sociale des départements non compté non plus."
   fraude:
-    valeur: {id: ZEM-KNA-05, libelle: "Lutte contre la fraude sociale, aides retirées aux condamnés", poste: autres, moteur: "bloc:autres", debut: 2028, plein: 2030,
+    valeur: {id: ZEM-KNA-05, annonce: {md: -2.5, annee: 2032, source: "Plan Knafo : 2 à 3 Md€"}, libelle: "Lutte contre la fraude sociale, aides retirées aux condamnés", poste: autres, moteur: "bloc:autres", debut: 2028, plein: 2030,
              montant: {crise: -0.3, prudent: -0.5, median: -1.0, optimiste: -1.5}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Plan Knafo : 2 à 3 Md€ annoncés, NON SAISIS. Encadrement : fraude sociale détectée ≈ 2,9 Md€ en 2024 (CNAF, CNAM, CNAV, Urssaf), dont une partie seulement recouvrée ; plans de lutte successifs ≈ 0,3 à 0,5 Md€ de rendement en plus (Cour des comptes)"
   anah:
-    valeur: {id: ZEM-KNA-08, libelle: "Suppression de l'Anah et de ses aides (MaPrimeRénov')", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-KNA-08, annonce: {md: -6, annee: 2032, source: "Plan Knafo : 6 Md€"}, libelle: "Suppression de l'Anah et de ses aides (MaPrimeRénov')", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -2.5, prudent: -3.0, median: -3.5, optimiste: -4.0}}
     unite: md_eur
     annee_euros: 2026
@@ -207,14 +207,14 @@ zemmour_mesures:
     source: "Plan Knafo : 6 Md€ annoncés, NON SAISIS. Encadrement : paiements de l'Anah ≈ 3,5 à 4 Md€ par an (MaPrimeRénov', Habiter mieux, copropriétés ; LFI 2026, budget en baisse) ; dossiers engagés à payer"
     note: "Remplace la suppression de l'agence comptée en frais de fonctionnement : le plan supprime aussi les aides. Effet sur les émissions des bâtiments non chiffré dans cette passe."
   ademe:
-    valeur: {id: ZEM-KNA-09, libelle: "Suppression de l'Ademe (hors soutien aux renouvelables)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-KNA-09, annonce: {md: -3.4, annee: 2032, source: "Plan Knafo : 3,4 Md€"}, libelle: "Suppression de l'Ademe (hors soutien aux renouvelables)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -1.0, prudent: -1.5, median: -2.0, optimiste: -2.5}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Plan Knafo : 3,4 Md€ annoncés, NON SAISIS. Encadrement : budget de l'Ademe ≈ 4 Md€ (fonds chaleur ≈ 0,8, déjà dans ZEM-ENE-02 ; économie circulaire, décarbonation de l'industrie, études) ; engagements pluriannuels à honorer"
   france_travail:
-    valeur: {id: ZEM-KNA-10, libelle: "Fin de la mise en relation de l'offre et de la demande d'emploi par France Travail", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-KNA-10, annonce: {md: -4, annee: 2032, source: "Plan Knafo : 4 Md€"}, libelle: "Fin de la mise en relation de l'offre et de la demande d'emploi par France Travail", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -1.5, prudent: -2.0, median: -2.5, optimiste: -3.0}}
     unite: md_eur
     annee_euros: 2026
@@ -222,21 +222,21 @@ zemmour_mesures:
     source: "Plan Knafo : 4 Md€ annoncés, NON SAISIS. Encadrement : France Travail ≈ 7 Md€ (≈ 54 000 agents), financé par l'État et l'Unédic ; l'indemnisation, le contrôle et le RSA rénové restent"
     note: "Effet sur le chômage (accompagnement en moins) non compté : les évaluations de l'accompagnement renforcé trouvent des effets faibles et de court terme (Dares)."
   ars:
-    valeur: {id: ZEM-KNA-11, libelle: "Suppression des agences régionales de santé (missions reprises par l'État)", poste: sante, moteur: pib, debut: 2028, plein: 2030,
+    valeur: {id: ZEM-KNA-11, annonce: {md: -1, annee: 2032, source: "Plan Knafo : 1 Md€"}, libelle: "Suppression des agences régionales de santé (missions reprises par l'État)", poste: sante, moteur: pib, debut: 2028, plein: 2030,
              montant: {crise: -0.2, prudent: -0.3, median: -0.5, optimiste: -0.7}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Plan Knafo : 1 Md€ annoncé, NON SAISI. Encadrement : fonctionnement des ARS ≈ 1 Md€ (≈ 8 700 agents) ; contrôle sanitaire, autorisations et veille repris par les préfectures : 20 à 70 % d'économie"
   autres_agences:
-    valeur: {id: ZEM-KNA-12, libelle: "Suppression d'agences (Arcom, Conseil national du bruit, Haut Conseil à l'égalité…) et du CESE", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-KNA-12, annonce: {md: -1.07, annee: 2032, source: "Plan Knafo : 1 Md€ (agences) et 0,066 Md€ (CESE et Ceser)"}, libelle: "Suppression d'agences (Arcom, Conseil national du bruit, Haut Conseil à l'égalité…) et du CESE", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -0.25, prudent: -0.35, median: -0.55, optimiste: -0.75}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Plan Knafo : 1 Md€ (agences) et 0,066 Md€ (CESE et Ceser) annoncés, NON SAISIS. Encadrement : Arcom ≈ 0,05 Md€, CESE ≈ 0,045 Md€ ; la liste « et d'autres » n'est pas close"
   budget_ue:
-    valeur: {id: ZEM-KNA-15, libelle: "Contribution au budget européen ramenée au niveau d'avant le Covid", poste: defense_ue, moteur: pib, debut: 2028, plein: 2030,
+    valeur: {id: ZEM-KNA-15, annonce: {md: -14, annee: 2032, source: "Plan Knafo : 14 Md€"}, libelle: "Contribution au budget européen ramenée au niveau d'avant le Covid", poste: defense_ue, moteur: pib, debut: 2028, plein: 2030,
              montant: {crise: 0.0, prudent: -1.0, median: -2.0, optimiste: -4.0}}
     unite: md_eur
     annee_euros: 2026
@@ -244,7 +244,7 @@ zemmour_mesures:
     source: "Plan Knafo : 14 Md€ annoncés, NON SAISIS. Encadrement : contribution française ≈ 23 Md€ (PLF 2027), ≈ 21 Md€ en 2019 ; le cadre financier 2028-2034 se décide à l'unanimité et le remboursement du plan de relance commence en 2028 : une baisse unilatérale serait contraire aux traités"
     note: "Économie qui dépend de 26 autres États : zéro en crise, faible en prudent."
   etudiants_etrangers:
-    valeur: {id: ZEM-KNA-16, libelle: "Fin de la gratuité des études pour les étudiants étrangers", poste: etat_missions, moteur: pib, debut: 2028, plein: 2031,
+    valeur: {id: ZEM-KNA-16, annonce: {md: -4, annee: 2032, source: "Plan Knafo : 4 Md€"}, libelle: "Fin de la gratuité des études pour les étudiants étrangers", poste: etat_missions, moteur: pib, debut: 2028, plein: 2031,
              montant: {crise: -0.5, prudent: -0.8, median: -1.2, optimiste: -1.8}}
     unite: md_eur
     annee_euros: 2026
@@ -252,21 +252,21 @@ zemmour_mesures:
     source: "Plan Knafo : 4 Md€ annoncés, NON SAISIS. Encadrement : ≈ 430 000 étudiants étrangers, dont ≈ 30 % européens (égalité de traitement du droit de l'Union) ; coût moyen d'un étudiant ≈ 11 500 € (MESR) ; droits différenciés déjà en place depuis 2019 avec de nombreuses exonérations ; baisse forte des inscriptions"
     note: "Recettes de droits ou étudiants en moins : compté comme dépense en moins. Effets sur l'emploi qualifié futur non comptés."
   visas:
-    valeur: {id: ZEM-KNA-18, instrument: consommation, libelle: "Hausse du coût des visas et des titres de séjour", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+    valeur: {id: ZEM-KNA-18, annonce: {md: 0.7, annee: 2032, source: "Plan Knafo : 0,7 Md€"}, instrument: consommation, libelle: "Hausse du coût des visas et des titres de séjour", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: 0.05, prudent: 0.1, median: 0.2, optimiste: 0.3}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Plan Knafo : 0,7 Md€ annoncés, NON SAISIS. Encadrement : le prix du visa Schengen est fixé par le règlement européen (90 €) ; la marge nationale porte sur les taxes des titres de séjour (≈ 0,2 à 0,3 Md€ aujourd'hui) ; moins d'entrées avec ZEM-IMM-01"
   hebergement_urgence:
-    valeur: {id: ZEM-KNA-19, libelle: "Hébergement d'urgence fermé aux étrangers en situation irrégulière", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: ZEM-KNA-19, annonce: {md: -0.7, annee: 2032, source: "Plan Knafo : 0,7 Md€"}, libelle: "Hébergement d'urgence fermé aux étrangers en situation irrégulière", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: -0.3, prudent: -0.4, median: -0.6, optimiste: -0.8}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Plan Knafo : 0,7 Md€ annoncés, NON SAISIS. Encadrement : programme 177 ≈ 3 Md€ ; personnes sans titre de séjour : jusqu'à la moitié des places en Île-de-France (Samusocial, Fondation pour le logement) ; principe d'inconditionnalité de l'accueil (CASF, art. L. 345-2-2) à modifier, contentieux"
   aide_juridictionnelle:
-    valeur: {id: ZEM-KNA-20, libelle: "Aide juridictionnelle réservée aux Français", poste: etat_missions, moteur: pib, debut: 2028, plein: 2028,
+    valeur: {id: ZEM-KNA-20, annonce: {md: -0.1, annee: 2032, source: "Plan Knafo : 0,1 Md€"}, libelle: "Aide juridictionnelle réservée aux Français", poste: etat_missions, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: -0.03, prudent: -0.05, median: -0.08, optimiste: -0.1}}
     unite: md_eur
     annee_euros: 2026

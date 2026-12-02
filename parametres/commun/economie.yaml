@@ -1161,6 +1161,13 @@ enveloppe_economies:
     source: "Capacité d'économie en fin de quinquennat, au-delà du statu quo, par domaine (toutes économies, nommées ou non), d'après les précédents français : État : RGPP 2007-2012 ≈ 7 à 10 Md€ (Cour des comptes, 2012), plan de 50 Md€ 2015-2017, volet État et agences 18 Md€ annoncés, réalisés en partie (Cour des comptes, 2017) ; opérateurs : ≈ 80 Md€ de dépenses, rationalisation de 2025-2026 ≈ 0,5 Md€ ; collectivités : baisse de la DGF de 2014-2017 ≈ 11 Md€, absorbée surtout par l'investissement ; santé : Ondam tenu à 1,75-2 % en 2015-2017, ≈ 3 à 4 Md€ d'économies par an déjà comptées par le statu quo (régulation) ; prestations : sous-revalorisation de 2019-2020 ≈ 3 à 5 Md€ (hors retraites)"
     note: "Décision d'Adrien du 11/11/2026 : les économies non détaillées sont déduites du programme (domaines qu'il vise : <nom>_enveloppe.intensite), domaine par domaine, moins ce que le programme chiffre déjà dans ce domaine ; jamais le chiffre du candidat, qui ne sert que de plafond. Retraites et assurance chômage hors enveloppe : leurs réformes sont des mesures nommées."
 
+alertes_annonces:
+  seuils:
+    valeur: {surestime: 1.5, tres_surestime: 3.0}
+    unite: sans_unite
+    statut: HYPOTHESE
+    note: "Ajouté le 02/12/2026 (demande d'Adrien : signaler dans le comparateur les mesures dont le chiffrage annoncé est surestimé, pour tous les programmes). Règle commune, appliquée aux seules mesures pour lesquelles le candidat donne un montant (champ `annonce` de la mesure : Md€ par an, même signe que le montant) et qui améliorent le solde (économie ou recette). Ratio = effet annoncé / effet estimé par le modèle au scénario médian, à plein effet. Surestimé (orange) : ratio ≥ 1,5 ; très surestimé (rouge) : ratio ≥ 3, ou effet estimé nul ou de sens contraire. Seuils à valider par Adrien. N'agit sur aucun chiffre : indicateur seulement (moteur/alertes.py)."
+
 # --- Incertitude chiffrée (phase D, 13/11/2026 ; moteur/incertitude.py) -----------------------------------------
 incertitude:
   correlation: {valeur: [0.0, 1.0], unite: sans_unite, statut: DECISION, note: "DÉCISION d'Adrien du 14/11/2026 : pas de source pour la part commune des tirages (z = √ρ Z + √(1 − ρ) ε) ; on publie la fourchette entre ses deux bornes. ρ = 0 : hypothèses indépendantes (intervalles étroits, les cas où tout va bien ou mal ensemble presque impossibles) ; ρ = 1 : toutes ensemble (redonne l'écart entre l'optimiste et le prudent)."}

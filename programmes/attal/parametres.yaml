@@ -150,7 +150,7 @@ attal_mesures:
     statut: HYPOTHESE
     source: "Encadrement : indemnités journalières maladie ≈ 11 Md€ (Cnam, 2025) ; jour de carence d'ordre public et plafond abaissé ≈ 1 à 1,5 Md€ (rapport IGF-IGAS, 2024) ; contrôles renforcés"
   assurance_chomage:
-    valeur: {id: ATT-EMP-01, instrument: transferts_actifs, libelle: "Réforme de l'assurance chômage de 2024 reprise (durée et affiliation)", poste: chomage, moteur: "bloc:chomage", debut: 2028, plein: 2029,
+    valeur: {id: ATT-EMP-01, annonce: {md: -5, annee: 2032, source: "Candidat : 5 Md€"}, instrument: transferts_actifs, libelle: "Réforme de l'assurance chômage de 2024 reprise (durée et affiliation)", poste: chomage, moteur: "bloc:chomage", debut: 2028, plein: 2029,
              montant: {crise: -2.0, prudent: -2.8, median: -3.6, optimiste: -4.2}}
     unite: md_eur
     annee_euros: 2026

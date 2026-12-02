@@ -119,6 +119,9 @@ dash.draw('c_ecarts', (el) => {
 // mesures prises en compte
 window.cpRecherche = '';
 for (const i of document.querySelectorAll('.cp .f-cherche')) i.addEventListener('input', () => { cpRecherche = i.value.trim().toLowerCase(); dash.draw('t_mesures'); });
+window.cpAlerte = '';
+for (const s of document.querySelectorAll('.cp .f-alerte')) s.addEventListener('change', () => { cpAlerte = s.value; dash.draw('t_mesures'); });
+const ALERTES = { surestime: 'Chiffrage annoncé surestimé', tres_surestime: 'Chiffrage annoncé très surestimé' };
 dash.draw('f_groupe', (sel) => {
   const d = dash.data('ecarts');
   const p = cpParams(), prog = cpProgDetail();
@@ -135,10 +138,21 @@ dash.draw('t_mesures', (tb) => {
   const p = cpParams(), prog = cpProgDetail();
   const rows = d.data.filter((r) => r.programme === prog && r.scenario === p.scenario && Number(r.annee) === p.annee
     && (!p.groupe || r.groupe === p.groupe) && Math.abs(Number(r.md)) >= 0.05
-    && (!cpRecherche || r.mesure.toLowerCase().includes(cpRecherche)))
+    && (!cpRecherche || r.mesure.toLowerCase().includes(cpRecherche))
+    && (!cpAlerte || (cpAlerte === 'alerte' ? !!r.alerte : r.alerte === cpAlerte)))
     .sort((a, b) => Math.abs(Number(b.md)) - Math.abs(Number(a.md)));
   for (const r of rows) {
     const md = Number(r.md), c = md > 0.05 ? 'bon' : (md < -0.05 ? 'mauvais' : '');
     cpLigneTableau(tb, r.cle, [[r.mesure], [r.groupe], [NATURES[r.nature] || r.nature], [cpSigne(md, 1), c], [cpSigne(Number(r.part_pib), 2), c]]);
+    if (r.alerte && ALERTES[r.alerte]) {
+      const s = document.createElement('span');
+      s.className = `alerte ${r.alerte}`;
+      s.textContent = '⚠\uFE0E';
+      const an = Number(r.annonce_md), es = Number(r.estime_md);
+      s.title = `${ALERTES[r.alerte]} : ${cpFmt(an, 1)} Md€ par an annoncés, ${cpFmt(es, 1)} Md€ estimés par le modèle (médian, plein effet)`
+        + (es > 0 ? `, soit ${cpFmt(an / es, 1)} fois` : '');
+      s.setAttribute('aria-label', s.title);
+      tb.lastElementChild.firstElementChild.prepend(s);
+    }
   }
 });
