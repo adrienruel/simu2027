@@ -72,6 +72,29 @@ def empreinte_parametres() -> str:
     return h.hexdigest()[:16]
 
 
+def empreinte_calcul(noms: list[str] | None = None) -> str:
+    """Empreinte de tout ce qui change un calcul : valeurs des paramètres (`empreinte_parametres`, sans les champs
+    documentaires), autres fichiers de `parametres/` (données, ménages types, contrôles) et code Python du moteur et
+    des programmes, octet par octet. Sert à refuser la reprise de tirages calculés avec un autre état du modèle
+    (moteur/incertitude.py, 02/12/2026) : une simple modification de commentaire dans le code suffit à la refuser."""
+    import json
+
+    import yaml
+    h = hashlib.sha256(empreinte_parametres().encode())
+    autres = [f for f in (RACINE / "parametres").rglob("*") if f.is_file() and "commun" not in f.parts]
+    code = [f for d in ("moteur", "programmes") for f in (RACINE / d).rglob("*.py") if "__pycache__" not in f.parts]
+    for f in sorted(autres) + sorted(code):
+        h.update(str(f.relative_to(RACINE)).encode())
+        if f.suffix in (".yaml", ".yml") and "parametres" in f.parts:
+            contenu = _sans_documentation(yaml.safe_load(f.read_text(encoding="utf-8")))
+            h.update(json.dumps(contenu, sort_keys=True, ensure_ascii=False, default=str).encode())
+        else:
+            h.update(f.read_bytes())
+    if noms is not None:
+        h.update(json.dumps(sorted(noms)).encode())
+    return h.hexdigest()[:16]
+
+
 def _git(*args: str) -> str | None:
     try:
         return subprocess.run(["git", *args], cwd=RACINE, capture_output=True, text=True, check=True).stdout.strip()
