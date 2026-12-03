@@ -94,6 +94,11 @@ def impulsion(p: Parametres, mesures: list[Mesure], annees) -> dict[int, float]:
     """Coût net des mesures pondéré par leur poids de demande (Md€ ; + = relance)."""
     out = {t: 0.0 for t in annees}
     for m in mesures:
+        # demande sans solde (cotisations de capitalisation obligatoire : épargne forcée des ménages, 03/12/2026) : Md€ de
+        # consommation en moins (négatif), compté tel quel dans l'impulsion
+        for t, v in (m.physique.get("demande_md") or {}).items():
+            if t in out:
+                out[t] += v
         if m.poste == "participations" or m.nature == "physique":
             continue
         k = poids_demande(p, m)

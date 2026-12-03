@@ -147,8 +147,8 @@ def test_point_fixe_baisse_ecart_taux():
     # 03/12/2026 (soir) : 2,291 et 4,198 (investissements du fonds de capitalisation dans la macro : capital en plus), puis
     # 0,178 et 0,178 avec la productivité 0,4 / 0,7 / 1,0 / 1,2 % : l'optimiste de Retailleau (1,2 %) n'oscille plus
     # (2 passes) ; la garde contre les cycles garde sa borne (≤ 10 passes) mais ne s'exerce plus sur ce cas
-    assert b["optimiste"][2073]["deficit"] == pytest.approx(0.179, abs=1e-3)
-    assert a["optimiste"][2073]["deficit"] == pytest.approx(0.179, abs=1e-3)
+    assert b["optimiste"][2073]["deficit"] == pytest.approx(-0.415, abs=1e-3)
+    assert a["optimiste"][2073]["deficit"] == pytest.approx(-0.415, abs=1e-3)
     passes = b["optimiste"][2073]["passes_ecart_taux"]
     # 27/11/2026 (nuit) : dans la variante, l'optimiste de Retailleau atteint la borne de 10 passes (oscillation de la
     # baisse gagnée, dernière passe gardée) ; ouvert dans docs/journal.md

@@ -105,16 +105,19 @@ def fonds_investi(p, s: str, flux_md: dict, annees, net_md: dict | None = None) 
     """Capital et PIB en plus d'un fonds de capitalisation (roadmap du 03/12/2026, décision d'Adrien : le fonds est dans
     la macro de tous les programmes qui estiment des versements). Les versements (Md€ par an, `flux_md`) s'investissent
     dans le capital des entreprises, sauf la part qui remplace de l'épargne volontaire (consommation.eviction_epargne_volontaire,
-    Chetty et al. 2014). Le capital s'use (macro.usure_capital) et chaque euro produit chaque année son rendement net plus
-    son usure (valeur_euro), comme pour un euro de capital des entreprises. `net_md` : versements déjà nets de toute éviction
-    (un fonds public financé par une économie de dépense : seule la part qui devient de l'épargne nationale, 03/12/2026).
-    Rend {"flux", "capital", "pib"} en Md€."""
-    usure = sq._v(p, "macro.usure_capital", s)
+    Chetty et al. 2014). `net_md` : versements déjà nets de toute éviction (fonds public financé par une économie de dépense :
+    seule la part qui devient de l'épargne nationale).
+
+    Le fonds réinvestit le rendement net de ses actifs (fonds_capitalisation.rendement_financier) : K_t = K_(t−1) × (1 + r) + flux_t,
+    la même règle que les droits des épargnants (outils/export_droits_fonds.py) et que le revenu du fonds public de Lisnard ;
+    l'usure du capital est remplacée par la part brute du rendement. Chaque euro produit chaque année son rendement net plus son
+    usure (valeur_euro), comme un euro de capital des entreprises. Rend {"flux", "capital", "pib"} en Md€."""
+    r = sq._v(p, "fonds_capitalisation.rendement_financier", s)
     ev = sq._v(p, "consommation.eviction_epargne_volontaire", s)
     v = valeur_euro(p, s)
     flux, capital, pib, k = {}, {}, {}, 0.0
     for t in annees:
         flux[t] = (1 - ev) * flux_md.get(t, 0.0) + (net_md or {}).get(t, 0.0)
-        k = (1 - usure) * k + flux[t]
+        k = (1 + r) * k + flux[t]
         capital[t], pib[t] = k, k * v
     return {"flux": flux, "capital": capital, "pib": pib}

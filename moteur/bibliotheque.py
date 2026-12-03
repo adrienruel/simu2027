@@ -359,6 +359,7 @@ def capitalisation_obligatoire(p: Parametres, s: str, c: dict, ident: str) -> tu
                 for t in ANNEES}
     total = {t: couverts[t] * par_tete * w[t] / w[2029] for t in ANNEES}
     pe, pp = c["part_employeur"], c["part_public"]
+    ev = sq._v(p, "consommation.eviction_epargne_volontaire", s)
     employeur_prive = Mesure("capitalisation (part employeur, privé)", "recettes",
                              {t: pe * (1 - pp) * total[t] for t in ANNEES}, instrument="cout_travail")
     salariale = Mesure("capitalisation (part salariale)", "recettes",
@@ -374,6 +375,10 @@ def capitalisation_obligatoire(p: Parametres, s: str, c: dict, ident: str) -> tu
            # plus (03/12/2026, moteur/capital.fonds_investi, décision d'Adrien : le fonds est dans la macro)
            Mesure(f"{ident} — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
                   physique={"fonds_investi_md": {t: total[t] for t in ANNEES}}),
+           # épargne forcée : la consommation baisse de la part des cotisations privées qui ne remplace pas de l'épargne
+           # volontaire (consommation.eviction_epargne_volontaire) ; demande seulement, sans effet sur le solde
+           Mesure(f"{ident} — consommation en moins : cotisations de capitalisation du privé", "recettes", {}, "physique",
+                  physique={"demande_md": {t: -(1 - ev) * (1 - pp * pe) * total[t] for t in ANNEES}}),
            # charge déductible des employeurs privés : IS en moins (règle commune, entreprises.retour_is_charges)
            Mesure(f"{ident} — impôt sur les sociétés : charges déductibles des entreprises", "recettes",
                   {t: -r_is * pe * (1 - pp) * total[t] for t in ANNEES})]

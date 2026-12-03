@@ -1604,3 +1604,16 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   dans la demande comme la consommation (0,55), la ligne d'IS comme le capital des entreprises (0,3). C7 : la part non répercutée
   baisse la base hors taxe : marge absorbée (1 − rép.) × M / (1 + τ1) ; IS au taux effectif des employeurs soumis à l'IS ; nouvelle
   ligne « TVA : prix hors taxe qui baisse (ou monte) ». Tondelier, médian 2030 : IS −0,48 Md€, TVA −0,53 Md€ (avant IS −0,64).
+
+- **Relecture, fin (03/12/2026, soir) : C1 écarté, C2 et C3 faits.**
+  - **C1 écarté (décision d'Adrien) :** le fonds de Philippe garde 100 % de son versement en capital. Le candidat n'a pas annoncé
+    qu'il serait financé par l'emprunt ; le coût de la dette passe par les intérêts et l'écart de taux, comme pour les autres
+    investissements publics. À lire comme un effet haut : le modèle ne regarde pas si l'épargne qui alimente le fonds est nouvelle.
+  - **C2 :** la capitalisation obligatoire (Retailleau, Le Pen, Zemmour) baisse la consommation de la part des cotisations
+    privées qui ne remplace pas de l'épargne volontaire : clé physique `demande_md` (impulsion de demande, sans solde).
+    Retailleau, médian : −0,5 Md€ de demande en 2030, −1,7 en 2037.
+  - **C3 :** une seule règle de rendement : le fonds réinvestit son rendement financier (`fonds_capitalisation.rendement_financier`,
+    3,2 % au médian) dans la macro (K = K × (1 + r) + versements, usure remplacée par la part brute du rendement), dans les droits par
+    décile et dans le revenu du fonds de Lisnard. PIB du fonds en plus, médian, 2050 : Philippe 21,6 Md€ (avant 7,6), Retailleau,
+    Le Pen, Zemmour 9,8 (avant 4,3), Lisnard 39 (avant 9,8). Effet haut, à signaler au comparateur. Retailleau, optimiste 2073 :
+    déficit −0,415 (avant 0,179).

@@ -112,6 +112,9 @@ def test_fonds_investi_dans_le_capital():
     ev = p.val("consommation.eviction_epargne_volontaire", "median")
     assert r["flux"][2030] == pytest.approx(10.0 * (1 - ev))
     assert r["capital"][2050] > r["capital"][2030] > 0
+    # le rendement du fonds est réinvesti : K_t = K_(t−1) × (1 + r) + flux_t
+    r_f = p.val("fonds_capitalisation.rendement_financier", "median")
+    assert r["capital"][2031] == pytest.approx(r["capital"][2030] * (1 + r_f) + r["flux"][2031])
     assert r["pib"][2050] == pytest.approx(r["capital"][2050] * capital.valeur_euro(p, "median"))
     assert all(v == 0 for v in capital.fonds_investi(p, "median", {}, ANNEES)["pib"].values())
 
@@ -155,3 +158,16 @@ def test_fonds_public_de_lisnard_ne_baisse_pas_la_dette():
         assert achat.poste == "participations" and achat.valeurs[t] == pytest.approx(-(verse + revenu.valeurs[t]))
         assert revenu.valeurs[t] > 0
         assert inv.physique["fonds_investi_net_md"][t] == pytest.approx(p.val("demande.poids")["retraites"] * verse)
+
+
+def test_cotisations_obligatoires_baissent_la_consommation():
+    """03/12/2026 : l'épargne forcée du privé baisse la demande (hors éviction de l'épargne volontaire), sans effet sur le solde."""
+    from moteur import offre
+    p = Parametres()
+    ms = noyau.charger("retailleau").mesures(p)["median"]
+    m = next(x for x in ms if "consommation en moins" in x.nom)
+    ev = p.val("consommation.eviction_epargne_volontaire", "median")
+    assert m.poste == "recettes" and not m.valeurs and m.nature == "physique"
+    assert m.physique["demande_md"][2037] < 0
+    assert offre.impulsion(p, [m], (2037,))[2037] == pytest.approx(m.physique["demande_md"][2037])
+    assert 0 < ev < 1

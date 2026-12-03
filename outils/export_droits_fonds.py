@@ -2,8 +2,8 @@
 est dans la macro et dans la micro). Pour les programmes dont les versements au fonds sont estimés et reviennent aux
 ménages (Philippe, Retailleau, Le Pen, Zemmour ; le fonds de Lisnard est collectif et public : pas de droits individuels).
 
-Les versements du moteur (clé physique `fonds_investi_md`) sont capitalisés au rendement net réel du capital
-(`macro.pib_par_euro_capital`) ; chaque décile reçoit la part de ses salariés du privé (versement par tête, plafonné chez
+Les versements du moteur (clé physique `fonds_investi_md`) sont capitalisés au rendement financier du fonds
+(`fonds_capitalisation.rendement_financier`, 3,2 % au médian, la même règle que le capital de la macro) ; chaque décile reçoit la part de ses salariés du privé (versement par tête, plafonné chez
 Retailleau, Le Pen et Zemmour ; même cotisation par salarié chez Philippe, comme le régime additionnel des
 fonctionnaires). Le revenu disponible ne change pas : ce sont des droits, pas un revenu de l'année.
 
@@ -48,7 +48,7 @@ def _salaries_par_decile() -> tuple[np.ndarray, np.ndarray]:
 
 def droits(p: Parametres, nom: str) -> dict[int, float]:
     """Droits cumulés (Md€ de 2026) par année : versements capitalisés au rendement net réel du capital."""
-    r = p.val("macro.pib_par_euro_capital", SCENARIO)
+    r = p.val("fonds_capitalisation.rendement_financier", SCENARIO)
     mesures = noyau.charger(nom).mesures(p)[SCENARIO]
     verse = {t: 0.0 for t in ANNEES}
     for m in mesures:
