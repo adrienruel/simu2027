@@ -138,12 +138,12 @@
    "parametres": "2a6426b72b71a8cd"
   },
   "comparaison_incidence_entreprises.csv": {
-   "sha256": "20f8a4cba02a1117f710f1921a0ec5a50be1de275b149acdeaf87e8fbfbab91e",
+   "sha256": "03a2c33222b2e781afe7e559530a3845befeee2c07a745bc663f76b33b07f2dc",
    "script": "outils.export_incidence",
-   "date": "2026-12-03T15:26:14Z",
-   "commit": "8e9bdb8",
+   "date": "2026-12-03T17:00:19Z",
+   "commit": "3817d60",
    "code_non_commite": true,
-   "parametres": "2a6426b72b71a8cd"
+   "parametres": "9c27d43784796645"
   },
   "comparaison_lectures.csv": {
    "sha256": "285a45e0179f08aef556b7993cd561224dad3b800152d55d7cefd98ea4c66f2d",
@@ -800,6 +800,14 @@
    "commit": "8e9bdb8",
    "code_non_commite": true,
    "parametres": "2a6426b72b71a8cd"
+  },
+  "micro_droits_fonds.csv": {
+   "sha256": "6ec91eee420cb8985b084a5c426a708a210dbdfd6e9504e7d221879941ae805c",
+   "script": "outils.export_droits_fonds",
+   "date": "2026-12-03T17:01:37Z",
+   "commit": "3817d60",
+   "code_non_commite": true,
+   "parametres": "9c27d43784796645"
   },
   "micro_entreprises.csv": {
    "sha256": "950b8a572caa3749697dbe2973ef207134e520d2d696aab52719bca6d66bf66c",

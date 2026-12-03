@@ -114,3 +114,17 @@ def test_fonds_investi_dans_le_capital():
     assert r["capital"][2050] > r["capital"][2030] > 0
     assert r["pib"][2050] == pytest.approx(r["capital"][2050] * capital.valeur_euro(p, "median"))
     assert all(v == 0 for v in capital.fonds_investi(p, "median", {}, ANNEES)["pib"].values())
+
+
+def test_droits_du_fonds_par_decile():
+    """03/12/2026 : les droits accumulés se répartissent entre les dix déciles et leur somme est celle des versements
+    capitalisés ; ils croissent entre 2037 et 2050 ; Lisnard (fonds public) n'en a pas."""
+    from outils import export_droits_fonds as ed
+    p = Parametres()
+    l = ed.main()
+    for nom in ed.PROGRAMMES:
+        for t in ed.ANS:
+            tot = sum(x["droits_md"] for x in l if x["programme"] == nom and x["annee"] == t)
+            assert tot == pytest.approx(ed.droits(p, nom)[t], rel=1e-3)
+        assert ed.droits(p, nom)[2050] > ed.droits(p, nom)[2037] > 0
+    assert "lisnard" not in {x["programme"] for x in l}

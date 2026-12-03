@@ -367,12 +367,13 @@ macro:
     statut: HYPOTHESE
     note_historique: "Loi d’Okun : fourchette usuelle de 0,3 à 0,5. DÉCISION d'Adrien du 21 octobre : optimiste = « tout le monde joue le jeu ». Optimiste : 0,3, bas de la fourchette d'Okun (avant : 0.35)."
   tendance:
-    valeur: {crise: 0.004, prudent: 0.004, median: 0.007, optimiste: 0.01}
+    valeur: {crise: 0.004, prudent: 0.007, median: 0.01, optimiste: 0.012}
+    v_avant_03_12: {crise: 0.004, prudent: 0.004, median: 0.007, optimiste: 0.01}
     v_avant_29_11: {crise: 0.004, prudent: 0.007, median: 0.01, optimiste: 0.01}
     unite: sans_unite
     statut: DECISION
-    source: "Encadrement : COR, rapport annuel de juin 2026, productivité horaire de long terme 0,4 % / 0,7 % (référence) / 1,0 % (cibles atteintes en 2040)"
-    note: "DÉCISION d'Adrien du 29/11/2026 (médian devenu le scénario de référence) : comme le COR, prudent 0,4 %, médian 0,7 % (référence du COR), optimiste 1,0 % ; crise 0,4 %. Avant : prudent : 0,7 % (COR, juin 2026) ; médian et optimiste : 1 % ; crise : 0,4 %, le bas des variantes de productivité du COR (05/11/2026, décision d'Adrien après la relecture : la crise était meilleure que le prudent jusqu'en 2045, avec la même productivité)."
+    source: "COR, rapport annuel de juin 2026 : productivité horaire de long terme 0,4 % / 0,7 % (référence) / 1,0 % (cibles atteintes en 2040) ; Commission européenne, Ageing Report 2024 (DG Trésor, nov. 2024) : 1,2 % à long terme pour la France ; COR, document de cadrage d'avril 2026 : productivité horaire +1,0 % par an sur 35 ans, +0,7 % sur 25 ans, +0,4 % sur 15 ans ; Insee et Banque de France : ≈ 0,9 % par an à moyen terme (cor-retraites.fr, Doc_04_tendances_démo_éco, avril 2026, section 2.1)"
+    note: "DÉCISION d'Adrien du 03/12/2026 (croisement de sources : COR, Commission européenne, historique) : crise 0,4 % (les 15 dernières années), prudent 0,7 % (référence du COR), médian 1,0 % (moyenne sur 35 ans, entre le COR et la Commission), optimiste 1,2 % (Commission). Avant (29/11/2026) : médian 0,7 %. | DÉCISION d'Adrien du 29/11/2026 (médian devenu le scénario de référence) : comme le COR, prudent 0,4 %, médian 0,7 % (référence du COR), optimiste 1,0 % ; crise 0,4 %. Avant : prudent : 0,7 % (COR, juin 2026) ; médian et optimiste : 1 % ; crise : 0,4 %, le bas des variantes de productivité du COR (05/11/2026, décision d'Adrien après la relecture : la crise était meilleure que le prudent jusqu'en 2045, avec la même productivité)."
   croissance_par_ecart_type:
     source: "Encadrement : Heller-Sahlgren et Jordahl (IFN, 2023) ; Hanushek et Woessmann"
     valeur: {crise: 0, prudent: 0.00305, median: 0.0061, optimiste: 0.0096}

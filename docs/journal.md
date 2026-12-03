@@ -1563,3 +1563,16 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   ménages (patrimoine par décile) restent à coder.
 - Retailleau, optimiste 2073 : déficit 2,592 → 2,291 (4,566 → 4,198 sans le point fixe). À régénérer : sorties de Philippe,
   Retailleau, Le Pen, Zemmour, Lisnard, Monte Carlo, comparateur.
+
+## 03/12/2026 (soir, suite) — Droits du fonds par décile (micro) et grille de productivité
+
+- **Micro :** `outils/export_droits_fonds.py` → `sorties/micro_droits_fonds.csv` : droits accumulés par décile en 2037 et
+  2050 (versements du moteur capitalisés au rendement net réel, 4,2 % au médian ; répartis selon les salariés du privé de
+  chaque décile). Philippe : 22 Md€ au D5 et 31 Md€ au D10 en 2050 ; Retailleau, Le Pen, Zemmour : 10 et 14 Md€.
+  Pas de revenu disponible changé (des droits, pas un revenu). Lisnard : fonds collectif public, pas de droits individuels.
+- **Productivité (`macro.tendance`), décision d'Adrien du 03/12 après croisement des sources :** crise 0,4 %, prudent
+  0,7 % (COR 2026), médian 1,0 % (moyenne sur 35 ans du COR, entre le COR et la Commission), optimiste 1,2 %
+  (Ageing Report 2024 de la Commission, via la DG Trésor). Avant (29/11) : 0,4 / 0,4 / 0,7 / 1,0. Retailleau, médian :
+  déficit 2037 6,58 → 6,03 % du PIB, 2073 18,3 → 13,5. Test du point fixe : l'optimiste de Retailleau (1,2 %) n'oscille
+  plus, la garde contre les cycles ne s'exerce plus sur ce cas.
+- Sorties régénérées vite : incidence des entreprises. Reste à régénérer : tout le reste (micro, Monte Carlo, comparateur).
