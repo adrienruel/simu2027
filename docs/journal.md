@@ -1526,3 +1526,22 @@ Roadmap : `claude/Roadmap_simulation_globale_2026-11-20.md` (projet). Point de d
 - **Alertes** : orange `⚠`, rouge `⚠⚠` (couleurs plus tranchées). Résumé de Mélenchon : phrase sur les 13 montants annoncés (contre-budget LFI 2026) et les 9 lignes ⚠.
 - **Refonte** : pastilles de programme aux couleurs des partis, onglets en pastilles, notes et résumé repliés (un clic pour lire la suite), tuiles plus grandes.
 - Site statique `comparateur-2027.zip` régénéré avec les CSV du `main`.
+
+## 03/12/2026 — Consommation : volumes, TVA en retour et marges (branche `consommation`)
+Demande d'Adrien : la consommation avec les recettes fiscales en plus ou en moins, l'impact sur les entreprises
+concernées, le blocage des prix ; les entreprises ensuite. Ajout de `moteur/consommation.py` et du bloc
+`consommation_prix` (Labandeira et al. 2017 ; Benedek et al. 2015), annotation `prix:` de RN-FIS-01, RN-FIS-02, PCF-FIS-06
+et PCF-FIS-07. Médian : +0,17 Md€ de TVA en retour en 2029 sur la TVA énergie du RN, +0,35 Md€ d'IS sur les marges de
+RN-FIS-02, +0,8 Md€ de fiscalité sur les volumes en plus du carburant bloqué de Roussel. Sorties non régénérées (voir
+docs/consommation.md). Tests : tests/test_consommation.py.
+
+## 03/12/2026 (suite) — Régénération complète avec la consommation, la TVA calée sur la micro et la micro des entreprises
+- Régénérés : Monte Carlo (600 tirages, deux corrélations), micro des ménages (Mélenchon et Tondelier en trois parties : mémoire),
+  vieillissement, ménages types, incidence, contrôles micro/macro, couverture, fiabilité, entreprises, bilans, page publique.
+- Nouveaux fichiers suivis : micro_entreprises_consommation.csv, micro_entreprises_comportement.csv, reconciliation_lisnard.csv ;
+  colonnes `tva_induite_ensemble_md` dans les déciles de la micro.
+- Tests : 219 passent après mise à jour de deux repères (Retailleau optimiste 2073 : 2,592 et 4,566 au lieu de 2,475 et 4,417, TVA
+  calée ; url et page de la répercussion de la TVA, Benedek et al. 2015).
+- Écriture des CSV réunis de la micro : union des champs (une colonne ajoutée faisait échouer la réunion).
+- Branche `consommation-v2` : améliorations de la micro (poids par décile, flux des entreprises sur les ménages de la micro, facteur par
+  année et scénario) codées et testées sans OpenFisca, à valider sur la micro (docs/consommation.md).

@@ -115,6 +115,61 @@ consommation:
     statut: SOURCE
     source: Chetty et al. (2014), Danemark (Effets macro, ligne 27)
 
+# --- Prix et volumes : réponse de la consommation à un changement de TVA ou de prix (moteur/consommation.py) ----
+consommation_prix:
+  elasticite_energie_ct:
+    valeur: {crise: 0.15, prudent: 0.20, median: 0.22, optimiste: 0.28}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Labandeira, Labeaga et López-Otero (2017, Energy Policy 102, tableau 4) : énergie −0,22 à court terme (électricité −0,21 à −0,23 ; gaz −0,22 à −0,24 ; essence −0,23 à −0,25 ; gazole −0,20 à −0,21 ; fioul −0,24 à −0,26)"
+    note: "Valeur absolue de l'élasticité-prix de la quantité achetée, première année. Le médian reprend la méta-analyse ; le prudent et la crise la baissent (moins de volume regagné, donc moins de TVA en retour sur une baisse). Une hausse de prix prend le scénario miroir (règle commune)."
+  elasticite_energie_lt:
+    valeur: {crise: 0.45, prudent: 0.55, median: 0.62, optimiste: 0.72}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Labandeira et al. (2017, tableau 4) : énergie −0,60 à −0,65 à long terme ; électricité −0,68 ; gaz −0,61 à −0,85 ; essence −0,72 ; gazole −0,60 ; fioul −0,75"
+    note: "Atteinte progressivement entre la première année et le long terme (consommation_prix.delai_annees)."
+  elasticite_produits_ct:
+    valeur: {crise: 0.0, prudent: 0.05, median: 0.10, optimiste: 0.15}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Sans source vérifiée pour les produits alimentaires et d'hygiène de base (demande peu élastique : biens de première nécessité)"
+    note: "Valeur absolue, à court terme. Pas de chiffre sourcé : zéro en crise, 0,05 à 0,15 ailleurs. À remplacer par une estimation sur le Budget de famille 2017 (outils/, roadmap 3.1)."
+  elasticite_produits_lt:
+    valeur: {crise: 0.0, prudent: 0.15, median: 0.25, optimiste: 0.35}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Sans source vérifiée (voir elasticite_produits_ct)"
+    note: "Valeur absolue, à long terme."
+  repercussion_taux_normal:
+    valeur: 1.0
+    unite: sans_unite
+    statut: SOURCE
+    source: "Benedek, De Mooij, Keen et Wingender (2015, FMI WP/15/214) : répercussion proche de 100 % pour les changements du taux normal"
+    url: "https://www.imf.org/en/Publications/WP/Issues/2016/12/31/Estimating-VAT-Pass-Through-43322"
+    page: "résumé et conclusions : répercussion finale d'environ 100 % pour le taux normal, d'environ 30 % pour les taux réduits"
+    note: "Part du changement de TVA qui passe dans le prix payé par le ménage."
+  repercussion_taux_reduit:
+    valeur: {crise: 0.3, prudent: 0.3, median: 0.3, optimiste: 0.3}
+    unite: sans_unite
+    statut: SOURCE
+    source: "Benedek et al. (2015) : environ 30 % pour les taux réduits. Benzarti, Carloni, Harju et Kosonen (NBER WP 23849) trouvent des prix qui réagissent environ deux fois plus aux hausses qu'aux baisses de TVA : les deux études divergent sur l'asymétrie, la valeur du FMI est gardée"
+    url: "https://www.imf.org/en/Publications/WP/Issues/2016/12/31/Estimating-VAT-Pass-Through-43322"
+    page: "résumé et conclusions : répercussion finale d'environ 100 % pour le taux normal, d'environ 30 % pour les taux réduits"
+    note: "Appliquée aux baisses vers un taux réduit ou nul de produits particuliers (liste de produits)."
+  repartition_secteurs:
+    valeur: {energie: {industrie: 0.5, commerce: 0.5}, produits: {commerce: 0.8, industrie: 0.2}}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Sans source vérifiée : électricité et gaz (production, négoce) rangés dans l'industrie d'Ésane, carburants dans le commerce (distribution) ; produits de première nécessité : commerce de détail pour l'essentiel, industrie agroalimentaire pour le reste"
+    note: "Secteurs d'Ésane de la population d'entreprises (outils/entreprises_consommation.py). Le chiffre d'affaires en plus est réparti entre ces secteurs puis entre tailles au prorata du chiffre d'affaires. Une partie de l'énergie vendue est importée : la valeur ajoutée nationale gagnée est donc surestimée (limite)."
+  delai_annees:
+    valeur: 5
+    unite: annees
+    statut: HYPOTHESE
+    source: "Choix : passage linéaire de l'élasticité de court terme à celle de long terme en cinq ans (équipements et logements qui se renouvellent lentement)"
+    note: "Le volume suit le prix de l'année : la TVA en retour monte avec l'élasticité."
+
 # --- Inactifs, étudiants, chômeurs ---------------------------------------------
 inactifs:
   etudiants:

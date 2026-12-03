@@ -425,6 +425,12 @@ class Tondelier:
                         m.valeurs = {t: v * gen.get(t, (1.0, 1.0))[0] for t, v in m.valeurs.items()}
             if p.val("entreprises.incidence_retour_budget"):
                 liste.extend(retour_incidence(p, s, liste, details_offre, y, part_rec))
+            # 03/12/2026 : TVA de la consommation, calée sur la micro (même règle que ProgrammeSimple)
+            from moteur import consommation as _conso
+            if _conso.calage_tva_micro():
+                _tva, _rec = sq.tva(p, s), sq.recettes(p, s)
+                liste.extend(_conso.tva_calee_micro(p, s, self.nom, liste,
+                                                    lambda t: _tva[max(t, 2029)]["total"] / _rec[max(t, 2029)]))
             # dette de fin 2028 : mesures de 2027 et 2028 (recettes et dépenses), effet macro compris
             avant = sum(-(m.valeurs.get(t, 0.0)) if m.poste == "recettes" else m.valeurs.get(t, 0.0)
                         for m in liste for t in ANNEES_AVANT if m.poste != "participations")

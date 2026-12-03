@@ -830,6 +830,24 @@ class Base:
             out["emploi"] = self.emploi_effet(e1, cf1, releves=releves, exclus=exclus)
         return out
 
+    def tva_induite(self, e1: dict, p: Parametres | None = None) -> dict:
+        """TVA induite par le revenu disponible (roadmap 3.1, 03/12/2026) : chaque ménage consomme selon la fonction du
+        moteur (consommation.coefficient et exposant, Insee, appliquée au niveau de vie puis multipliée par les unités
+        de consommation) ; la variation de consommation hors taxe, au taux moyen de TVA, donne la TVA en plus ou en
+        moins (Md€ par an). Les hausses de prix par une mesure de consommation sont déjà dans le revenu disponible
+        (gain_consommation) : l'effet de revenu qui s'y ajoute est du second ordre."""
+        from moteur.systeme_actuel import consommation_actuelle_ht
+        p = p or Parametres()
+        t = p.val("systeme_actuel.taux_tva_moyen")
+        e0 = self.etat0
+        uc = np.maximum(e0["uc"], 1e-9)
+        nv0, nv1 = e0["rd"] / uc, e1["rd"] / np.maximum(e1["uc"], 1e-9)
+        c0 = np.array([consommation_actuelle_ht(max(v, 0.0), p) for v in nv0])
+        c1 = np.array([consommation_actuelle_ht(max(v, 0.0), p) for v in nv1])
+        dc = (c1 - c0) * uc  # consommation hors taxe en plus, par ménage (€ par an)
+        w = self.wm
+        return {"tva_md": float(t * (w * dc).sum() / 1e9), "conso_ht_md": float((w * dc).sum() / 1e9), "dc": dc}
+
     def deciles(self, e1: dict) -> list[dict]:
         """Variation du niveau de vie par décile de niveau de vie initial (personnes pondérées)."""
         e0 = self.etat0
@@ -932,10 +950,12 @@ def main(programmes=None):
             continue
         r = base.reforme(toutes)
         em = r.get("emploi", {"emplois": 0.0, "budget": 0.0})
+        tva = base.tva_induite(r["etat"])
         for d in base.deciles(r["etat"]):
             lignes_d.append({"programme": nom, "budget_ensemble_md": round(r["budget"], 2),
                              "emplois_ensemble_milliers": round(em["emplois"] / 1e3, 1),
                              "budget_emploi_ensemble_md": round(em["budget"], 2),
+                             "tva_induite_ensemble_md": round(tva["tva_md"], 2),
                              **{k: round(v, 2) if isinstance(v, float) else v for k, v in d.items()}})
         print(f"{nom:10s} ensemble OpenFisca {r['budget']:+6.2f}", flush=True)
         for suffixe, lignes in (("mesures", lignes_m), ("deciles", lignes_d), ("emploi", lignes_e)):
@@ -946,7 +966,8 @@ def main(programmes=None):
 
 def _ecrire(chemin, lignes):
     with chemin.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(lignes[0]))
+        champs = list(dict.fromkeys(k for l in lignes for k in l))  # union : les fichiers réunis peuvent différer
+        w = csv.DictWriter(f, fieldnames=champs, restval="")
         w.writeheader()
         w.writerows(lignes)
     from outils import trace

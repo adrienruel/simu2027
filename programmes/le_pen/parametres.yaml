@@ -45,7 +45,7 @@ le_pen_mesures:
     note: "Ajouté le 27/11/2026 (analyse indépendante, I3) : le retour à la loi d'avant 2023 était chiffré avec la durée de 43 ans de la réforme Touraine, comme Tondelier et Glucksmann qui la gardent, alors que Le Pen annonce 42 annuités. Les départs à 60 ans pour les carrières commencées avant 20 ans restent dans le profil d'âge."
   # ---------------------------------------------------------------- fiscalité et pouvoir d'achat
   tva_energie:
-    valeur: {id: RN-FIS-01, annonce: {md: -12.2, annee: 2031, source: "Contre-budget du RN (06/10/2026), lignes 49"}, instrument: consommation, libelle: "TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
+    valeur: {id: RN-FIS-01, annonce: {md: -12.2, annee: 2031, source: "Contre-budget du RN (06/10/2026), lignes 49"}, instrument: consommation, libelle: "TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité", poste: recettes, prix: {famille: energie, tva_avant: 0.20, tva_apres: 0.055, repercussion: normal}, moteur: "recette:tva", debut: 2028, plein: 2028,
              montant: {crise: -14.0, prudent: -13.0, median: -12.0, optimiste: -11.0}}
     unite: md_eur
     annee_euros: 2026
@@ -53,7 +53,7 @@ le_pen_mesures:
     source: "rassemblementnational.fr (votons-2027.fr) ; chiffrages : 12,2 Md€ selon le parti, 17,4 Md€ calculés par FranceBudget (électricité et gaz seulement, carburants hors assiette, d'après sa page), ≈ 14 Md€ avec la TVA des produits essentiels (Public Sénat, contre-budget 2026)"
     note: "Calcul : dépense des ménages TTC ≈ 50 Md€ de carburants, 40 Md€ d'électricité (TVA à 20 % sur tout depuis 2025), 12 Md€ de gaz, 3 Md€ de fioul ; 14,5 points de TVA sur la base hors taxe ≈ 6,0 + 4,8 + 1,45 + 0,4 ≈ 12,7 Md€ ; un peu plus avec les acheteurs qui ne déduisent pas la TVA (administrations, banques, santé), un peu moins si une partie de la baisse est captée par les marges. Recette : la perte la plus forte en crise."
   tva_produits:
-    valeur: {id: RN-FIS-02, annonce: {md: -3.5, annee: 2031, source: "Contre-budget du RN (06/10/2026), lignes 48"}, instrument: consommation, libelle: "TVA à 0 % sur une centaine de produits de première nécessité", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
+    valeur: {id: RN-FIS-02, annonce: {md: -3.5, annee: 2031, source: "Contre-budget du RN (06/10/2026), lignes 48"}, instrument: consommation, libelle: "TVA à 0 % sur une centaine de produits de première nécessité", prix: {famille: produits, tva_avant: 0.079, tva_apres: 0.0, repercussion: reduit}, poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
              montant: {crise: -3.5, prudent: -3.0, median: -2.5, optimiste: -2.0}}
     unite: md_eur
     annee_euros: 2026
