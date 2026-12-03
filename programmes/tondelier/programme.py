@@ -247,6 +247,10 @@ class Tondelier:
                                     enfants=x.get("enfants")))
                 from moteur import bibliotheque as _bib
                 liste.extend(_bib.prelevements_pensions(p, s, x, serie, nom.split(".")[1]))
+                if x.get("prix"):
+                    # roadmap 3.1 (03/12/2026) : volumes achetés, TVA en retour et marges, règle commune du moteur
+                    from moteur import consommation as _conso
+                    liste.extend(_conso.suites(p, s, x, serie, nom.split(".")[1]))
                 if x.get("deductible_is"):
                     rc = p.val("entreprises.retour_is_charges")
                     part = 1.0 if x["deductible_is"] is True else float(x["deductible_is"])

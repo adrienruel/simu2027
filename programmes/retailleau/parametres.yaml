@@ -150,7 +150,7 @@ retailleau_mesures:
     statut: HYPOTHESE
     source: "L'IA au service des Français (07/07/2026), p. 14 ; encadrement : régime des impatriés ≈ 0,4 Md€"
   solaire_tva:
-    valeur: {id: RET-ENE-02b, instrument: consommation, libelle: "TVA au taux normal pour le solaire", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
+    valeur: {id: RET-ENE-02b, instrument: consommation, libelle: "TVA au taux normal pour le solaire", prix: {famille: produits, tva_avant: 0.055, tva_apres: 0.20, repercussion: reduit}, poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
              montant: {crise: 0.05, prudent: 0.1, median: 0.1, optimiste: 0.15}}
     unite: md_eur
     annee_euros: 2026

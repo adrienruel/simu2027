@@ -1576,3 +1576,9 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   déficit 2037 6,58 → 6,03 % du PIB, 2073 18,3 → 13,5. Test du point fixe : l'optimiste de Retailleau (1,2 %) n'oscille
   plus, la garde contre les cycles ne s'exerce plus sur ce cas.
 - Sorties régénérées vite : incidence des entreprises. Reste à régénérer : tout le reste (micro, Monte Carlo, comparateur).
+
+- **Mesures de prix annotées (03/12/2026, soir) :** accise des carburants de Zemmour (ZEM-FIS-01b : prix −14,2 %, fiscalité sur
+  les volumes en plus), TVA écologique de Tondelier (REC-40, hook ajouté à son pipeline) et TVA du solaire de Retailleau
+  (RET-ENE-02b). Toutes les mesures de TVA et d'accise nommées passent maintenant par `moteur/consommation.py`. Zemmour, médian :
+  +1,7 Md€ de fiscalité sur les volumes en 2030 (3,0 en 2037) contre −11,7 Md€ d'accise ; Tondelier : TVA en retour −0,02 Md€,
+  IS −0,6 Md€ (marges qui absorbent 70 % de la hausse). Retailleau, optimiste 2073 : 0,178 (avant 0,176).

@@ -280,13 +280,13 @@ tondelier_mesures:
 
   # ---------------------------------------------------------------- recettes : consommation, énergie, santé
   tva_verte:
-    valeur: {id: REC-40, instrument: consommation, libelle: "TVA écologique : 20 % (aérien domestique, vente à emporter, hôtellerie de luxe, rénovation non énergétique, ultra-transformés), 5,5 % (transports publics, réparation)", poste: recettes, moteur: tva, debut: 2028, plein: 2028,
+    valeur: {id: REC-40, instrument: consommation, libelle: "TVA écologique : 20 % (aérien domestique, vente à emporter, hôtellerie de luxe, rénovation non énergétique, ultra-transformés), 5,5 % (transports publics, réparation)", prix: {famille: produits, tva_avant: 0.0775, tva_apres: 0.20, repercussion: reduit}, poste: recettes, moteur: tva, debut: 2028, plein: 2028,
              montant: {crise: 3.5, prudent: 3.5, median: 4.5, optimiste: 5.6}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Taux : dossier de presse, p. 4 (« à 20 % sur les biens et services à fort impact environnemental, comme le trafic aérien ; réduite à 5,5 % sur ceux qui contribuent à la transition, comme le train, le bio ou les services de réparation »). Assiettes (hypothèses, Insee comptes de la consommation) : hausses ≈ 10,4 Md€ en statique (ultra-transformés 40 Md€ de 5,5 à 20 % : +5,8 ; rénovation non énergétique 25 Md€ de 10 à 20 % : +2,5 ; vente à emporter 15 Md€ : +1,5 ; aérien domestique, hôtellerie de luxe : +0,6), baisses ≈ −1,7 (transports publics, réparation)"
-    note: "Hausses gardées à 50 % en prudent (consommation reportée, fraude, frontière floue des ultra-transformés). Baisse sur les « biens de première nécessité » : non définie, non chiffrée (l'alimentation est déjà à 5,5 %). Effet sur les prix non compté."
+    note: "Hausses gardées à 50 % en prudent (consommation reportée, fraude, frontière floue des ultra-transformés). Baisse sur les « biens de première nécessité » : non définie, non chiffrée (l'alimentation est déjà à 5,5 %). Volumes achetés et TVA en retour : moteur/consommation.py (03/12/2026) ; taux moyen avant des biens visés 7,75 % (ultra-transformés 40 Md€ à 5,5 %, rénovation 25 Md€ et vente à emporter 15 Md€ à 10 %, pondération par l'assiette), HYPOTHESE. Effet sur l'inflation non compté."
   electricite:
     valeur: {id: REC-41, instrument: consommation, libelle: "Électricité : TVA de l'abonnement à 5,5 %, accise alignée sur le gaz", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: -2.8, prudent: -2.8, median: -2.8, optimiste: -2.8}}

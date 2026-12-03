@@ -82,7 +82,7 @@ def suites(p, s: str, x: dict, serie: dict, court: str) -> list:
         rc = p.val("entreprises.retour_is_charges")
         # montant statique négatif (baisse) : la part non répercutée, (1 − rep), reste aux entreprises ; l'IS prend
         # son taux effectif dessus (+ pour une baisse). Même signe que la mesure : − M × (1 − rep) × taux.
-        out.append(Mesure(f"{ident} — impôt sur les sociétés : baisse de TVA gardée dans les marges", "recettes",
+        out.append(Mesure(f"{ident} — impôt sur les sociétés : variation de TVA non répercutée, absorbée par les marges", "recettes",
                           {t: -v * (1.0 - rep) * rc["taux_is_effectif"] for t, v in serie.items()}, note=court))
     return out
 

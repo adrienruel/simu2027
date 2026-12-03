@@ -128,3 +128,13 @@ def test_droits_du_fonds_par_decile():
             assert tot == pytest.approx(ed.droits(p, nom)[t], rel=1e-3)
         assert ed.droits(p, nom)[2050] > ed.droits(p, nom)[2037] > 0
     assert "lisnard" not in {x["programme"] for x in l}
+
+
+def test_mesures_de_prix_annotees():
+    """03/12/2026 : l'accise de Zemmour, la TVA écologique de Tondelier et la TVA du solaire de Retailleau passent par la
+    règle commune (volumes, TVA en retour, marges)."""
+    p = Parametres()
+    for nom, ident, motif in (("zemmour", "ZEM-FIS-01b", "fiscalité sur les volumes"), ("tondelier", "REC-40", "TVA en retour"),
+                              ("retailleau", "RET-ENE-02b", "TVA en retour")):
+        ms = noyau.charger(nom).mesures(p)["median"]
+        assert any(m.nom.startswith(ident) and motif in m.nom for m in ms), (nom, ident)
