@@ -1,577 +1,577 @@
 programme,scenario,annee,variante,libelle_variante,deficit,dette_pib,ecart_deficit_statu_quo,ecart_solde_primaire_pib,ecart_dette_pib_statu_quo
-Statu quo,Crise,2032,centrale,Calcul publié,7.78,142.32,0.0,0.0,0.0
-Statu quo,Crise,2037,centrale,Calcul publié,9.291,169.91,0.0,0.0,0.0
-Statu quo,Crise,2050,centrale,Calcul publié,14.04,272.06,0.0,0.0,0.0
-Statu quo,Prudent,2032,centrale,Calcul publié,6.681,136.15,0.0,0.0,0.0
-Statu quo,Prudent,2037,centrale,Calcul publié,7.856,155.15,0.0,0.0,0.0
-Statu quo,Prudent,2050,centrale,Calcul publié,11.843,230.2,0.0,0.0,0.0
-Statu quo,Médian,2032,centrale,Calcul publié,6.279,132.84,0.0,0.0,0.0
-Statu quo,Médian,2037,centrale,Calcul publié,6.763,144.63,0.0,0.0,0.0
-Statu quo,Médian,2050,centrale,Calcul publié,8.466,188.15,0.0,0.0,0.0
-Statu quo,Optimiste,2032,centrale,Calcul publié,5.888,129.57,0.0,0.0,0.0
-Statu quo,Optimiste,2037,centrale,Calcul publié,5.856,134.88,0.0,0.0,0.0
-Statu quo,Optimiste,2050,centrale,Calcul publié,6.375,156.75,0.0,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2032,centrale,Calcul publié,14.395,172.1,6.615,-5.732,29.79
-Arthaud (Lutte ouvrière) — partiel,Crise,2037,centrale,Calcul publié,18.514,234.31,9.223,-6.927,64.39
-Arthaud (Lutte ouvrière) — partiel,Crise,2050,centrale,Calcul publié,31.324,487.34,17.285,-9.045,215.28
-Arthaud (Lutte ouvrière) — partiel,Prudent,2032,centrale,Calcul publié,10.614,151.0,3.933,-3.5,14.84
-Arthaud (Lutte ouvrière) — partiel,Prudent,2037,centrale,Calcul publié,13.245,187.29,5.389,-4.294,32.15
-Arthaud (Lutte ouvrière) — partiel,Prudent,2050,centrale,Calcul publié,21.809,343.55,9.966,-5.746,113.35
-Arthaud (Lutte ouvrière) — partiel,Médian,2032,centrale,Calcul publié,8.313,140.23,2.034,-1.817,7.39
-Arthaud (Lutte ouvrière) — partiel,Médian,2037,centrale,Calcul publié,9.841,161.01,3.078,-2.52,16.38
-Arthaud (Lutte ouvrière) — partiel,Médian,2050,centrale,Calcul publié,13.647,244.56,5.181,-3.033,56.41
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,centrale,Calcul publié,6.27,129.64,0.382,-0.383,0.07
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,centrale,Calcul publié,6.73,136.0,0.875,-0.856,1.12
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,centrale,Calcul publié,8.141,170.3,1.766,-1.255,13.55
-Attal (Renaissance),Crise,2032,centrale,Calcul publié,9.671,149.44,1.891,-1.686,7.12
-Attal (Renaissance),Crise,2037,centrale,Calcul publié,11.832,188.02,2.541,-1.894,18.1
-Attal (Renaissance),Crise,2050,centrale,Calcul publié,18.646,334.16,4.606,-2.22,62.1
-Attal (Renaissance),Prudent,2032,centrale,Calcul publié,7.624,138.68,0.943,-0.875,2.53
-Attal (Renaissance),Prudent,2037,centrale,Calcul publié,9.192,163.69,1.336,-1.044,8.54
-Attal (Renaissance),Prudent,2050,centrale,Calcul publié,14.199,260.79,2.356,-1.209,30.59
-Attal (Renaissance),Médian,2032,centrale,Calcul publié,6.651,133.84,0.372,-0.345,1.01
-Attal (Renaissance),Médian,2037,centrale,Calcul publié,7.126,147.66,0.362,-0.253,3.02
-Attal (Renaissance),Médian,2050,centrale,Calcul publié,8.843,195.32,0.377,-0.095,7.17
-Attal (Renaissance),Optimiste,2032,centrale,Calcul publié,5.17,126.11,-0.718,0.613,-3.45
-Attal (Renaissance),Optimiste,2037,centrale,Calcul publié,4.766,127.66,-1.089,0.83,-7.22
-Attal (Renaissance),Optimiste,2050,centrale,Calcul publié,4.389,134.16,-1.986,1.101,-22.59
-Glucksmann (Place publique),Crise,2032,centrale,Calcul publié,11.597,155.06,3.817,-3.457,12.74
-Glucksmann (Place publique),Crise,2037,centrale,Calcul publié,14.33,202.59,5.039,-3.878,32.67
-Glucksmann (Place publique),Crise,2050,centrale,Calcul publié,22.407,378.33,8.367,-4.292,106.27
-Glucksmann (Place publique),Prudent,2032,centrale,Calcul publié,9.099,141.28,2.418,-2.278,5.13
-Glucksmann (Place publique),Prudent,2037,centrale,Calcul publié,11.244,172.1,3.387,-2.816,16.95
-Glucksmann (Place publique),Prudent,2050,centrale,Calcul publié,17.657,295.93,5.814,-3.367,65.73
-Glucksmann (Place publique),Médian,2032,centrale,Calcul publié,7.955,135.38,1.676,-1.609,2.54
-Glucksmann (Place publique),Médian,2037,centrale,Calcul publié,9.222,155.51,2.459,-2.089,10.88
-Glucksmann (Place publique),Médian,2050,centrale,Calcul publié,12.552,232.02,4.086,-2.417,43.87
-Glucksmann (Place publique),Optimiste,2032,centrale,Calcul publié,6.434,127.03,0.546,-0.63,-2.53
-Glucksmann (Place publique),Optimiste,2037,centrale,Calcul publié,6.767,134.35,0.911,-0.948,-0.53
-Glucksmann (Place publique),Optimiste,2050,centrale,Calcul publié,8.094,169.54,1.72,-1.238,12.8
-Le Pen (Rassemblement national) — partiel,Crise,2032,centrale,Calcul publié,11.789,158.38,4.009,-3.54,16.07
-Le Pen (Rassemblement national) — partiel,Crise,2037,centrale,Calcul publié,14.632,208.2,5.341,-3.967,38.29
-Le Pen (Rassemblement national) — partiel,Crise,2050,centrale,Calcul publié,24.185,402.25,10.145,-5.151,130.19
-Le Pen (Rassemblement national) — partiel,Prudent,2032,centrale,Calcul publié,9.169,145.66,2.488,-2.207,9.51
-Le Pen (Rassemblement national) — partiel,Prudent,2037,centrale,Calcul publié,11.216,178.16,3.36,-2.56,23.02
-Le Pen (Rassemblement national) — partiel,Prudent,2050,centrale,Calcul publié,18.208,308.19,6.365,-3.447,77.99
-Le Pen (Rassemblement national) — partiel,Médian,2032,centrale,Calcul publié,7.792,139.97,1.513,-1.295,7.13
-Le Pen (Rassemblement national) — partiel,Médian,2037,centrale,Calcul publié,8.523,159.11,1.76,-1.236,14.48
-Le Pen (Rassemblement national) — partiel,Médian,2050,centrale,Calcul publié,11.41,227.02,2.944,-1.444,38.87
-Le Pen (Rassemblement national) — partiel,Optimiste,2032,centrale,Calcul publié,5.878,130.69,-0.01,0.048,1.12
-Le Pen (Rassemblement national) — partiel,Optimiste,2037,centrale,Calcul publié,5.628,135.52,-0.227,0.259,0.65
-Le Pen (Rassemblement national) — partiel,Optimiste,2050,centrale,Calcul publié,6.102,154.84,-0.272,0.2,-1.9
-Lisnard (Nouvelle Énergie),Crise,2032,centrale,Calcul publié,11.754,155.8,3.974,-3.601,13.48
-Lisnard (Nouvelle Énergie),Crise,2037,centrale,Calcul publié,14.586,208.7,5.295,-3.913,38.79
-Lisnard (Nouvelle Énergie),Crise,2050,centrale,Calcul publié,25.21,419.69,11.17,-5.505,147.62
-Lisnard (Nouvelle Énergie),Prudent,2032,centrale,Calcul publié,8.863,141.58,2.182,-2.029,5.43
-Lisnard (Nouvelle Énergie),Prudent,2037,centrale,Calcul publié,10.779,175.03,2.922,-2.237,19.88
-Lisnard (Nouvelle Énergie),Prudent,2050,centrale,Calcul publié,18.111,309.8,6.267,-3.289,79.6
-Lisnard (Nouvelle Énergie),Médian,2032,centrale,Calcul publié,7.659,135.49,1.379,-1.301,2.66
-Lisnard (Nouvelle Énergie),Médian,2037,centrale,Calcul publié,8.142,154.72,1.379,-1.013,10.09
-Lisnard (Nouvelle Énergie),Médian,2050,centrale,Calcul publié,10.875,221.67,2.409,-1.113,33.52
-Lisnard (Nouvelle Énergie),Optimiste,2032,centrale,Calcul publié,5.115,122.7,-0.773,0.577,-6.86
-Lisnard (Nouvelle Énergie),Optimiste,2037,centrale,Calcul publié,4.349,123.14,-1.507,1.088,-11.74
-Lisnard (Nouvelle Énergie),Optimiste,2050,centrale,Calcul publié,3.922,127.84,-2.452,1.317,-28.91
-Mélenchon (La France insoumise),Crise,2032,centrale,Calcul publié,23.465,194.78,15.684,-14.162,52.47
-Mélenchon (La France insoumise),Crise,2037,centrale,Calcul publié,29.101,295.04,19.81,-15.339,125.13
-Mélenchon (La France insoumise),Crise,2050,centrale,Calcul publié,48.905,696.28,34.865,-18.628,424.22
-Mélenchon (La France insoumise),Prudent,2032,centrale,Calcul publié,18.188,165.04,11.506,-10.656,28.89
-Mélenchon (La France insoumise),Prudent,2037,centrale,Calcul publié,22.614,230.6,14.758,-12.165,75.45
-Mélenchon (La France insoumise),Prudent,2050,centrale,Calcul publié,35.933,495.87,24.09,-14.189,265.67
-Mélenchon (La France insoumise),Médian,2032,centrale,Calcul publié,14.267,148.61,7.988,-7.522,15.77
-Mélenchon (La France insoumise),Médian,2037,centrale,Calcul publié,17.217,191.74,10.454,-8.817,47.11
-Mélenchon (La France insoumise),Médian,2050,centrale,Calcul publié,25.256,362.61,16.79,-10.149,174.46
-Mélenchon (La France insoumise),Optimiste,2032,centrale,Calcul publié,9.575,125.77,3.687,-3.816,-3.8
-Mélenchon (La France insoumise),Optimiste,2037,centrale,Calcul publié,11.299,143.53,5.443,-5.193,8.65
-Mélenchon (La France insoumise),Optimiste,2050,centrale,Calcul publié,15.795,233.51,9.421,-6.486,76.77
-Philippe (Horizons),Crise,2032,centrale,Calcul publié,9.665,148.4,1.885,-1.718,6.08
-Philippe (Horizons),Crise,2037,centrale,Calcul publié,11.932,188.23,2.641,-1.991,18.32
-Philippe (Horizons),Crise,2050,centrale,Calcul publié,19.772,345.62,5.732,-2.917,73.56
-Philippe (Horizons),Prudent,2032,centrale,Calcul publié,7.557,138.61,0.876,-0.81,2.46
-Philippe (Horizons),Prudent,2037,centrale,Calcul publié,9.072,163.44,1.215,-0.929,8.29
-Philippe (Horizons),Prudent,2050,centrale,Calcul publié,14.741,265.6,2.898,-1.578,35.41
-Philippe (Horizons),Médian,2032,centrale,Calcul publié,6.358,133.31,0.079,-0.065,0.47
-Philippe (Horizons),Médian,2037,centrale,Calcul publié,6.61,145.41,-0.153,0.189,0.78
-Philippe (Horizons),Médian,2050,centrale,Calcul publié,8.408,189.78,-0.057,0.124,1.63
-Philippe (Horizons),Optimiste,2032,centrale,Calcul publié,4.72,125.76,-1.168,1.061,-3.81
-Philippe (Horizons),Optimiste,2037,centrale,Calcul publié,3.875,123.76,-1.981,1.591,-11.12
-Philippe (Horizons),Optimiste,2050,centrale,Calcul publié,3.15,120.5,-3.224,1.806,-36.24
-Retailleau (Les Républicains),Crise,2032,centrale,Calcul publié,8.775,145.92,0.994,-0.89,3.61
-Retailleau (Les Républicains),Crise,2037,centrale,Calcul publié,10.745,180.25,1.454,-1.085,10.34
-Retailleau (Les Républicains),Crise,2050,centrale,Calcul publié,17.366,313.91,3.326,-1.725,41.85
-Retailleau (Les Républicains),Prudent,2032,centrale,Calcul publié,7.098,137.47,0.417,-0.377,1.32
-Retailleau (Les Républicains),Prudent,2037,centrale,Calcul publié,8.467,159.52,0.61,-0.458,4.37
-Retailleau (Les Républicains),Prudent,2050,centrale,Calcul publié,13.444,249.45,1.601,-0.884,19.26
-Retailleau (Les Républicains),Médian,2032,centrale,Calcul publié,6.241,132.78,-0.038,0.039,-0.06
-Retailleau (Les Républicains),Médian,2037,centrale,Calcul publié,6.598,144.59,-0.165,0.169,-0.05
-Retailleau (Les Républicains),Médian,2050,centrale,Calcul publié,8.338,187.72,-0.128,0.113,-0.43
-Retailleau (Les Républicains),Optimiste,2032,centrale,Calcul publié,4.854,125.22,-1.034,0.907,-4.35
-Retailleau (Les Républicains),Optimiste,2037,centrale,Calcul publié,4.303,125.09,-1.552,1.204,-9.79
-Retailleau (Les Républicains),Optimiste,2050,centrale,Calcul publié,3.86,127.58,-2.514,1.371,-29.16
-Roussel (Parti communiste français),Crise,2032,centrale,Calcul publié,19.739,193.42,11.959,-10.394,51.1
-Roussel (Parti communiste français),Crise,2037,centrale,Calcul publié,24.284,274.8,14.993,-11.203,104.89
-Roussel (Parti communiste français),Crise,2050,centrale,Calcul publié,39.496,595.61,25.456,-13.038,323.55
-Roussel (Parti communiste français),Prudent,2032,centrale,Calcul publié,15.191,167.91,8.51,-7.509,31.76
-Roussel (Parti communiste français),Prudent,2037,centrale,Calcul publié,18.506,219.79,10.649,-8.39,64.64
-Roussel (Parti communiste français),Prudent,2050,centrale,Calcul publié,28.755,429.48,16.912,-9.455,199.29
-Roussel (Parti communiste français),Médian,2032,centrale,Calcul publié,12.239,153.05,5.96,-5.31,20.21
-Roussel (Parti communiste français),Médian,2037,centrale,Calcul publié,14.732,187.99,7.968,-6.434,43.36
-Roussel (Parti communiste français),Médian,2050,centrale,Calcul publié,21.028,329.2,12.562,-7.169,141.05
-Roussel (Parti communiste français),Optimiste,2032,centrale,Calcul publié,8.994,135.13,3.106,-2.914,5.56
-Roussel (Parti communiste français),Optimiste,2037,centrale,Calcul publié,10.682,151.14,4.827,-4.268,16.26
-Roussel (Parti communiste français),Optimiste,2050,centrale,Calcul publié,14.405,234.16,8.03,-5.035,77.42
-Tondelier (Les Écologistes),Crise,2032,centrale,Calcul publié,12.298,158.52,4.518,-4.056,16.2
-Tondelier (Les Écologistes),Crise,2037,centrale,Calcul publié,15.57,210.51,6.279,-4.839,40.6
-Tondelier (Les Écologistes),Crise,2050,centrale,Calcul publié,25.245,409.29,11.205,-5.954,137.23
-Tondelier (Les Écologistes),Prudent,2032,centrale,Calcul publié,8.836,139.19,2.155,-2.082,3.04
-Tondelier (Les Écologistes),Prudent,2037,centrale,Calcul publié,11.288,168.97,3.431,-2.983,13.82
-Tondelier (Les Écologistes),Prudent,2050,centrale,Calcul publié,18.42,296.83,6.577,-4.117,66.63
-Tondelier (Les Écologistes),Médian,2032,centrale,Calcul publié,6.903,130.29,0.624,-0.712,-2.54
-Tondelier (Les Écologistes),Médian,2037,centrale,Calcul publié,8.232,145.6,1.468,-1.465,0.97
-Tondelier (Les Écologistes),Médian,2050,centrale,Calcul publié,11.43,211.06,2.964,-2.118,22.91
-Tondelier (Les Écologistes),Optimiste,2032,centrale,Calcul publié,4.295,116.17,-1.593,1.167,-13.4
-Tondelier (Les Écologistes),Optimiste,2037,centrale,Calcul publié,4.588,114.32,-1.267,0.474,-20.55
-Tondelier (Les Écologistes),Optimiste,2050,centrale,Calcul publié,5.507,128.52,-0.868,-0.295,-28.23
-Zemmour (Reconquête),Crise,2032,centrale,Calcul publié,11.556,160.08,3.776,-3.251,17.77
-Zemmour (Reconquête),Crise,2037,centrale,Calcul publié,14.132,210.7,4.841,-3.366,40.78
-Zemmour (Reconquête),Crise,2050,centrale,Calcul publié,23.661,405.69,9.622,-4.473,133.63
-Zemmour (Reconquête),Prudent,2032,centrale,Calcul publié,8.876,144.85,2.195,-1.944,8.7
-Zemmour (Reconquête),Prudent,2037,centrale,Calcul publié,10.694,177.86,2.837,-2.044,22.72
-Zemmour (Reconquête),Prudent,2050,centrale,Calcul publié,17.414,305.32,5.571,-2.746,75.12
-Zemmour (Reconquête),Médian,2032,centrale,Calcul publié,7.764,139.29,1.485,-1.293,6.45
-Zemmour (Reconquête),Médian,2037,centrale,Calcul publié,8.292,159.31,1.528,-0.993,14.68
-Zemmour (Reconquête),Médian,2050,centrale,Calcul publié,11.004,226.65,2.538,-1.041,38.5
-Zemmour (Reconquête),Optimiste,2032,centrale,Calcul publié,4.994,123.92,-0.894,0.719,-5.65
-Zemmour (Reconquête),Optimiste,2037,centrale,Calcul publié,4.331,124.6,-1.525,1.156,-10.28
-Zemmour (Reconquête),Optimiste,2050,centrale,Calcul publié,4.087,130.24,-2.288,1.247,-26.51
-Statu quo,Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.964,142.61,0.0,0.0,0.0
-Statu quo,Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.661,174.05,0.0,0.0,0.0
-Statu quo,Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",29.225,364.76,0.0,0.0,0.0
-Statu quo,Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.798,136.35,0.0,0.0,0.0
-Statu quo,Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.569,157.39,0.0,0.0,0.0
-Statu quo,Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",20.433,276.52,0.0,0.0,0.0
-Statu quo,Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.343,132.95,0.0,0.0,0.0
-Statu quo,Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.083,145.7,0.0,0.0,0.0
-Statu quo,Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.959,203.39,0.0,0.0,0.0
-Statu quo,Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.926,129.64,0.0,0.0,0.0
-Statu quo,Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.002,135.41,0.0,0.0,0.0
-Statu quo,Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.173,162.09,0.0,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.361,174.19,7.398,-5.922,31.58
-Arthaud (Lutte ouvrière) — partiel,Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",24.96,255.77,14.299,-7.656,81.72
-Arthaud (Lutte ouvrière) — partiel,Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",66.81,743.1,37.584,-8.615,378.34
-Arthaud (Lutte ouvrière) — partiel,Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.988,151.76,4.19,-3.553,15.41
-Arthaud (Lutte ouvrière) — partiel,Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.38,194.43,6.81,-4.478,37.05
-Arthaud (Lutte ouvrière) — partiel,Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",42.479,474.54,22.045,-5.715,198.02
-Arthaud (Lutte ouvrière) — partiel,Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.454,140.51,2.111,-1.83,7.56
-Arthaud (Lutte ouvrière) — partiel,Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.516,163.33,3.433,-2.558,17.63
-Arthaud (Lutte ouvrière) — partiel,Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",20.484,283.13,9.525,-3.205,79.75
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.314,129.73,0.388,-0.384,0.09
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.885,136.56,0.883,-0.856,1.15
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.261,177.11,2.089,-1.269,15.02
-Attal (Renaissance),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.997,150.06,2.033,-1.719,7.45
-Attal (Renaissance),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.24,195.65,3.579,-2.05,21.6
-Attal (Renaissance),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",40.236,478.3,11.01,-2.081,113.53
-Attal (Renaissance),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.767,138.94,0.969,-0.879,2.59
-Attal (Renaissance),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.181,166.79,1.612,-1.081,9.4
-Attal (Renaissance),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",26.583,330.78,6.149,-1.276,54.26
-Attal (Renaissance),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.72,133.97,0.377,-0.346,1.02
-Attal (Renaissance),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.501,148.89,0.418,-0.259,3.2
-Attal (Renaissance),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.84,213.66,0.881,-0.115,10.27
-Attal (Renaissance),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.183,126.12,-0.744,0.62,-3.51
-Attal (Renaissance),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.809,127.78,-1.193,0.852,-7.62
-Attal (Renaissance),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.518,134.98,-2.655,1.175,-27.11
-Glucksmann (Place publique),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.038,155.92,4.075,-3.519,13.31
-Glucksmann (Place publique),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",17.726,213.37,7.064,-4.181,39.32
-Glucksmann (Place publique),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",48.118,555.33,18.893,-4.064,190.57
-Glucksmann (Place publique),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.277,141.6,2.479,-2.29,5.26
-Glucksmann (Place publique),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.527,176.09,3.958,-2.892,18.7
-Glucksmann (Place publique),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",33.442,388.79,13.009,-3.418,112.27
-Glucksmann (Place publique),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.036,135.52,1.693,-1.612,2.57
-Glucksmann (Place publique),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.722,157.09,2.639,-2.11,11.4
-Glucksmann (Place publique),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.039,262.73,7.08,-2.545,59.34
-Glucksmann (Place publique),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.452,127.06,0.525,-0.624,-2.58
-Glucksmann (Place publique),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.869,134.65,0.867,-0.939,-0.76
-Glucksmann (Place publique),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.135,175.5,1.962,-1.254,13.42
-Le Pen (Rassemblement national) — partiel,Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.324,159.47,4.36,-3.623,16.86
-Le Pen (Rassemblement national) — partiel,Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.512,220.8,7.85,-4.334,46.75
-Le Pen (Rassemblement national) — partiel,Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",52.092,597.24,22.867,-4.88,232.47
-Le Pen (Rassemblement national) — partiel,Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.433,146.18,2.635,-2.235,9.84
-Le Pen (Rassemblement national) — partiel,Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.853,183.54,4.284,-2.678,26.15
-Le Pen (Rassemblement national) — partiel,Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",35.685,415.68,15.251,-3.466,139.16
-Le Pen (Rassemblement national) — partiel,Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.925,140.23,1.582,-1.305,7.28
-Le Pen (Rassemblement national) — partiel,Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.176,161.37,2.093,-1.271,15.67
-Le Pen (Rassemblement national) — partiel,Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",16.946,260.06,5.987,-1.559,56.68
-Le Pen (Rassemblement national) — partiel,Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.926,130.78,-0.001,0.047,1.14
-Le Pen (Rassemblement national) — partiel,Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.796,136.15,-0.206,0.258,0.75
-Le Pen (Rassemblement national) — partiel,Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.878,160.29,-0.295,0.206,-1.8
-Lisnard (Nouvelle Énergie),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.191,156.63,4.227,-3.657,14.02
-Lisnard (Nouvelle Énergie),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.306,220.38,7.644,-4.252,46.33
-Lisnard (Nouvelle Énergie),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",54.14,620.66,24.915,-5.241,255.9
-Lisnard (Nouvelle Énergie),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.052,141.93,2.254,-2.041,5.58
-Lisnard (Nouvelle Énergie),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.169,179.36,3.6,-2.322,21.97
-Lisnard (Nouvelle Énergie),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",35.2,412.75,14.767,-3.328,136.24
-Lisnard (Nouvelle Énergie),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.746,135.65,1.403,-1.304,2.71
-Lisnard (Nouvelle Énergie),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.644,156.36,1.561,-1.032,10.66
-Lisnard (Nouvelle Énergie),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.706,249.97,4.747,-1.206,46.58
-Lisnard (Nouvelle Énergie),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.981,122.47,-0.945,0.598,-7.16
-Lisnard (Nouvelle Énergie),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.751,120.85,-2.25,1.202,-14.55
-Lisnard (Nouvelle Énergie),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",2.75,115.6,-4.423,1.495,-46.49
-Mélenchon (La France insoumise),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",25.067,198.01,17.104,-14.462,55.4
-Mélenchon (La France insoumise),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",39.884,332.12,29.223,-16.448,158.08
-Mélenchon (La France insoumise),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",100.798,1072.88,71.573,-18.034,708.11
-Mélenchon (La France insoumise),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.796,166.22,11.998,-10.744,29.87
-Mélenchon (La France insoumise),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",27.205,244.75,18.636,-12.616,87.36
-Mélenchon (La France insoumise),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",69.094,717.88,48.661,-13.997,441.36
-Mélenchon (La France insoumise),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.463,148.97,8.12,-7.541,16.03
-Mélenchon (La France insoumise),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.636,196.08,11.553,-8.927,50.38
-Mélenchon (La France insoumise),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",44.123,467.26,33.164,-10.545,263.88
-Mélenchon (La France insoumise),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.58,125.78,3.654,-3.816,-3.86
-Mélenchon (La France insoumise),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.44,143.83,5.438,-5.189,8.42
-Mélenchon (La France insoumise),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",19.142,249.72,11.969,-6.58,87.63
-Philippe (Horizons),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.952,148.92,1.988,-1.742,6.31
-Philippe (Horizons),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.273,195.48,3.612,-2.14,21.43
-Philippe (Horizons),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",41.911,492.27,12.686,-2.777,127.5
-Philippe (Horizons),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.7,138.86,0.902,-0.815,2.51
-Philippe (Horizons),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.048,166.5,1.478,-0.964,9.11
-Philippe (Horizons),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",27.356,336.57,6.922,-1.65,60.05
-Philippe (Horizons),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.426,133.43,0.083,-0.066,0.48
-Philippe (Horizons),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.948,146.54,-0.135,0.187,0.85
-Philippe (Horizons),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.016,205.83,0.057,0.12,2.45
-Philippe (Horizons),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.738,125.79,-1.188,1.066,-3.85
-Philippe (Horizons),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.588,123.05,-2.413,1.656,-12.36
-Philippe (Horizons),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",2.033,110.54,-5.14,2.029,-51.55
-Retailleau (Les Républicains),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.025,146.37,1.062,-0.906,3.76
-Retailleau (Les Républicains),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.651,186.16,1.989,-1.168,12.11
-Retailleau (Les Républicains),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",36.596,437.88,7.371,-1.644,73.11
-Retailleau (Les Républicains),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.235,137.72,0.437,-0.381,1.37
-Retailleau (Les Républicains),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.319,162.23,0.75,-0.477,4.84
-Retailleau (Les Républicains),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",24.315,309.1,3.881,-0.944,32.58
-Retailleau (Les Républicains),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.308,132.9,-0.035,0.039,-0.05
-Retailleau (Les Républicains),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.919,145.67,-0.163,0.169,-0.03
-Retailleau (Les Républicains),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.807,202.9,-0.152,0.115,-0.49
-Retailleau (Les Républicains),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.868,125.24,-1.058,0.914,-4.4
-Retailleau (Les Républicains),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.182,124.91,-1.82,1.244,-10.5
-Retailleau (Les Républicains),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",2.881,119.53,-4.292,1.579,-42.56
-Roussel (Parti communiste français),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",21.4,197.06,13.437,-10.714,54.45
-Roussel (Parti communiste français),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",34.17,309.88,23.509,-12.243,135.83
-Roussel (Parti communiste français),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",84.798,930.51,55.573,-12.491,565.74
-Roussel (Parti communiste français),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.95,169.54,9.152,-7.624,33.19
-Roussel (Parti communiste français),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",22.772,234.13,14.203,-8.797,76.74
-Roussel (Parti communiste français),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",57.92,628.99,37.486,-9.283,352.47
-Roussel (Parti communiste français),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.531,153.66,6.188,-5.342,20.72
-Roussel (Parti communiste français),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",16.197,192.97,9.114,-6.545,47.27
-Roussel (Parti communiste français),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",37.523,421.93,26.564,-7.54,218.54
-Roussel (Parti communiste français),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.069,135.29,3.143,-2.917,5.65
-Roussel (Parti communiste français),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.022,152.28,5.02,-4.282,16.87
-Roussel (Parti communiste français),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.168,254.53,10.995,-5.125,92.44
-Tondelier (Les Écologistes),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.822,159.55,4.859,-4.139,16.94
-Tondelier (Les Écologistes),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",19.588,223.35,8.927,-5.238,49.3
-Tondelier (Les Écologistes),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",53.555,606.27,24.33,-5.671,241.51
-Tondelier (Les Écologistes),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.973,139.42,2.175,-2.086,3.07
-Tondelier (Les Écologistes),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.396,172.28,3.827,-3.039,14.89
-Tondelier (Les Écologistes),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",33.746,384.37,13.313,-4.186,107.86
-Tondelier (Les Écologistes),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.935,130.33,0.592,-0.705,-2.62
-Tondelier (Les Écologistes),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.503,146.35,1.42,-1.459,0.66
-Tondelier (Les Écologistes),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.963,230.14,4.004,-2.182,26.76
-Tondelier (Les Écologistes),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.109,115.79,-1.818,1.208,-13.85
-Tondelier (Les Écologistes),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.871,111.47,-2.131,0.635,-23.93
-Tondelier (Les Écologistes),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.843,117.64,-2.33,-0.214,-44.45
-Zemmour (Reconquête),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.15,161.33,4.187,-3.345,18.72
-Zemmour (Reconquête),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.27,224.36,7.609,-3.755,50.31
-Zemmour (Reconquête),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",52.326,608.98,23.101,-4.189,244.21
-Zemmour (Reconquête),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.119,145.34,2.321,-1.967,8.99
-Zemmour (Reconquête),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.293,183.08,3.723,-2.154,25.69
-Zemmour (Reconquête),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",34.721,412.17,14.287,-2.768,135.66
-Zemmour (Reconquête),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.887,139.53,1.544,-1.302,6.59
-Zemmour (Reconquête),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.935,161.52,1.852,-1.026,15.82
-Zemmour (Reconquête),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",16.534,259.88,5.576,-1.152,56.49
-Zemmour (Reconquête),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.993,123.9,-0.933,0.731,-5.73
-Zemmour (Reconquête),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.259,124.45,-1.743,1.193,-10.96
-Zemmour (Reconquête),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.039,129.09,-3.134,1.327,-33.0
-Statu quo,Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.394,141.55,0.0,0.0,0.0
-Statu quo,Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.328,165.66,0.0,0.0,0.0
-Statu quo,Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.496,247.39,0.0,0.0,0.0
-Statu quo,Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.315,135.42,0.0,0.0,0.0
-Statu quo,Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.992,151.28,0.0,0.0,0.0
-Statu quo,Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.71,209.41,0.0,0.0,0.0
-Statu quo,Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.924,132.12,0.0,0.0,0.0
-Statu quo,Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.957,141.01,0.0,0.0,0.0
-Statu quo,Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.672,170.23,0.0,0.0,0.0
-Statu quo,Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.543,128.87,0.0,0.0,0.0
-Statu quo,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.105,131.48,0.0,0.0,0.0
-Statu quo,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.845,141.24,0.0,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.886,171.1,6.492,-5.732,29.56
-Arthaud (Lutte ouvrière) — partiel,Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",17.138,228.47,8.81,-6.927,62.81
-Arthaud (Lutte ouvrière) — partiel,Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",26.933,447.94,15.437,-9.045,200.55
-Arthaud (Lutte ouvrière) — partiel,Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.193,150.16,3.878,-3.5,14.75
-Arthaud (Lutte ouvrière) — partiel,Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.183,182.73,5.191,-4.294,31.45
-Arthaud (Lutte ouvrière) — partiel,Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",18.735,315.78,9.025,-5.746,106.37
-Arthaud (Lutte ouvrière) — partiel,Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.934,139.47,2.01,-1.817,7.35
-Arthaud (Lutte ouvrière) — partiel,Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.939,157.07,2.982,-2.52,16.06
-Arthaud (Lutte ouvrière) — partiel,Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.39,223.4,4.718,-3.033,53.17
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.931,128.96,0.388,-0.383,0.08
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.981,132.66,0.877,-0.856,1.18
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.518,154.49,1.673,-1.255,13.25
-Attal (Renaissance),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.249,148.6,1.856,-1.686,7.05
-Attal (Renaissance),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.747,183.28,2.419,-1.894,17.62
-Attal (Renaissance),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",15.556,304.9,4.06,-2.22,57.5
-Attal (Renaissance),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.246,137.92,0.931,-0.875,2.51
-Attal (Renaissance),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.272,159.61,1.28,-1.044,8.33
-Attal (Renaissance),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.801,237.82,2.091,-1.209,28.41
-Attal (Renaissance),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.29,133.12,0.367,-0.345,1.0
-Attal (Renaissance),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.298,143.95,0.341,-0.253,2.94
-Attal (Renaissance),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.979,176.72,0.308,-0.095,6.5
-Attal (Renaissance),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.84,125.45,-0.703,0.613,-3.42
-Attal (Renaissance),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.062,124.45,-1.043,0.83,-7.04
-Attal (Renaissance),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.051,120.09,-1.793,1.101,-21.15
-Glucksmann (Place publique),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.15,154.17,3.756,-3.457,12.63
-Glucksmann (Place publique),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.15,197.52,4.822,-3.878,31.86
-Glucksmann (Place publique),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",18.945,346.31,7.449,-4.292,98.92
-Glucksmann (Place publique),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.708,140.5,2.393,-2.278,5.09
-Glucksmann (Place publique),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.271,167.87,3.279,-2.816,16.59
-Glucksmann (Place publique),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.98,271.17,5.27,-3.367,61.76
-Glucksmann (Place publique),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.587,134.64,1.663,-1.609,2.52
-Glucksmann (Place publique),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.348,151.68,2.39,-2.089,10.67
-Glucksmann (Place publique),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.398,211.6,3.726,-2.417,41.37
-Glucksmann (Place publique),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.099,126.36,0.556,-0.63,-2.51
-Glucksmann (Place publique),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.023,131.04,0.918,-0.948,-0.44
-Glucksmann (Place publique),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.477,153.78,1.632,-1.238,12.54
-Le Pen (Rassemblement national) — partiel,Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.325,157.46,3.931,-3.54,15.92
-Le Pen (Rassemblement national) — partiel,Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.413,202.93,5.085,-3.967,37.27
-Le Pen (Rassemblement national) — partiel,Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",20.507,368.26,9.011,-5.151,120.86
-Le Pen (Rassemblement national) — partiel,Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.757,144.84,2.442,-2.207,9.42
-Le Pen (Rassemblement national) — partiel,Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.199,173.69,3.207,-2.56,22.41
-Le Pen (Rassemblement national) — partiel,Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",15.406,282.03,5.696,-3.447,72.62
-Le Pen (Rassemblement national) — partiel,Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.402,139.19,1.478,-1.295,7.07
-Le Pen (Rassemblement national) — partiel,Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.618,155.07,1.661,-1.236,14.06
-Le Pen (Rassemblement national) — partiel,Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.269,206.14,2.598,-1.444,35.91
-Le Pen (Rassemblement national) — partiel,Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.528,129.98,-0.015,0.048,1.11
-Le Pen (Rassemblement national) — partiel,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.871,132.08,-0.234,0.259,0.6
-Le Pen (Rassemblement national) — partiel,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.583,139.29,-0.262,0.2,-1.95
-Lisnard (Nouvelle Énergie),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.299,154.9,3.906,-3.601,13.36
-Lisnard (Nouvelle Énergie),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.363,203.42,5.034,-3.913,37.76
-Lisnard (Nouvelle Énergie),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",21.371,384.17,9.876,-5.505,136.77
-Lisnard (Nouvelle Énergie),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.463,140.79,2.148,-2.029,5.37
-Lisnard (Nouvelle Énergie),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.778,170.63,2.786,-2.237,19.35
-Lisnard (Nouvelle Énergie),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",15.289,283.31,5.579,-3.289,73.9
-Lisnard (Nouvelle Énergie),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.281,134.74,1.357,-1.301,2.62
-Lisnard (Nouvelle Énergie),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.26,150.79,1.303,-1.013,9.78
-Lisnard (Nouvelle Énergie),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.777,201.09,2.106,-1.113,30.86
-Lisnard (Nouvelle Énergie),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.787,122.04,-0.756,0.577,-6.83
-Lisnard (Nouvelle Énergie),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.666,120.0,-1.438,1.088,-11.48
-Lisnard (Nouvelle Énergie),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",2.639,114.2,-2.206,1.317,-27.04
-Mélenchon (La France insoumise),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",22.813,193.53,15.419,-14.162,51.98
-Mélenchon (La France insoumise),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",27.295,287.58,18.967,-15.339,121.92
-Mélenchon (La France insoumise),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",42.724,642.99,31.228,-18.628,395.6
-Mélenchon (La France insoumise),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",17.673,164.04,11.358,-10.656,28.62
-Mélenchon (La France insoumise),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",21.253,225.02,14.261,-12.165,73.74
-Mélenchon (La France insoumise),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",31.6,459.12,21.891,-14.189,249.71
-Mélenchon (La France insoumise),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.826,147.75,7.902,-7.522,15.63
-Mélenchon (La France insoumise),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",16.103,187.13,10.146,-8.817,46.12
-Mélenchon (La France insoumise),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",22.033,334.88,15.361,-10.149,164.65
-Mélenchon (La France insoumise),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.239,125.11,3.696,-3.816,-3.76
-Mélenchon (La France insoumise),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.503,140.21,5.399,-5.193,8.73
-Mélenchon (La France insoumise),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.698,215.38,8.854,-6.486,74.14
-Philippe (Horizons),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.248,147.57,1.854,-1.718,6.03
-Philippe (Horizons),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.848,183.5,2.52,-1.991,17.85
-Philippe (Horizons),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",16.589,315.69,5.093,-2.917,68.29
-Philippe (Horizons),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.178,137.85,0.862,-0.81,2.43
-Philippe (Horizons),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.152,159.36,1.16,-0.929,8.08
-Philippe (Horizons),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.305,242.35,2.595,-1.578,32.94
-Philippe (Horizons),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.999,132.59,0.075,-0.065,0.46
-Philippe (Horizons),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.796,141.74,-0.162,0.189,0.73
-Philippe (Horizons),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.592,171.51,-0.08,0.124,1.29
-Philippe (Horizons),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.39,125.09,-1.153,1.061,-3.78
-Philippe (Horizons),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.193,120.6,-1.912,1.591,-10.89
-Philippe (Horizons),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",1.927,107.24,-2.918,1.806,-34.0
-Retailleau (Les Républicains),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.369,145.12,0.975,-0.89,3.57
-Retailleau (Les Républicains),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.713,175.72,1.385,-1.085,10.06
-Retailleau (Les Républicains),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.459,286.25,2.963,-1.725,38.86
-Retailleau (Les Républicains),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.724,136.72,0.408,-0.377,1.3
-Retailleau (Les Républicains),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.573,155.53,0.581,-0.458,4.25
-Retailleau (Les Républicains),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.146,227.31,1.436,-0.884,17.9
-Retailleau (Les Républicains),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.884,132.06,-0.04,0.039,-0.06
-Retailleau (Les Républicains),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.79,140.94,-0.167,0.169,-0.07
-Retailleau (Les Républicains),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.543,169.68,-0.129,0.113,-0.55
-Retailleau (Les Républicains),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.525,124.55,-1.018,0.907,-4.32
-Retailleau (Les Républicains),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.614,121.91,-1.491,1.204,-9.57
-Retailleau (Les Républicains),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",2.58,113.96,-2.265,1.371,-27.28
-Roussel (Parti communiste français),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",19.093,192.09,11.699,-10.394,50.54
-Roussel (Parti communiste français),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",22.608,267.62,14.28,-11.203,101.96
-Roussel (Parti communiste français),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",34.139,548.03,22.643,-13.038,300.63
-Roussel (Parti communiste français),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.656,166.8,8.341,-7.509,31.38
-Roussel (Parti communiste français),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",17.205,214.19,10.213,-8.39,62.91
-Roussel (Parti communiste français),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",24.933,395.65,15.223,-9.455,186.24
-Roussel (Parti communiste français),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.772,152.09,5.849,-5.31,19.97
-Roussel (Parti communiste français),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.634,183.24,7.677,-6.434,42.23
-Roussel (Parti communiste français),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",18.048,302.52,11.376,-7.169,132.3
-Roussel (Parti communiste français),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.612,134.34,3.069,-2.914,5.47
-Roussel (Parti communiste français),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.827,147.42,4.722,-4.268,15.94
-Roussel (Parti communiste français),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.261,214.88,7.416,-5.035,73.64
-Tondelier (Les Écologistes),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.838,157.61,4.444,-4.056,16.07
-Tondelier (Les Écologistes),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.341,205.26,6.013,-4.839,39.6
-Tondelier (Les Écologistes),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",21.525,375.36,10.03,-5.954,127.97
-Tondelier (Les Écologistes),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.46,138.45,2.144,-2.082,3.03
-Tondelier (Les Écologistes),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.342,164.89,3.35,-2.983,13.61
-Tondelier (Les Écologistes),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",15.756,272.56,6.047,-4.117,63.15
-Tondelier (Les Écologistes),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.562,129.61,0.638,-0.712,-2.51
-Tondelier (Les Écologistes),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.43,142.09,1.472,-1.465,1.08
-Tondelier (Les Écologistes),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.476,192.56,2.804,-2.118,22.34
-Tondelier (Les Écologistes),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.017,115.6,-1.526,1.167,-13.27
-Tondelier (Les Écologistes),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.989,111.64,-1.116,0.474,-19.84
-Tondelier (Les Écologistes),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.277,116.3,-0.568,-0.295,-24.94
-Zemmour (Reconquête),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.083,159.14,3.689,-3.251,17.6
-Zemmour (Reconquête),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.893,205.29,4.565,-3.366,39.63
-Zemmour (Reconquête),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",19.926,370.69,8.43,-4.473,123.3
-Zemmour (Reconquête),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.467,144.03,2.152,-1.944,8.62
-Zemmour (Reconquête),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.676,173.38,2.684,-2.044,22.1
-Zemmour (Reconquête),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.62,278.88,4.91,-2.746,69.47
-Zemmour (Reconquête),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.376,138.51,1.452,-1.293,6.39
-Zemmour (Reconquête),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.382,155.25,1.425,-0.993,14.24
-Zemmour (Reconquête),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.854,205.48,2.183,-1.041,35.26
-Zemmour (Reconquête),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.672,123.27,-0.871,0.719,-5.6
-Zemmour (Reconquête),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.644,121.45,-1.461,1.156,-10.03
-Zemmour (Reconquête),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",2.783,116.43,-2.061,1.247,-24.8
-Statu quo,Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.868,145.07,0.0,0.0,0.0
-Statu quo,Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.401,172.88,0.0,0.0,0.0
-Statu quo,Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.196,276.03,0.0,0.0,0.0
-Statu quo,Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.763,138.8,0.0,0.0,0.0
-Statu quo,Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.954,157.92,0.0,0.0,0.0
-Statu quo,Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.976,233.64,0.0,0.0,0.0
-Statu quo,Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.36,135.44,0.0,0.0,0.0
-Statu quo,Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.858,147.28,0.0,0.0,0.0
-Statu quo,Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.59,191.29,0.0,0.0,0.0
-Statu quo,Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.968,132.12,0.0,0.0,0.0
-Statu quo,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.947,137.4,0.0,0.0,0.0
-Statu quo,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.49,159.61,0.0,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.489,175.05,6.621,-5.732,29.99
-Arthaud (Lutte ouvrière) — partiel,Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.631,237.46,9.23,-6.927,64.58
-Arthaud (Lutte ouvrière) — partiel,Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),31.494,491.61,17.297,-9.045,215.58
-Arthaud (Lutte ouvrière) — partiel,Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.697,153.72,3.935,-3.5,14.91
-Arthaud (Lutte ouvrière) — partiel,Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),13.342,190.06,5.388,-4.294,32.14
-Arthaud (Lutte ouvrière) — partiel,Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),21.94,346.94,9.964,-5.746,113.31
-Arthaud (Lutte ouvrière) — partiel,Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.395,142.86,2.035,-1.817,7.42
-Arthaud (Lutte ouvrière) — partiel,Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.935,163.64,3.077,-2.52,16.36
-Arthaud (Lutte ouvrière) — partiel,Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),13.768,247.61,5.178,-3.033,56.32
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.349,132.17,0.381,-0.383,0.05
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.819,138.46,0.872,-0.856,1.05
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.251,173.02,1.761,-1.255,13.42
-Attal (Renaissance),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.76,152.2,1.892,-1.686,7.13
-Attal (Renaissance),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.943,191.01,2.542,-1.894,18.13
-Attal (Renaissance),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.808,338.26,4.612,-2.22,62.23
-Attal (Renaissance),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.705,141.32,0.942,-0.875,2.52
-Attal (Renaissance),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.289,166.46,1.336,-1.044,8.54
-Attal (Renaissance),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.334,264.28,2.358,-1.209,30.65
-Attal (Renaissance),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.732,136.44,0.372,-0.345,1.0
-Attal (Renaissance),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.22,150.3,0.362,-0.253,3.02
-Attal (Renaissance),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.968,198.5,0.378,-0.095,7.2
-Attal (Renaissance),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.249,128.63,-0.719,0.613,-3.49
-Attal (Renaissance),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.857,130.15,-1.091,0.83,-7.25
-Attal (Renaissance),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.503,136.99,-1.987,1.101,-22.62
-Glucksmann (Place publique),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.686,157.82,3.818,-3.457,12.76
-Glucksmann (Place publique),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.441,205.56,5.04,-3.878,32.68
-Glucksmann (Place publique),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),22.564,382.31,8.368,-4.292,106.28
-Glucksmann (Place publique),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.179,143.89,2.416,-2.278,5.08
-Glucksmann (Place publique),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.338,174.79,3.384,-2.816,16.87
-Glucksmann (Place publique),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),17.784,299.23,5.809,-3.367,65.6
-Glucksmann (Place publique),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.034,137.93,1.675,-1.609,2.49
-Glucksmann (Place publique),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.314,158.07,2.456,-2.089,10.79
-Glucksmann (Place publique),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.671,235.03,4.081,-2.417,43.74
-Glucksmann (Place publique),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.512,129.5,0.544,-0.63,-2.62
-Glucksmann (Place publique),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.854,136.74,0.906,-0.948,-0.66
-Glucksmann (Place publique),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.202,172.21,1.712,-1.238,12.6
-Le Pen (Rassemblement national) — partiel,Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.879,161.2,4.011,-3.54,16.13
-Le Pen (Rassemblement national) — partiel,Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.745,211.25,5.344,-3.967,38.37
-Le Pen (Rassemblement national) — partiel,Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),24.351,406.45,10.155,-5.151,130.42
-Le Pen (Rassemblement national) — partiel,Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.252,148.35,2.489,-2.207,9.55
-Le Pen (Rassemblement national) — partiel,Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.315,180.98,3.361,-2.56,23.06
-Le Pen (Rassemblement national) — partiel,Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.345,311.74,6.369,-3.447,78.11
-Le Pen (Rassemblement national) — partiel,Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.874,142.62,1.514,-1.295,7.18
-Le Pen (Rassemblement national) — partiel,Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.62,161.82,1.762,-1.236,14.54
-Le Pen (Rassemblement national) — partiel,Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.538,230.27,2.949,-1.444,38.98
-Le Pen (Rassemblement national) — partiel,Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.959,133.27,-0.009,0.048,1.15
-Le Pen (Rassemblement national) — partiel,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.721,138.08,-0.226,0.259,0.68
-Le Pen (Rassemblement national) — partiel,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.22,157.76,-0.27,0.2,-1.84
-Lisnard (Nouvelle Énergie),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.843,158.57,3.975,-3.601,13.5
-Lisnard (Nouvelle Énergie),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.7,211.76,5.299,-3.913,38.89
-Lisnard (Nouvelle Énergie),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.384,424.08,11.187,-5.505,148.05
-Lisnard (Nouvelle Énergie),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.944,144.2,2.181,-2.029,5.39
-Lisnard (Nouvelle Énergie),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.876,177.81,2.923,-2.237,19.89
-Lisnard (Nouvelle Énergie),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.251,313.43,6.275,-3.289,79.8
-Lisnard (Nouvelle Énergie),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.738,138.05,1.378,-1.301,2.6
-Lisnard (Nouvelle Énergie),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.235,157.35,1.378,-1.013,10.07
-Lisnard (Nouvelle Énergie),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.001,224.89,2.412,-1.113,33.59
-Lisnard (Nouvelle Énergie),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.191,125.13,-0.777,0.577,-7.0
-Lisnard (Nouvelle Énergie),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.436,125.53,-1.512,1.088,-11.87
-Lisnard (Nouvelle Énergie),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.033,130.58,-2.457,1.317,-29.02
-Mélenchon (La France insoumise),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),23.554,197.55,15.686,-14.162,52.49
-Mélenchon (La France insoumise),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),29.208,297.9,19.807,-15.339,125.03
-Mélenchon (La France insoumise),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),49.054,700.06,34.858,-18.628,424.04
-Mélenchon (La France insoumise),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.264,167.51,11.501,-10.656,28.71
-Mélenchon (La France insoumise),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),22.697,232.98,14.743,-12.165,75.06
-Mélenchon (La France insoumise),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),36.039,498.6,24.063,-14.189,264.97
-Mélenchon (La France insoumise),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.341,150.99,7.982,-7.522,15.55
-Mélenchon (La France insoumise),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),17.297,193.99,10.439,-8.817,46.71
-Mélenchon (La France insoumise),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.353,365.07,16.763,-10.149,173.78
-Mélenchon (La France insoumise),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.644,127.99,3.676,-3.816,-4.14
-Mélenchon (La France insoumise),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.37,145.53,5.423,-5.193,8.12
-Mélenchon (La France insoumise),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.878,235.55,9.387,-6.486,75.95
-Philippe (Horizons),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.753,151.16,1.885,-1.718,6.09
-Philippe (Horizons),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.044,191.23,2.643,-1.991,18.36
-Philippe (Horizons),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.937,349.8,5.741,-2.917,73.78
-Philippe (Horizons),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.638,141.26,0.876,-0.81,2.45
-Philippe (Horizons),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.17,166.23,1.216,-0.929,8.31
-Philippe (Horizons),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.878,269.16,2.902,-1.578,35.52
-Philippe (Horizons),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.439,135.91,0.079,-0.065,0.47
-Philippe (Horizons),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.705,148.08,-0.153,0.189,0.8
-Philippe (Horizons),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.536,193.01,-0.054,0.124,1.71
-Philippe (Horizons),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.8,128.3,-1.168,1.061,-3.83
-Philippe (Horizons),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.965,126.26,-1.982,1.591,-11.14
-Philippe (Horizons),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.266,123.36,-3.224,1.806,-36.24
-Retailleau (Les Républicains),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.863,148.68,0.995,-0.89,3.61
-Retailleau (Les Républicains),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.856,183.24,1.455,-1.085,10.36
-Retailleau (Les Républicains),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),17.528,318.01,3.332,-1.725,41.99
-Retailleau (Les Républicains),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.18,140.12,0.417,-0.377,1.32
-Retailleau (Les Républicains),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.564,162.3,0.611,-0.458,4.38
-Retailleau (Les Républicains),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),13.579,252.96,1.604,-0.884,19.33
-Retailleau (Les Républicains),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.322,135.38,-0.038,0.039,-0.06
-Retailleau (Les Républicains),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.693,147.24,-0.165,0.169,-0.04
-Retailleau (Les Républicains),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.464,190.9,-0.126,0.113,-0.39
-Retailleau (Les Républicains),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.933,127.74,-1.035,0.907,-4.39
-Retailleau (Les Républicains),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.394,127.58,-1.554,1.204,-9.82
-Retailleau (Les Républicains),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.975,130.41,-2.515,1.371,-29.19
-Roussel (Parti communiste français),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.833,196.32,11.965,-10.394,51.26
-Roussel (Parti communiste français),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),24.397,277.84,14.995,-11.203,104.96
-Roussel (Parti communiste français),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),39.654,599.61,25.458,-13.038,323.59
-Roussel (Parti communiste français),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.273,170.55,8.51,-7.509,31.75
-Roussel (Parti communiste français),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.596,222.39,10.643,-8.39,64.47
-Roussel (Parti communiste français),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),28.873,432.56,16.897,-9.455,198.92
-Roussel (Parti communiste français),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.318,155.6,5.958,-5.31,20.16
-Roussel (Parti communiste français),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.819,190.45,7.961,-6.434,43.17
-Roussel (Parti communiste français),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),21.137,331.98,12.547,-7.169,140.68
-Roussel (Parti communiste français),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.07,137.54,3.102,-2.914,5.42
-Roussel (Parti communiste français),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.763,153.38,4.816,-4.268,15.97
-Roussel (Parti communiste français),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.501,236.54,8.011,-5.035,76.93
-Tondelier (Les Écologistes),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.388,161.33,4.52,-4.056,16.26
-Tondelier (Les Écologistes),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.683,213.52,6.281,-4.839,40.65
-Tondelier (Les Écologistes),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.404,413.33,11.208,-5.954,137.3
-Tondelier (Les Écologistes),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.916,141.79,2.154,-2.082,2.99
-Tondelier (Les Écologistes),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.381,171.63,3.427,-2.983,13.71
-Tondelier (Les Écologistes),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.545,300.07,6.57,-4.117,66.43
-Tondelier (Les Écologistes),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.981,132.82,0.621,-0.712,-2.62
-Tondelier (Les Écologistes),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.321,148.12,1.463,-1.465,0.84
-Tondelier (Les Écologistes),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.545,213.97,2.955,-2.118,22.68
-Tondelier (Les Écologistes),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.37,118.56,-1.598,1.167,-13.56
-Tondelier (Les Écologistes),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.671,116.62,-1.276,0.474,-20.78
-Tondelier (Les Écologistes),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.608,131.03,-0.882,-0.295,-28.57
-Zemmour (Reconquête),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.647,162.93,3.779,-3.251,17.86
-Zemmour (Reconquête),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.249,213.83,4.848,-3.366,40.96
-Zemmour (Reconquête),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),23.837,410.14,9.641,-4.473,134.11
-Zemmour (Reconquête),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.958,147.52,2.195,-1.944,8.72
-Zemmour (Reconquête),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.793,180.71,2.84,-2.044,22.79
-Zemmour (Reconquête),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),17.556,309.01,5.581,-2.746,75.38
-Zemmour (Reconquête),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.845,141.91,1.485,-1.293,6.47
-Zemmour (Reconquête),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.388,162.02,1.53,-0.993,14.74
-Zemmour (Reconquête),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.135,229.98,2.545,-1.041,38.68
-Zemmour (Reconquête),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.071,126.39,-0.897,0.719,-5.73
-Zemmour (Reconquête),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.42,127.05,-1.528,1.156,-10.35
-Zemmour (Reconquête),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.201,133.07,-2.289,1.247,-26.54
+Statu quo,Crise,2032,centrale,Calcul publié,7.788,142.33,0.0,0.0,0.0
+Statu quo,Crise,2037,centrale,Calcul publié,9.345,170.08,0.0,0.0,0.0
+Statu quo,Crise,2050,centrale,Calcul publié,14.381,274.52,0.0,0.0,0.0
+Statu quo,Prudent,2032,centrale,Calcul publié,6.479,134.66,0.0,0.0,0.0
+Statu quo,Prudent,2037,centrale,Calcul publié,7.281,149.86,0.0,0.0,0.0
+Statu quo,Prudent,2050,centrale,Calcul publié,10.055,206.26,0.0,0.0,0.0
+Statu quo,Médian,2032,centrale,Calcul publié,6.079,131.38,0.0,0.0,0.0
+Statu quo,Médian,2037,centrale,Calcul publié,6.208,139.61,0.0,0.0,0.0
+Statu quo,Médian,2050,centrale,Calcul publié,6.796,166.53,0.0,0.0,0.0
+Statu quo,Optimiste,2032,centrale,Calcul publié,5.759,128.62,0.0,0.0,0.0
+Statu quo,Optimiste,2037,centrale,Calcul publié,5.511,131.72,0.0,0.0,0.0
+Statu quo,Optimiste,2050,centrale,Calcul publié,5.412,144.19,0.0,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2032,centrale,Calcul publié,14.406,172.13,6.618,-5.735,29.8
+Arthaud (Lutte ouvrière) — partiel,Crise,2037,centrale,Calcul publié,18.576,234.51,9.231,-6.934,64.43
+Arthaud (Lutte ouvrière) — partiel,Crise,2050,centrale,Calcul publié,31.722,490.18,17.341,-9.087,215.66
+Arthaud (Lutte ouvrière) — partiel,Prudent,2032,centrale,Calcul publié,10.402,149.41,3.924,-3.495,14.75
+Arthaud (Lutte ouvrière) — partiel,Prudent,2037,centrale,Calcul publié,12.624,181.44,5.344,-4.269,31.59
+Arthaud (Lutte ouvrière) — partiel,Prudent,2050,centrale,Calcul publié,19.708,314.06,9.653,-5.643,107.81
+Arthaud (Lutte ouvrière) — partiel,Médian,2032,centrale,Calcul publié,8.109,138.72,2.03,-1.814,7.34
+Arthaud (Lutte ouvrière) — partiel,Médian,2037,centrale,Calcul publié,9.25,155.65,3.042,-2.496,16.04
+Arthaud (Lutte ouvrière) — partiel,Médian,2050,centrale,Calcul publié,11.82,220.28,5.023,-2.978,53.75
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,centrale,Calcul publié,6.14,128.69,0.382,-0.383,0.07
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,centrale,Calcul publié,6.376,132.8,0.865,-0.847,1.07
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,centrale,Calcul publié,7.141,157.23,1.728,-1.236,13.05
+Attal (Renaissance),Crise,2032,centrale,Calcul publié,9.68,149.45,1.892,-1.686,7.12
+Attal (Renaissance),Crise,2037,centrale,Calcul publié,11.886,188.19,2.541,-1.894,18.11
+Attal (Renaissance),Crise,2050,centrale,Calcul publié,18.995,336.68,4.613,-2.224,62.16
+Attal (Renaissance),Prudent,2032,centrale,Calcul publié,7.425,137.18,0.946,-0.878,2.52
+Attal (Renaissance),Prudent,2037,centrale,Calcul publié,8.615,158.28,1.334,-1.046,8.43
+Attal (Renaissance),Prudent,2050,centrale,Calcul publié,12.362,235.65,2.306,-1.205,29.4
+Attal (Renaissance),Médian,2032,centrale,Calcul publié,6.456,132.38,0.376,-0.349,1.01
+Attal (Renaissance),Médian,2037,centrale,Calcul publié,6.577,142.61,0.37,-0.261,3.0
+Attal (Renaissance),Médian,2050,centrale,Calcul publié,7.176,173.52,0.38,-0.106,6.98
+Attal (Renaissance),Optimiste,2032,centrale,Calcul publié,5.048,125.19,-0.711,0.606,-3.43
+Attal (Renaissance),Optimiste,2037,centrale,Calcul publié,4.436,124.62,-1.075,0.819,-7.11
+Attal (Renaissance),Optimiste,2050,centrale,Calcul publié,3.466,122.25,-1.946,1.088,-21.94
+Glucksmann (Place publique),Crise,2032,centrale,Calcul publié,11.606,155.07,3.818,-3.458,12.74
+Glucksmann (Place publique),Crise,2037,centrale,Calcul publié,14.387,202.77,5.043,-3.881,32.69
+Glucksmann (Place publique),Crise,2050,centrale,Calcul publié,22.767,380.91,8.385,-4.306,106.39
+Glucksmann (Place publique),Prudent,2032,centrale,Calcul publié,8.889,139.76,2.411,-2.272,5.1
+Glucksmann (Place publique),Prudent,2037,centrale,Calcul publié,10.632,166.53,3.351,-2.79,16.67
+Glucksmann (Place publique),Prudent,2050,centrale,Calcul publié,15.681,268.96,5.625,-3.293,62.71
+Glucksmann (Place publique),Médian,2032,centrale,Calcul publié,7.751,133.91,1.672,-1.605,2.53
+Glucksmann (Place publique),Médian,2037,centrale,Calcul publié,8.639,150.3,2.431,-2.068,10.69
+Glucksmann (Place publique),Médian,2050,centrale,Calcul publié,10.746,208.4,3.95,-2.358,41.87
+Glucksmann (Place publique),Optimiste,2032,centrale,Calcul publié,6.305,126.1,0.546,-0.629,-2.52
+Glucksmann (Place publique),Optimiste,2037,centrale,Calcul publié,6.413,131.2,0.902,-0.938,-0.52
+Glucksmann (Place publique),Optimiste,2050,centrale,Calcul publié,7.083,156.49,1.67,-1.208,12.31
+Le Pen (Rassemblement national) — partiel,Crise,2032,centrale,Calcul publié,11.798,158.39,4.01,-3.541,16.06
+Le Pen (Rassemblement national) — partiel,Crise,2037,centrale,Calcul publié,14.686,208.37,5.341,-3.968,38.29
+Le Pen (Rassemblement national) — partiel,Crise,2050,centrale,Calcul publié,24.455,404.23,10.074,-5.098,129.71
+Le Pen (Rassemblement national) — partiel,Prudent,2032,centrale,Calcul publié,8.964,144.14,2.486,-2.206,9.48
+Le Pen (Rassemblement national) — partiel,Prudent,2037,centrale,Calcul publié,10.609,172.6,3.328,-2.538,22.74
+Le Pen (Rassemblement national) — partiel,Prudent,2050,centrale,Calcul publié,16.121,280.44,6.065,-3.291,74.18
+Le Pen (Rassemblement national) — partiel,Médian,2032,centrale,Calcul publié,7.591,138.49,1.512,-1.295,7.12
+Le Pen (Rassemblement national) — partiel,Médian,2037,centrale,Calcul publié,7.948,153.93,1.74,-1.222,14.32
+Le Pen (Rassemblement national) — partiel,Médian,2050,centrale,Calcul publié,9.526,203.18,2.73,-1.315,36.65
+Le Pen (Rassemblement national) — partiel,Optimiste,2032,centrale,Calcul publié,5.746,129.74,-0.013,0.05,1.12
+Le Pen (Rassemblement national) — partiel,Optimiste,2037,centrale,Calcul publié,5.264,132.31,-0.247,0.277,0.59
+Le Pen (Rassemblement national) — partiel,Optimiste,2050,centrale,Calcul publié,4.961,141.09,-0.452,0.335,-3.1
+Lisnard (Nouvelle Énergie),Crise,2032,centrale,Calcul publié,11.733,157.53,3.945,-3.528,15.2
+Lisnard (Nouvelle Énergie),Crise,2037,centrale,Calcul publié,14.589,213.21,5.244,-3.704,43.13
+Lisnard (Nouvelle Énergie),Crise,2050,centrale,Calcul publié,25.266,429.87,10.885,-4.911,155.35
+Lisnard (Nouvelle Énergie),Prudent,2032,centrale,Calcul publié,8.632,141.75,2.153,-1.957,7.09
+Lisnard (Nouvelle Énergie),Prudent,2037,centrale,Calcul publié,10.126,173.63,2.845,-2.021,23.78
+Lisnard (Nouvelle Énergie),Prudent,2050,centrale,Calcul publié,15.879,290.4,5.824,-2.669,84.14
+Lisnard (Nouvelle Énergie),Médian,2032,centrale,Calcul publié,7.422,135.67,1.343,-1.222,4.29
+Lisnard (Nouvelle Énergie),Médian,2037,centrale,Calcul publié,7.496,153.57,1.289,-0.782,13.97
+Lisnard (Nouvelle Énergie),Médian,2050,centrale,Calcul publié,8.807,205.83,2.01,-0.484,39.3
+Lisnard (Nouvelle Énergie),Optimiste,2032,centrale,Calcul publié,4.943,123.34,-0.816,0.663,-5.28
+Lisnard (Nouvelle Énergie),Optimiste,2037,centrale,Calcul publié,3.868,123.63,-1.643,1.362,-8.09
+Lisnard (Nouvelle Énergie),Optimiste,2050,centrale,Calcul publié,2.475,120.82,-2.938,2.034,-23.37
+Mélenchon (La France insoumise),Crise,2032,centrale,Calcul publié,23.478,194.81,15.69,-14.168,52.48
+Mélenchon (La France insoumise),Crise,2037,centrale,Calcul publié,29.164,295.25,19.819,-15.347,125.17
+Mélenchon (La France insoumise),Crise,2050,centrale,Calcul publié,49.302,699.04,34.921,-18.673,424.52
+Mélenchon (La France insoumise),Prudent,2032,centrale,Calcul publié,17.967,163.4,11.489,-10.643,28.74
+Mélenchon (La France insoumise),Prudent,2037,centrale,Calcul publié,21.941,224.18,14.66,-12.109,74.32
+Mélenchon (La France insoumise),Prudent,2050,centrale,Calcul publié,33.581,460.64,23.525,-14.052,254.39
+Mélenchon (La France insoumise),Médian,2032,centrale,Calcul publié,14.056,147.08,7.976,-7.513,15.71
+Mélenchon (La France insoumise),Médian,2037,centrale,Calcul publié,16.587,186.02,10.379,-8.767,46.42
+Mélenchon (La France insoumise),Médian,2050,centrale,Calcul publié,23.184,333.78,16.388,-10.026,167.25
+Mélenchon (La France insoumise),Optimiste,2032,centrale,Calcul publié,9.447,124.87,3.688,-3.816,-3.75
+Mélenchon (La France insoumise),Optimiste,2037,centrale,Calcul publié,10.927,140.33,5.416,-5.167,8.61
+Mélenchon (La France insoumise),Optimiste,2050,centrale,Calcul publié,14.68,218.85,9.267,-6.414,74.67
+Philippe (Horizons),Crise,2032,centrale,Calcul publié,9.649,148.32,1.861,-1.697,5.99
+Philippe (Horizons),Crise,2037,centrale,Calcul publié,11.862,187.67,2.517,-1.891,17.59
+Philippe (Horizons),Crise,2050,centrale,Calcul publié,19.527,341.99,5.146,-2.559,67.47
+Philippe (Horizons),Prudent,2032,centrale,Calcul publié,7.334,137.03,0.855,-0.791,2.38
+Philippe (Horizons),Prudent,2037,centrale,Calcul publié,8.383,157.44,1.102,-0.839,7.58
+Philippe (Horizons),Prudent,2050,centrale,Calcul publié,12.393,235.5,2.338,-1.245,29.24
+Philippe (Horizons),Médian,2032,centrale,Calcul publié,6.143,131.79,0.064,-0.051,0.41
+Philippe (Horizons),Médian,2037,centrale,Calcul publié,5.969,139.9,-0.239,0.258,0.29
+Philippe (Horizons),Médian,2050,centrale,Calcul publié,6.347,164.46,-0.449,0.378,-2.07
+Philippe (Horizons),Optimiste,2032,centrale,Calcul publié,4.583,124.79,-1.175,1.068,-3.83
+Philippe (Horizons),Optimiste,2037,centrale,Calcul publié,3.477,120.39,-2.034,1.638,-11.34
+Philippe (Horizons),Optimiste,2050,centrale,Calcul publié,1.948,106.34,-3.464,1.988,-37.85
+Retailleau (Les Républicains),Crise,2032,centrale,Calcul publié,8.789,145.99,1.001,-0.895,3.66
+Retailleau (Les Républicains),Crise,2037,centrale,Calcul publié,10.804,180.53,1.459,-1.086,10.45
+Retailleau (Les Républicains),Crise,2050,centrale,Calcul publié,17.644,316.07,3.263,-1.673,41.55
+Retailleau (Les Républicains),Prudent,2032,centrale,Calcul publié,6.907,136.04,0.429,-0.387,1.38
+Retailleau (Les Républicains),Prudent,2037,centrale,Calcul publié,7.901,154.31,0.621,-0.466,4.45
+Retailleau (Les Républicains),Prudent,2050,centrale,Calcul publié,11.561,224.52,1.506,-0.825,18.26
+Retailleau (Les Républicains),Médian,2032,centrale,Calcul publié,6.055,131.39,-0.024,0.028,0.01
+Retailleau (Les Républicains),Médian,2037,centrale,Calcul publié,6.057,139.7,-0.151,0.16,0.1
+Retailleau (Les Républicains),Médian,2050,centrale,Calcul publié,6.604,165.85,-0.192,0.169,-0.68
+Retailleau (Les Républicains),Optimiste,2032,centrale,Calcul publié,4.733,124.32,-1.026,0.901,-4.3
+Retailleau (Les Républicains),Optimiste,2037,centrale,Calcul publié,3.963,122.05,-1.548,1.204,-9.67
+Retailleau (Les Républicains),Optimiste,2050,centrale,Calcul publié,2.82,114.99,-2.592,1.45,-29.2
+Roussel (Parti communiste français),Crise,2032,centrale,Calcul publié,19.789,193.51,12.001,-10.434,51.18
+Roussel (Parti communiste français),Crise,2037,centrale,Calcul publié,24.372,275.13,15.028,-11.232,105.05
+Roussel (Parti communiste français),Crise,2050,centrale,Calcul publié,39.966,598.95,25.584,-13.133,324.43
+Roussel (Parti communiste français),Prudent,2032,centrale,Calcul publié,15.067,166.27,8.588,-7.595,31.62
+Roussel (Parti communiste français),Prudent,2037,centrale,Calcul publié,18.136,214.15,10.855,-8.614,64.29
+Roussel (Parti communiste français),Prudent,2050,centrale,Calcul publié,27.152,402.29,17.097,-9.772,196.04
+Roussel (Parti communiste français),Médian,2032,centrale,Calcul publié,12.105,151.51,6.026,-5.38,20.13
+Roussel (Parti communiste français),Médian,2037,centrale,Calcul publié,14.364,182.88,8.157,-6.63,43.28
+Roussel (Parti communiste français),Médian,2050,centrale,Calcul publié,19.52,306.09,12.724,-7.395,139.56
+Roussel (Parti communiste français),Optimiste,2032,centrale,Calcul publié,8.899,134.15,3.14,-2.949,5.53
+Roussel (Parti communiste français),Optimiste,2037,centrale,Calcul publié,10.445,148.07,4.934,-4.374,16.35
+Roussel (Parti communiste français),Optimiste,2050,centrale,Calcul publié,13.591,221.8,8.179,-5.178,77.61
+Tondelier (Les Écologistes),Crise,2032,centrale,Calcul publié,12.338,158.65,4.55,-4.084,16.32
+Tondelier (Les Écologistes),Crise,2037,centrale,Calcul publié,15.667,210.95,6.322,-4.872,40.87
+Tondelier (Les Écologistes),Crise,2050,centrale,Calcul publié,25.687,412.77,11.306,-6.017,138.25
+Tondelier (Les Écologistes),Prudent,2032,centrale,Calcul publié,8.653,137.78,2.174,-2.099,3.12
+Tondelier (Les Écologistes),Prudent,2037,centrale,Calcul publié,10.696,163.6,3.416,-2.97,13.74
+Tondelier (Les Écologistes),Prudent,2050,centrale,Calcul publié,16.452,270.19,6.397,-4.038,63.94
+Tondelier (Les Écologistes),Médian,2032,centrale,Calcul publié,6.731,128.95,0.651,-0.736,-2.43
+Tondelier (Les Écologistes),Médian,2037,centrale,Calcul publié,7.683,140.73,1.475,-1.466,1.13
+Tondelier (Les Écologistes),Médian,2050,centrale,Calcul publié,9.688,188.76,2.892,-2.071,22.22
+Tondelier (Les Écologistes),Optimiste,2032,centrale,Calcul publié,4.203,115.38,-1.556,1.135,-13.24
+Tondelier (Les Écologistes),Optimiste,2037,centrale,Calcul publié,4.282,111.62,-1.229,0.453,-20.11
+Tondelier (Les Écologistes),Optimiste,2050,centrale,Calcul publié,4.59,117.2,-0.822,-0.289,-26.98
+Zemmour (Reconquête),Crise,2032,centrale,Calcul publié,11.55,160.19,3.762,-3.234,17.86
+Zemmour (Reconquête),Crise,2037,centrale,Calcul publié,14.156,210.99,4.812,-3.332,40.91
+Zemmour (Reconquête),Crise,2050,centrale,Calcul publié,23.85,407.24,9.469,-4.354,132.72
+Zemmour (Reconquête),Prudent,2032,centrale,Calcul publié,8.638,143.31,2.16,-1.911,8.65
+Zemmour (Reconquête),Prudent,2037,centrale,Calcul publié,10.046,172.07,2.765,-1.99,22.22
+Zemmour (Reconquête),Prudent,2050,centrale,Calcul publié,15.306,276.82,5.251,-2.599,70.57
+Zemmour (Reconquête),Médian,2032,centrale,Calcul publié,7.526,137.78,1.447,-1.256,6.41
+Zemmour (Reconquête),Médian,2037,centrale,Calcul publié,7.666,153.88,1.459,-0.938,14.27
+Zemmour (Reconquête),Médian,2050,centrale,Calcul publié,9.076,201.9,2.279,-0.904,35.37
+Zemmour (Reconquête),Optimiste,2032,centrale,Calcul publié,4.796,122.82,-0.962,0.784,-5.8
+Zemmour (Reconquête),Optimiste,2037,centrale,Calcul publié,3.882,120.95,-1.629,1.243,-10.77
+Zemmour (Reconquête),Optimiste,2050,centrale,Calcul publié,2.86,115.52,-2.552,1.43,-28.67
+Statu quo,Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.971,142.62,0.0,0.0,0.0
+Statu quo,Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.719,174.22,0.0,0.0,0.0
+Statu quo,Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",29.726,368.1,0.0,0.0,0.0
+Statu quo,Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.586,134.84,0.0,0.0,0.0
+Statu quo,Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.876,151.78,0.0,0.0,0.0
+Statu quo,Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.973,239.63,0.0,0.0,0.0
+Statu quo,Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.138,131.48,0.0,0.0,0.0
+Statu quo,Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.462,140.49,0.0,0.0,0.0
+Statu quo,Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.34,176.67,0.0,0.0,0.0
+Statu quo,Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.795,128.68,0.0,0.0,0.0
+Statu quo,Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.63,132.17,0.0,0.0,0.0
+Statu quo,Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.92,147.86,0.0,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.373,174.21,7.402,-5.925,31.59
+Arthaud (Lutte ouvrière) — partiel,Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",25.035,256.01,14.316,-7.664,81.78
+Arthaud (Lutte ouvrière) — partiel,Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",67.356,746.69,37.631,-8.656,378.59
+Arthaud (Lutte ouvrière) — partiel,Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.763,150.15,4.177,-3.547,15.31
+Arthaud (Lutte ouvrière) — partiel,Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.558,188.02,6.681,-4.449,36.25
+Arthaud (Lutte ouvrière) — partiel,Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",38.297,429.96,22.323,-5.813,190.33
+Arthaud (Lutte ouvrière) — partiel,Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.243,138.99,2.106,-1.827,7.51
+Arthaud (Lutte ouvrière) — partiel,Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.836,157.72,3.374,-2.533,17.23
+Arthaud (Lutte ouvrière) — partiel,Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",16.806,249.67,8.466,-3.135,73.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.182,128.77,0.388,-0.384,0.09
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.503,133.28,0.873,-0.848,1.11
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.914,162.14,1.994,-1.25,14.28
+Attal (Renaissance),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.005,150.08,2.034,-1.72,7.45
+Attal (Renaissance),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.301,195.83,3.581,-2.051,21.61
+Attal (Renaissance),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",40.729,481.6,11.003,-2.085,113.5
+Attal (Renaissance),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.558,137.43,0.972,-0.883,2.58
+Attal (Renaissance),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.468,161.02,1.592,-1.082,9.24
+Attal (Renaissance),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",22.387,291.12,6.414,-1.389,51.49
+Attal (Renaissance),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.519,132.5,0.381,-0.35,1.02
+Attal (Renaissance),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.884,143.66,0.421,-0.267,3.17
+Attal (Renaissance),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.122,186.23,0.781,-0.125,9.56
+Attal (Renaissance),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.058,125.2,-0.736,0.614,-3.49
+Attal (Renaissance),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.319,124.45,-1.311,0.852,-7.72
+Attal (Renaissance),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",2.499,114.44,-3.421,1.271,-33.41
+Glucksmann (Place publique),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.047,155.93,4.076,-3.52,13.31
+Glucksmann (Place publique),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",17.79,213.57,7.071,-4.185,39.34
+Glucksmann (Place publique),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",48.616,558.62,18.891,-4.077,190.52
+Glucksmann (Place publique),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.057,140.07,2.471,-2.284,5.23
+Glucksmann (Place publique),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.761,170.1,3.884,-2.864,18.32
+Glucksmann (Place publique),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",29.35,347.29,13.376,-3.519,107.66
+Glucksmann (Place publique),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.826,134.05,1.688,-1.608,2.57
+Glucksmann (Place publique),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.061,151.67,2.598,-2.088,11.18
+Glucksmann (Place publique),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.655,231.23,6.314,-2.475,54.56
+Glucksmann (Place publique),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.32,126.12,0.525,-0.623,-2.56
+Glucksmann (Place publique),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.489,131.43,0.858,-0.929,-0.75
+Glucksmann (Place publique),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.787,160.63,1.867,-1.223,12.77
+Le Pen (Rassemblement national) — partiel,Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.333,159.47,4.361,-3.624,16.85
+Le Pen (Rassemblement national) — partiel,Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.572,220.98,7.853,-4.335,46.75
+Le Pen (Rassemblement national) — partiel,Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",52.465,599.71,22.74,-4.827,231.62
+Le Pen (Rassemblement national) — partiel,Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.216,144.64,2.63,-2.234,9.8
+Le Pen (Rassemblement national) — partiel,Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.076,177.5,4.199,-2.654,25.73
+Le Pen (Rassemblement national) — partiel,Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",31.509,373.18,15.536,-3.495,133.55
+Le Pen (Rassemblement national) — partiel,Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.717,138.74,1.579,-1.305,7.26
+Le Pen (Rassemblement national) — partiel,Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.516,155.95,2.054,-1.257,15.46
+Le Pen (Rassemblement national) — partiel,Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",13.474,228.13,5.134,-1.418,51.46
+Le Pen (Rassemblement national) — partiel,Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.791,129.82,-0.003,0.049,1.14
+Le Pen (Rassemblement national) — partiel,Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.404,132.86,-0.227,0.276,0.69
+Le Pen (Rassemblement national) — partiel,Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",5.428,144.77,-0.492,0.345,-3.09
+Lisnard (Nouvelle Énergie),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.201,158.42,4.23,-3.591,15.8
+Lisnard (Nouvelle Énergie),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.656,225.99,7.937,-4.082,51.76
+Lisnard (Nouvelle Énergie),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",55.268,640.0,25.543,-4.634,271.91
+Lisnard (Nouvelle Énergie),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.829,142.12,2.243,-1.973,7.27
+Lisnard (Nouvelle Énergie),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.532,178.1,3.656,-2.125,26.32
+Lisnard (Nouvelle Énergie),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",31.993,387.74,16.019,-2.867,148.11
+Lisnard (Nouvelle Énergie),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.514,135.84,1.376,-1.226,4.36
+Lisnard (Nouvelle Énergie),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.006,155.27,1.543,-0.809,14.78
+Lisnard (Nouvelle Énergie),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.853,230.88,4.513,-0.59,54.21
+Lisnard (Nouvelle Énergie),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.814,123.12,-0.981,0.682,-5.57
+Lisnard (Nouvelle Énergie),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.293,121.45,-2.337,1.464,-10.73
+Lisnard (Nouvelle Énergie),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",1.346,109.24,-4.574,2.188,-38.61
+Mélenchon (La France insoumise),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",25.081,198.03,17.11,-14.468,55.41
+Mélenchon (La France insoumise),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",39.955,332.35,29.235,-16.455,158.13
+Mélenchon (La France insoumise),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",101.334,1076.29,71.608,-18.078,708.19
+Mélenchon (La France insoumise),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.557,164.56,11.971,-10.731,29.72
+Mélenchon (La France insoumise),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",26.206,237.45,18.33,-12.552,85.67
+Mélenchon (La France insoumise),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",64.503,666.57,48.53,-14.067,426.94
+Mélenchon (La France insoumise),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.244,147.44,8.106,-7.532,15.96
+Mélenchon (La France insoumise),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",17.875,190.01,11.413,-8.876,49.52
+Mélenchon (La France insoumise),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",39.724,423.6,31.383,-10.487,246.92
+Mélenchon (La France insoumise),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.45,124.87,3.656,-3.816,-3.81
+Mélenchon (La France insoumise),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.04,140.56,5.41,-5.164,8.38
+Mélenchon (La France insoumise),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",17.379,231.97,11.459,-6.505,84.12
+Philippe (Horizons),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.935,148.84,1.964,-1.721,6.21
+Philippe (Horizons),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",14.177,194.85,3.458,-2.035,20.62
+Philippe (Horizons),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",41.372,486.41,11.646,-2.426,118.31
+Philippe (Horizons),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.467,137.27,0.88,-0.796,2.43
+Philippe (Horizons),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.21,160.1,1.334,-0.872,8.32
+Philippe (Horizons),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",22.241,289.58,6.268,-1.43,49.95
+Philippe (Horizons),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.205,131.9,0.067,-0.052,0.42
+Philippe (Horizons),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.236,140.83,-0.227,0.257,0.35
+Philippe (Horizons),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.844,174.58,-0.496,0.384,-2.09
+Philippe (Horizons),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.534,124.73,-1.261,1.077,-3.95
+Philippe (Horizons),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",2.997,118.78,-2.634,1.732,-13.4
+Philippe (Horizons),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",0.722,94.7,-5.198,2.2,-53.15
+Retailleau (Les Républicains),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",9.041,146.44,1.07,-0.911,3.81
+Retailleau (Les Républicains),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.723,186.48,2.003,-1.171,12.25
+Retailleau (Les Républicains),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",37.023,440.97,7.297,-1.59,72.87
+Retailleau (Les Républicains),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.036,136.27,0.45,-0.391,1.43
+Retailleau (Les Républicains),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.633,156.69,0.757,-0.485,4.91
+Retailleau (Les Républicains),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",19.917,270.15,3.943,-0.955,30.52
+Retailleau (Les Républicains),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.117,131.5,-0.021,0.027,0.02
+Retailleau (Les Républicains),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.316,140.61,-0.146,0.159,0.12
+Retailleau (Les Républicains),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.133,176.01,-0.208,0.172,-0.66
+Retailleau (Les Républicains),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.68,124.26,-1.114,0.911,-4.43
+Retailleau (Les Républicains),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.484,120.43,-2.146,1.296,-11.75
+Retailleau (Les Républicains),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",1.65,103.72,-4.27,1.637,-44.14
+Roussel (Parti communiste français),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",21.452,197.16,13.481,-10.754,54.53
+Roussel (Parti communiste français),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",34.279,310.26,23.559,-12.273,136.04
+Roussel (Parti communiste français),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",85.445,934.76,55.72,-12.585,566.66
+Roussel (Parti communiste français),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.807,167.88,9.221,-7.709,33.04
+Roussel (Parti communiste français),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",22.125,227.68,14.249,-9.017,75.9
+Roussel (Parti communiste français),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",54.471,587.62,38.498,-9.795,347.99
+Roussel (Parti communiste français),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.388,152.1,6.25,-5.413,20.62
+Roussel (Parti communiste français),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",15.711,187.51,9.248,-6.74,47.03
+Roussel (Parti communiste français),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",33.951,385.92,25.61,-7.815,209.25
+Roussel (Parti communiste français),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.97,134.3,3.176,-2.953,5.62
+Roussel (Parti communiste français),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",10.75,149.12,5.12,-4.389,16.94
+Roussel (Parti communiste français),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",16.76,239.13,10.84,-5.267,91.28
+Tondelier (Les Écologistes),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.865,159.69,4.893,-4.168,17.07
+Tondelier (Les Écologistes),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",19.714,223.88,8.995,-5.275,49.65
+Tondelier (Les Écologistes),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",54.21,611.02,24.484,-5.731,242.92
+Tondelier (Les Écologistes),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.781,137.99,2.195,-2.103,3.15
+Tondelier (Les Écologistes),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.667,166.56,3.791,-3.026,14.78
+Tondelier (Les Écologistes),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",29.696,343.75,13.723,-4.284,104.12
+Tondelier (Les Écologistes),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",6.759,128.98,0.621,-0.729,-2.5
+Tondelier (Les Écologistes),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.895,141.33,1.432,-1.461,0.85
+Tondelier (Les Écologistes),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.06,202.04,3.72,-2.131,25.37
+Tondelier (Les Écologistes),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.017,115.0,-1.778,1.176,-13.68
+Tondelier (Les Écologistes),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.565,108.78,-2.065,0.612,-23.39
+Tondelier (Les Écologistes),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.217,103.16,-2.703,-0.106,-44.7
+Zemmour (Reconquête),Crise,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.147,161.44,4.175,-3.329,18.82
+Zemmour (Reconquête),Crise,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",18.316,224.72,7.596,-3.724,50.5
+Zemmour (Reconquête),Crise,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",52.619,611.23,22.894,-4.069,243.13
+Zemmour (Reconquête),Prudent,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.87,143.78,2.284,-1.934,8.94
+Zemmour (Reconquête),Prudent,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",11.47,176.81,3.594,-2.098,25.03
+Zemmour (Reconquête),Prudent,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",30.401,368.05,14.428,-2.801,128.42
+Zemmour (Reconquête),Médian,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",7.642,138.02,1.505,-1.265,6.54
+Zemmour (Reconquête),Médian,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",8.222,155.84,1.76,-0.97,15.35
+Zemmour (Reconquête),Médian,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",12.954,226.63,4.613,-1.001,49.96
+Zemmour (Reconquête),Optimiste,2032,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",4.785,122.72,-1.009,0.799,-5.96
+Zemmour (Reconquête),Optimiste,2037,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",3.468,119.59,-2.163,1.324,-12.58
+Zemmour (Reconquête),Optimiste,2050,avec_reaction_marches,"Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",1.698,104.51,-4.222,1.614,-43.34
+Statu quo,Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.402,141.56,0.0,0.0,0.0
+Statu quo,Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.381,165.82,0.0,0.0,0.0
+Statu quo,Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.82,249.76,0.0,0.0,0.0
+Statu quo,Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.117,133.93,0.0,0.0,0.0
+Statu quo,Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.446,146.11,0.0,0.0,0.0
+Statu quo,Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.13,187.23,0.0,0.0,0.0
+Statu quo,Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.728,130.67,0.0,0.0,0.0
+Statu quo,Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.43,136.09,0.0,0.0,0.0
+Statu quo,Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.19,150.19,0.0,0.0,0.0
+Statu quo,Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.417,127.93,0.0,0.0,0.0
+Statu quo,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.778,128.4,0.0,0.0,0.0
+Statu quo,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.993,129.61,0.0,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.897,171.13,6.495,-5.735,29.57
+Arthaud (Lutte ouvrière) — partiel,Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",17.199,228.67,8.818,-6.934,62.85
+Arthaud (Lutte ouvrière) — partiel,Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",27.31,450.68,15.49,-9.087,200.92
+Arthaud (Lutte ouvrière) — partiel,Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.986,148.58,3.869,-3.495,14.65
+Arthaud (Lutte ouvrière) — partiel,Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.596,177.01,5.149,-4.269,30.91
+Arthaud (Lutte ouvrière) — partiel,Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",16.891,288.48,8.761,-5.643,101.25
+Arthaud (Lutte ouvrière) — partiel,Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.734,137.97,2.006,-1.814,7.3
+Arthaud (Lutte ouvrière) — partiel,Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.378,151.83,2.948,-2.496,15.74
+Arthaud (Lutte ouvrière) — partiel,Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.774,200.9,4.584,-2.978,50.7
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.804,128.01,0.387,-0.383,0.08
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.645,129.53,0.867,-0.847,1.13
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.632,142.38,1.639,-1.236,12.77
+Attal (Renaissance),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.258,148.61,1.856,-1.686,7.05
+Attal (Renaissance),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.801,183.45,2.42,-1.894,17.63
+Attal (Renaissance),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",15.886,307.32,4.066,-2.224,57.56
+Attal (Renaissance),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.051,136.43,0.934,-0.878,2.5
+Attal (Renaissance),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.725,154.33,1.279,-1.046,8.22
+Attal (Renaissance),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.183,214.56,2.053,-1.205,27.33
+Attal (Renaissance),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.099,131.66,0.371,-0.349,1.0
+Attal (Renaissance),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.778,139.01,0.348,-0.261,2.92
+Attal (Renaissance),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.503,156.53,0.313,-0.106,6.33
+Attal (Renaissance),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.721,124.53,-0.696,0.606,-3.4
+Attal (Renaissance),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.749,121.47,-1.029,0.819,-6.93
+Attal (Renaissance),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",2.233,109.07,-1.76,1.088,-20.54
+Glucksmann (Place publique),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.159,154.19,3.758,-3.458,12.63
+Glucksmann (Place publique),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.206,197.69,4.825,-3.881,31.87
+Glucksmann (Place publique),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",19.286,348.79,7.467,-4.306,99.03
+Glucksmann (Place publique),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.504,138.99,2.387,-2.272,5.06
+Glucksmann (Place publique),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.691,162.43,3.245,-2.79,16.32
+Glucksmann (Place publique),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.237,246.19,5.108,-3.293,58.96
+Glucksmann (Place publique),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.387,133.18,1.659,-1.605,2.51
+Glucksmann (Place publique),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.794,146.59,2.364,-2.068,10.49
+Glucksmann (Place publique),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.798,189.71,3.608,-2.358,39.51
+Glucksmann (Place publique),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.972,125.44,0.556,-0.629,-2.49
+Glucksmann (Place publique),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.687,127.96,0.909,-0.938,-0.43
+Glucksmann (Place publique),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.58,141.68,1.587,-1.208,12.06
+Le Pen (Rassemblement national) — partiel,Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.334,157.47,3.933,-3.541,15.91
+Le Pen (Rassemblement national) — partiel,Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.467,203.09,5.086,-3.968,37.27
+Le Pen (Rassemblement national) — partiel,Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",20.764,370.17,8.944,-5.098,120.41
+Le Pen (Rassemblement national) — partiel,Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.556,143.32,2.439,-2.206,9.39
+Le Pen (Rassemblement national) — partiel,Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.624,168.25,3.177,-2.538,22.14
+Le Pen (Rassemblement national) — partiel,Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.56,256.31,5.43,-3.291,69.08
+Le Pen (Rassemblement national) — partiel,Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.205,137.72,1.477,-1.295,7.05
+Le Pen (Rassemblement national) — partiel,Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.073,150.01,1.642,-1.222,13.92
+Le Pen (Rassemblement national) — partiel,Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.592,184.04,2.402,-1.315,33.85
+Le Pen (Rassemblement national) — partiel,Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.399,129.04,-0.018,0.05,1.11
+Le Pen (Rassemblement national) — partiel,Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.525,128.94,-0.253,0.277,0.54
+Le Pen (Rassemblement national) — partiel,Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.561,126.52,-0.432,0.335,-3.09
+Lisnard (Nouvelle Énergie),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.269,156.62,3.867,-3.528,15.06
+Lisnard (Nouvelle Énergie),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.333,207.81,4.952,-3.704,41.98
+Lisnard (Nouvelle Énergie),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",21.333,393.48,9.514,-4.911,143.73
+Lisnard (Nouvelle Énergie),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.227,140.94,2.11,-1.957,7.01
+Lisnard (Nouvelle Énergie),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.128,169.25,2.681,-2.021,23.14
+Lisnard (Nouvelle Énergie),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.22,265.22,5.09,-2.669,77.99
+Lisnard (Nouvelle Énergie),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.04,134.9,1.312,-1.222,4.24
+Lisnard (Nouvelle Énergie),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.615,149.65,1.185,-0.782,13.55
+Lisnard (Nouvelle Énergie),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.84,186.27,1.65,-0.484,36.08
+Lisnard (Nouvelle Énergie),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.61,122.67,-0.807,0.663,-5.26
+Lisnard (Nouvelle Énergie),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.177,120.46,-1.601,1.362,-7.94
+Lisnard (Nouvelle Énergie),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",1.245,107.54,-2.748,2.034,-22.08
+Mélenchon (La France insoumise),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",22.826,193.55,15.425,-14.168,51.99
+Mélenchon (La France insoumise),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",27.357,287.79,18.976,-15.347,121.97
+Mélenchon (La France insoumise),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",43.102,645.65,31.282,-18.673,395.89
+Mélenchon (La France insoumise),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",17.458,162.41,11.341,-10.643,28.48
+Mélenchon (La France insoumise),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",20.617,218.75,14.171,-12.109,72.64
+Mélenchon (La France insoumise),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",29.556,426.54,21.426,-14.052,239.31
+Mélenchon (La France insoumise),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.619,146.23,7.891,-7.513,15.56
+Mélenchon (La France insoumise),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",15.506,181.55,10.076,-8.767,45.45
+Mélenchon (La France insoumise),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",20.213,308.17,15.023,-10.026,157.98
+Mélenchon (La France insoumise),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.113,124.22,3.697,-3.816,-3.71
+Mélenchon (La France insoumise),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.15,137.09,5.372,-5.167,8.69
+Mélenchon (La France insoumise),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.71,201.76,8.717,-6.414,72.15
+Philippe (Horizons),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.232,147.5,1.831,-1.697,5.94
+Philippe (Horizons),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.78,182.96,2.399,-1.891,17.13
+Philippe (Horizons),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",16.377,312.34,4.557,-2.559,62.58
+Philippe (Horizons),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.959,136.28,0.842,-0.791,2.35
+Philippe (Horizons),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.497,153.49,1.051,-0.839,7.38
+Philippe (Horizons),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",10.216,214.41,2.086,-1.245,27.18
+Philippe (Horizons),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.788,131.07,0.06,-0.051,0.4
+Philippe (Horizons),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.186,136.35,-0.244,0.258,0.25
+Philippe (Horizons),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.748,147.99,-0.442,0.378,-2.2
+Philippe (Horizons),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.256,124.12,-1.161,1.068,-3.81
+Philippe (Horizons),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",2.814,117.3,-1.964,1.638,-11.1
+Philippe (Horizons),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",0.85,94.09,-3.143,1.988,-35.52
+Retailleau (Les Républicains),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.384,145.18,0.982,-0.895,3.62
+Retailleau (Les Républicains),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.771,176.0,1.39,-1.086,10.17
+Retailleau (Les Républicains),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.721,288.31,2.901,-1.673,38.56
+Retailleau (Les Républicains),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.537,135.29,0.42,-0.387,1.36
+Retailleau (Les Républicains),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.037,150.43,0.59,-0.466,4.33
+Retailleau (Les Républicains),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.479,204.2,1.349,-0.825,16.97
+Retailleau (Les Républicains),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.701,130.68,-0.027,0.028,0.01
+Retailleau (Les Républicains),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",5.276,136.16,-0.154,0.16,0.07
+Retailleau (Les Républicains),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.998,149.4,-0.192,0.169,-0.79
+Retailleau (Les Républicains),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.407,123.66,-1.01,0.901,-4.27
+Retailleau (Les Républicains),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.291,118.94,-1.487,1.204,-9.46
+Retailleau (Les Républicains),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",1.65,102.28,-2.343,1.45,-27.34
+Roussel (Parti communiste français),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",19.142,192.18,11.74,-10.434,50.62
+Roussel (Parti communiste français),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",22.695,267.94,14.314,-11.232,102.12
+Roussel (Parti communiste français),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",34.584,551.25,22.764,-13.133,301.49
+Roussel (Parti communiste français),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.538,165.18,8.421,-7.595,31.25
+Roussel (Parti communiste français),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",16.869,208.7,10.423,-8.614,62.59
+Roussel (Parti communiste français),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",23.577,370.74,15.447,-9.772,183.51
+Roussel (Parti communiste français),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.644,150.55,5.915,-5.38,19.88
+Roussel (Parti communiste français),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",13.297,178.27,7.867,-6.63,42.17
+Roussel (Parti communiste français),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",16.749,281.31,11.559,-7.395,131.12
+Roussel (Parti communiste français),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.519,133.37,3.103,-2.949,5.44
+Roussel (Parti communiste français),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.608,144.43,4.83,-4.374,16.03
+Roussel (Parti communiste français),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.559,203.52,7.566,-5.178,73.9
+Tondelier (Les Écologistes),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.877,157.74,4.475,-4.084,16.18
+Tondelier (Les Écologistes),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.435,205.69,6.054,-4.872,39.87
+Tondelier (Les Écologistes),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",21.942,378.68,10.122,-6.017,128.93
+Tondelier (Les Écologistes),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.28,137.03,2.163,-2.099,3.1
+Tondelier (Les Écologistes),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.782,159.64,3.335,-2.97,13.53
+Tondelier (Les Écologistes),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",14.019,247.86,5.889,-4.038,60.63
+Tondelier (Les Écologistes),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.393,128.28,0.665,-0.736,-2.39
+Tondelier (Les Écologistes),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.908,137.32,1.478,-1.466,1.23
+Tondelier (Les Écologistes),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.927,171.86,2.737,-2.071,21.66
+Tondelier (Les Écologistes),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.927,114.82,-1.49,1.135,-13.11
+Tondelier (Les Écologistes),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.697,108.99,-1.081,0.453,-19.41
+Tondelier (Les Écologistes),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.458,105.78,-0.535,-0.289,-23.84
+Zemmour (Reconquête),Crise,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",11.077,159.25,3.675,-3.234,17.69
+Zemmour (Reconquête),Crise,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.916,205.58,4.535,-3.332,39.75
+Zemmour (Reconquête),Crise,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",20.103,372.16,8.283,-4.354,122.4
+Zemmour (Reconquête),Prudent,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",8.235,142.5,2.118,-1.911,8.57
+Zemmour (Reconquête),Prudent,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",9.062,167.72,2.616,-1.99,21.61
+Zemmour (Reconquête),Prudent,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",12.76,252.49,4.631,-2.599,65.26
+Zemmour (Reconquête),Médian,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.142,137.01,1.414,-1.256,6.34
+Zemmour (Reconquête),Médian,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",6.788,149.94,1.358,-0.938,13.84
+Zemmour (Reconquête),Médian,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",7.142,182.54,1.952,-0.904,32.35
+Zemmour (Reconquête),Optimiste,2032,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",4.477,122.18,-0.939,0.784,-5.75
+Zemmour (Reconquête),Optimiste,2037,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",3.217,117.89,-1.561,1.243,-10.51
+Zemmour (Reconquête),Optimiste,2050,taux_long_3_3,"Taux long à 3,3 % (au lieu de 4 %)",1.685,102.76,-2.308,1.43,-26.85
+Statu quo,Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.876,145.08,0.0,0.0,0.0
+Statu quo,Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.455,173.04,0.0,0.0,0.0
+Statu quo,Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.538,278.48,0.0,0.0,0.0
+Statu quo,Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.559,137.29,0.0,0.0,0.0
+Statu quo,Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.375,152.56,0.0,0.0,0.0
+Statu quo,Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.18,209.48,0.0,0.0,0.0
+Statu quo,Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.159,133.96,0.0,0.0,0.0
+Statu quo,Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.3,142.19,0.0,0.0,0.0
+Statu quo,Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.913,169.49,0.0,0.0,0.0
+Statu quo,Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.838,131.16,0.0,0.0,0.0
+Statu quo,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.601,134.21,0.0,0.0,0.0
+Statu quo,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.523,146.93,0.0,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.501,175.08,6.625,-5.735,30.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.693,237.66,9.238,-6.934,64.62
+Arthaud (Lutte ouvrière) — partiel,Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),31.891,494.45,17.353,-9.087,215.97
+Arthaud (Lutte ouvrière) — partiel,Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.485,152.1,3.926,-3.495,14.81
+Arthaud (Lutte ouvrière) — partiel,Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.719,184.14,5.343,-4.269,31.58
+Arthaud (Lutte ouvrière) — partiel,Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.83,317.24,9.651,-5.643,107.75
+Arthaud (Lutte ouvrière) — partiel,Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.19,141.33,2.031,-1.814,7.37
+Arthaud (Lutte ouvrière) — partiel,Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.341,158.21,3.041,-2.496,16.02
+Arthaud (Lutte ouvrière) — partiel,Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.932,223.14,5.02,-2.978,53.65
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.219,131.21,0.381,-0.383,0.05
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.464,135.22,0.863,-0.847,1.01
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.246,159.84,1.723,-1.236,12.91
+Attal (Renaissance),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.768,152.21,1.892,-1.686,7.14
+Attal (Renaissance),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.998,191.18,2.542,-1.894,18.14
+Attal (Renaissance),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.157,340.78,4.619,-2.224,62.29
+Attal (Renaissance),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.505,139.8,0.946,-0.878,2.51
+Attal (Renaissance),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.71,160.99,1.334,-1.046,8.42
+Attal (Renaissance),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.488,238.93,2.308,-1.205,29.45
+Attal (Renaissance),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.535,134.95,0.376,-0.349,0.99
+Attal (Renaissance),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.669,145.19,0.369,-0.261,3.0
+Attal (Renaissance),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.294,176.5,0.381,-0.106,7.01
+Attal (Renaissance),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.126,127.69,-0.712,0.606,-3.47
+Attal (Renaissance),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.525,127.07,-1.076,0.819,-7.14
+Attal (Renaissance),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.576,124.97,-1.947,1.088,-21.96
+Glucksmann (Place publique),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.695,157.84,3.819,-3.458,12.76
+Glucksmann (Place publique),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.498,205.74,5.043,-3.881,32.7
+Glucksmann (Place publique),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),22.924,384.89,8.386,-4.306,106.41
+Glucksmann (Place publique),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.969,142.35,2.41,-2.272,5.06
+Glucksmann (Place publique),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.724,169.15,3.348,-2.79,16.59
+Glucksmann (Place publique),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.8,272.06,5.62,-3.293,62.58
+Glucksmann (Place publique),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.83,136.44,1.67,-1.605,2.48
+Glucksmann (Place publique),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.728,152.8,2.428,-2.068,10.61
+Glucksmann (Place publique),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.858,211.22,3.945,-2.358,41.74
+Glucksmann (Place publique),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.382,128.55,0.543,-0.629,-2.6
+Glucksmann (Place publique),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.498,133.55,0.897,-0.938,-0.66
+Glucksmann (Place publique),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.186,159.04,1.663,-1.208,12.11
+Le Pen (Rassemblement national) — partiel,Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.888,161.2,4.012,-3.541,16.12
+Le Pen (Rassemblement national) — partiel,Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.799,211.41,5.344,-3.968,38.37
+Le Pen (Rassemblement national) — partiel,Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),24.621,408.43,10.083,-5.098,129.94
+Le Pen (Rassemblement national) — partiel,Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.046,146.8,2.487,-2.206,9.51
+Le Pen (Rassemblement national) — partiel,Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.705,175.34,3.329,-2.538,22.78
+Le Pen (Rassemblement national) — partiel,Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),16.249,283.77,6.069,-3.291,74.29
+Le Pen (Rassemblement national) — partiel,Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.673,141.12,1.513,-1.295,7.16
+Le Pen (Rassemblement national) — partiel,Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.042,156.58,1.742,-1.222,14.38
+Le Pen (Rassemblement national) — partiel,Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.647,206.25,2.734,-1.315,36.76
+Le Pen (Rassemblement national) — partiel,Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.827,132.3,-0.012,0.05,1.14
+Le Pen (Rassemblement national) — partiel,Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.355,134.83,-0.246,0.277,0.62
+Le Pen (Rassemblement national) — partiel,Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.074,143.88,-0.45,0.335,-3.05
+Lisnard (Nouvelle Énergie),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.821,160.3,3.945,-3.528,15.22
+Lisnard (Nouvelle Énergie),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.703,216.27,5.247,-3.704,43.22
+Lisnard (Nouvelle Énergie),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.44,434.25,10.901,-4.911,155.76
+Lisnard (Nouvelle Énergie),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.711,144.33,2.152,-1.957,7.05
+Lisnard (Nouvelle Énergie),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.221,176.34,2.845,-2.021,23.78
+Lisnard (Nouvelle Énergie),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),16.011,293.8,5.831,-2.669,84.32
+Lisnard (Nouvelle Énergie),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.501,138.19,1.341,-1.222,4.24
+Lisnard (Nouvelle Énergie),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.587,156.13,1.287,-0.782,13.94
+Lisnard (Nouvelle Énergie),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.926,208.84,2.013,-0.484,39.36
+Lisnard (Nouvelle Énergie),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),5.018,125.74,-0.82,0.663,-5.42
+Lisnard (Nouvelle Énergie),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.953,125.98,-1.648,1.362,-8.23
+Lisnard (Nouvelle Énergie),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),2.581,123.44,-2.943,2.034,-23.49
+Mélenchon (La France insoumise),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),23.568,197.58,15.692,-14.168,52.5
+Mélenchon (La France insoumise),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),29.271,298.11,19.815,-15.347,125.07
+Mélenchon (La France insoumise),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),49.452,702.82,34.914,-18.673,424.34
+Mélenchon (La France insoumise),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.043,165.85,11.484,-10.643,28.57
+Mélenchon (La France insoumise),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),22.021,226.49,14.645,-12.109,73.93
+Mélenchon (La France insoumise),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),33.679,463.18,23.499,-14.052,253.7
+Mélenchon (La France insoumise),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.129,149.45,7.97,-7.513,15.49
+Mélenchon (La France insoumise),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),16.664,188.21,10.364,-8.767,46.02
+Mélenchon (La France insoumise),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),23.274,336.07,16.361,-10.026,166.59
+Mélenchon (La France insoumise),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.516,127.07,3.678,-3.816,-4.09
+Mélenchon (La France insoumise),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.997,142.3,5.396,-5.167,8.09
+Mélenchon (La France insoumise),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.758,220.79,9.235,-6.414,73.86
+Philippe (Horizons),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.737,151.08,1.861,-1.697,6.0
+Philippe (Horizons),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.973,190.67,2.518,-1.891,17.62
+Philippe (Horizons),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.691,346.14,5.153,-2.559,67.65
+Philippe (Horizons),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.414,139.66,0.855,-0.791,2.37
+Philippe (Horizons),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.478,160.16,1.103,-0.839,7.6
+Philippe (Horizons),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.521,238.82,2.341,-1.245,29.33
+Philippe (Horizons),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.223,134.37,0.063,-0.051,0.41
+Philippe (Horizons),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.062,142.5,-0.238,0.258,0.31
+Philippe (Horizons),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.466,167.47,-0.447,0.378,-2.02
+Philippe (Horizons),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.662,127.31,-1.176,1.068,-3.85
+Philippe (Horizons),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.566,122.85,-2.035,1.638,-11.36
+Philippe (Horizons),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),2.059,109.07,-3.465,1.988,-37.86
+Retailleau (Les Républicains),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.877,148.74,1.001,-0.895,3.67
+Retailleau (Les Républicains),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.915,183.52,1.46,-1.086,10.48
+Retailleau (Les Républicains),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),17.806,320.17,3.268,-1.673,41.68
+Retailleau (Les Républicains),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.988,138.66,0.429,-0.387,1.38
+Retailleau (Les Républicains),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.996,157.03,0.621,-0.466,4.46
+Retailleau (Les Républicains),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.688,227.82,1.508,-0.825,18.33
+Retailleau (Les Républicains),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.135,133.96,-0.025,0.028,0.01
+Retailleau (Les Républicains),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.149,142.29,-0.151,0.16,0.1
+Retailleau (Les Républicains),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.722,168.84,-0.19,0.169,-0.64
+Retailleau (Les Républicains),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.812,126.82,-1.027,0.901,-4.34
+Retailleau (Les Républicains),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.052,124.5,-1.549,1.204,-9.71
+Retailleau (Les Républicains),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),2.93,117.7,-2.593,1.45,-29.23
+Roussel (Parti communiste français),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.882,196.41,12.007,-10.434,51.34
+Roussel (Parti communiste français),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),24.486,278.16,15.03,-11.232,105.12
+Roussel (Parti communiste français),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),40.124,602.95,25.586,-13.133,324.47
+Roussel (Parti communiste français),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.148,168.89,8.588,-7.595,31.61
+Roussel (Parti communiste français),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),18.224,216.68,10.849,-8.614,64.12
+Roussel (Parti communiste français),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),27.262,405.14,17.082,-9.772,195.66
+Roussel (Parti communiste français),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.184,154.03,6.025,-5.38,20.08
+Roussel (Parti communiste français),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.449,185.28,8.15,-6.63,43.09
+Roussel (Parti communiste français),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),19.622,308.67,12.709,-7.395,139.18
+Roussel (Parti communiste français),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.974,136.55,3.136,-2.949,5.39
+Roussel (Parti communiste français),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.524,150.27,4.923,-4.374,16.06
+Roussel (Parti communiste français),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),13.682,224.06,8.159,-5.178,77.13
+Tondelier (Les Écologistes),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),12.428,161.46,4.552,-4.084,16.38
+Tondelier (Les Écologistes),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.779,213.96,6.324,-4.872,40.92
+Tondelier (Les Écologistes),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),25.847,416.8,11.309,-6.017,138.32
+Tondelier (Les Écologistes),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.732,140.35,2.173,-2.099,3.06
+Tondelier (Les Écologistes),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.787,166.2,3.412,-2.97,13.63
+Tondelier (Les Écologistes),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),16.569,273.22,6.389,-4.038,63.74
+Tondelier (Les Écologistes),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),6.808,131.45,0.649,-0.736,-2.51
+Tondelier (Les Écologistes),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.77,143.19,1.471,-1.466,1.0
+Tondelier (Les Écologistes),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.795,191.48,2.883,-2.071,22.0
+Tondelier (Les Écologistes),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.278,117.76,-1.561,1.135,-13.4
+Tondelier (Les Écologistes),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.364,113.88,-1.238,0.453,-20.33
+Tondelier (Les Écologistes),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.687,119.61,-0.836,-0.289,-27.32
+Zemmour (Reconquête),Crise,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),11.641,163.04,3.765,-3.234,17.96
+Zemmour (Reconquête),Crise,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),14.273,214.13,4.818,-3.332,41.09
+Zemmour (Reconquête),Crise,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),24.026,411.7,9.488,-4.354,133.21
+Zemmour (Reconquête),Prudent,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),8.72,145.96,2.16,-1.911,8.67
+Zemmour (Reconquête),Prudent,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),10.143,174.86,2.768,-1.99,22.29
+Zemmour (Reconquête),Prudent,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),15.44,280.3,5.26,-2.599,70.81
+Zemmour (Reconquête),Médian,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.607,140.38,1.447,-1.256,6.43
+Zemmour (Reconquête),Médian,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),7.761,156.53,1.461,-0.938,14.34
+Zemmour (Reconquête),Médian,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),9.199,205.03,2.286,-0.904,35.54
+Zemmour (Reconquête),Optimiste,2032,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),4.873,125.28,-0.965,0.784,-5.88
+Zemmour (Reconquête),Optimiste,2037,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),3.97,123.37,-1.631,1.243,-10.84
+Zemmour (Reconquête),Optimiste,2050,economie_2026_en_2029,Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028),2.97,118.23,-2.554,1.43,-28.7

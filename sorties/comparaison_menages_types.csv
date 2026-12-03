@@ -107,8 +107,8 @@ Roussel (Parti communiste français)|couple_deux_smic_deux_enfants,Roussel (Part
 Roussel (Parti communiste français)|couple_median_inactif_deux_enfants,Roussel (Parti communiste français),couple_median_inactif_deux_enfants,"Couple, un salaire médian et un conjoint sans emploi, deux enfants (6 et 10 ans)",6,35297.0,35816.0,519.0,43.0,1.47,12
 Roussel (Parti communiste français)|couple_deux_medians,Roussel (Parti communiste français),couple_deux_medians,"Couple, deux salaires médians, sans enfant",7,49744.0,51678.0,1934.0,161.0,3.89,12
 Roussel (Parti communiste français)|couple_cadre_median_deux_enfants,Roussel (Parti communiste français),couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,79933.0,1471.0,123.0,1.87,12
-Roussel (Parti communiste français)|retraite_seul,Roussel (Parti communiste français),retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,21124.0,1601.0,133.0,8.2,12
-Roussel (Parti communiste français)|couple_retraites,Roussel (Parti communiste français),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,42658.0,4362.0,364.0,11.39,12
+Roussel (Parti communiste français)|retraite_seul,Roussel (Parti communiste français),retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,21311.0,1788.0,149.0,9.16,12
+Roussel (Parti communiste français)|couple_retraites,Roussel (Parti communiste français),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,43030.0,4734.0,394.0,12.36,12
 Tondelier (Les Écologistes)|jeune_smic,Tondelier (Les Écologistes),jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,20935.0,771.0,64.0,3.82,25
 Tondelier (Les Écologistes)|seul_smic,Tondelier (Les Écologistes),seul_smic,Personne seule au SMIC,1,20165.0,20935.0,771.0,64.0,3.82,25
 Tondelier (Les Écologistes)|seul_median,Tondelier (Les Écologistes),seul_median,"Personne seule, salaire médian",2,25027.0,24837.0,-191.0,-16.0,-0.76,25

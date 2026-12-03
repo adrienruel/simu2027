@@ -1,277 +1,277 @@
 programme,scenario,annee,comparaison,ecart_deficit,primaire,taux,prime_dette,accumulation_dette,croissance,autres,residu
-Statu quo,Crise,2032,depuis_2029,1.944,0.708,0.817,0.0,0.412,0.007,0.0,-0.0
-Statu quo,Crise,2037,depuis_2029,3.455,0.42,1.711,0.0,1.46,-0.135,0.0,-0.0
-Statu quo,Crise,2050,depuis_2029,8.204,0.81,2.697,0.0,4.995,-0.298,0.0,-0.0
-Statu quo,Prudent,2032,depuis_2029,0.831,-0.065,0.62,0.0,0.348,-0.072,0.0,-0.0
-Statu quo,Prudent,2037,depuis_2029,2.006,-0.158,1.293,0.0,1.083,-0.212,0.0,-0.0
-Statu quo,Prudent,2050,depuis_2029,5.993,0.48,2.196,0.0,3.709,-0.392,0.0,-0.0
-Statu quo,Médian,2032,depuis_2029,0.523,-0.32,0.642,0.0,0.325,-0.124,0.0,0.0
-Statu quo,Médian,2037,depuis_2029,1.007,-0.9,1.321,0.0,0.943,-0.358,0.0,-0.0
-Statu quo,Médian,2050,depuis_2029,2.71,-1.42,2.077,0.0,2.737,-0.684,0.0,0.0
-Statu quo,Optimiste,2032,depuis_2029,0.227,-0.563,0.663,0.0,0.303,-0.176,0.0,-0.0
-Statu quo,Optimiste,2037,depuis_2029,0.195,-1.463,1.344,0.0,0.814,-0.5,0.0,-0.0
-Statu quo,Optimiste,2050,depuis_2029,0.714,-2.355,1.993,0.0,2.055,-0.98,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2032,depuis_2029,4.699,2.811,0.986,0.0,0.781,0.121,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2032,ecart_statu_quo,6.615,5.732,0.066,0.0,0.453,0.363,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2037,depuis_2029,8.818,3.717,2.183,0.0,2.885,0.034,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2037,ecart_statu_quo,9.223,6.927,0.087,0.0,1.605,0.604,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2050,depuis_2029,21.629,6.224,4.198,0.0,11.2,0.007,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Crise,2050,ecart_statu_quo,17.285,9.045,0.035,0.0,6.781,1.424,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Prudent,2032,depuis_2029,2.652,1.453,0.696,0.0,0.491,0.011,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Prudent,2032,ecart_statu_quo,3.933,3.5,0.035,0.0,0.177,0.221,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Prudent,2037,depuis_2029,5.283,2.154,1.511,0.0,1.716,-0.098,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Prudent,2037,ecart_statu_quo,5.389,4.294,0.065,0.0,0.691,0.338,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Prudent,2050,depuis_2029,13.847,4.244,2.928,0.0,6.876,-0.201,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Prudent,2050,ecart_statu_quo,9.966,5.746,0.035,0.0,3.442,0.743,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Médian,2032,depuis_2029,1.477,0.501,0.679,0.0,0.377,-0.081,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Médian,2032,ecart_statu_quo,2.034,1.817,0.012,0.0,0.078,0.127,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Médian,2037,depuis_2029,3.005,0.625,1.44,0.0,1.234,-0.294,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Médian,2037,ecart_statu_quo,3.078,2.52,0.033,0.0,0.327,0.198,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Médian,2050,depuis_2029,6.811,0.617,2.476,0.0,4.336,-0.618,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Médian,2050,ecart_statu_quo,5.181,3.033,0.023,0.0,1.814,0.311,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,depuis_2029,0.41,-0.344,0.654,0.0,0.266,-0.167,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,ecart_statu_quo,0.382,0.383,-0.014,0.0,-0.027,0.039,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,depuis_2029,0.871,-0.771,1.348,0.0,0.778,-0.484,0.0,-0.0
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,ecart_statu_quo,0.875,0.856,-0.007,0.0,-0.035,0.061,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,depuis_2029,2.281,-1.264,2.097,0.0,2.414,-0.966,0.0,0.0
-Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,ecart_statu_quo,1.766,1.255,0.007,0.0,0.416,0.089,0.0,0.0
-Attal (Renaissance),Crise,2032,depuis_2029,2.414,0.992,0.861,0.0,0.54,0.02,0.0,0.0
-Attal (Renaissance),Crise,2032,ecart_statu_quo,1.891,1.686,0.027,0.0,0.189,-0.01,0.0,0.0
-Attal (Renaissance),Crise,2037,depuis_2029,4.574,0.912,1.84,0.0,1.923,-0.102,0.0,0.0
-Attal (Renaissance),Crise,2037,ecart_statu_quo,2.541,1.894,0.034,0.0,0.593,0.02,0.0,0.0
-Attal (Renaissance),Crise,2050,depuis_2029,11.388,1.627,3.121,0.0,6.842,-0.202,0.0,0.0
-Attal (Renaissance),Crise,2050,ecart_statu_quo,4.606,2.22,0.013,0.0,2.166,0.208,0.0,0.0
-Attal (Renaissance),Prudent,2032,depuis_2029,1.077,0.107,0.637,0.0,0.394,-0.06,0.0,-0.0
-Attal (Renaissance),Prudent,2032,ecart_statu_quo,0.943,0.875,0.014,0.0,0.085,-0.03,0.0,-0.0
-Attal (Renaissance),Prudent,2037,depuis_2029,2.645,0.183,1.351,0.0,1.298,-0.187,0.0,0.0
-Attal (Renaissance),Prudent,2037,ecart_statu_quo,1.336,1.044,0.026,0.0,0.285,-0.02,0.0,0.0
-Attal (Renaissance),Prudent,2050,depuis_2029,7.652,0.985,2.386,0.0,4.608,-0.327,0.0,-0.0
-Attal (Renaissance),Prudent,2050,ecart_statu_quo,2.356,1.209,0.012,0.0,1.075,0.06,0.0,0.0
-Attal (Renaissance),Médian,2032,depuis_2029,0.499,-0.38,0.65,0.0,0.348,-0.119,0.0,-0.0
-Attal (Renaissance),Médian,2032,ecart_statu_quo,0.372,0.345,0.007,0.0,0.053,-0.033,0.0,-0.0
-Attal (Renaissance),Médian,2037,depuis_2029,0.974,-1.051,1.345,0.0,1.038,-0.358,0.0,-0.0
-Attal (Renaissance),Médian,2037,ecart_statu_quo,0.362,0.253,0.014,0.0,0.145,-0.049,0.0,0.0
-Attal (Renaissance),Médian,2050,depuis_2029,2.691,-1.73,2.125,0.0,2.973,-0.678,0.0,-0.0
-Attal (Renaissance),Médian,2050,ecart_statu_quo,0.377,0.095,0.004,0.0,0.336,-0.058,0.0,-0.0
-Attal (Renaissance),Optimiste,2032,depuis_2029,-0.238,-0.954,0.639,0.0,0.258,-0.181,0.0,0.0
-Attal (Renaissance),Optimiste,2032,ecart_statu_quo,-0.718,-0.613,-0.014,0.0,-0.031,-0.06,0.0,0.0
-Attal (Renaissance),Optimiste,2037,depuis_2029,-0.642,-2.071,1.283,0.0,0.661,-0.516,0.0,-0.0
-Attal (Renaissance),Optimiste,2037,ecart_statu_quo,-1.089,-0.83,-0.022,0.0,-0.142,-0.095,0.0,-0.0
-Attal (Renaissance),Optimiste,2050,depuis_2029,-1.019,-3.234,1.819,0.0,1.393,-0.998,0.0,-0.0
-Attal (Renaissance),Optimiste,2050,ecart_statu_quo,-1.986,-1.101,-0.014,0.0,-0.73,-0.141,0.0,-0.0
-Glucksmann (Place publique),Crise,2032,depuis_2029,3.559,2.01,0.894,0.0,0.626,0.031,0.0,0.0
-Glucksmann (Place publique),Crise,2032,ecart_statu_quo,3.817,3.457,0.043,0.0,0.265,0.051,0.0,0.0
-Glucksmann (Place publique),Crise,2037,depuis_2029,6.293,2.142,1.944,0.0,2.292,-0.085,0.0,0.0
-Glucksmann (Place publique),Crise,2037,ecart_statu_quo,5.039,3.878,0.059,0.0,0.985,0.118,0.0,0.0
-Glucksmann (Place publique),Crise,2050,depuis_2029,14.369,2.946,3.424,0.0,8.215,-0.216,0.0,0.0
-Glucksmann (Place publique),Crise,2050,ecart_statu_quo,8.367,4.292,0.022,0.0,3.76,0.293,0.0,0.0
-Glucksmann (Place publique),Prudent,2032,depuis_2029,1.926,0.896,0.654,0.0,0.436,-0.059,0.0,0.0
-Glucksmann (Place publique),Prudent,2032,ecart_statu_quo,2.418,2.278,0.026,0.0,0.118,-0.004,0.0,0.0
-Glucksmann (Place publique),Prudent,2037,depuis_2029,4.071,1.341,1.407,0.0,1.494,-0.17,0.0,0.0
-Glucksmann (Place publique),Prudent,2037,ecart_statu_quo,3.387,2.816,0.049,0.0,0.484,0.039,0.0,0.0
-Glucksmann (Place publique),Prudent,2050,depuis_2029,10.484,2.529,2.606,0.0,5.665,-0.317,0.0,0.0
-Glucksmann (Place publique),Prudent,2050,ecart_statu_quo,5.814,3.367,0.025,0.0,2.28,0.142,0.0,0.0
-Glucksmann (Place publique),Médian,2032,depuis_2029,1.252,0.339,0.662,0.0,0.376,-0.125,0.0,-0.0
-Glucksmann (Place publique),Médian,2032,ecart_statu_quo,1.676,1.609,0.016,0.0,0.075,-0.024,0.0,-0.0
-Glucksmann (Place publique),Médian,2037,depuis_2029,2.519,0.24,1.4,0.0,1.214,-0.334,0.0,-0.0
-Glucksmann (Place publique),Médian,2037,ecart_statu_quo,2.459,2.089,0.036,0.0,0.327,0.007,0.0,-0.0
-Glucksmann (Place publique),Médian,2050,depuis_2029,5.849,0.047,2.372,0.0,4.076,-0.645,0.0,0.0
-Glucksmann (Place publique),Médian,2050,ecart_statu_quo,4.086,2.417,0.021,0.0,1.604,0.044,0.0,0.0
-Glucksmann (Place publique),Optimiste,2032,depuis_2029,0.475,-0.259,0.648,0.0,0.28,-0.193,0.0,-0.0
-Glucksmann (Place publique),Optimiste,2032,ecart_statu_quo,0.546,0.63,-0.007,0.0,-0.01,-0.067,0.0,0.0
-Glucksmann (Place publique),Optimiste,2037,depuis_2029,0.808,-0.841,1.335,0.0,0.815,-0.501,0.0,-0.0
-Glucksmann (Place publique),Optimiste,2037,ecart_statu_quo,0.911,0.948,0.002,0.0,0.023,-0.062,0.0,0.0
-Glucksmann (Place publique),Optimiste,2050,depuis_2029,2.135,-1.443,2.076,0.0,2.466,-0.964,0.0,0.0
-Glucksmann (Place publique),Optimiste,2050,ecart_statu_quo,1.72,1.238,0.009,0.0,0.528,-0.055,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Crise,2032,depuis_2029,3.237,1.595,0.915,0.0,0.681,0.045,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Crise,2032,ecart_statu_quo,4.009,3.54,0.054,0.0,0.353,0.062,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Crise,2037,depuis_2029,6.08,1.734,1.985,0.0,2.403,-0.042,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Crise,2037,ecart_statu_quo,5.341,3.967,0.065,0.0,1.131,0.178,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Crise,2050,depuis_2029,15.633,3.308,3.588,0.0,8.809,-0.071,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Crise,2050,ecart_statu_quo,10.145,5.151,0.024,0.0,4.294,0.676,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Prudent,2032,depuis_2029,1.576,0.435,0.685,0.0,0.507,-0.05,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Prudent,2032,ecart_statu_quo,2.488,2.207,0.045,0.0,0.209,0.027,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Prudent,2037,depuis_2029,3.622,0.694,1.452,0.0,1.627,-0.151,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Prudent,2037,ecart_statu_quo,3.36,2.56,0.061,0.0,0.642,0.097,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Prudent,2050,depuis_2029,10.614,2.219,2.69,0.0,5.952,-0.247,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Prudent,2050,ecart_statu_quo,6.365,3.447,0.026,0.0,2.535,0.357,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Médian,2032,depuis_2029,0.874,-0.15,0.695,0.0,0.442,-0.113,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Médian,2032,ecart_statu_quo,1.513,1.295,0.035,0.0,0.149,0.034,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Médian,2037,depuis_2029,1.606,-0.788,1.435,0.0,1.294,-0.335,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Médian,2037,ecart_statu_quo,1.76,1.236,0.044,0.0,0.416,0.064,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Médian,2050,depuis_2029,4.492,-1.1,2.351,0.0,3.877,-0.635,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Médian,2050,ecart_statu_quo,2.944,1.444,0.017,0.0,1.324,0.159,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Optimiste,2032,depuis_2029,0.101,-0.714,0.672,0.0,0.318,-0.174,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Optimiste,2032,ecart_statu_quo,-0.01,-0.048,0.004,0.0,0.02,0.013,0.0,0.0
-Le Pen (Rassemblement national) — partiel,Optimiste,2037,depuis_2029,-0.148,-1.826,1.352,0.0,0.827,-0.502,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Optimiste,2037,ecart_statu_quo,-0.227,-0.259,0.001,0.0,0.019,0.011,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Optimiste,2050,depuis_2029,0.326,-2.658,1.982,0.0,1.983,-0.981,0.0,-0.0
-Le Pen (Rassemblement national) — partiel,Optimiste,2050,ecart_statu_quo,-0.272,-0.2,-0.002,0.0,-0.088,0.018,0.0,-0.0
-Lisnard (Nouvelle Énergie),Crise,2032,depuis_2029,3.91,2.317,0.9,0.0,0.67,0.024,0.0,0.0
-Lisnard (Nouvelle Énergie),Crise,2032,ecart_statu_quo,3.974,3.601,0.053,0.0,0.323,-0.003,0.0,0.0
-Lisnard (Nouvelle Énergie),Crise,2037,depuis_2029,6.742,2.341,1.98,0.0,2.472,-0.05,0.0,0.0
-Lisnard (Nouvelle Énergie),Crise,2037,ecart_statu_quo,5.295,3.913,0.071,0.0,1.205,0.106,0.0,0.0
-Lisnard (Nouvelle Énergie),Crise,2050,depuis_2029,17.366,4.322,3.693,0.0,9.313,0.037,0.0,0.0
-Lisnard (Nouvelle Énergie),Crise,2050,ecart_statu_quo,11.17,5.505,0.027,0.0,4.765,0.873,0.0,0.0
-Lisnard (Nouvelle Énergie),Prudent,2032,depuis_2029,1.686,0.629,0.669,0.0,0.49,-0.102,0.0,-0.0
-Lisnard (Nouvelle Énergie),Prudent,2032,ecart_statu_quo,2.182,2.029,0.044,0.0,0.189,-0.079,0.0,0.0
-Lisnard (Nouvelle Énergie),Prudent,2037,depuis_2029,3.602,0.744,1.433,0.0,1.629,-0.205,0.0,-0.0
-Lisnard (Nouvelle Énergie),Prudent,2037,ecart_statu_quo,2.922,2.237,0.066,0.0,0.664,-0.045,0.0,-0.0
-Lisnard (Nouvelle Énergie),Prudent,2050,depuis_2029,10.933,2.434,2.691,0.0,6.039,-0.23,0.0,0.0
-Lisnard (Nouvelle Énergie),Prudent,2050,ecart_statu_quo,6.267,3.289,0.028,0.0,2.658,0.292,0.0,0.0
-Lisnard (Nouvelle Énergie),Médian,2032,depuis_2029,0.889,-0.045,0.68,0.0,0.432,-0.177,0.0,0.0
-Lisnard (Nouvelle Énergie),Médian,2032,ecart_statu_quo,1.379,1.301,0.036,0.0,0.148,-0.106,0.0,-0.0
-Lisnard (Nouvelle Énergie),Médian,2037,depuis_2029,1.373,-0.912,1.408,0.0,1.289,-0.412,0.0,0.0
-Lisnard (Nouvelle Énergie),Médian,2037,ecart_statu_quo,1.379,1.013,0.049,0.0,0.449,-0.133,0.0,0.0
-Lisnard (Nouvelle Énergie),Médian,2050,depuis_2029,4.106,-1.333,2.304,0.0,3.817,-0.682,0.0,-0.0
-Lisnard (Nouvelle Énergie),Médian,2050,ecart_statu_quo,2.409,1.113,0.018,0.0,1.355,-0.077,0.0,-0.0
-Lisnard (Nouvelle Énergie),Optimiste,2032,depuis_2029,-0.708,-1.348,0.64,0.0,0.282,-0.282,0.0,-0.0
-Lisnard (Nouvelle Énergie),Optimiste,2032,ecart_statu_quo,-0.773,-0.577,-0.003,0.0,0.009,-0.203,0.0,0.0
-Lisnard (Nouvelle Énergie),Optimiste,2037,depuis_2029,-1.474,-2.758,1.26,0.0,0.653,-0.628,0.0,-0.0
-Lisnard (Nouvelle Énergie),Optimiste,2037,ecart_statu_quo,-1.507,-1.088,-0.019,0.0,-0.115,-0.285,0.0,0.0
-Lisnard (Nouvelle Énergie),Optimiste,2050,depuis_2029,-1.9,-3.88,1.771,0.0,1.307,-1.098,0.0,-0.0
-Lisnard (Nouvelle Énergie),Optimiste,2050,ecart_statu_quo,-2.452,-1.317,-0.015,0.0,-0.738,-0.382,0.0,0.0
-Mélenchon (La France insoumise),Crise,2032,depuis_2029,8.995,6.361,1.133,0.0,1.39,0.111,0.0,0.0
-Mélenchon (La France insoumise),Crise,2032,ecart_statu_quo,15.684,14.162,0.181,0.0,1.21,0.131,0.0,0.0
-Mélenchon (La France insoumise),Crise,2037,depuis_2029,14.632,7.25,2.578,0.0,4.799,0.005,0.0,0.0
-Mélenchon (La France insoumise),Crise,2037,ecart_statu_quo,19.81,15.339,0.203,0.0,4.027,0.242,0.0,0.0
-Mélenchon (La France insoumise),Crise,2050,depuis_2029,34.435,10.928,5.57,0.0,17.959,-0.022,0.0,0.0
-Mélenchon (La France insoumise),Crise,2050,ecart_statu_quo,34.865,18.628,0.071,0.0,15.374,0.793,0.0,0.0
-Mélenchon (La France insoumise),Prudent,2032,depuis_2029,5.839,4.148,0.821,0.0,0.889,-0.019,0.0,-0.0
-Mélenchon (La France insoumise),Prudent,2032,ecart_statu_quo,11.506,10.656,0.147,0.0,0.683,0.021,0.0,0.0
-Mélenchon (La France insoumise),Prudent,2037,depuis_2029,10.265,5.564,1.797,0.0,3.013,-0.108,0.0,-0.0
-Mélenchon (La France insoumise),Prudent,2037,ecart_statu_quo,14.758,12.165,0.199,0.0,2.288,0.105,0.0,-0.0
-Mélenchon (La France insoumise),Prudent,2050,depuis_2029,23.585,8.226,3.855,0.0,11.736,-0.232,0.0,-0.0
-Mélenchon (La France insoumise),Prudent,2050,ecart_statu_quo,24.09,14.189,0.082,0.0,9.518,0.301,0.0,-0.0
-Mélenchon (La France insoumise),Médian,2032,depuis_2029,4.139,2.824,0.768,0.0,0.653,-0.106,0.0,-0.0
-Mélenchon (La France insoumise),Médian,2032,ecart_statu_quo,7.988,7.522,0.1,0.0,0.431,-0.065,0.0,-0.0
-Mélenchon (La France insoumise),Médian,2037,depuis_2029,7.089,3.539,1.662,0.0,2.184,-0.297,0.0,-0.0
-Mélenchon (La France insoumise),Médian,2037,ecart_statu_quo,10.454,8.817,0.15,0.0,1.503,-0.015,0.0,0.0
-Mélenchon (La France insoumise),Médian,2050,depuis_2029,15.128,4.351,3.24,0.0,8.135,-0.598,0.0,-0.0
-Mélenchon (La France insoumise),Médian,2050,ecart_statu_quo,16.79,10.149,0.071,0.0,6.54,0.031,0.0,-0.0
-Mélenchon (La France insoumise),Optimiste,2032,depuis_2029,2.256,1.488,0.648,0.0,0.309,-0.189,0.0,0.0
-Mélenchon (La France insoumise),Optimiste,2032,ecart_statu_quo,3.687,3.816,0.007,0.0,0.055,-0.191,0.0,0.0
-Mélenchon (La France insoumise),Optimiste,2037,depuis_2029,3.98,1.965,1.393,0.0,1.079,-0.457,0.0,-0.0
-Mélenchon (La France insoumise),Optimiste,2037,ecart_statu_quo,5.443,5.193,0.043,0.0,0.371,-0.164,0.0,0.0
-Mélenchon (La France insoumise),Optimiste,2050,depuis_2029,8.476,2.365,2.508,0.0,4.499,-0.896,0.0,-0.0
-Mélenchon (La France insoumise),Optimiste,2050,ecart_statu_quo,9.421,6.486,0.043,0.0,3.049,-0.158,0.0,0.0
-Philippe (Horizons),Crise,2032,depuis_2029,2.825,1.426,0.853,0.0,0.525,0.02,0.0,-0.0
-Philippe (Horizons),Crise,2032,ecart_statu_quo,1.885,1.718,0.024,0.0,0.142,0.001,0.0,-0.0
-Philippe (Horizons),Crise,2037,depuis_2029,5.093,1.41,1.837,0.0,1.923,-0.077,0.0,0.0
-Philippe (Horizons),Crise,2037,ecart_statu_quo,2.641,1.991,0.034,0.0,0.544,0.073,0.0,0.0
-Philippe (Horizons),Crise,2050,depuis_2029,12.932,2.726,3.191,0.0,7.111,-0.095,0.0,0.0
-Philippe (Horizons),Crise,2050,ecart_statu_quo,5.732,2.917,0.014,0.0,2.276,0.526,0.0,0.0
-Philippe (Horizons),Prudent,2032,depuis_2029,1.227,0.259,0.638,0.0,0.4,-0.07,0.0,0.0
-Philippe (Horizons),Prudent,2032,ecart_statu_quo,0.876,0.81,0.016,0.0,0.067,-0.016,0.0,0.0
-Philippe (Horizons),Prudent,2037,depuis_2029,2.742,0.285,1.35,0.0,1.294,-0.187,0.0,-0.0
-Philippe (Horizons),Prudent,2037,ecart_statu_quo,1.215,0.929,0.026,0.0,0.247,0.014,0.0,-0.0
-Philippe (Horizons),Prudent,2050,depuis_2029,8.41,1.572,2.414,0.0,4.704,-0.279,0.0,0.0
-Philippe (Horizons),Prudent,2050,ecart_statu_quo,2.898,1.578,0.012,0.0,1.077,0.23,0.0,0.0
-Philippe (Horizons),Médian,2032,depuis_2029,0.452,-0.41,0.649,0.0,0.345,-0.131,0.0,-0.0
-Philippe (Horizons),Médian,2032,ecart_statu_quo,0.079,0.065,0.007,0.0,0.027,-0.02,0.0,-0.0
-Philippe (Horizons),Médian,2037,depuis_2029,0.704,-1.244,1.33,0.0,0.982,-0.364,0.0,-0.0
-Philippe (Horizons),Médian,2037,ecart_statu_quo,-0.153,-0.189,0.006,0.0,0.054,-0.024,0.0,-0.0
-Philippe (Horizons),Médian,2050,depuis_2029,2.502,-1.7,2.087,0.0,2.77,-0.655,0.0,-0.0
-Philippe (Horizons),Médian,2050,ecart_statu_quo,-0.057,-0.124,0.0,0.0,0.025,0.042,0.0,-0.0
-Philippe (Horizons),Optimiste,2032,depuis_2029,-0.561,-1.259,0.64,0.0,0.259,-0.202,0.0,0.0
-Philippe (Horizons),Optimiste,2032,ecart_statu_quo,-1.168,-1.061,-0.014,0.0,-0.047,-0.046,0.0,0.0
-Philippe (Horizons),Optimiste,2037,depuis_2029,-1.407,-2.689,1.256,0.0,0.571,-0.545,0.0,0.0
-Philippe (Horizons),Optimiste,2037,ecart_statu_quo,-1.981,-1.591,-0.037,0.0,-0.266,-0.087,0.0,-0.0
-Philippe (Horizons),Optimiste,2050,depuis_2029,-2.131,-3.796,1.722,0.0,0.961,-1.019,0.0,0.0
-Philippe (Horizons),Optimiste,2050,ecart_statu_quo,-3.224,-1.806,-0.026,0.0,-1.278,-0.114,0.0,0.0
-Retailleau (Les Républicains),Crise,2032,depuis_2029,2.158,0.822,0.84,0.0,0.482,0.015,0.0,0.0
-Retailleau (Les Républicains),Crise,2032,ecart_statu_quo,0.994,0.89,0.015,0.0,0.089,0.0,0.0,0.0
-Retailleau (Les Républicains),Crise,2037,depuis_2029,4.129,0.728,1.782,0.0,1.712,-0.095,0.0,-0.0
-Retailleau (Les Républicains),Crise,2037,ecart_statu_quo,1.454,1.085,0.019,0.0,0.296,0.054,0.0,-0.0
-Retailleau (Les Républicains),Crise,2050,depuis_2029,10.75,1.759,2.978,0.0,6.171,-0.158,0.0,-0.0
-Retailleau (Les Républicains),Crise,2050,ecart_statu_quo,3.326,1.725,0.008,0.0,1.224,0.369,0.0,-0.0
-Retailleau (Les Républicains),Prudent,2032,depuis_2029,0.78,-0.156,0.632,0.0,0.381,-0.077,0.0,0.0
-Retailleau (Les Républicains),Prudent,2032,ecart_statu_quo,0.417,0.377,0.01,0.0,0.045,-0.015,0.0,0.0
-Retailleau (Les Républicains),Prudent,2037,depuis_2029,2.149,-0.168,1.323,0.0,1.191,-0.198,0.0,-0.0
-Retailleau (Les Républicains),Prudent,2037,ecart_statu_quo,0.61,0.458,0.013,0.0,0.129,0.01,0.0,-0.0
-Retailleau (Les Républicains),Prudent,2050,depuis_2029,7.126,0.895,2.315,0.0,4.228,-0.312,0.0,-0.0
-Retailleau (Les Républicains),Prudent,2050,ecart_statu_quo,1.601,0.884,0.006,0.0,0.538,0.173,0.0,0.0
-Retailleau (Les Républicains),Médian,2032,depuis_2029,0.238,-0.609,0.647,0.0,0.34,-0.139,0.0,0.0
-Retailleau (Les Républicains),Médian,2032,ecart_statu_quo,-0.038,-0.039,0.005,0.0,0.023,-0.027,0.0,-0.0
-Retailleau (Les Républicains),Médian,2037,depuis_2029,0.595,-1.318,1.323,0.0,0.958,-0.367,0.0,-0.0
-Retailleau (Les Républicains),Médian,2037,ecart_statu_quo,-0.165,-0.169,0.002,0.0,0.027,-0.026,0.0,-0.0
-Retailleau (Les Républicains),Médian,2050,depuis_2029,2.335,-1.783,2.074,0.0,2.712,-0.668,0.0,0.0
-Retailleau (Les Républicains),Médian,2050,ecart_statu_quo,-0.128,-0.113,-0.001,0.0,-0.032,0.019,0.0,0.0
-Retailleau (Les Républicains),Optimiste,2032,depuis_2029,-0.564,-1.247,0.638,0.0,0.258,-0.212,0.0,-0.0
-Retailleau (Les Républicains),Optimiste,2032,ecart_statu_quo,-1.034,-0.907,-0.014,0.0,-0.042,-0.07,0.0,0.0
-Retailleau (Les Républicains),Optimiste,2037,depuis_2029,-1.114,-2.443,1.265,0.0,0.605,-0.542,0.0,-0.0
-Retailleau (Les Républicains),Optimiste,2037,ecart_statu_quo,-1.552,-1.204,-0.031,0.0,-0.219,-0.098,0.0,-0.0
-Retailleau (Les Républicains),Optimiste,2050,depuis_2029,-1.557,-3.502,1.773,0.0,1.188,-1.017,0.0,0.0
-Retailleau (Les Républicains),Optimiste,2050,ecart_statu_quo,-2.514,-1.371,-0.02,0.0,-0.994,-0.13,0.0,0.0
-Roussel (Parti communiste français),Crise,2032,depuis_2029,8.422,5.762,1.13,0.0,1.323,0.208,0.0,0.0
-Roussel (Parti communiste français),Crise,2032,ecart_statu_quo,11.959,10.394,0.17,0.0,1.088,0.307,0.0,0.0
-Roussel (Parti communiste français),Crise,2037,depuis_2029,12.967,6.282,2.451,0.0,4.146,0.088,0.0,-0.0
-Roussel (Parti communiste français),Crise,2037,ecart_statu_quo,14.993,11.203,0.167,0.0,3.164,0.459,0.0,0.0
-Roussel (Parti communiste français),Crise,2050,depuis_2029,28.179,8.506,4.907,0.0,14.764,0.002,0.0,0.0
-Roussel (Parti communiste français),Crise,2050,ecart_statu_quo,25.456,13.038,0.056,0.0,11.356,1.006,0.0,0.0
-Roussel (Parti communiste français),Prudent,2032,depuis_2029,5.267,3.45,0.837,0.0,0.926,0.055,0.0,0.0
-Roussel (Parti communiste français),Prudent,2032,ecart_statu_quo,8.51,7.509,0.149,0.0,0.688,0.164,0.0,0.0
-Roussel (Parti communiste français),Prudent,2037,depuis_2029,8.582,4.238,1.729,0.0,2.68,-0.065,0.0,0.0
-Roussel (Parti communiste français),Prudent,2037,ecart_statu_quo,10.649,8.39,0.163,0.0,1.853,0.244,0.0,0.0
-Roussel (Parti communiste français),Prudent,2050,depuis_2029,18.831,5.941,3.455,0.0,9.654,-0.218,0.0,0.0
-Roussel (Parti communiste français),Prudent,2050,ecart_statu_quo,16.912,9.455,0.063,0.0,6.933,0.461,0.0,0.0
-Roussel (Parti communiste français),Médian,2032,depuis_2029,3.767,2.305,0.795,0.0,0.715,-0.049,0.0,-0.0
-Roussel (Parti communiste français),Médian,2032,ecart_statu_quo,5.96,5.31,0.11,0.0,0.475,0.065,0.0,-0.0
-Roussel (Parti communiste français),Médian,2037,depuis_2029,6.26,2.85,1.638,0.0,2.039,-0.267,0.0,0.0
-Roussel (Parti communiste français),Médian,2037,ecart_statu_quo,7.968,6.434,0.128,0.0,1.298,0.109,0.0,0.0
-Roussel (Parti communiste français),Médian,2050,depuis_2029,12.556,3.064,3.031,0.0,7.038,-0.577,0.0,0.0
-Roussel (Parti communiste français),Médian,2050,ecart_statu_quo,12.562,7.169,0.057,0.0,5.134,0.202,0.0,-0.0
-Roussel (Parti communiste français),Optimiste,2032,depuis_2029,2.358,1.334,0.714,0.0,0.444,-0.134,0.0,0.0
-Roussel (Parti communiste français),Optimiste,2032,ecart_statu_quo,3.106,2.914,0.043,0.0,0.189,-0.039,0.0,0.0
-Roussel (Parti communiste français),Optimiste,2037,depuis_2029,4.045,1.788,1.463,0.0,1.24,-0.446,0.0,-0.0
-Roussel (Parti communiste français),Optimiste,2037,ecart_statu_quo,4.827,4.268,0.059,0.0,0.532,-0.033,0.0,-0.0
-Roussel (Parti communiste français),Optimiste,2050,depuis_2029,7.768,1.663,2.535,0.0,4.46,-0.89,0.0,-0.0
-Roussel (Parti communiste français),Optimiste,2050,ecart_statu_quo,8.03,5.035,0.041,0.0,2.932,0.022,0.0,0.0
-Tondelier (Les Écologistes),Crise,2032,depuis_2029,4.092,2.473,0.913,0.0,0.662,0.045,0.0,0.0
-Tondelier (Les Écologistes),Crise,2032,ecart_statu_quo,4.518,4.056,0.049,0.0,0.269,0.143,0.0,0.0
-Tondelier (Les Écologistes),Crise,2037,depuis_2029,7.364,2.967,2.0,0.0,2.451,-0.055,0.0,0.0
-Tondelier (Les Écologistes),Crise,2037,ecart_statu_quo,6.279,4.839,0.067,0.0,1.1,0.273,0.0,0.0
-Tondelier (Les Écologistes),Crise,2050,depuis_2029,17.038,4.472,3.638,0.0,9.086,-0.158,0.0,0.0
-Tondelier (Les Écologistes),Crise,2050,ecart_statu_quo,11.205,5.954,0.026,0.0,4.586,0.638,0.0,0.0
-Tondelier (Les Écologistes),Prudent,2032,depuis_2029,2.22,1.251,0.634,0.0,0.381,-0.047,0.0,-0.0
-Tondelier (Les Écologistes),Prudent,2032,ecart_statu_quo,2.155,2.082,0.01,0.0,0.018,0.046,0.0,0.0
-Tondelier (Les Écologistes),Prudent,2037,depuis_2029,4.671,2.06,1.378,0.0,1.374,-0.141,0.0,0.0
-Tondelier (Les Écologistes),Prudent,2037,ecart_statu_quo,3.431,2.983,0.034,0.0,0.285,0.129,0.0,0.0
-Tondelier (Les Écologistes),Prudent,2050,depuis_2029,11.803,3.831,2.607,0.0,5.636,-0.27,0.0,-0.0
-Tondelier (Les Écologistes),Prudent,2050,ecart_statu_quo,6.577,4.117,0.024,0.0,2.108,0.329,0.0,-0.0
-Tondelier (Les Écologistes),Médian,2032,depuis_2029,1.213,0.441,0.62,0.0,0.276,-0.124,0.0,-0.0
-Tondelier (Les Écologistes),Médian,2032,ecart_statu_quo,0.624,0.712,-0.015,0.0,-0.083,0.01,0.0,-0.0
-Tondelier (Les Écologistes),Médian,2037,depuis_2029,2.542,0.616,1.317,0.0,0.929,-0.319,0.0,-0.0
-Tondelier (Les Écologistes),Médian,2037,ecart_statu_quo,1.468,1.465,-0.002,0.0,-0.063,0.068,0.0,0.0
-Tondelier (Les Écologistes),Médian,2050,depuis_2029,5.74,0.748,2.223,0.0,3.397,-0.627,0.0,0.0
-Tondelier (Les Écologistes),Médian,2050,ecart_statu_quo,2.964,2.118,0.011,0.0,0.695,0.14,0.0,0.0
-Tondelier (Les Écologistes),Optimiste,2032,depuis_2029,0.361,-0.09,0.551,0.0,0.082,-0.182,0.0,-0.0
-Tondelier (Les Écologistes),Optimiste,2032,ecart_statu_quo,-1.593,-1.167,-0.076,0.0,-0.288,-0.062,0.0,0.0
-Tondelier (Les Écologistes),Optimiste,2037,depuis_2029,0.654,-0.297,1.144,0.0,0.273,-0.465,0.0,-0.0
-Tondelier (Les Écologistes),Optimiste,2037,ecart_statu_quo,-1.267,-0.474,-0.087,0.0,-0.673,-0.033,0.0,0.0
-Tondelier (Les Écologistes),Optimiste,2050,depuis_2029,1.573,-0.42,1.752,0.0,1.16,-0.918,0.0,-0.0
-Tondelier (Les Écologistes),Optimiste,2050,ecart_statu_quo,-0.868,0.295,-0.02,0.0,-1.135,-0.007,0.0,-0.0
-Zemmour (Reconquête),Crise,2032,depuis_2029,2.589,0.899,0.927,0.0,0.714,0.049,0.0,0.0
-Zemmour (Reconquête),Crise,2032,ecart_statu_quo,3.776,3.251,0.06,0.0,0.446,0.019,0.0,0.0
-Zemmour (Reconquête),Crise,2037,depuis_2029,5.165,0.726,2.006,0.0,2.477,-0.044,0.0,0.0
-Zemmour (Reconquête),Crise,2037,ecart_statu_quo,4.841,3.366,0.069,0.0,1.297,0.109,0.0,-0.0
-Zemmour (Reconquête),Crise,2050,depuis_2029,14.694,2.224,3.617,0.0,8.861,-0.007,0.0,0.0
-Zemmour (Reconquête),Crise,2050,ecart_statu_quo,9.622,4.473,0.024,0.0,4.391,0.734,0.0,0.0
-Zemmour (Reconquête),Prudent,2032,depuis_2029,1.172,0.039,0.678,0.0,0.496,-0.041,0.0,-0.0
-Zemmour (Reconquête),Prudent,2032,ecart_statu_quo,2.195,1.944,0.042,0.0,0.255,-0.047,0.0,0.0
-Zemmour (Reconquête),Prudent,2037,depuis_2029,2.989,0.046,1.449,0.0,1.642,-0.148,0.0,0.0
-Zemmour (Reconquête),Prudent,2037,ecart_statu_quo,2.837,2.044,0.064,0.0,0.74,-0.012,0.0,0.0
-Zemmour (Reconquête),Prudent,2050,depuis_2029,9.71,1.385,2.669,0.0,5.854,-0.199,0.0,-0.0
-Zemmour (Reconquête),Prudent,2050,ecart_statu_quo,5.571,2.746,0.025,0.0,2.517,0.283,0.0,0.0
-Zemmour (Reconquête),Médian,2032,depuis_2029,0.466,-0.559,0.692,0.0,0.446,-0.113,0.0,0.0
-Zemmour (Reconquête),Médian,2032,ecart_statu_quo,1.485,1.293,0.037,0.0,0.221,-0.067,0.0,0.0
-Zemmour (Reconquête),Médian,2037,depuis_2029,0.994,-1.438,1.437,0.0,1.34,-0.345,0.0,0.0
-Zemmour (Reconquête),Médian,2037,ecart_statu_quo,1.528,0.993,0.052,0.0,0.562,-0.079,0.0,0.0
-Zemmour (Reconquête),Médian,2050,depuis_2029,3.706,-1.911,2.344,0.0,3.888,-0.615,0.0,0.0
-Zemmour (Reconquête),Médian,2050,ecart_statu_quo,2.538,1.041,0.018,0.0,1.469,0.01,0.0,0.0
-Zemmour (Reconquête),Optimiste,2032,depuis_2029,-0.683,-1.357,0.627,0.0,0.243,-0.195,0.0,-0.0
-Zemmour (Reconquête),Optimiste,2032,ecart_statu_quo,-0.894,-0.719,-0.018,0.0,0.012,-0.169,0.0,0.0
-Zemmour (Reconquête),Optimiste,2037,depuis_2029,-1.347,-2.694,1.258,0.0,0.621,-0.531,0.0,-0.0
-Zemmour (Reconquête),Optimiste,2037,ecart_statu_quo,-1.525,-1.156,-0.027,0.0,-0.111,-0.231,0.0,0.0
-Zemmour (Reconquête),Optimiste,2050,depuis_2029,-1.59,-3.677,1.783,0.0,1.286,-0.982,0.0,-0.0
-Zemmour (Reconquête),Optimiste,2050,ecart_statu_quo,-2.288,-1.247,-0.017,0.0,-0.759,-0.265,0.0,-0.0
+Statu quo,Crise,2032,depuis_2029,1.952,0.716,0.817,0.0,0.413,0.007,0.0,0.0
+Statu quo,Crise,2037,depuis_2029,3.509,0.469,1.712,0.0,1.463,-0.135,0.0,0.0
+Statu quo,Crise,2050,depuis_2029,8.545,1.063,2.712,0.0,5.068,-0.298,0.0,0.0
+Statu quo,Prudent,2032,depuis_2029,0.629,-0.224,0.615,0.0,0.34,-0.103,0.0,-0.0
+Statu quo,Prudent,2037,depuis_2029,1.431,-0.554,1.266,0.0,1.017,-0.298,0.0,-0.0
+Statu quo,Prudent,2050,depuis_2029,4.205,-0.411,2.048,0.0,3.182,-0.615,0.0,-0.0
+Statu quo,Médian,2032,depuis_2029,0.324,-0.478,0.638,0.0,0.318,-0.155,0.0,-0.0
+Statu quo,Médian,2037,depuis_2029,0.452,-1.281,1.293,0.0,0.881,-0.441,0.0,-0.0
+Statu quo,Médian,2050,depuis_2029,1.04,-2.262,1.934,0.0,2.259,-0.891,0.0,-0.0
+Statu quo,Optimiste,2032,depuis_2029,0.098,-0.664,0.66,0.0,0.299,-0.197,0.0,0.0
+Statu quo,Optimiste,2037,depuis_2029,-0.15,-1.696,1.325,0.0,0.775,-0.554,0.0,-0.0
+Statu quo,Optimiste,2050,depuis_2029,-0.248,-2.823,1.904,0.0,1.78,-1.108,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2032,depuis_2029,4.709,2.82,0.986,0.0,0.782,0.121,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2032,ecart_statu_quo,6.618,5.735,0.066,0.0,0.453,0.364,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2037,depuis_2029,8.878,3.771,2.184,0.0,2.889,0.034,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2037,ecart_statu_quo,9.231,6.934,0.087,0.0,1.606,0.605,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2050,depuis_2029,22.025,6.518,4.216,0.0,11.284,0.006,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Crise,2050,ecart_statu_quo,17.341,9.087,0.035,0.0,6.784,1.435,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Prudent,2032,depuis_2029,2.438,1.286,0.692,0.0,0.483,-0.022,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Prudent,2032,ecart_statu_quo,3.924,3.495,0.035,0.0,0.176,0.218,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Prudent,2037,depuis_2029,4.66,1.731,1.481,0.0,1.639,-0.191,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Prudent,2037,ecart_statu_quo,5.344,4.269,0.065,0.0,0.682,0.327,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Prudent,2050,depuis_2029,11.744,3.248,2.747,0.0,6.196,-0.448,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Prudent,2050,ecart_statu_quo,9.653,5.643,0.035,0.0,3.312,0.662,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Médian,2032,depuis_2029,1.271,0.339,0.674,0.0,0.37,-0.113,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Médian,2032,ecart_statu_quo,2.03,1.814,0.013,0.0,0.077,0.125,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Médian,2037,depuis_2029,2.411,0.217,1.41,0.0,1.166,-0.382,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Médian,2037,ecart_statu_quo,3.042,2.496,0.033,0.0,0.323,0.19,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Médian,2050,depuis_2029,4.981,-0.281,2.316,0.0,3.784,-0.838,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Médian,2050,ecart_statu_quo,5.023,2.978,0.024,0.0,1.748,0.274,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,depuis_2029,0.279,-0.447,0.651,0.0,0.262,-0.187,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2032,ecart_statu_quo,0.382,0.383,-0.014,0.0,-0.026,0.039,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,depuis_2029,0.515,-1.014,1.328,0.0,0.74,-0.539,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2037,ecart_statu_quo,0.865,0.847,-0.007,0.0,-0.035,0.059,0.0,0.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,depuis_2029,1.279,-1.753,2.004,0.0,2.126,-1.098,0.0,-0.0
+Arthaud (Lutte ouvrière) — partiel,Optimiste,2050,ecart_statu_quo,1.728,1.236,0.007,0.0,0.404,0.081,0.0,-0.0
+Attal (Renaissance),Crise,2032,depuis_2029,2.422,1.0,0.861,0.0,0.54,0.02,0.0,-0.0
+Attal (Renaissance),Crise,2032,ecart_statu_quo,1.892,1.686,0.027,0.0,0.189,-0.01,0.0,-0.0
+Attal (Renaissance),Crise,2037,depuis_2029,4.628,0.961,1.841,0.0,1.927,-0.102,0.0,-0.0
+Attal (Renaissance),Crise,2037,ecart_statu_quo,2.541,1.894,0.034,0.0,0.593,0.02,0.0,-0.0
+Attal (Renaissance),Crise,2050,depuis_2029,11.736,1.885,3.137,0.0,6.917,-0.202,0.0,-0.0
+Attal (Renaissance),Crise,2050,ecart_statu_quo,4.613,2.224,0.013,0.0,2.166,0.21,0.0,-0.0
+Attal (Renaissance),Prudent,2032,depuis_2029,0.876,-0.051,0.632,0.0,0.386,-0.092,0.0,0.0
+Attal (Renaissance),Prudent,2032,ecart_statu_quo,0.946,0.878,0.014,0.0,0.085,-0.03,0.0,-0.0
+Attal (Renaissance),Prudent,2037,depuis_2029,2.066,-0.212,1.323,0.0,1.229,-0.274,0.0,0.0
+Attal (Renaissance),Prudent,2037,ecart_statu_quo,1.334,1.046,0.026,0.0,0.281,-0.02,0.0,0.0
+Attal (Renaissance),Prudent,2050,depuis_2029,5.813,0.09,2.232,0.0,4.046,-0.554,0.0,0.0
+Attal (Renaissance),Prudent,2050,ecart_statu_quo,2.306,1.205,0.012,0.0,1.037,0.053,0.0,0.0
+Attal (Renaissance),Médian,2032,depuis_2029,0.302,-0.534,0.646,0.0,0.341,-0.15,0.0,-0.0
+Attal (Renaissance),Médian,2032,ecart_statu_quo,0.376,0.349,0.008,0.0,0.052,-0.033,0.0,0.0
+Attal (Renaissance),Médian,2037,depuis_2029,0.424,-1.427,1.317,0.0,0.974,-0.441,0.0,-0.0
+Attal (Renaissance),Médian,2037,ecart_statu_quo,0.37,0.261,0.014,0.0,0.143,-0.048,0.0,-0.0
+Attal (Renaissance),Médian,2050,depuis_2029,1.023,-2.562,1.981,0.0,2.489,-0.885,0.0,0.0
+Attal (Renaissance),Médian,2050,ecart_statu_quo,0.38,0.106,0.004,0.0,0.322,-0.053,0.0,0.0
+Attal (Renaissance),Optimiste,2032,depuis_2029,-0.362,-1.051,0.636,0.0,0.254,-0.201,0.0,-0.0
+Attal (Renaissance),Optimiste,2032,ecart_statu_quo,-0.711,-0.606,-0.014,0.0,-0.03,-0.06,0.0,-0.0
+Attal (Renaissance),Optimiste,2037,depuis_2029,-0.974,-2.296,1.265,0.0,0.625,-0.568,0.0,-0.0
+Attal (Renaissance),Optimiste,2037,ecart_statu_quo,-1.075,-0.819,-0.022,0.0,-0.14,-0.093,0.0,0.0
+Attal (Renaissance),Optimiste,2050,depuis_2029,-1.944,-3.692,1.734,0.0,1.138,-1.124,0.0,-0.0
+Attal (Renaissance),Optimiste,2050,ecart_statu_quo,-1.946,-1.088,-0.015,0.0,-0.713,-0.13,0.0,-0.0
+Glucksmann (Place publique),Crise,2032,depuis_2029,3.569,2.019,0.894,0.0,0.626,0.03,0.0,-0.0
+Glucksmann (Place publique),Crise,2032,ecart_statu_quo,3.818,3.458,0.043,0.0,0.265,0.051,0.0,-0.0
+Glucksmann (Place publique),Crise,2037,depuis_2029,6.35,2.194,1.945,0.0,2.296,-0.085,0.0,0.0
+Glucksmann (Place publique),Crise,2037,ecart_statu_quo,5.043,3.881,0.059,0.0,0.985,0.118,0.0,-0.0
+Glucksmann (Place publique),Crise,2050,depuis_2029,14.729,3.213,3.44,0.0,8.292,-0.216,0.0,0.0
+Glucksmann (Place publique),Crise,2050,ecart_statu_quo,8.385,4.306,0.022,0.0,3.762,0.296,0.0,0.0
+Glucksmann (Place publique),Prudent,2032,depuis_2029,1.717,0.731,0.649,0.0,0.428,-0.091,0.0,0.0
+Glucksmann (Place publique),Prudent,2032,ecart_statu_quo,2.411,2.272,0.026,0.0,0.117,-0.004,0.0,0.0
+Glucksmann (Place publique),Prudent,2037,depuis_2029,3.459,0.919,1.378,0.0,1.421,-0.258,0.0,0.0
+Glucksmann (Place publique),Prudent,2037,ecart_statu_quo,3.351,2.79,0.048,0.0,0.476,0.037,0.0,0.0
+Glucksmann (Place publique),Prudent,2050,depuis_2029,8.508,1.565,2.441,0.0,5.048,-0.546,0.0,0.0
+Glucksmann (Place publique),Prudent,2050,ecart_statu_quo,5.625,3.293,0.025,0.0,2.183,0.125,0.0,0.0
+Glucksmann (Place publique),Médian,2032,depuis_2029,1.048,0.178,0.657,0.0,0.369,-0.156,0.0,-0.0
+Glucksmann (Place publique),Médian,2032,ecart_statu_quo,1.672,1.605,0.016,0.0,0.074,-0.024,0.0,0.0
+Glucksmann (Place publique),Médian,2037,depuis_2029,1.935,-0.163,1.371,0.0,1.146,-0.418,0.0,-0.0
+Glucksmann (Place publique),Médian,2037,ecart_statu_quo,2.431,2.068,0.036,0.0,0.321,0.007,0.0,0.0
+Glucksmann (Place publique),Médian,2050,depuis_2029,4.043,-0.853,2.216,0.0,3.537,-0.856,0.0,0.0
+Glucksmann (Place publique),Médian,2050,ecart_statu_quo,3.95,2.358,0.022,0.0,1.533,0.037,0.0,0.0
+Glucksmann (Place publique),Optimiste,2032,depuis_2029,0.345,-0.361,0.645,0.0,0.275,-0.213,0.0,-0.0
+Glucksmann (Place publique),Optimiste,2032,ecart_statu_quo,0.546,0.629,-0.007,0.0,-0.01,-0.066,0.0,-0.0
+Glucksmann (Place publique),Optimiste,2037,depuis_2029,0.453,-1.084,1.316,0.0,0.776,-0.555,0.0,-0.0
+Glucksmann (Place publique),Optimiste,2037,ecart_statu_quo,0.902,0.938,0.002,0.0,0.023,-0.061,0.0,0.0
+Glucksmann (Place publique),Optimiste,2050,depuis_2029,1.124,-1.942,1.984,0.0,2.175,-1.093,0.0,-0.0
+Glucksmann (Place publique),Optimiste,2050,ecart_statu_quo,1.67,1.208,0.009,0.0,0.506,-0.052,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Crise,2032,depuis_2029,3.248,1.606,0.915,0.0,0.681,0.045,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Crise,2032,ecart_statu_quo,4.01,3.541,0.054,0.0,0.352,0.062,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Crise,2037,depuis_2029,6.135,1.785,1.985,0.0,2.407,-0.043,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Crise,2037,ecart_statu_quo,5.341,3.968,0.065,0.0,1.132,0.176,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Crise,2050,depuis_2029,15.905,3.51,3.6,0.0,8.874,-0.079,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Crise,2050,ecart_statu_quo,10.074,5.098,0.024,0.0,4.291,0.66,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Prudent,2032,depuis_2029,1.374,0.277,0.68,0.0,0.499,-0.082,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Prudent,2032,ecart_statu_quo,2.486,2.206,0.045,0.0,0.208,0.027,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Prudent,2037,depuis_2029,3.018,0.279,1.424,0.0,1.555,-0.24,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Prudent,2037,ecart_statu_quo,3.328,2.538,0.061,0.0,0.635,0.093,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Prudent,2050,depuis_2029,8.53,1.176,2.52,0.0,5.322,-0.488,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Prudent,2050,ecart_statu_quo,6.065,3.291,0.027,0.0,2.441,0.306,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Médian,2032,depuis_2029,0.675,-0.305,0.69,0.0,0.435,-0.144,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Médian,2032,ecart_statu_quo,1.512,1.295,0.035,0.0,0.148,0.034,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Médian,2037,depuis_2029,1.032,-1.182,1.406,0.0,1.228,-0.42,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Médian,2037,ecart_statu_quo,1.74,1.222,0.044,0.0,0.412,0.062,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Médian,2050,depuis_2029,2.61,-2.07,2.193,0.0,3.34,-0.854,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Médian,2050,ecart_statu_quo,2.73,1.315,0.018,0.0,1.268,0.129,0.0,0.0
+Le Pen (Rassemblement national) — partiel,Optimiste,2032,depuis_2029,-0.03,-0.817,0.668,0.0,0.313,-0.194,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Optimiste,2032,ecart_statu_quo,-0.013,-0.05,0.004,0.0,0.02,0.013,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Optimiste,2037,depuis_2029,-0.512,-2.076,1.333,0.0,0.788,-0.557,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Optimiste,2037,ecart_statu_quo,-0.247,-0.277,0.001,0.0,0.019,0.01,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Optimiste,2050,depuis_2029,-0.816,-3.262,1.885,0.0,1.68,-1.118,0.0,-0.0
+Le Pen (Rassemblement national) — partiel,Optimiste,2050,ecart_statu_quo,-0.452,-0.335,-0.002,0.0,-0.116,0.002,0.0,-0.0
+Lisnard (Nouvelle Énergie),Crise,2032,depuis_2029,3.898,2.261,0.91,0.0,0.706,0.021,0.0,0.0
+Lisnard (Nouvelle Énergie),Crise,2032,ecart_statu_quo,3.945,3.528,0.061,0.0,0.364,-0.008,0.0,-0.0
+Lisnard (Nouvelle Énergie),Crise,2037,depuis_2029,6.754,2.189,2.012,0.0,2.614,-0.061,0.0,0.0
+Lisnard (Nouvelle Énergie),Crise,2037,ecart_statu_quo,5.244,3.704,0.081,0.0,1.372,0.088,0.0,0.0
+Lisnard (Nouvelle Énergie),Crise,2050,depuis_2029,17.432,3.991,3.762,0.0,9.674,0.005,0.0,0.0
+Lisnard (Nouvelle Énergie),Crise,2050,ecart_statu_quo,10.885,4.911,0.029,0.0,5.158,0.787,0.0,-0.0
+Lisnard (Nouvelle Énergie),Prudent,2032,depuis_2029,1.462,0.405,0.677,0.0,0.517,-0.137,0.0,0.0
+Lisnard (Nouvelle Énergie),Prudent,2032,ecart_statu_quo,2.153,1.957,0.054,0.0,0.226,-0.084,0.0,0.0
+Lisnard (Nouvelle Énergie),Prudent,2037,depuis_2029,2.956,0.14,1.435,0.0,1.684,-0.302,0.0,0.0
+Lisnard (Nouvelle Énergie),Prudent,2037,ecart_statu_quo,2.845,2.021,0.081,0.0,0.802,-0.059,0.0,-0.0
+Lisnard (Nouvelle Énergie),Prudent,2050,depuis_2029,8.71,0.93,2.574,0.0,5.698,-0.492,0.0,0.0
+Lisnard (Nouvelle Énergie),Prudent,2050,ecart_statu_quo,5.824,2.669,0.032,0.0,2.929,0.194,0.0,0.0
+Lisnard (Nouvelle Énergie),Médian,2032,depuis_2029,0.663,-0.273,0.688,0.0,0.458,-0.211,0.0,-0.0
+Lisnard (Nouvelle Énergie),Médian,2032,ecart_statu_quo,1.343,1.222,0.047,0.0,0.184,-0.11,0.0,-0.0
+Lisnard (Nouvelle Énergie),Médian,2037,depuis_2029,0.736,-1.516,1.412,0.0,1.345,-0.504,0.0,-0.0
+Lisnard (Nouvelle Énergie),Médian,2037,ecart_statu_quo,1.289,0.782,0.065,0.0,0.585,-0.144,0.0,-0.0
+Lisnard (Nouvelle Énergie),Médian,2050,depuis_2029,2.047,-2.795,2.203,0.0,3.555,-0.916,0.0,-0.0
+Lisnard (Nouvelle Énergie),Médian,2050,ecart_statu_quo,2.01,0.484,0.023,0.0,1.628,-0.124,0.0,0.0
+Lisnard (Nouvelle Énergie),Optimiste,2032,depuis_2029,-0.874,-1.53,0.651,0.0,0.311,-0.306,0.0,-0.0
+Lisnard (Nouvelle Énergie),Optimiste,2032,ecart_statu_quo,-0.816,-0.663,0.009,0.0,0.045,-0.208,0.0,-0.0
+Lisnard (Nouvelle Énergie),Optimiste,2037,depuis_2029,-1.948,-3.26,1.275,0.0,0.728,-0.691,0.0,-0.0
+Lisnard (Nouvelle Énergie),Optimiste,2037,ecart_statu_quo,-1.643,-1.362,-0.001,0.0,0.016,-0.296,0.0,0.0
+Lisnard (Nouvelle Énergie),Optimiste,2050,depuis_2029,-3.342,-5.061,1.725,0.0,1.24,-1.246,0.0,-0.0
+Lisnard (Nouvelle Énergie),Optimiste,2050,ecart_statu_quo,-2.938,-2.034,-0.01,0.0,-0.488,-0.405,0.0,-0.0
+Mélenchon (La France insoumise),Crise,2032,depuis_2029,9.008,6.373,1.133,0.0,1.39,0.111,0.0,-0.0
+Mélenchon (La France insoumise),Crise,2032,ecart_statu_quo,15.69,14.168,0.181,0.0,1.21,0.131,0.0,0.0
+Mélenchon (La France insoumise),Crise,2037,depuis_2029,14.693,7.305,2.579,0.0,4.804,0.005,0.0,0.0
+Mélenchon (La France insoumise),Crise,2037,ecart_statu_quo,19.819,15.347,0.203,0.0,4.028,0.242,0.0,0.0
+Mélenchon (La France insoumise),Crise,2050,depuis_2029,34.832,11.226,5.587,0.0,18.041,-0.022,0.0,-0.0
+Mélenchon (La France insoumise),Crise,2050,ecart_statu_quo,34.921,18.673,0.07,0.0,15.379,0.799,0.0,0.0
+Mélenchon (La France insoumise),Prudent,2032,depuis_2029,5.617,3.975,0.816,0.0,0.878,-0.052,0.0,-0.0
+Mélenchon (La France insoumise),Prudent,2032,ecart_statu_quo,11.489,10.643,0.146,0.0,0.679,0.021,0.0,-0.0
+Mélenchon (La France insoumise),Prudent,2037,depuis_2029,9.591,5.11,1.764,0.0,2.916,-0.2,0.0,0.0
+Mélenchon (La France insoumise),Prudent,2037,ecart_statu_quo,14.66,12.109,0.198,0.0,2.252,0.101,0.0,0.0
+Mélenchon (La France insoumise),Prudent,2050,depuis_2029,21.231,7.197,3.639,0.0,10.865,-0.47,0.0,-0.0
+Mélenchon (La France insoumise),Prudent,2050,ecart_statu_quo,23.525,14.052,0.082,0.0,9.121,0.27,0.0,0.0
+Mélenchon (La France insoumise),Médian,2032,depuis_2029,3.926,2.656,0.763,0.0,0.644,-0.138,0.0,0.0
+Mélenchon (La France insoumise),Médian,2032,ecart_statu_quo,7.976,7.513,0.099,0.0,0.428,-0.064,0.0,0.0
+Mélenchon (La France insoumise),Médian,2037,depuis_2029,6.457,3.107,1.63,0.0,2.102,-0.383,0.0,0.0
+Mélenchon (La France insoumise),Médian,2037,ecart_statu_quo,10.379,8.767,0.149,0.0,1.478,-0.015,0.0,-0.0
+Mélenchon (La France insoumise),Médian,2050,depuis_2029,13.054,3.385,3.05,0.0,7.431,-0.812,0.0,-0.0
+Mélenchon (La France insoumise),Médian,2050,ecart_statu_quo,16.388,10.026,0.072,0.0,6.264,0.026,0.0,0.0
+Mélenchon (La France insoumise),Optimiste,2032,depuis_2029,2.126,1.384,0.645,0.0,0.305,-0.209,0.0,-0.0
+Mélenchon (La France insoumise),Optimiste,2032,ecart_statu_quo,3.688,3.816,0.007,0.0,0.055,-0.19,0.0,-0.0
+Mélenchon (La France insoumise),Optimiste,2037,depuis_2029,3.606,1.704,1.374,0.0,1.038,-0.51,0.0,-0.0
+Mélenchon (La France insoumise),Optimiste,2037,ecart_statu_quo,5.416,5.167,0.043,0.0,0.367,-0.161,0.0,0.0
+Mélenchon (La France insoumise),Optimiste,2050,depuis_2029,7.359,1.823,2.405,0.0,4.156,-1.025,0.0,-0.0
+Mélenchon (La France insoumise),Optimiste,2050,ecart_statu_quo,9.267,6.414,0.044,0.0,2.957,-0.147,0.0,-0.0
+Philippe (Horizons),Crise,2032,depuis_2029,2.81,1.412,0.853,0.0,0.525,0.019,0.0,0.0
+Philippe (Horizons),Crise,2032,ecart_statu_quo,1.861,1.697,0.024,0.0,0.141,-0.001,0.0,-0.0
+Philippe (Horizons),Crise,2037,depuis_2029,5.022,1.359,1.833,0.0,1.915,-0.085,0.0,0.0
+Philippe (Horizons),Crise,2037,ecart_statu_quo,2.517,1.891,0.033,0.0,0.533,0.06,0.0,0.0
+Philippe (Horizons),Crise,2050,depuis_2029,12.688,2.622,3.166,0.0,7.025,-0.126,0.0,0.0
+Philippe (Horizons),Crise,2050,ecart_statu_quo,5.146,2.559,0.013,0.0,2.129,0.445,0.0,0.0
+Philippe (Horizons),Prudent,2032,depuis_2029,1.003,0.081,0.634,0.0,0.392,-0.102,0.0,-0.0
+Philippe (Horizons),Prudent,2032,ecart_statu_quo,0.855,0.791,0.016,0.0,0.066,-0.018,0.0,-0.0
+Philippe (Horizons),Prudent,2037,depuis_2029,2.053,-0.201,1.319,0.0,1.215,-0.28,0.0,-0.0
+Philippe (Horizons),Prudent,2037,ecart_statu_quo,1.102,0.839,0.025,0.0,0.234,0.004,0.0,-0.0
+Philippe (Horizons),Prudent,2050,depuis_2029,6.063,0.348,2.23,0.0,4.017,-0.533,0.0,0.0
+Philippe (Horizons),Prudent,2050,ecart_statu_quo,2.338,1.245,0.011,0.0,0.93,0.151,0.0,0.0
+Philippe (Horizons),Médian,2032,depuis_2029,0.236,-0.582,0.644,0.0,0.337,-0.163,0.0,-0.0
+Philippe (Horizons),Médian,2032,ecart_statu_quo,0.064,0.051,0.007,0.0,0.027,-0.021,0.0,0.0
+Philippe (Horizons),Médian,2037,depuis_2029,0.062,-1.695,1.298,0.0,0.911,-0.452,0.0,-0.0
+Philippe (Horizons),Médian,2037,ecart_statu_quo,-0.239,-0.258,0.005,0.0,0.046,-0.031,0.0,-0.0
+Philippe (Horizons),Médian,2050,depuis_2029,0.44,-2.796,1.92,0.0,2.197,-0.881,0.0,-0.0
+Philippe (Horizons),Médian,2050,ecart_statu_quo,-0.449,-0.378,-0.001,0.0,-0.07,0.001,0.0,0.0
+Philippe (Horizons),Optimiste,2032,depuis_2029,-0.7,-1.368,0.637,0.0,0.254,-0.223,0.0,-0.0
+Philippe (Horizons),Optimiste,2032,ecart_statu_quo,-1.175,-1.068,-0.014,0.0,-0.047,-0.046,0.0,-0.0
+Philippe (Horizons),Optimiste,2037,depuis_2029,-1.807,-2.97,1.235,0.0,0.529,-0.6,0.0,-0.0
+Philippe (Horizons),Optimiste,2037,ecart_statu_quo,-2.034,-1.638,-0.038,0.0,-0.268,-0.09,0.0,-0.0
+Philippe (Horizons),Optimiste,2050,depuis_2029,-3.335,-4.448,1.62,0.0,0.65,-1.157,0.0,0.0
+Philippe (Horizons),Optimiste,2050,ecart_statu_quo,-3.464,-1.988,-0.029,0.0,-1.319,-0.129,0.0,0.0
+Retailleau (Les Républicains),Crise,2032,depuis_2029,2.168,0.83,0.84,0.0,0.483,0.015,0.0,0.0
+Retailleau (Les Républicains),Crise,2032,ecart_statu_quo,1.001,0.895,0.015,0.0,0.09,0.001,0.0,0.0
+Retailleau (Les Républicains),Crise,2037,depuis_2029,4.183,0.774,1.784,0.0,1.72,-0.095,0.0,-0.0
+Retailleau (Les Républicains),Crise,2037,ecart_statu_quo,1.459,1.086,0.019,0.0,0.301,0.054,0.0,-0.0
+Retailleau (Les Républicains),Crise,2050,depuis_2029,11.023,1.955,2.992,0.0,6.241,-0.165,0.0,0.0
+Retailleau (Les Républicains),Crise,2050,ecart_statu_quo,3.263,1.673,0.008,0.0,1.228,0.353,0.0,-0.0
+Retailleau (Les Républicains),Prudent,2032,depuis_2029,0.585,-0.31,0.628,0.0,0.375,-0.108,0.0,0.0
+Retailleau (Les Républicains),Prudent,2032,ecart_statu_quo,0.429,0.387,0.01,0.0,0.046,-0.015,0.0,-0.0
+Retailleau (Les Républicains),Prudent,2037,depuis_2029,1.579,-0.56,1.297,0.0,1.127,-0.285,0.0,-0.0
+Retailleau (Les Républicains),Prudent,2037,ecart_statu_quo,0.621,0.466,0.014,0.0,0.132,0.009,0.0,-0.0
+Retailleau (Les Républicains),Prudent,2050,depuis_2029,5.239,-0.058,2.162,0.0,3.681,-0.547,0.0,0.0
+Retailleau (Les Républicains),Prudent,2050,ecart_statu_quo,1.506,0.825,0.007,0.0,0.534,0.14,0.0,0.0
+Retailleau (Les Républicains),Médian,2032,depuis_2029,0.047,-0.76,0.643,0.0,0.334,-0.17,0.0,0.0
+Retailleau (Les Républicains),Médian,2032,ecart_statu_quo,-0.024,-0.028,0.005,0.0,0.024,-0.026,0.0,0.0
+Retailleau (Les Républicains),Médian,2037,depuis_2029,0.048,-1.696,1.296,0.0,0.899,-0.451,0.0,0.0
+Retailleau (Les Républicains),Médian,2037,ecart_statu_quo,-0.151,-0.16,0.003,0.0,0.031,-0.025,0.0,-0.0
+Retailleau (Les Républicains),Médian,2050,depuis_2029,0.596,-2.686,1.929,0.0,2.235,-0.883,0.0,0.0
+Retailleau (Les Républicains),Médian,2050,ecart_statu_quo,-0.192,-0.169,-0.001,0.0,-0.025,0.003,0.0,0.0
+Retailleau (Les Républicains),Optimiste,2032,depuis_2029,-0.688,-1.345,0.635,0.0,0.254,-0.232,0.0,-0.0
+Retailleau (Les Républicains),Optimiste,2032,ecart_statu_quo,-1.026,-0.901,-0.014,0.0,-0.041,-0.069,0.0,-0.0
+Retailleau (Les Républicains),Optimiste,2037,depuis_2029,-1.458,-2.68,1.247,0.0,0.57,-0.595,0.0,-0.0
+Retailleau (Les Républicains),Optimiste,2037,ecart_statu_quo,-1.548,-1.204,-0.031,0.0,-0.216,-0.097,0.0,-0.0
+Retailleau (Les Républicains),Optimiste,2050,depuis_2029,-2.601,-4.054,1.683,0.0,0.92,-1.15,0.0,-0.0
+Retailleau (Les Républicains),Optimiste,2050,ecart_statu_quo,-2.592,-1.45,-0.021,0.0,-0.987,-0.134,0.0,0.0
+Roussel (Parti communiste français),Crise,2032,depuis_2029,8.458,5.795,1.13,0.0,1.325,0.209,0.0,0.0
+Roussel (Parti communiste français),Crise,2032,ecart_statu_quo,12.001,10.434,0.17,0.0,1.09,0.307,0.0,0.0
+Roussel (Parti communiste français),Crise,2037,depuis_2029,13.042,6.346,2.452,0.0,4.155,0.088,0.0,0.0
+Roussel (Parti communiste français),Crise,2037,ecart_statu_quo,15.028,11.232,0.167,0.0,3.171,0.458,0.0,0.0
+Roussel (Parti communiste français),Crise,2050,depuis_2029,28.635,8.841,4.928,0.0,14.864,0.002,0.0,0.0
+Roussel (Parti communiste français),Crise,2050,ecart_statu_quo,25.584,13.133,0.055,0.0,11.384,1.012,0.0,-0.0
+Roussel (Parti communiste français),Prudent,2032,depuis_2029,5.142,3.374,0.832,0.0,0.916,0.02,0.0,-0.0
+Roussel (Parti communiste français),Prudent,2032,ecart_statu_quo,8.588,7.595,0.148,0.0,0.684,0.161,0.0,-0.0
+Roussel (Parti communiste français),Prudent,2037,depuis_2029,8.211,4.064,1.701,0.0,2.606,-0.16,0.0,0.0
+Roussel (Parti communiste français),Prudent,2037,ecart_statu_quo,10.855,8.614,0.164,0.0,1.845,0.233,0.0,-0.0
+Roussel (Parti communiste français),Prudent,2050,depuis_2029,17.227,5.365,3.287,0.0,9.034,-0.459,0.0,0.0
+Roussel (Parti communiste français),Prudent,2050,ecart_statu_quo,17.097,9.772,0.064,0.0,6.85,0.411,0.0,0.0
+Roussel (Parti communiste français),Médian,2032,depuis_2029,3.638,2.223,0.791,0.0,0.706,-0.082,0.0,0.0
+Roussel (Parti communiste français),Médian,2032,ecart_statu_quo,6.026,5.38,0.109,0.0,0.473,0.063,0.0,0.0
+Roussel (Parti communiste français),Médian,2037,depuis_2029,5.897,2.668,1.61,0.0,1.975,-0.357,0.0,0.0
+Roussel (Parti communiste français),Médian,2037,ecart_statu_quo,8.157,6.63,0.129,0.0,1.296,0.102,0.0,0.0
+Roussel (Parti communiste français),Médian,2050,depuis_2029,11.053,2.453,2.878,0.0,6.52,-0.799,0.0,0.0
+Roussel (Parti communiste français),Médian,2050,ecart_statu_quo,12.724,7.395,0.06,0.0,5.1,0.169,0.0,0.0
+Roussel (Parti communiste français),Optimiste,2032,depuis_2029,2.27,1.276,0.71,0.0,0.439,-0.155,0.0,0.0
+Roussel (Parti communiste français),Optimiste,2032,ecart_statu_quo,3.14,2.949,0.043,0.0,0.188,-0.04,0.0,-0.0
+Roussel (Parti communiste français),Optimiste,2037,depuis_2029,3.817,1.669,1.445,0.0,1.204,-0.502,0.0,0.0
+Roussel (Parti communiste français),Optimiste,2037,ecart_statu_quo,4.934,4.374,0.06,0.0,0.535,-0.035,0.0,-0.0
+Roussel (Parti communiste français),Optimiste,2050,depuis_2029,6.963,1.346,2.448,0.0,4.193,-1.024,0.0,0.0
+Roussel (Parti communiste français),Optimiste,2050,ecart_statu_quo,8.179,5.178,0.043,0.0,2.944,0.014,0.0,0.0
+Tondelier (Les Écologistes),Crise,2032,depuis_2029,4.107,2.485,0.913,0.0,0.664,0.045,0.0,-0.0
+Tondelier (Les Écologistes),Crise,2032,ecart_statu_quo,4.55,4.084,0.05,0.0,0.273,0.143,0.0,-0.0
+Tondelier (Les Écologistes),Crise,2037,depuis_2029,7.437,3.026,2.003,0.0,2.462,-0.054,0.0,0.0
+Tondelier (Les Écologistes),Crise,2037,ecart_statu_quo,6.322,4.872,0.068,0.0,1.109,0.273,0.0,0.0
+Tondelier (Les Écologistes),Crise,2050,depuis_2029,17.457,4.764,3.66,0.0,9.19,-0.157,0.0,0.0
+Tondelier (Les Écologistes),Crise,2050,ecart_statu_quo,11.306,6.017,0.026,0.0,4.62,0.643,0.0,0.0
+Tondelier (Les Écologistes),Prudent,2032,depuis_2029,2.016,1.089,0.63,0.0,0.375,-0.078,0.0,-0.0
+Tondelier (Les Écologistes),Prudent,2032,ecart_statu_quo,2.174,2.099,0.01,0.0,0.02,0.046,0.0,-0.0
+Tondelier (Les Écologistes),Prudent,2037,depuis_2029,4.06,1.631,1.351,0.0,1.308,-0.229,0.0,-0.0
+Tondelier (Les Écologistes),Prudent,2037,ecart_statu_quo,3.416,2.97,0.034,0.0,0.288,0.124,0.0,-0.0
+Tondelier (Les Écologistes),Prudent,2050,depuis_2029,9.816,2.842,2.443,0.0,5.032,-0.501,0.0,-0.0
+Tondelier (Les Écologistes),Prudent,2050,ecart_statu_quo,6.397,4.038,0.024,0.0,2.042,0.293,0.0,0.0
+Tondelier (Les Écologistes),Médian,2032,depuis_2029,1.016,0.283,0.616,0.0,0.271,-0.155,0.0,-0.0
+Tondelier (Les Écologistes),Médian,2032,ecart_statu_quo,0.651,0.736,-0.015,0.0,-0.08,0.01,0.0,-0.0
+Tondelier (Les Écologistes),Médian,2037,depuis_2029,1.968,0.21,1.29,0.0,0.871,-0.402,0.0,-0.0
+Tondelier (Les Écologistes),Médian,2037,ecart_statu_quo,1.475,1.466,-0.002,0.0,-0.055,0.066,0.0,-0.0
+Tondelier (Les Écologistes),Médian,2050,depuis_2029,3.973,-0.165,2.076,0.0,2.9,-0.837,0.0,0.0
+Tondelier (Les Écologistes),Médian,2050,ecart_statu_quo,2.892,2.071,0.011,0.0,0.686,0.123,0.0,0.0
+Tondelier (Les Écologistes),Optimiste,2032,depuis_2029,0.242,-0.187,0.549,0.0,0.08,-0.201,0.0,-0.0
+Tondelier (Les Écologistes),Optimiste,2032,ecart_statu_quo,-1.556,-1.135,-0.075,0.0,-0.283,-0.062,0.0,-0.0
+Tondelier (Les Écologistes),Optimiste,2037,depuis_2029,0.321,-0.536,1.127,0.0,0.246,-0.517,0.0,-0.0
+Tondelier (Les Écologistes),Optimiste,2037,ecart_statu_quo,-1.229,-0.453,-0.086,0.0,-0.657,-0.033,0.0,0.0
+Tondelier (Les Écologistes),Optimiste,2050,depuis_2029,0.629,-0.921,1.671,0.0,0.924,-1.045,0.0,0.0
+Tondelier (Les Écologistes),Optimiste,2050,ecart_statu_quo,-0.822,0.289,-0.02,0.0,-1.084,-0.008,0.0,0.0
+Zemmour (Reconquête),Crise,2032,depuis_2029,2.592,0.9,0.928,0.0,0.714,0.05,0.0,-0.0
+Zemmour (Reconquête),Crise,2032,ecart_statu_quo,3.762,3.234,0.06,0.0,0.446,0.022,0.0,-0.0
+Zemmour (Reconquête),Crise,2037,depuis_2029,5.199,0.751,2.008,0.0,2.483,-0.043,0.0,-0.0
+Zemmour (Reconquête),Crise,2037,ecart_statu_quo,4.812,3.332,0.07,0.0,1.299,0.112,0.0,-0.0
+Zemmour (Reconquête),Crise,2050,depuis_2029,14.892,2.367,3.626,0.0,8.913,-0.015,0.0,-0.0
+Zemmour (Reconquête),Crise,2050,ecart_statu_quo,9.469,4.354,0.024,0.0,4.368,0.723,0.0,-0.0
+Zemmour (Reconquête),Prudent,2032,depuis_2029,0.954,-0.134,0.673,0.0,0.487,-0.073,0.0,-0.0
+Zemmour (Reconquête),Prudent,2032,ecart_statu_quo,2.16,1.911,0.042,0.0,0.252,-0.045,0.0,-0.0
+Zemmour (Reconquête),Prudent,2037,depuis_2029,2.361,-0.384,1.419,0.0,1.563,-0.237,0.0,0.0
+Zemmour (Reconquête),Prudent,2037,ecart_statu_quo,2.765,1.99,0.063,0.0,0.722,-0.011,0.0,0.0
+Zemmour (Reconquête),Prudent,2050,depuis_2029,7.622,0.368,2.494,0.0,5.202,-0.443,0.0,0.0
+Zemmour (Reconquête),Prudent,2050,ecart_statu_quo,5.251,2.599,0.025,0.0,2.389,0.238,0.0,0.0
+Zemmour (Reconquête),Médian,2032,depuis_2029,0.25,-0.731,0.687,0.0,0.438,-0.144,0.0,-0.0
+Zemmour (Reconquête),Médian,2032,ecart_statu_quo,1.447,1.256,0.037,0.0,0.218,-0.064,0.0,0.0
+Zemmour (Reconquête),Médian,2037,depuis_2029,0.39,-1.853,1.407,0.0,1.266,-0.43,0.0,-0.0
+Zemmour (Reconquête),Médian,2037,ecart_statu_quo,1.459,0.938,0.051,0.0,0.545,-0.076,0.0,0.0
+Zemmour (Reconquête),Médian,2050,depuis_2029,1.799,-2.868,2.18,0.0,3.322,-0.836,0.0,-0.0
+Zemmour (Reconquête),Médian,2050,ecart_statu_quo,2.279,0.904,0.018,0.0,1.363,-0.005,0.0,0.0
+Zemmour (Reconquête),Optimiste,2032,depuis_2029,-0.842,-1.484,0.622,0.0,0.236,-0.215,0.0,0.0
+Zemmour (Reconquête),Optimiste,2032,ecart_statu_quo,-0.962,-0.784,-0.019,0.0,0.007,-0.167,0.0,-0.0
+Zemmour (Reconquête),Optimiste,2037,depuis_2029,-1.756,-2.975,1.235,0.0,0.569,-0.584,0.0,0.0
+Zemmour (Reconquête),Optimiste,2037,ecart_statu_quo,-1.629,-1.243,-0.029,0.0,-0.129,-0.227,0.0,0.0
+Zemmour (Reconquête),Optimiste,2050,depuis_2029,-2.778,-4.29,1.677,0.0,0.951,-1.115,0.0,0.0
+Zemmour (Reconquête),Optimiste,2050,ecart_statu_quo,-2.552,-1.43,-0.019,0.0,-0.843,-0.26,0.0,0.0

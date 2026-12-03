@@ -1,218 +1,218 @@
 [
  {
   "cle": "tondelier_mesures.is_minimal/montant/median",
-  "deficit_2037": -0.00889036962495382,
-  "deficit_2050": -0.012872344068659558,
+  "deficit_2037": -0.008874407834399634,
+  "deficit_2050": -0.012697252004183923,
   "note": "Taux minimal de 25 % effectif (arbitrage, p. 67). Répartition des bénéfices mondiaux contraire aux conventions fiscales : recouvrement partiel en prudent."
  },
  {
   "cle": "tondelier_mesures.fiscalite_sante/montant/median",
-  "deficit_2037": -0.006551321154825374,
-  "deficit_2050": -0.01024899113340183,
+  "deficit_2037": -0.006562841730568536,
+  "deficit_2050": -0.010128992568089856,
   "note": "Hausses non chiffrées par le programme ; recette nette de la baisse de consommation. Économies de santé non comptées (pas de chiffrage sourcé)."
  },
  {
   "cle": "tondelier_mesures.services_publics_divers/montant/median",
-  "deficit_2037": 0.005611592851497704,
-  "deficit_2050": 0.009901205364350574,
+  "deficit_2037": 0.005583494969514824,
+  "deficit_2050": 0.009698243024676145,
   "note": "France Services 0,1 ; cantines et petits-déjeuners 0,3 ; associations, culture, sport, médias 0,8 ; hébergement et logement d'abord 0,8 ; indemnisation des victimes (chlordécone, essais nucléaires, pesticides) 0,2 (Md€)."
  },
  {
   "cle": "tondelier_mesures.energies_renouvelables/montant/median",
-  "deficit_2037": 0.004008327270414114,
-  "deficit_2050": 0.007072355948603004,
+  "deficit_2037": 0.003988257690214603,
+  "deficit_2050": 0.006927385557226273,
   "note": "Programme p. 17 (« prêt à taux zéro de la Caisse des Dépôts ... à hauteur de 60 % des devis »), fonds chaleur, communautés énergétiques. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Pour le prêt à taux zéro, seul le coût de bonificat"
  },
  {
   "cle": "tondelier_mesures.agriculture/montant/median",
-  "deficit_2037": 0.0038599432609345286,
-  "deficit_2050": 0.0069478859707281515,
+  "deficit_2037": 0.0038442901368824778,
+  "deficit_2050": 0.006811640748148662,
   "note": "Programme p. 49 (« Garantir un revenu sur trois ans aux agriculteur·trices s'engageant dans un contrat de transition agroécologique »), aide au maintien bio, transition de l'élevage. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE)."
  },
  {
   "cle": "tondelier_mesures.penibilite/montant/median",
-  "deficit_2037": 0.003808065995826837,
-  "deficit_2050": 0.006506170074022322,
+  "deficit_2037": 0.0037412471609874487,
+  "deficit_2050": 0.006229931715267867,
   "note": "Programme p. 117 (« Réintroduire les 4 critères ... supprimés en 2017 » : charges lourdes, postures pénibles, vibrations, agents chimiques). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Coût = départs anticipés supplémentaires ; mont"
  },
  {
   "cle": "tondelier_mesures.jeunes/montant/median",
-  "deficit_2037": 0.0029394628103194265,
-  "deficit_2050": 0.005186426825137147,
+  "deficit_2037": 0.0029247452822112052,
+  "deficit_2050": 0.005080116529013523,
   "note": "Programme p. 126 (« Supprimer la Contribution de Vie Étudiante et de Campus (CVEC) ») et mesures jeunesse voisines. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). La CVEC seule rapporte de l'ordre de 0,15 à 0,2 Md€ par an ; le reste de"
  },
  {
   "cle": "tondelier_mesures.aidants_apa/montant/median",
-  "deficit_2037": 0.0026758758837850394,
-  "deficit_2050": 0.00482006800497814,
+  "deficit_2037": 0.0026625176140715467,
+  "deficit_2050": 0.004726297192688023,
   "note": "Programme p. 128 (« Remplacer l'indemnisation du congé de proche aidant par une rémunération revalorisée ») et APA à domicile. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Le niveau de rémunération n'étant pas fixé, l'enveloppe est u"
  },
  {
   "cle": "tondelier_mesures.medicaments/montant/median",
-  "deficit_2037": -0.0025770537375375824,
-  "deficit_2050": -0.004737248901051316,
+  "deficit_2037": -0.0025666405342974485,
+  "deficit_2050": -0.0046493006359984435,
   "note": "Économie déclarative estimée par le modèle (règle)."
  },
  {
   "cle": "tondelier_mesures.economies_diverses/montant/median",
-  "deficit_2037": -0.0023160748603885395,
-  "deficit_2050": -0.004168884710860965,
+  "deficit_2037": -0.0023066838041252424,
+  "deficit_2050": -0.004087144024563116,
   "note": "Économies déclaratives estimées (règle)."
  },
  {
   "cle": "tondelier_mesures.securite_sociale_pro/montant/median",
-  "deficit_2037": 0.00215125505220648,
-  "deficit_2050": 0.003828344177552623,
+  "deficit_2037": 0.0021430633328716198,
+  "deficit_2050": 0.003761982011742049,
   "note": "Programme p. 55 (« salaire équivalent en cas de perte d'emploi pendant deux ans dans les secteurs les plus exposés »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Coût = complément entre l'allocation chômage et le salaire antérieur "
  },
  {
   "cle": "tondelier_mesures.niches_plafond/montant/median",
-  "deficit_2037": -0.001568040915589819,
-  "deficit_2050": -0.0021301882213791146,
+  "deficit_2037": -0.0015636937135843354,
+  "deficit_2050": -0.002095337782611395,
   "note": "Programme p. 68 (« Plafonner le montant total des niches fiscales par foyer »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Borne basse : le plafond global existant (10 000 €, art. 200-0 A du CGI) capte déjà l'essentiel des niches c"
  },
  {
   "cle": "tondelier_mesures.aerien/montant/median",
-  "deficit_2037": -0.0015137958539845897,
-  "deficit_2050": -0.0023928475364520807,
+  "deficit_2037": -0.0015179815787051965,
+  "deficit_2050": -0.0023681171120557565,
   "note": "La TVA à 20 % sur l'aérien domestique est dans la TVA écologique ; vols remplaçables par moins de 4 h 30 de train interdits : assiette réduite."
  },
  {
   "cle": "tondelier_mesures.retraites_agricoles/montant/median",
-  "deficit_2037": 0.0014653408970204396,
-  "deficit_2050": 0.00234623057349026,
+  "deficit_2037": 0.0014375058140334573,
+  "deficit_2050": 0.0022419644353757207,
   "note": "Programme p. 117 (« Réformer le système de retraite agricole et améliorer les pensions des femmes de ce régime »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Ampleur de la revalorisation non précisée."
  },
  {
   "cle": "tondelier_mesures.cheque_energie/montant/median",
-  "deficit_2037": 0.0013901269869620592,
-  "deficit_2050": 0.002406799629639522,
+  "deficit_2037": 0.001382085476059558,
+  "deficit_2050": 0.002355325064309355,
   "note": "Programme p. 119 (« Remplacer les chèques énergies par un crédit d'impôt ciblé ... versé automatiquement »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Le montant est le surcoût de l'élargissement et du versement automatique (non-r"
  },
  {
   "cle": "tondelier_mesures.depassements/montant/median",
-  "deficit_2037": 0.0013379509538005152,
-  "deficit_2050": 0.002410055044743231,
+  "deficit_2037": 0.0013312719123801386,
+  "deficit_2050": 0.0023631703654043434,
   "note": "Programme p. 111 (« en limitant les dépassements d'honoraires à 50 % du tarif de la Sécurité sociale »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Le plafonnement lui-même ne coûte pas à l'Assurance maladie ; le montant correspond"
  },
  {
   "cle": "tondelier_mesures.prevention/montant/median",
-  "deficit_2037": 0.0013379509538005152,
-  "deficit_2050": 0.002410055044743231,
+  "deficit_2037": 0.0013312719123801386,
+  "deficit_2050": 0.0023631703654043434,
   "note": "Programme p. 111 (« Généraliser la prise en charge de l'activité physique adaptée par la Sécurité sociale ») et volets prévention et santé mentale. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE)."
  },
  {
   "cle": "tondelier_mesures.voie_pro/montant/median",
-  "deficit_2037": 0.0008938432022045362,
-  "deficit_2050": 0.0015783362267729473,
+  "deficit_2037": 0.0008944249454749809,
+  "deficit_2050": 0.0015759681570752804,
   "note": "Programme p. 91 (« en rétablissant le baccalauréat professionnel en 4 ans »), EPS et RASED. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Le coût principal est l'année d'enseignement supplémentaire en lycée professionnel."
  },
  {
   "cle": "tondelier_mesures.pensions_alimentaires/montant/median",
-  "deficit_2037": 0.0008340794433880916,
-  "deficit_2050": 0.001444084459533812,
+  "deficit_2037": 0.0008292545594592582,
+  "deficit_2050": 0.001413199901856288,
   "note": "Programme p. 68 (« Défiscaliser les pensions alimentaires pour les personnes qui les reçoivent »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Ordre de grandeur : impôt sur le revenu payé sur les pensions alimentaires reçues, qui so"
  },
  {
   "cle": "tondelier_mesures.ase_25_ans/montant/median",
-  "deficit_2037": 0.0008016841180520373,
-  "deficit_2050": 0.001414497749784971,
+  "deficit_2037": 0.0007976703362491122,
+  "deficit_2050": 0.0013855047550315192,
   "note": "Programme p. 135 (« prise en charge obligatoire des enfants placés jusqu'à 25 ans »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Ordre de grandeur : prolongation des contrats jeunes majeurs pour les sortants de l'ASE entre 18 et 25"
  },
  {
   "cle": "tondelier_mesures.outremer_plan/montant/median",
-  "deficit_2037": 0.0006787323765777842,
-  "deficit_2050": 0.0004886751247763499,
+  "deficit_2037": 0.0006600669023510974,
+  "deficit_2050": 0.00045461931910217857,
   "note": "Programme p. 153 (« plan quinquennal d'investissement dans les écoles, les infrastructures de transport, d'eau potable et d'assainissement »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE)."
  },
  {
   "cle": "tondelier_mesures.recherche/montant/median",
-  "deficit_2037": 0.0006264251239702645,
-  "deficit_2050": 0.0006768946097270856,
+  "deficit_2037": 0.000643390899895735,
+  "deficit_2050": 0.0007254850340920882,
   "note": "Programme p. 96 (« augmentation significative des salaires des personnels de recherche (+10 % dès la première année) »), crédits des laboratoires et 1 000 chaires. Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE)."
  },
  {
   "cle": "tondelier_mesures.sante_scolaire/montant/median",
-  "deficit_2037": 0.0005665601323805447,
-  "deficit_2050": 0.0009606667137695979,
+  "deficit_2037": 0.000566601835550351,
+  "deficit_2050": 0.0009593899739588352,
   "note": "Programme p. 112 (« Recruter 7500 infirmier·es scolaires »). Calcul : 7 500 postes × environ 50 000 € chargés ≈ 0,4 Md€, plus les postes vacants pourvus et la prime de +500 € en début de carrière ; enveloppe arrondie à 0,6 Md€ (statut HYPOTHESE)."
  },
  {
   "cle": "tondelier_emploi.postes/grand_age",
-  "deficit_2037": -0.0004255161095194637,
-  "deficit_2050": -0.001205559997750072,
+  "deficit_2037": -0.00041613934820716736,
+  "deficit_2050": -0.0010839711589056833,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_mesures.trente_deux_heures/montant/median",
-  "deficit_2037": 0.0004139977725170496,
-  "deficit_2050": 0.0007402668487426212,
+  "deficit_2037": 0.0004148842779727602,
+  "deficit_2050": 0.000747403754152387,
   "note": "Dans le privé : incitation par les aides, pas d'obligation : non chiffré."
  },
  {
   "cle": "tondelier_emploi.postes/classes",
-  "deficit_2037": -0.00036165481030714375,
-  "deficit_2050": -0.0009966111547594636,
+  "deficit_2037": -0.00035342803991778027,
+  "deficit_2050": -0.0008941858291393601,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_emploi.postes/hopital",
-  "deficit_2037": -0.00031519820651659813,
-  "deficit_2050": -0.0008930214353384258,
+  "deficit_2037": -0.0003082523705000284,
+  "deficit_2050": -0.0008029537149969457,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_mesures.autres_postes/montant/median",
-  "deficit_2037": 0.0002721627175787944,
-  "deficit_2050": 0.00045386254458534836,
+  "deficit_2037": 0.0002725305961623903,
+  "deficit_2050": 0.00045595965888090007,
   "note": "Programme p. 57 (« Créer 200 postes d'inspecteur·ices du travail ») et renforts DGCCRF, douanes, ONF, ICPE. Les 200 inspecteurs ne coûtent que de l'ordre de 0,01 Md€ ; le reste de l'enveloppe (0,3 Md€) couvre les autres corps, dont les effectifs ne sont pas chiffrés dans le programme (statut HYPOTHE"
  },
  {
   "cle": "tondelier_mesures.superprofits/montant/median",
-  "deficit_2037": -0.0001708817757286596,
-  "deficit_2050": -0.00021320399046587113,
+  "deficit_2037": -0.00016638537583979485,
+  "deficit_2050": -0.00019902510206648572,
   "note": "Programme p. 66 (« taxe exceptionnelle sur les superprofits de l'industrie pétrogazière et du commerce maritime »). Le programme ne chiffre pas la mesure ; montant = enveloppe retenue par le projet (décision, statut HYPOTHESE). Taxe temporaire (2028-2029) ; rendement très dépendant des prix de l'éne"
  },
  {
   "cle": "tondelier_emploi.postes/justice",
-  "deficit_2037": -0.00016157543229766702,
-  "deficit_2050": -0.0008544928490330506,
+  "deficit_2037": -0.00016630364988046153,
+  "deficit_2050": -0.0007685636190633005,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_emploi.postes/aesh",
-  "deficit_2037": -0.00011472403567402978,
-  "deficit_2050": -0.0002731633625483454,
+  "deficit_2037": -0.00011114320547100931,
+  "deficit_2050": -0.00024493766677480266,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_emploi.postes/voie_pro",
-  "deficit_2037": -0.00011238544277780704,
-  "deficit_2050": -0.00030425460196248366,
+  "deficit_2037": -0.00010974304676203417,
+  "deficit_2050": -0.0002729890420116732,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_emploi.postes/sante_scolaire",
-  "deficit_2037": -8.894771373135768e-05,
-  "deficit_2050": -0.00021178914310837627,
+  "deficit_2037": -8.617142414291123e-05,
+  "deficit_2050": -0.00018990516044503636,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_emploi.postes/trente_deux_heures",
-  "deficit_2037": -7.264329904543843e-05,
-  "deficit_2050": -0.00022168446790971075,
+  "deficit_2037": -7.140792110948979e-05,
+  "deficit_2050": -0.00019939411596681111,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_emploi.postes/autres_postes",
-  "deficit_2037": -5.5592402281590125e-05,
-  "deficit_2050": -0.0001323687506378235,
+  "deficit_2037": -5.385721532036314e-05,
+  "deficit_2050": -0.00011869118719864957,
   "note": "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : au"
  },
  {
   "cle": "tondelier_mesures.malus_poids/montant/median",
-  "deficit_2037": -4.1041789291540454e-05,
-  "deficit_2050": -0.00018048529412162395,
+  "deficit_2037": -4.187683315759472e-05,
+  "deficit_2050": -0.00017015163794020793,
   "note": "S'éteint avec l'électrification et l'allègement du parc (2035 : 100 % de ventes à zéro émission)."
  },
  {

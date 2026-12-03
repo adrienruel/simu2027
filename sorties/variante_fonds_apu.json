@@ -9,24 +9,24 @@
     "deplace_md": 0.0
    },
    "2037": {
-    "deficit_publie": 11.93,
-    "deficit_fonds_apu": 11.53,
-    "dette_pib_publiee": 188.2,
-    "dette_pib_fonds_apu": 186.1,
+    "deficit_publie": 11.86,
+    "deficit_fonds_apu": 11.46,
+    "dette_pib_publiee": 187.7,
+    "dette_pib_fonds_apu": 185.6,
     "deplace_md": -10.4
    },
    "2050": {
-    "deficit_publie": 19.77,
-    "deficit_fonds_apu": 19.11,
-    "dette_pib_publiee": 345.6,
-    "dette_pib_fonds_apu": 337.4,
+    "deficit_publie": 19.53,
+    "deficit_fonds_apu": 18.87,
+    "dette_pib_publiee": 342.0,
+    "dette_pib_fonds_apu": 333.8,
     "deplace_md": -10.8
    },
    "2073": {
-    "deficit_publie": 57.35,
-    "deficit_fonds_apu": 55.8,
-    "dette_pib_publiee": 1083.7,
-    "dette_pib_fonds_apu": 1053.8,
+    "deficit_publie": 55.3,
+    "deficit_fonds_apu": 53.79,
+    "dette_pib_publiee": 1049.5,
+    "dette_pib_fonds_apu": 1020.3,
     "deplace_md": -9.9
    }
   },
@@ -39,25 +39,25 @@
     "deplace_md": 0.0
    },
    "2037": {
-    "deficit_publie": 9.07,
-    "deficit_fonds_apu": 8.75,
-    "dette_pib_publiee": 163.4,
-    "dette_pib_fonds_apu": 161.8,
-    "deplace_md": -8.5
+    "deficit_publie": 8.38,
+    "deficit_fonds_apu": 8.07,
+    "dette_pib_publiee": 157.4,
+    "dette_pib_fonds_apu": 155.8,
+    "deplace_md": -8.7
    },
    "2050": {
-    "deficit_publie": 14.74,
-    "deficit_fonds_apu": 14.24,
-    "dette_pib_publiee": 265.6,
-    "dette_pib_fonds_apu": 259.5,
-    "deplace_md": -8.9
+    "deficit_publie": 12.39,
+    "deficit_fonds_apu": 11.9,
+    "dette_pib_publiee": 235.5,
+    "dette_pib_fonds_apu": 229.6,
+    "deplace_md": -9.4
    },
    "2073": {
-    "deficit_publie": 33.85,
-    "deficit_fonds_apu": 32.85,
-    "dette_pib_publiee": 651.6,
-    "dette_pib_fonds_apu": 633.0,
-    "deplace_md": -8.7
+    "deficit_publie": 25.74,
+    "deficit_fonds_apu": 24.81,
+    "dette_pib_publiee": 507.3,
+    "dette_pib_fonds_apu": 490.3,
+    "deplace_md": -10.0
    }
   },
   "median": {
@@ -69,25 +69,25 @@
     "deplace_md": 0.0
    },
    "2037": {
-    "deficit_publie": 6.61,
-    "deficit_fonds_apu": 6.37,
-    "dette_pib_publiee": 145.4,
-    "dette_pib_fonds_apu": 144.2,
-    "deplace_md": -6.6
+    "deficit_publie": 5.97,
+    "deficit_fonds_apu": 5.73,
+    "dette_pib_publiee": 139.9,
+    "dette_pib_fonds_apu": 138.7,
+    "deplace_md": -6.8
    },
    "2050": {
-    "deficit_publie": 8.41,
-    "deficit_fonds_apu": 8.04,
-    "dette_pib_publiee": 189.8,
-    "dette_pib_fonds_apu": 185.4,
-    "deplace_md": -7.2
+    "deficit_publie": 6.35,
+    "deficit_fonds_apu": 5.99,
+    "dette_pib_publiee": 164.5,
+    "dette_pib_fonds_apu": 160.2,
+    "deplace_md": -7.7
    },
    "2073": {
-    "deficit_publie": 17.24,
-    "deficit_fonds_apu": 16.54,
-    "dette_pib_publiee": 353.7,
-    "dette_pib_fonds_apu": 341.1,
-    "deplace_md": -7.6
+    "deficit_publie": 10.8,
+    "deficit_fonds_apu": 10.15,
+    "dette_pib_publiee": 247.0,
+    "dette_pib_fonds_apu": 235.5,
+    "deplace_md": -8.7
    }
   },
   "optimiste": {
@@ -99,25 +99,25 @@
     "deplace_md": 0.0
    },
    "2037": {
-    "deficit_publie": 3.87,
-    "deficit_fonds_apu": 3.72,
-    "dette_pib_publiee": 123.8,
-    "dette_pib_fonds_apu": 123.0,
-    "deplace_md": -4.6
+    "deficit_publie": 3.48,
+    "deficit_fonds_apu": 3.32,
+    "dette_pib_publiee": 120.4,
+    "dette_pib_fonds_apu": 119.6,
+    "deplace_md": -4.7
    },
    "2050": {
-    "deficit_publie": 3.15,
-    "deficit_fonds_apu": 2.91,
-    "dette_pib_publiee": 120.5,
-    "dette_pib_fonds_apu": 117.8,
-    "deplace_md": -5.2
+    "deficit_publie": 1.95,
+    "deficit_fonds_apu": 1.72,
+    "dette_pib_publiee": 106.3,
+    "dette_pib_fonds_apu": 103.7,
+    "deplace_md": -5.5
    },
    "2073": {
-    "deficit_publie": 2.24,
-    "deficit_fonds_apu": 1.83,
-    "dette_pib_publiee": 107.4,
-    "dette_pib_fonds_apu": 100.3,
-    "deplace_md": -6.3
+    "deficit_publie": -1.07,
+    "deficit_fonds_apu": -1.47,
+    "dette_pib_publiee": 57.5,
+    "dette_pib_fonds_apu": 50.8,
+    "deplace_md": -6.9
    }
   }
  },
@@ -125,30 +125,30 @@
   "crise": {
    "2029": {
     "deficit_publie": 6.62,
-    "deficit_fonds_apu": 6.61,
+    "deficit_fonds_apu": 6.62,
     "dette_pib_publiee": 127.3,
     "dette_pib_fonds_apu": 127.3,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 10.74,
-    "deficit_fonds_apu": 10.74,
-    "dette_pib_publiee": 180.3,
-    "dette_pib_fonds_apu": 180.2,
+    "deficit_publie": 10.8,
+    "deficit_fonds_apu": 10.8,
+    "dette_pib_publiee": 180.5,
+    "dette_pib_fonds_apu": 180.5,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 17.37,
-    "deficit_fonds_apu": 17.34,
-    "dette_pib_publiee": 313.9,
-    "dette_pib_fonds_apu": 313.7,
+    "deficit_publie": 17.64,
+    "deficit_fonds_apu": 17.62,
+    "dette_pib_publiee": 316.1,
+    "dette_pib_fonds_apu": 315.8,
     "deplace_md": -0.5
    },
    "2073": {
-    "deficit_publie": 52.0,
-    "deficit_fonds_apu": 51.92,
-    "dette_pib_publiee": 969.8,
-    "dette_pib_fonds_apu": 968.5,
+    "deficit_publie": 52.35,
+    "deficit_fonds_apu": 52.27,
+    "dette_pib_publiee": 976.4,
+    "dette_pib_fonds_apu": 975.1,
     "deplace_md": -0.9
    }
   },
@@ -156,60 +156,60 @@
    "2029": {
     "deficit_publie": 6.32,
     "deficit_fonds_apu": 6.32,
-    "dette_pib_publiee": 126.7,
-    "dette_pib_fonds_apu": 126.7,
+    "dette_pib_publiee": 126.8,
+    "dette_pib_fonds_apu": 126.8,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 8.47,
-    "deficit_fonds_apu": 8.46,
-    "dette_pib_publiee": 159.5,
-    "dette_pib_fonds_apu": 159.5,
+    "deficit_publie": 7.9,
+    "deficit_fonds_apu": 7.89,
+    "dette_pib_publiee": 154.3,
+    "dette_pib_fonds_apu": 154.3,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 13.44,
-    "deficit_fonds_apu": 13.42,
-    "dette_pib_publiee": 249.5,
-    "dette_pib_fonds_apu": 249.2,
+    "deficit_publie": 11.56,
+    "deficit_fonds_apu": 11.54,
+    "dette_pib_publiee": 224.5,
+    "dette_pib_fonds_apu": 224.3,
     "deplace_md": -0.5
    },
    "2073": {
-    "deficit_publie": 33.19,
-    "deficit_fonds_apu": 33.12,
-    "dette_pib_publiee": 624.2,
-    "dette_pib_fonds_apu": 623.1,
-    "deplace_md": -1.0
+    "deficit_publie": 26.5,
+    "deficit_fonds_apu": 26.43,
+    "dette_pib_publiee": 503.5,
+    "dette_pib_fonds_apu": 502.5,
+    "deplace_md": -1.1
    }
   },
   "median": {
    "2029": {
-    "deficit_publie": 6.0,
-    "deficit_fonds_apu": 6.0,
+    "deficit_publie": 6.01,
+    "deficit_fonds_apu": 6.01,
     "dette_pib_publiee": 126.1,
     "dette_pib_fonds_apu": 126.1,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 6.6,
-    "deficit_fonds_apu": 6.59,
-    "dette_pib_publiee": 144.6,
-    "dette_pib_fonds_apu": 144.6,
+    "deficit_publie": 6.06,
+    "deficit_fonds_apu": 6.05,
+    "dette_pib_publiee": 139.7,
+    "dette_pib_fonds_apu": 139.7,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 8.34,
-    "deficit_fonds_apu": 8.32,
-    "dette_pib_publiee": 187.7,
-    "dette_pib_fonds_apu": 187.5,
-    "deplace_md": -0.5
+    "deficit_publie": 6.6,
+    "deficit_fonds_apu": 6.58,
+    "dette_pib_publiee": 165.9,
+    "dette_pib_fonds_apu": 165.7,
+    "deplace_md": -0.6
    },
    "2073": {
-    "deficit_publie": 18.57,
-    "deficit_fonds_apu": 18.5,
-    "dette_pib_publiee": 365.1,
-    "dette_pib_fonds_apu": 364.1,
-    "deplace_md": -1.2
+    "deficit_publie": 12.89,
+    "deficit_fonds_apu": 12.82,
+    "dette_pib_publiee": 270.6,
+    "dette_pib_fonds_apu": 269.6,
+    "deplace_md": -1.3
    }
   },
   "optimiste": {
@@ -221,147 +221,147 @@
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 4.3,
-    "deficit_fonds_apu": 4.3,
-    "dette_pib_publiee": 125.1,
-    "dette_pib_fonds_apu": 125.1,
+    "deficit_publie": 3.96,
+    "deficit_fonds_apu": 3.96,
+    "dette_pib_publiee": 122.0,
+    "dette_pib_fonds_apu": 122.0,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 3.86,
-    "deficit_fonds_apu": 3.84,
-    "dette_pib_publiee": 127.6,
-    "dette_pib_fonds_apu": 127.4,
+    "deficit_publie": 2.82,
+    "deficit_fonds_apu": 2.8,
+    "dette_pib_publiee": 115.0,
+    "dette_pib_fonds_apu": 114.8,
     "deplace_md": -0.6
    },
    "2073": {
-    "deficit_publie": 4.84,
-    "deficit_fonds_apu": 4.77,
-    "dette_pib_publiee": 140.8,
-    "dette_pib_fonds_apu": 140.0,
-    "deplace_md": -1.4
+    "deficit_publie": 1.64,
+    "deficit_fonds_apu": 1.58,
+    "dette_pib_publiee": 93.3,
+    "dette_pib_fonds_apu": 92.5,
+    "deplace_md": -1.6
    }
   }
  },
  "zemmour": {
   "crise": {
    "2029": {
-    "deficit_publie": 8.97,
-    "deficit_fonds_apu": 8.97,
+    "deficit_publie": 8.96,
+    "deficit_fonds_apu": 8.96,
     "dette_pib_publiee": 132.0,
     "dette_pib_fonds_apu": 132.0,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 14.13,
-    "deficit_fonds_apu": 14.12,
-    "dette_pib_publiee": 210.7,
-    "dette_pib_fonds_apu": 210.7,
+    "deficit_publie": 14.16,
+    "deficit_fonds_apu": 14.15,
+    "dette_pib_publiee": 211.0,
+    "dette_pib_fonds_apu": 211.0,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 23.66,
-    "deficit_fonds_apu": 23.64,
-    "dette_pib_publiee": 405.7,
-    "dette_pib_fonds_apu": 405.5,
+    "deficit_publie": 23.85,
+    "deficit_fonds_apu": 23.83,
+    "dette_pib_publiee": 407.2,
+    "dette_pib_fonds_apu": 407.0,
     "deplace_md": -0.5
    },
    "2073": {
-    "deficit_publie": 74.95,
-    "deficit_fonds_apu": 74.85,
-    "dette_pib_publiee": 1408.0,
-    "dette_pib_fonds_apu": 1406.5,
+    "deficit_publie": 74.61,
+    "deficit_fonds_apu": 74.52,
+    "dette_pib_publiee": 1403.9,
+    "dette_pib_fonds_apu": 1402.4,
     "deplace_md": -0.9
    }
   },
   "prudent": {
    "2029": {
-    "deficit_publie": 7.7,
-    "deficit_fonds_apu": 7.7,
+    "deficit_publie": 7.68,
+    "deficit_fonds_apu": 7.68,
     "dette_pib_publiee": 128.2,
     "dette_pib_fonds_apu": 128.2,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 10.69,
-    "deficit_fonds_apu": 10.69,
-    "dette_pib_publiee": 177.9,
-    "dette_pib_fonds_apu": 177.8,
+    "deficit_publie": 10.05,
+    "deficit_fonds_apu": 10.04,
+    "dette_pib_publiee": 172.1,
+    "dette_pib_fonds_apu": 172.0,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 17.41,
-    "deficit_fonds_apu": 17.39,
-    "dette_pib_publiee": 305.3,
-    "dette_pib_fonds_apu": 305.1,
+    "deficit_publie": 15.31,
+    "deficit_fonds_apu": 15.28,
+    "dette_pib_publiee": 276.8,
+    "dette_pib_fonds_apu": 276.6,
     "deplace_md": -0.5
    },
    "2073": {
-    "deficit_publie": 44.56,
-    "deficit_fonds_apu": 44.48,
-    "dette_pib_publiee": 835.9,
-    "dette_pib_fonds_apu": 834.8,
-    "deplace_md": -1.0
+    "deficit_publie": 36.55,
+    "deficit_fonds_apu": 36.48,
+    "dette_pib_publiee": 688.5,
+    "dette_pib_fonds_apu": 687.4,
+    "deplace_md": -1.1
    }
   },
   "median": {
    "2029": {
-    "deficit_publie": 7.3,
-    "deficit_fonds_apu": 7.3,
+    "deficit_publie": 7.28,
+    "deficit_fonds_apu": 7.28,
     "dette_pib_publiee": 127.5,
     "dette_pib_fonds_apu": 127.5,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 8.29,
-    "deficit_fonds_apu": 8.28,
-    "dette_pib_publiee": 159.3,
-    "dette_pib_fonds_apu": 159.3,
+    "deficit_publie": 7.67,
+    "deficit_fonds_apu": 7.66,
+    "dette_pib_publiee": 153.9,
+    "dette_pib_fonds_apu": 153.8,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 11.0,
-    "deficit_fonds_apu": 10.98,
-    "dette_pib_publiee": 226.7,
-    "dette_pib_fonds_apu": 226.5,
-    "deplace_md": -0.5
+    "deficit_publie": 9.08,
+    "deficit_fonds_apu": 9.05,
+    "dette_pib_publiee": 201.9,
+    "dette_pib_fonds_apu": 201.7,
+    "deplace_md": -0.6
    },
    "2073": {
-    "deficit_publie": 25.18,
-    "deficit_fonds_apu": 25.11,
-    "dette_pib_publiee": 486.9,
-    "dette_pib_fonds_apu": 485.8,
-    "deplace_md": -1.2
+    "deficit_publie": 18.58,
+    "deficit_fonds_apu": 18.51,
+    "dette_pib_publiee": 374.8,
+    "dette_pib_fonds_apu": 373.8,
+    "deplace_md": -1.3
    }
   },
   "optimiste": {
    "2029": {
-    "deficit_publie": 5.68,
-    "deficit_fonds_apu": 5.68,
-    "dette_pib_publiee": 122.8,
-    "dette_pib_fonds_apu": 122.8,
+    "deficit_publie": 5.64,
+    "deficit_fonds_apu": 5.64,
+    "dette_pib_publiee": 122.7,
+    "dette_pib_fonds_apu": 122.7,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 4.33,
-    "deficit_fonds_apu": 4.32,
-    "dette_pib_publiee": 124.6,
-    "dette_pib_fonds_apu": 124.6,
+    "deficit_publie": 3.88,
+    "deficit_fonds_apu": 3.88,
+    "dette_pib_publiee": 121.0,
+    "dette_pib_fonds_apu": 120.9,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 4.09,
-    "deficit_fonds_apu": 4.07,
-    "dette_pib_publiee": 130.2,
-    "dette_pib_fonds_apu": 130.1,
+    "deficit_publie": 2.86,
+    "deficit_fonds_apu": 2.84,
+    "dette_pib_publiee": 115.5,
+    "dette_pib_fonds_apu": 115.3,
     "deplace_md": -0.6
    },
    "2073": {
-    "deficit_publie": 5.43,
-    "deficit_fonds_apu": 5.37,
-    "dette_pib_publiee": 151.8,
-    "dette_pib_fonds_apu": 151.0,
-    "deplace_md": -1.4
+    "deficit_publie": 1.74,
+    "deficit_fonds_apu": 1.68,
+    "dette_pib_publiee": 96.8,
+    "dette_pib_fonds_apu": 96.0,
+    "deplace_md": -1.6
    }
   }
  },
@@ -375,24 +375,24 @@
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 14.63,
-    "deficit_fonds_apu": 14.62,
-    "dette_pib_publiee": 208.2,
-    "dette_pib_fonds_apu": 208.2,
+    "deficit_publie": 14.69,
+    "deficit_fonds_apu": 14.68,
+    "dette_pib_publiee": 208.4,
+    "dette_pib_fonds_apu": 208.3,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 24.19,
-    "deficit_fonds_apu": 24.16,
-    "dette_pib_publiee": 402.2,
-    "dette_pib_fonds_apu": 402.0,
+    "deficit_publie": 24.46,
+    "deficit_fonds_apu": 24.43,
+    "dette_pib_publiee": 404.2,
+    "dette_pib_fonds_apu": 404.0,
     "deplace_md": -0.5
    },
    "2073": {
-    "deficit_publie": 67.13,
-    "deficit_fonds_apu": 67.04,
-    "dette_pib_publiee": 1266.3,
-    "dette_pib_fonds_apu": 1265.0,
+    "deficit_publie": 67.25,
+    "deficit_fonds_apu": 67.16,
+    "dette_pib_publiee": 1268.9,
+    "dette_pib_fonds_apu": 1267.5,
     "deplace_md": -0.9
    }
   },
@@ -405,85 +405,85 @@
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 11.22,
-    "deficit_fonds_apu": 11.21,
-    "dette_pib_publiee": 178.2,
-    "dette_pib_fonds_apu": 178.1,
+    "deficit_publie": 10.61,
+    "deficit_fonds_apu": 10.6,
+    "dette_pib_publiee": 172.6,
+    "dette_pib_fonds_apu": 172.6,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 18.21,
-    "deficit_fonds_apu": 18.18,
-    "dette_pib_publiee": 308.2,
-    "dette_pib_fonds_apu": 308.0,
+    "deficit_publie": 16.12,
+    "deficit_fonds_apu": 16.1,
+    "dette_pib_publiee": 280.4,
+    "dette_pib_fonds_apu": 280.2,
     "deplace_md": -0.5
    },
    "2073": {
-    "deficit_publie": 40.87,
-    "deficit_fonds_apu": 40.8,
-    "dette_pib_publiee": 777.9,
-    "dette_pib_fonds_apu": 776.8,
-    "deplace_md": -1.0
+    "deficit_publie": 33.35,
+    "deficit_fonds_apu": 33.28,
+    "dette_pib_publiee": 641.2,
+    "dette_pib_fonds_apu": 640.2,
+    "deplace_md": -1.1
    }
   },
   "median": {
    "2029": {
     "deficit_publie": 6.92,
-    "deficit_fonds_apu": 6.92,
-    "dette_pib_publiee": 128.6,
-    "dette_pib_fonds_apu": 128.6,
+    "deficit_fonds_apu": 6.91,
+    "dette_pib_publiee": 128.5,
+    "dette_pib_fonds_apu": 128.5,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 8.52,
-    "deficit_fonds_apu": 8.52,
-    "dette_pib_publiee": 159.1,
-    "dette_pib_fonds_apu": 159.1,
+    "deficit_publie": 7.95,
+    "deficit_fonds_apu": 7.94,
+    "dette_pib_publiee": 153.9,
+    "dette_pib_fonds_apu": 153.9,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 11.41,
-    "deficit_fonds_apu": 11.39,
-    "dette_pib_publiee": 227.0,
-    "dette_pib_fonds_apu": 226.8,
-    "deplace_md": -0.5
+    "deficit_publie": 9.53,
+    "deficit_fonds_apu": 9.5,
+    "dette_pib_publiee": 203.2,
+    "dette_pib_fonds_apu": 203.0,
+    "deplace_md": -0.6
    },
    "2073": {
-    "deficit_publie": 23.15,
-    "deficit_fonds_apu": 23.08,
-    "dette_pib_publiee": 457.7,
-    "dette_pib_fonds_apu": 456.7,
-    "deplace_md": -1.2
+    "deficit_publie": 16.89,
+    "deficit_fonds_apu": 16.83,
+    "dette_pib_publiee": 352.9,
+    "dette_pib_fonds_apu": 351.9,
+    "deplace_md": -1.3
    }
   },
   "optimiste": {
    "2029": {
     "deficit_publie": 5.78,
-    "deficit_fonds_apu": 5.78,
+    "deficit_fonds_apu": 5.77,
     "dette_pib_publiee": 126.3,
     "dette_pib_fonds_apu": 126.3,
     "deplace_md": -0.0
    },
    "2037": {
-    "deficit_publie": 5.63,
-    "deficit_fonds_apu": 5.62,
-    "dette_pib_publiee": 135.5,
-    "dette_pib_fonds_apu": 135.5,
+    "deficit_publie": 5.26,
+    "deficit_fonds_apu": 5.26,
+    "dette_pib_publiee": 132.3,
+    "dette_pib_fonds_apu": 132.3,
     "deplace_md": -0.2
    },
    "2050": {
-    "deficit_publie": 6.1,
-    "deficit_fonds_apu": 6.08,
-    "dette_pib_publiee": 154.8,
-    "dette_pib_fonds_apu": 154.6,
+    "deficit_publie": 4.96,
+    "deficit_fonds_apu": 4.94,
+    "dette_pib_publiee": 141.1,
+    "dette_pib_fonds_apu": 140.9,
     "deplace_md": -0.6
    },
    "2073": {
-    "deficit_publie": 7.09,
-    "deficit_fonds_apu": 7.02,
-    "dette_pib_publiee": 192.4,
-    "dette_pib_fonds_apu": 191.6,
-    "deplace_md": -1.4
+    "deficit_publie": 3.57,
+    "deficit_fonds_apu": 3.51,
+    "dette_pib_publiee": 139.9,
+    "dette_pib_fonds_apu": 139.1,
+    "deplace_md": -1.6
    }
   }
  }

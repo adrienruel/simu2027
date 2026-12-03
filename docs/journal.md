@@ -1623,3 +1623,10 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   environ une minute chacun). Facteurs : Retailleau 0,55 → 0,61 (micro +0,19, macro +0,31 Md€) ; Lisnard 1,47 → 1,39 ; Mélenchon
   0,64 → 0,63 ; Arthaud 1,37 ; Attal 1,54 ; Roussel 0,51 ; Philippe, Le Pen, Zemmour 2,00 (borné : micro 1,3 à 7,2 contre macro 0,2 à
   3,2) ; Glucksmann et Tondelier 0,50 (borné). Retailleau, optimiste 2073 : déficit −0,433.
+
+## 04/12/2026 — Régénération complète
+
+- Après : productivité 0,4 / 0,7 / 1,0 / 1,2 %, fonds de capitalisation dans la macro et la micro, mesures de prix annotées et corrigées,
+  TVA calée sur la micro recalculée. Monte Carlo de 600 tirages, micro des 11 programmes (Mélenchon et Tondelier en parties),
+  vieillissement, exports, droits du fonds, fiabilité de la micro, entreprises, réconciliation, comparateur, site et archive.
+- Suite de tests : 399 passent.
