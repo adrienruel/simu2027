@@ -146,3 +146,15 @@ Limites : le facteur est calé à 2032 au médian et appliqué à tous les scén
 de forts désaccords (Tondelier : la micro voit une TVA négative, la macro positive ; Zemmour et Le Pen : micro 2 à 2,5 fois
 plus haute) ; la micro superpose des déciles de revenu et de niveau de vie.
 Sorties à régénérer (comparateur, Monte Carlo, micro, manifeste) : plusieurs heures, pas encore lancé.
+
+## Mesures de prix annotées et relecture du 03/12/2026 (soir)
+
+- **Annotées :** l'accise des carburants de Zemmour (ZEM-FIS-01b : prix −14,2 %, part fiscale restante 0,379), la TVA écologique de
+  Tondelier (REC-40, taux moyen avant 7,75 %) et la TVA du solaire de Retailleau (RET-ENE-02b). Avec les mesures de Le Pen et de
+  Roussel, toutes les mesures de TVA et d'accise nommées passent par la règle commune.
+- **Corrections de la relecture indépendante :**
+  - un prix bloqué à la baisse prend l'élasticité de son propre scénario (la hausse prend le miroir) ;
+  - les lignes de volumes et de TVA en retour pèsent dans la demande comme la consommation (0,55), la ligne d'IS comme le capital des
+    entreprises (0,3) ;
+  - la part non répercutée baisse la base hors taxe : marge absorbée = (1 − répercussion) × montant / (1 + τ1), IS au taux effectif des
+    employeurs soumis à l'IS, et une ligne de TVA sur ce prix hors taxe qui baisse (ou monte).

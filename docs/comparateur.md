@@ -57,3 +57,10 @@ les flux : décès et solde migratoire de l'Insee pour le statu quo, naissances 
 écarts d'un programme par l'écart de population à 0 an, la variation migratoire déclarée et le reste pour les décès.
 Les écarts commencent en 2030 (les entrées de 2028 et 2029 arrivent au 1er janvier 2030) : flux publiés à partir de
 2030. La fécondité est l'indicateur du scénario de l'Insee plus l'effet du canal commun des naissances.
+
+## Lignes ajoutées le 03/12/2026
+
+Les nouvelles lignes (TVA en retour, IS et TVA des marges, calage de la TVA sur la micro, fiscalité sur les volumes de carburant,
+investissements du fonds, revenu et achat d'actifs du fonds de Lisnard) sont des mesures du moteur : elles paraissent dans
+`comparaison_mesures.csv` à la prochaine régénération, sans changement du site. Les droits du fonds par décile
+(`sorties/micro_droits_fonds.csv`) n'ont pas encore d'onglet. Voir `docs/consommation.md` et `docs/fonds_capitalisation.md`.
