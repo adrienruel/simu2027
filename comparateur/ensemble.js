@@ -212,5 +212,5 @@ document.getElementById('resume-plus')?.addEventListener('click', (ev) => {
   const r = document.getElementById('resume');
   const ouvert = r.classList.toggle('ouvert');
   ev.currentTarget.setAttribute('aria-expanded', String(ouvert));
-  ev.currentTarget.textContent = ouvert ? 'Replier' : 'Voir les points forts et les points faibles';
+  ev.currentTarget.textContent = ouvert ? 'Replier' : 'Lire le détail';
 });

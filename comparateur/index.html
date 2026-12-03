@@ -150,6 +150,13 @@
   .cp .tuile .t-lab { min-height: 2.4em; line-height: 1.25; }
   .cp .resume:not(.ouvert) .pc { display: none; }
   .cp .resume:not(.ouvert) .texte { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; }
+  .cp .mots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+  .cp .mots h3 { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: .5rem; }
+  .cp .mots ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .cp .mots li { font-size: var(--cds-font-size-body); border-radius: 999px; padding: .3rem .8rem; border: 1px solid var(--color-border-line); }
+  .cp .mots .forts li { border-color: color-mix(in srgb, var(--color-ok) 55%, transparent); background: color-mix(in srgb, var(--color-ok) 9%, transparent); }
+  .cp .mots .faibles li { border-color: color-mix(in srgb, var(--color-bad) 55%, transparent); background: color-mix(in srgb, var(--color-bad) 9%, transparent); }
+  .cp .resume:not(.ouvert) .texte { display: none; }
   .cp .resume .texte { font-size: 1.05rem; line-height: 1.6; max-width: 72ch; }
   .cp .resume .plus { justify-self: start; }
   .cp .chip.plus { padding: .4rem 1rem; }
@@ -291,6 +298,7 @@
       <h2>En bref : <span data-draw="l_prog">—</span></h2>
       <p class="note">Ce résumé décrit ce que calcule le modèle, avec les mêmes règles et les mêmes hypothèses pour tous les programmes, dans le scénario médian en 2037 sauf mention contraire ; les déficits cités sont aux taux d'intérêt du statu quo, sans réaction des marchés. Sans réforme, le déficit et la dette montent continuellement : chaque programme est jugé par rapport à ce point de départ. Les chiffres vivants sont dans les tuiles ci-dessus et dans les autres onglets.</p>
       <div class="resume-prog" data-prog="Tondelier (Les Écologistes)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Pouvoir d'achat des bas salaires</li><li>Services publics renforcés</li><li>Écologie : 16 Mt CO₂ évitées</li><li>Patrimoines et hauts revenus taxés</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 8,4 % du PIB</li><li>Chômage 9,2 %</li><li>PIB −1,3 %</li><li>SMIC : environ 400 000 emplois perdus</li></ul></div></div>
         <p class="texte">Un programme écologiste et social. La transition écologique passe par des investissements et des aides ciblées : rénovation des logements, transports en commun, rail, sortie du fioul, sortie progressive du nucléaire, TVA verte. La protection sociale et les services publics sont renforcés : SMIC à 2 000 € brut, retour de la retraite à 62 ans, recrutements à l'hôpital, à l'école et dans la justice, soins essentiels remboursés à 100 %, garantie d'autonomie pour les jeunes. Le tout est financé surtout par des impôts sur le patrimoine et les hauts revenus (ISF, impôt plancher sur les plus grandes fortunes, successions) et par une hausse de la CSG.</p>
         <div class="pc">
           <div class="pour">
@@ -316,6 +324,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Zemmour (Reconquête)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Salaires nets en hausse</li><li>Plan d'économies détaillé</li><li>PIB +1,5 %</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 8,3 % du PIB</li><li>Économies annoncées non reprises</li><li>Immigration à zéro : −380 000 emplois</li><li>Émissions +5 Mt</li></ul></div></div>
         <p class="texte">Un programme centré sur l'immigration, l'identité et la baisse des impôts : arrêt de l'immigration légale, « remigration » et préférence nationale ; suppression de la CSG sur les revenus du travail et des droits de succession, baisse d'un tiers de la taxe sur les carburants. Elles doivent être financées par le plan d'économies de Sarah Knafo, repris ici mesure par mesure : 800 000 départs de fonctionnaires non remplacés, préférence nationale et RSA limité à trois ans, suppression de l'aide au développement, de l'Anah, de l'Ademe, des ARS et d'une partie de France Travail, privatisation de l'audiovisuel public, fin des aides aux renouvelables, contribution européenne réduite. S'y ajoutent un report de l'âge de la retraite, des recrutements à l'hôpital et la relance du nucléaire.</p>
         <div class="pc">
           <div class="pour">
@@ -339,6 +348,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Arthaud (Lutte ouvrière) — partiel" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>SMIC +50 %</li><li>Hôpital, Ehpad et école renforcés</li><li>Environ 480 000 emplois gardés</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 10,1 % du PIB</li><li>SMIC : environ 1,3 M d'emplois perdus</li><li>PIB −3,7 %</li><li>Chiffrage partiel</li></ul></div></div>
         <p class="texte">Lutte ouvrière présente un programme révolutionnaire plutôt qu'électoral : expropriation des grands groupes, interdiction des licenciements, répartition du travail sans perte de salaire. Ce cœur du programme change toute l'économie : l'expropriation, le contrôle de l'économie par les travailleurs et la planification ne sont pas chiffrables par un modèle budgétaire. Le chiffrage couvre tout le reste : SMIC à 2 200 € net, répartition du travail sans perte de salaire (la durée baisse jusqu'à absorber le chômage, soit environ 32 heures), interdiction des licenciements avec réquisition des entreprises en difficulté, égalité salariale entre femmes et hommes, embauches massives dans les services publics, refus des économies du budget 2027, défense ramenée à son niveau actuel, confiscation des bénéfices du pétrole et de l'armement, carburant à prix coûtant.</p>
         <div class="pc">
           <div class="pour">
@@ -363,6 +373,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Mélenchon (La France insoumise)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Écologie au centre : 17 Mt évitées</li><li>Pauvreté en recul (13,3 %)</li><li>Services publics renforcés</li><li>Hauts patrimoines taxés</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 17,8 % du PIB</li><li>Environ 910 000 emplois en moins</li><li>Leviers hors modèle (BCE, circuit du Trésor)</li><li>Lectures à trancher</li></ul></div></div>
         <p class="texte">Un programme de transformation : planification écologique inscrite dans la Constitution (« règle verte »), baisse de 65 % des émissions d'ici 2033, 100 % d'énergies renouvelables, isolation de 700 000 logements par an, relance du rail et du fret, agriculture paysanne ; sur le plan social, SMIC à 1 700 € net, retraite à 60 ans pour 40 annuités, 32 heures dans les métiers pénibles ou de nuit, sixième semaine de congés payés, aucun ménage sous le seuil de pauvreté, soins remboursés à 100 %, garantie d'emploi pour les chômeurs de longue durée ; services publics renforcés (école, hôpital, grand âge, petite enfance, logement public). Il est financé par l'ISF, la taxe Zucman, la fin du quotient conjugal et du crédit d'impôt recherche, un nouvel impôt sur les entreprises et le retour de la taxe d'habitation. Le livre (5e édition, novembre 2026) ne donne aucun chiffrage : chaque montant est estimé par le modèle.</p>
         <div class="pc">
           <div class="pour">
@@ -388,6 +399,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Glucksmann (Place publique)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>SMIC et baisse de CSG</li><li>Financé par les hauts patrimoines</li><li>Services publics et investissement</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 9,3 % du PIB</li><li>Environ 640 000 emplois en moins</li><li>Projet en partie européen</li></ul></div></div>
         <p class="texte">Un projet social-démocrate et européen. Il veut une Europe puissance : traité de refondation, fonds de défense de 500 Md€ par emprunt commun, aide à l'Ukraine, aide au développement à 0,7 % du revenu national. Il veut sortir du gaz et du pétrole en s'appuyant à la fois sur le nucléaire et sur les renouvelables, avec MaPrimeRénov' relancée, un plan Rail et un « Ticket climat ». Sur la justice fiscale, il taxe davantage les très gros héritages pour baisser la CSG sur les salaires, demande un effort aux très hauts patrimoines et taxe automatiquement les superprofits. Il porte le SMIC à 1 600 € net, ramène la retraite à 62 ans et abroge la réforme de l'assurance chômage. Il renforce l'école (loi de programmation), la santé de proximité et la garde d'enfants, crée un service civique obligatoire de dix mois et instaure la proportionnelle. Il n'y a pas de programme présidentiel publié : le chiffrage repose sur le projet « Acte I » de Place publique (2025) et sur les débats de 2026. Chaque montant est estimé par le modèle, et les recettes annoncées ne sont pas reprises.</p>
         <div class="pc">
           <div class="pour">
@@ -412,6 +424,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Attal (Renaissance)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>« Droit au brut » : +250 € net</li><li>+210 000 emplois, PIB +0,9 %</li><li>Économies nommées</li><li>Investissement d'avenir</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Droit au brut : 51 Md€ par an</li><li>Déficit 7,2 % du PIB</li><li>Retraites non chiffrées</li><li>Peu d'effet sur le climat</li></ul></div></div>
         <p class="texte">Un projet centré sur le travail et l'Europe. Sa mesure phare est le « droit au brut » : 250 € net de plus par mois au salaire médian, par la suppression de cotisations salariales. Il fixe une règle d'or budgétaire inscrite dans la Constitution et promet de ne pas hausser les impôts. En Europe, il propose de préparer des « États-Unis d'Europe » avec un noyau de pays volontaires. Pour l'énergie, son plan « Messmer II » prévoit 14 EPR et la baisse des énergies fossiles. Le plan « France 2040 » consacre 200 Md€ à l'IA et à l'innovation. À l'école, les enseignants sont revalorisés (200 à 500 € net par mois) et l'IA entre en classe. Sur le régalien, il veut une justice plus rapide et une immigration choisie. Il n'y a pas de programme complet : le chiffrage s'appuie sur le site de campagne et sur la lettre du 15 octobre 2026. Les 150 Md€ d'économies annoncés ne sont pas repris : seules les mesures nommées sont estimées, et les propositions des seules conventions de Renaissance ne sont pas chiffrées.</p>
         <div class="pc">
           <div class="pour">
@@ -434,6 +447,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Philippe (Horizons)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Solde meilleur que le statu quo</li><li>+270 000 emplois, PIB +0,5 %</li><li>Retraite à 65 ans</li><li>Impôts de production en baisse</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit loin de 2 % (6,6 %)</li><li>Allocation familiale : 6,9 Md€</li><li>Aides supprimées non listées</li></ul></div></div>
         <p class="texte">Un projet de redressement et de compétitivité. Il veut ramener le déficit à 2 % du PIB en fin de quinquennat, porter l'âge de départ à 65 ans avec 45 ans de cotisation, et ne remplacer qu'un fonctionnaire sur trois partant à la retraite. Il baisse les impôts de production de 50 Md€, compensés par autant d'aides aux entreprises en moins. Il veut libérer le temps de travail : heures au-delà de 35 heures sans impôt ni cotisation pour le salarié, sans cotisation patronale au-delà de 37 heures. Il généralise une retraite par capitalisation collective à tous les salariés, sur le modèle des fonctionnaires, qu'il dit financée par le travail plus long. Pour la famille, il crée une allocation unique de 350 € par mois dès le premier enfant pour les plus modestes, dégressive avec le revenu, supprime l'impôt sur le revenu pendant trois ans après une naissance et lance un plan pour la garde d'enfants ; il limite aussi la durée du RSA. Il augmente de 20 % la rémunération des enseignants, construit 8 EPR de plus et multiplie les réservistes par cinq. Sur le régalien, il durcit les peines et réduit l'immigration. Le chiffrage repose sur les 15 pages thématiques du site, mises à jour le 12 novembre 2026, et sur les interviews. Les économies annoncées ne sont pas reprises.</p>
         <div class="pc">
           <div class="pour">
@@ -457,6 +471,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Retailleau (Les Républicains)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Mesures nommées couvrant le programme</li><li>Solde meilleur que le statu quo</li><li>Travail favorisé, PIB +0,5 %</li><li>Défense à 100 Md€</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Défense : +16 Md€ par an</li><li>Pauvreté en hausse (15,7 %)</li><li>300 000 postes supprimés sur 400 000</li><li>Émissions +1 Mt</li></ul></div></div>
         <p class="texte">Un projet d'autorité et de travail. Sur le régalien, il prévoit des peines minimales, un état d'urgence contre les trafics et une immigration fortement réduite, avec cinq ans de résidence exigés pour les prestations non contributives et la fin du droit du sol. Pour valoriser le travail, il crée un revenu d'incitation à l'activité à la place du RSA et de la prime d'activité, supprime les cotisations au-delà de 1 623 heures et rend au moins 30 Md€ aux salariés et aux entreprises. Il fixe le taux plein à 65 ans, avec des départs possibles dès 63 ans moyennant une décote. Il ne remplace pas 400 000 fonctionnaires d'ici 2032 et porte la défense à 100 Md€. Sur l'énergie, il relance le nucléaire et arrête le soutien aux nouvelles éoliennes et au solaire. Il veut aussi une politique familiale renforcée et une agriculture moins normée. Le chiffrage s'appuie sur les livrets thématiques des Républicains (2026). Le plan de 197 Md€ d'économies n'est pas repris : seules les mesures nommées sont estimées.</p>
         <div class="pc">
           <div class="pour">
@@ -479,6 +494,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Lisnard (Nouvelle Énergie)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Plus fort effet d'offre</li><li>PIB +2,6 %, 520 000 emplois</li><li>Pouvoir d'achat des salariés</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 8,2 % du PIB</li><li>Baisses d'impôts > économies</li><li>Cotisations : retraites à financer</li><li>Immigration : −480 000 en emploi</li></ul></div></div>
         <p class="texte">Un projet libéral, contre la bureaucratie. Il veut une baisse massive de la dépense publique (80 Md€ la première année, puis 200 Md€) et des prélèvements : 120 Md€ rendus aux actifs, soit environ 400 € net par mois, avec la CSG ramenée de 9,2 à 6,6 %. Il baisse aussi les impôts de production de 40 Md€ et ramène l'impôt sur les sociétés à 20 %. Il supprime la moitié des agences, réduit les effectifs publics d'environ 12 % et généralise le « silence vaut accord ». Il crée un contrat de travail unique et fusionne les aides en une allocation unique plafonnée. Sur le régalien et l'immigration, il prévoit 20 000 places de prison et une majorité pénale à 16 ans. Il porte la retraite à 65 ans, défend le nucléaire et le retour au septennat. Il n'y a pas de document complet : le chiffrage repose sur les carnets, « Le livre noir », les fiches et les entretiens. Les économies annoncées ne sont pas reprises : seules les mesures nommées sont estimées.</p>
         <div class="pc">
           <div class="pour">
@@ -501,6 +517,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Le Pen (Rassemblement national) — partiel" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>Pouvoir d'achat direct</li><li>Économies nommées sur l'État</li><li>Impôts de production en baisse</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 8,5 % du PIB</li><li>Environ 40 lignes sur 125 surestimées</li><li>Environ 560 000 emplois en moins</li><li>Émissions +5 Mt</li></ul></div></div>
         <p class="texte">Un projet centré sur la souveraineté, le pouvoir d'achat et l'immigration. Il baisse la TVA de 20 % à 5,5 % sur les carburants, le gaz, le fioul et l'électricité, et la supprime sur une centaine de produits de première nécessité. Il exonère d'impôt sur le revenu les moins de 30 ans et supprime la CFE et la C3S. Il abroge la réforme des retraites de 2023 : 62 ans et 42 annuités, avec un départ à 60 ans pour ceux qui ont commencé avant 20 ans. Il veut réserver une partie des prestations aux Français par la « priorité nationale », remplacer l'AME par une aide d'urgence et réduire l'immigration par référendum. Il prévoit aussi des recrutements de policiers et de gendarmes, 85 000 places de prison, la relance du nucléaire avec un moratoire sur l'éolien, une recherche publique relevée et une réorganisation de l'État et des collectivités. Une règle d'or serait soumise à référendum. Le document du contre-budget (6 octobre 2026) n'est pas publié : le chiffrage repose sur des comptes rendus et des sources de seconde main, il est partiel. Les 140 Md€ d'économies annoncés ne sont pas repris : chaque mesure nommée est estimée.</p>
         <div class="pc">
           <div class="pour">
@@ -524,6 +541,7 @@
       </div>
 
       <div class="resume-prog" data-prog="Roussel (Parti communiste français)" hidden>
+        <div class="mots"><div class="forts"><h3>Points forts</h3><ul><li>SMIC et pensions en hausse</li><li>Services publics renforcés</li><li>Chômage 5,4 %</li><li>Hauts patrimoines taxés</li></ul></div><div class="faibles"><h3>Points faibles</h3><ul><li>Déficit 15,0 % du PIB</li><li>PIB −2,0 %</li><li>Retraite à 60 ans : 50 Md€</li><li>32 heures : hypothèse incertaine</li></ul></div></div>
         <p class="texte">Un projet centré sur le travail et les salaires, les services publics et une énergie décarbonée publique. Il prévoit un SMIC à 1 700 € net, une hausse des autres salaires et du point d'indice, la retraite à 60 ans à taux plein et des pensions qui suivent les salaires. Il instaure la semaine de 32 heures sans perte de salaire et une « sécurité d'emploi ou de formation » à la place du RSA. Pour les services publics, il prévoit 90 000 enseignants, des recrutements massifs à l'hôpital, 30 000 policiers de proximité, les soins remboursés à 100 % et 200 000 logements sociaux par an. Côté énergie et transports : nucléaire public relancé (jusqu'à 20 EPR2), rail renforcé de 15 Md€ par an, transports en commun gratuits, carburant bloqué à 1,50 €. Il veut aussi nationaliser les grandes banques, AXA, Engie et les autoroutes, et créer un fonds public de 500 Md€. Côté recettes : ISF rétabli, impôt minimal de 2 % sur les plus grandes fortunes, cotisations sur les revenus financiers. Il n'y a pas de programme 2027 publié : le chiffrage repose sur les discours de 2025 et 2026. Les recettes annoncées ne sont pas reprises, et les mesures communes avec La France insoumise sont chiffrées comme les siennes.</p>
         <div class="pc">
           <div class="pour">
@@ -546,7 +564,7 @@
           </div>
         </div>
       </div>
-      <button type="button" class="chip plus" id="resume-plus" aria-expanded="false">Voir les points forts et les points faibles</button>
+      <button type="button" class="chip plus" id="resume-plus" aria-expanded="false">Lire le détail</button>
     </section>
 
     <section class="card" id="ecarts">
