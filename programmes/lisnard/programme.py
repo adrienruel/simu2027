@@ -65,6 +65,10 @@ class Lisnard(ProgrammeSimple):
         out += [Mesure("LIS-RET-01 — pensions au-delà de 2 000 € non revalorisées pendant le quinquennat", "retraites", ser_d),
                 Mesure("LIS-RET-01 — prélèvements sur les pensions en moins (désindexation)", "recettes",
                        {t: taux_prel * v for t, v in ser_d.items()})]
+        # 03/12/2026 : l'économie de la désindexation alimente le fonds de capitalisation public (amorçage) ; elle est
+        # investie dans le capital des entreprises comme les versements des autres fonds (moteur/capital.fonds_investi)
+        out.append(Mesure("LIS-RET-01 — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
+                          physique={"fonds_investi_md": {t: -v for t, v in ser_d.items() if t in ANNEES}}))
         e = sq.effectifs(p, s)
         h = -self.effet_ac(s)
         canaux["Allocations chômage dégressives : emplois en plus"] = {

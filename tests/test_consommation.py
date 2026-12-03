@@ -99,3 +99,18 @@ def test_tva_calee_sur_la_micro():
     part = sq.tva(p, "median")[2032]["total"] / sq.recettes(p, "median")[2032]
     assert ligne.valeurs[2032] == pytest.approx((k - 1.0) * part * macro)
     assert consommation.tva_calee_micro(p, "median", "inconnu", ms, lambda t: part) == []
+
+
+def test_fonds_investi_dans_le_capital():
+    """03/12/2026 : les versements d'un fonds de capitalisation s'investissent dans le capital (hors éviction de
+    l'épargne volontaire) et produisent du PIB ; sans versement, rien."""
+    from moteur import capital
+    from moteur.parametres import Parametres
+    from moteur.noyau import ANNEES
+    p = Parametres()
+    r = capital.fonds_investi(p, "median", {t: 10.0 for t in ANNEES}, ANNEES)
+    ev = p.val("consommation.eviction_epargne_volontaire", "median")
+    assert r["flux"][2030] == pytest.approx(10.0 * (1 - ev))
+    assert r["capital"][2050] > r["capital"][2030] > 0
+    assert r["pib"][2050] == pytest.approx(r["capital"][2050] * capital.valeur_euro(p, "median"))
+    assert all(v == 0 for v in capital.fonds_investi(p, "median", {}, ANNEES)["pib"].values())

@@ -547,6 +547,20 @@ def effets(p: Parametres, s: str, mesures: list[Mesure], annees_avant=(2027, 202
             for t in ANNEES:
                 out["actifs"][t] += part_inactifs * serie[t]
         out["detail"][f"{i}:{inc}" if inc else i] = {"points_pib": pts, "effet_pib_pct": effet}
+    # fonds de capitalisation (03/12/2026) : versements déclarés par les mesures (physique « fonds_investi_md »)
+    # investis dans le capital des entreprises ; PIB en plus au rendement du capital, avec son dividende de productivité
+    flux_fonds = {t: 0.0 for t in annees}
+    for m in mesures:
+        for t, v in (m.physique.get("fonds_investi_md") or {}).items():
+            if t in flux_fonds:
+                flux_fonds[t] += v
+    if any(flux_fonds.values()):
+        from . import capital
+        r_f = capital.fonds_investi(p, s, flux_fonds, annees)
+        for t in annees:
+            out["dpib"][t] += r_f["pib"][t]
+            dpib_productivite[t] += r_f["pib"][t]
+        out["detail"]["fonds_investi"] = {"flux_md": r_f["flux"], "capital_md": r_f["capital"], "pib_md": r_f["pib"]}
     part_rec = {t: rec[max(t, 2029)] / y[max(t, 2029)] for t in annees}
     div = sq.dividende_programme(p, s, {t: dpib_productivite[t] for t in ANNEES})  # profil du programme (A1)
     valeurs = {t: (out["dpib"][t] - dpib_productivite[t]) * part_rec[t] + dpib_productivite[t] * div[max(t, 2029)]

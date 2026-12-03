@@ -370,6 +370,10 @@ def capitalisation_obligatoire(p: Parametres, s: str, c: dict, ident: str) -> tu
     pct = f"{100 * c['taux']:g}".replace(".", ",")
     out = [Mesure(f"{ident} — part de capitalisation : cotisation des employeurs publics ({pct} % du brut des entrants)",
                   "etat_missions", {2027: 0.0, 2028: 0.0, **{t: pe * pp * total[t] for t in ANNEES}}, fonds="versement"),
+           # versements au fonds (parts salariale, employeur et publique) : investis dans le capital des entreprises, PIB en
+           # plus (03/12/2026, moteur/capital.fonds_investi, décision d'Adrien : le fonds est dans la macro)
+           Mesure(f"{ident} — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
+                  physique={"fonds_investi_md": {t: total[t] for t in ANNEES}}),
            # charge déductible des employeurs privés : IS en moins (règle commune, entreprises.retour_is_charges)
            Mesure(f"{ident} — impôt sur les sociétés : charges déductibles des entreprises", "recettes",
                   {t: -r_is * pe * (1 - pp) * total[t] for t in ANNEES})]

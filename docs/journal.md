@@ -1545,3 +1545,21 @@ docs/consommation.md). Tests : tests/test_consommation.py.
 - Écriture des CSV réunis de la micro : union des champs (une colonne ajoutée faisait échouer la réunion).
 - Branche `consommation-v2` : améliorations de la micro (poids par décile, flux des entreprises sur les ménages de la micro, facteur par
   année et scénario) codées et testées sans OpenFisca, à valider sur la micro (docs/consommation.md).
+
+## 03/12/2026 (soir) — Fonds de capitalisation dans la macro de tous les programmes qui estiment des versements
+
+- **Décision d'Adrien :** les programmes qui proposent une capitalisation et dont les versements au fonds sont estimés
+  portent le fonds dans la macro : Philippe (PHI-RET-05, versement de l'État), Retailleau, Le Pen et Zemmour (lecture
+  commune du 16/11, `capitalisation_obligatoire`), Lisnard (économie de la désindexation versée au fonds public).
+  Exclus : Attal (capitalisation non chiffrée), Bertrand (hors comparateur, mais traité par la même règle).
+- **Règle commune** (`moteur/capital.fonds_investi`, branchée dans `offre.effets` par la clé physique `fonds_investi_md`) :
+  versements × (1 − éviction de l'épargne volontaire, `consommation.eviction_epargne_volontaire`) investis dans le capital
+  des entreprises, usure `macro.usure_capital`, PIB en plus = capital × (rendement net + usure), avec le dividende de
+  productivité des autres effets de capital. Aucun effet sur le solde ou la dette par le fonds lui-même : il reste hors
+  administrations publiques (sauf Lisnard, fonds public) ; seul le PIB en plus rapporte des recettes.
+- **Ordres de grandeur (médian, PIB en plus) :** Philippe 3,6 Md€ en 2037 et 7,2 en 2050 ; Retailleau, Le Pen et Zemmour
+  1,0 et 4,1 ; Lisnard 12,7 et 13,4 (la désindexation rapporte 14 Md€ par an, tous investis).
+- **Micro :** rien à changer pour le revenu disponible (la part salariale y est déjà). Les droits accumulés par les
+  ménages (patrimoine par décile) restent à coder.
+- Retailleau, optimiste 2073 : déficit 2,592 → 2,291 (4,566 → 4,198 sans le point fixe). À régénérer : sorties de Philippe,
+  Retailleau, Le Pen, Zemmour, Lisnard, Monte Carlo, comparateur.

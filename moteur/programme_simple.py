@@ -534,6 +534,10 @@ class ProgrammeSimple:
                                 instrument=x.get("instrument", ""), incidence=x.get("incidence", ""),
                                 enfants=x.get("enfants"), fonds=x.get("fonds", ""),
                                 cout_place=x.get("cout_place", 0.0)))
+            if x.get("fonds") == "versement":
+                # fonds de capitalisation alimenté par l'État (Philippe) : versements investis dans le capital (03/12/2026)
+                liste.append(Mesure(f"{x['id']} — investissements du fonds de capitalisation (capital en plus)", "recettes",
+                                    {}, "physique", note=court, physique={"fonds_investi_md": dict(serie)}))
             from moteur import bibliotheque as _bib
             liste.extend(_bib.prelevements_pensions(p, s, x, serie, court))
             if x.get("deductible_is"):
