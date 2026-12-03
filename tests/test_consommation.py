@@ -138,3 +138,20 @@ def test_mesures_de_prix_annotees():
                               ("retailleau", "RET-ENE-02b", "TVA en retour")):
         ms = noyau.charger(nom).mesures(p)["median"]
         assert any(m.nom.startswith(ident) and motif in m.nom for m in ms), (nom, ident)
+
+
+def test_fonds_public_de_lisnard_ne_baisse_pas_la_dette():
+    """03/12/2026 : l'économie de la désindexation est achetée en actifs par le fonds public : la dette brute ne baisse pas
+    (participations négatives égales aux versements et au revenu réinvesti), le fonds touche un revenu, et la macro n'en
+    investit que la part qui devient de l'épargne nationale (poids de demande des retraites)."""
+    p = Parametres()
+    ms = noyau.charger("lisnard").mesures(p)["median"]
+    achat = next(m for m in ms if "achat d'actifs" in m.nom)
+    revenu = next(m for m in ms if "revenu des actifs" in m.nom)
+    inv = next(m for m in ms if "investissements du fonds" in m.nom)
+    eco = next(m for m in ms if m.nom.startswith("LIS-RET-01 — pensions au-delà"))
+    for t in (2030, 2037, 2050):
+        verse = -eco.valeurs[t]
+        assert achat.poste == "participations" and achat.valeurs[t] == pytest.approx(-(verse + revenu.valeurs[t]))
+        assert revenu.valeurs[t] > 0
+        assert inv.physique["fonds_investi_net_md"][t] == pytest.approx(p.val("demande.poids")["retraites"] * verse)

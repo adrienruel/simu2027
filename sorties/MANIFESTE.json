@@ -804,10 +804,10 @@
   "micro_droits_fonds.csv": {
    "sha256": "6ec91eee420cb8985b084a5c426a708a210dbdfd6e9504e7d221879941ae805c",
    "script": "outils.export_droits_fonds",
-   "date": "2026-12-03T17:06:11Z",
-   "commit": "fe9c2c6",
+   "date": "2026-12-03T17:24:08Z",
+   "commit": "3a6c864",
    "code_non_commite": true,
-   "parametres": "778f9e5fed306772"
+   "parametres": "1055cc08de1e5855"
   },
   "micro_entreprises.csv": {
    "sha256": "950b8a572caa3749697dbe2973ef207134e520d2d696aab52719bca6d66bf66c",

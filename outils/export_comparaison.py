@@ -229,7 +229,7 @@ def main() -> None:
             for s_, liste in tout.items():
                 for i, m in enumerate(liste):
                     for k, serie in (m.physique or {}).items():
-                        if k.startswith("facture_md:") or k == "fonds_investi_md":  # Md€ (prix de l'électricité, fonds), pas des tonnes
+                        if k.startswith("facture_md:") or k in ("fonds_investi_md", "fonds_investi_net_md"):  # Md€ (prix de l'électricité, fonds), pas des tonnes
                             continue
                         for t in ANNEES_MESURES:
                             ecologie_mesures.append({"cle": f"{lib}|{SCENARIOS[s_]}|{t}|{i}|{k}", "programme": lib, "scenario": SCENARIOS[s_],

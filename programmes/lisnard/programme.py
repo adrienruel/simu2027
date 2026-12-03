@@ -65,10 +65,23 @@ class Lisnard(ProgrammeSimple):
         out += [Mesure("LIS-RET-01 — pensions au-delà de 2 000 € non revalorisées pendant le quinquennat", "retraites", ser_d),
                 Mesure("LIS-RET-01 — prélèvements sur les pensions en moins (désindexation)", "recettes",
                        {t: taux_prel * v for t, v in ser_d.items()})]
-        # 03/12/2026 : l'économie de la désindexation alimente le fonds de capitalisation public (amorçage) ; elle est
-        # investie dans le capital des entreprises comme les versements des autres fonds (moteur/capital.fonds_investi)
-        out.append(Mesure("LIS-RET-01 — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
-                          physique={"fonds_investi_md": {t: -v for t, v in ser_d.items() if t in ANNEES}}))
+        # 03/12/2026 (décision d'Adrien : modéliser les fonds) : l'économie de la désindexation alimente le fonds de
+        # capitalisation public (amorçage). Le fonds achète des actifs : la dette brute ne baisse pas (poste « participations »,
+        # flux hors solde, négatif), mais il touche le rendement financier de ses actifs (recette publique, réinvestie). Dans la
+        # macro, seule la part qui devient de l'épargne nationale est investie dans le capital des entreprises : les retraités
+        # paient le reste en épargnant moins (poids de demande des retraites, demande.poids.retraites).
+        r_f = sq._v(p, "fonds_capitalisation.rendement_financier", s)
+        k_ep = p.val("demande.poids")["retraites"]
+        verse = {t: max(0.0, -ser_d.get(t, 0.0)) for t in ANNEES}
+        stock, revenu = 0.0, {}
+        for t in ANNEES:
+            revenu[t] = r_f * stock
+            stock = stock * (1 + r_f) + verse[t]
+        out += [Mesure("LIS-RET-01 — fonds public de capitalisation : achat d'actifs (la dette brute ne baisse pas)", "participations",
+                       {t: -(verse[t] + revenu[t]) for t in ANNEES}),
+                Mesure("LIS-RET-01 — fonds public de capitalisation : revenu des actifs", "recettes", dict(revenu)),
+                Mesure("LIS-RET-01 — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
+                       physique={"fonds_investi_net_md": {t: k_ep * verse[t] for t in ANNEES}})]
         e = sq.effectifs(p, s)
         h = -self.effet_ac(s)
         canaux["Allocations chômage dégressives : emplois en plus"] = {

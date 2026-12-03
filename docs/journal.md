@@ -1582,3 +1582,16 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   (RET-ENE-02b). Toutes les mesures de TVA et d'accise nommées passent maintenant par `moteur/consommation.py`. Zemmour, médian :
   +1,7 Md€ de fiscalité sur les volumes en 2030 (3,0 en 2037) contre −11,7 Md€ d'accise ; Tondelier : TVA en retour −0,02 Md€,
   IS −0,6 Md€ (marges qui absorbent 70 % de la hausse). Retailleau, optimiste 2073 : 0,178 (avant 0,176).
+
+- **Relecture indépendante (Opus) des commits du jour, et suites (03/12/2026, soir) :**
+  - **B1, décision d'Adrien : « modéliser les fonds ».** Lisnard : l'économie de la désindexation n'est plus comptée deux fois.
+    Le fonds public achète des actifs (poste « participations » négatif : la dette brute ne baisse pas), touche le rendement
+    financier de ses actifs (`fonds_capitalisation.rendement_financier`, médian 3,2 %, HYPOTHESE) en recette publique, et la
+    macro n'investit dans le capital que la part qui devient de l'épargne nationale (poids de demande des retraites, 0,6 ; clé
+    physique `fonds_investi_net_md`, sans éviction). PIB du fonds en plus : 9,1 Md€ en 2037, 9,8 en 2050 (avant : 12,8 et 13,9).
+    Déficit médian de Lisnard : 7,37 → 7,57 % du PIB en 2037.
+  - **B2 :** l'export du comparateur ne range plus les versements du fonds parmi les émissions.
+  - **Restent à traiter (relecture) :** C1 (fonds de Philippe financé par le déficit : capital créé sans épargne), C2 (consommation
+    en moins des cotisations obligatoires), C3 (même règle de rendement pour la macro et les droits par décile), C4 (élasticité du
+    prix bloqué lue dans le mauvais scénario), C5 (part fiscale de Zemmour 0,379), C6 (poids de demande des lignes de prix),
+    C7 (base hors taxe de la hausse de TVA). Test du point fixe à remplacer par un cas où les deux voies diffèrent.

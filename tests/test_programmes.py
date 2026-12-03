@@ -96,5 +96,11 @@ def test_cumul_participations_plafonne():
     for nom in noyau.programmes_disponibles()[1:]:
         prog, p = noyau.charger(nom), Parametres(programme=nom)
         for s, mesures in prog.mesures(p).items():
-            tot = sum(sum(m.valeurs.values()) for m in mesures if m.poste == "participations")
-            assert abs(tot) < 0.15 * pib, f"{nom} ({s}) : participations cumulées {tot:.0f} Md€"
+            # les achats d'actifs d'un fonds de capitalisation public (Lisnard, 03/12/2026) s'accumulent sur toute la période,
+            # avec le réinvestissement de leur rendement : plafonnés à part, en part du PIB de la dernière année
+            hors_fonds = sum(sum(m.valeurs.values()) for m in mesures
+                             if m.poste == "participations" and "fonds public de capitalisation" not in m.nom)
+            assert abs(hors_fonds) < 0.15 * pib, f"{nom} ({s}) : participations cumulées {hors_fonds:.0f} Md€"
+            fonds = sum(sum(m.valeurs.values()) for m in mesures
+                        if m.poste == "participations" and "fonds public de capitalisation" in m.nom)
+            assert abs(fonds) < 0.30 * sq.pib(Parametres(), s)[2073], f"{nom} ({s}) : fonds public {fonds:.0f} Md€"

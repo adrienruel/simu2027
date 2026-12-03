@@ -1520,3 +1520,12 @@ assurance_chomage:
     source: "Banque de France, Bulletin n° 264/1 (2026), p. 12 : environ deux tiers des effets de 2023 supposés durables"
     note: "Médian : effet estimé par la Banque de France ; prudent : ses deux tiers durables ; crise : un tiers. Une hausse du chômage prend le scénario miroir (règle du multiplicateur d'une relance) : entière en crise et au prudent."
 
+# --- Fonds de capitalisation (03/12/2026) ------------------------------------------------------------------------
+fonds_capitalisation:
+  rendement_financier:
+    valeur: {crise: 0.022, prudent: 0.028, median: 0.032, optimiste: 0.036}
+    unite: taux
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : rendement net réel des actifs du fonds (réseaux, énergie, industrie) ≈ 3,2 à 3,6 % après rendements décroissants (macro.pib_par_euro_capital, note historique : mélange du fonds ≈ 3,6 %, ≈ 3,2 % après rendements décroissants ; actifs régulés ≈ 3,2 %, CRE, TURPE 7)"
+    note: "Rendement financier réel que touche un fonds de capitalisation sur ses actifs : droits des épargnants (micro) et revenu d'un fonds public (Lisnard). Sans les effets d'entraînement de macro.pib_par_euro_capital (4,2 % au médian), qui ne reviennent pas à l'épargnant."

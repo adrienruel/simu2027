@@ -550,13 +550,15 @@ def effets(p: Parametres, s: str, mesures: list[Mesure], annees_avant=(2027, 202
     # fonds de capitalisation (03/12/2026) : versements déclarés par les mesures (physique « fonds_investi_md »)
     # investis dans le capital des entreprises ; PIB en plus au rendement du capital, avec son dividende de productivité
     flux_fonds = {t: 0.0 for t in annees}
+    flux_net = {t: 0.0 for t in annees}  # déjà net d'éviction (fonds public financé par une économie de dépense)
     for m in mesures:
-        for t, v in (m.physique.get("fonds_investi_md") or {}).items():
-            if t in flux_fonds:
-                flux_fonds[t] += v
-    if any(flux_fonds.values()):
+        for cle, cible in (("fonds_investi_md", flux_fonds), ("fonds_investi_net_md", flux_net)):
+            for t, v in (m.physique.get(cle) or {}).items():
+                if t in cible:
+                    cible[t] += v
+    if any(flux_fonds.values()) or any(flux_net.values()):
         from . import capital
-        r_f = capital.fonds_investi(p, s, flux_fonds, annees)
+        r_f = capital.fonds_investi(p, s, flux_fonds, annees, flux_net)
         for t in annees:
             out["dpib"][t] += r_f["pib"][t]
             dpib_productivite[t] += r_f["pib"][t]
