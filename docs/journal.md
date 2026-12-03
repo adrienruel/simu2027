@@ -1520,3 +1520,9 @@ Roadmap : `claude/Roadmap_simulation_globale_2026-11-20.md` (projet). Point de d
 - 13 mesures Mélenchon portent `annonce` : 4 en rouge (ISF, successions, impôt universel, IS progressif), 5 en orange (Zucman, TTF, CVAE, niches, heures supplémentaires), 4 sans alerte. Détail : `docs/lfi_contre_budget.md`.
 - `annonce` devient un champ documentaire de la traçabilité (aucun calcul ne le lit ; empreinte vérifiée identique). Manifeste ré-estampillé, `export_comparaison` relancé. Seuil arrondi à 9 décimales : une alerte orange de plus chez Le Pen (RN-CB-032, rapport exactement 1,5).
 - Test ajouté : `test_contre_budget_lfi_2026_transcrit_et_tags`.
+
+## 03/12/2026 — Comparateur : mesures par onglet, alertes plus lisibles, refonte légère
+- **Mesures dans les onglets** (Économie, Emploi, Population, Ménages types, Écologie) : chaque mesure de `comparaison_mesures.csv` est rangée dans un seul onglet, d'après son code (EMP, SAL, IMM, MIG, PRE, INV…) puis les mots de son libellé, sinon Économie. La Vue d'ensemble garde la liste complète (recherche, filtre ⚠).
+- **Alertes** : orange `⚠`, rouge `⚠⚠` (couleurs plus tranchées). Résumé de Mélenchon : phrase sur les 13 montants annoncés (contre-budget LFI 2026) et les 9 lignes ⚠.
+- **Refonte** : pastilles de programme aux couleurs des partis, onglets en pastilles, notes et résumé repliés (un clic pour lire la suite), tuiles plus grandes.
+- Site statique `comparateur-2027.zip` régénéré avec les CSV du `main`.

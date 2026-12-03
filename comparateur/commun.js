@@ -3,10 +3,10 @@ window.cpFmt = (x, d = 1) => (x == null || isNaN(x)) ? '—' : new Intl.NumberFo
 window.cpSigne = (x, d = 1) => (x == null || isNaN(x)) ? '—' : (x > 0 ? '+' : '') + cpFmt(x, d);
 window.CP_SQ = 'Statu quo';
 window.CP_FIN = 2060;
-window.CP_VUES = ['ensemble', 'comparer', 'economie', 'emploi', 'population', 'menages', 'ecologie', 'fiabilite'];
+window.CP_VUES = ['presentation', 'ensemble', 'comparer', 'economie', 'emploi', 'population', 'menages', 'ecologie', 'fiabilite'];
 window.cpParams = () => {
   const p = dash.params();
-  return { scenario: p.scenario || 'Prudent', annee: Number(p.annee || 2037), programme: p.programme || null, groupe: p.groupe || null, vue: CP_VUES.includes(p.vue) ? p.vue : 'ensemble' };
+  return { scenario: p.scenario || 'Médian', annee: Number(p.annee || 2037), programme: p.programme || null, groupe: p.groupe || null, vue: CP_VUES.includes(p.vue) ? p.vue : 'presentation' };
 };
 window.cpProgrammes = () => {
   const d = dash.data('traj');
@@ -16,10 +16,20 @@ window.cpProgrammes = () => {
 window.cpProgDetail = () => {
   const progs = cpProgrammes().filter((x) => x !== CP_SQ);
   const p = cpParams().programme;
-  return progs.includes(p) ? p : (progs[0] || null);
+  // sans choix du visiteur : un programme tiré au hasard à chaque ouverture (l'ordre alphabétique n'avantage personne)
+  return progs.includes(p) ? p : (progs[Math.floor(CP_ALEA * progs.length)] || null);
+};
+window.CP_ALEA = Math.random();
+window.CP_ALEA_B = Math.random();
+// couleurs inspirées de l'identité de chaque parti (verts, rouges, bleus, jaune), pour reconnaître d'un coup d'œil
+window.CP_COULEURS = {
+  Tondelier: '#12A150', Mélenchon: '#E2572B', Roussel: '#D9001B', Arthaud: '#8E1B2C', Glucksmann: '#E8508C',
+  Attal: '#F2B600', Philippe: '#17A2C4', Retailleau: '#5FA2E8', Lisnard: '#A9CBEF', 'Le Pen': '#1C4FC4', Zemmour: '#34408F',
 };
 window.cpCouleur = (prog) => {
   if (prog === CP_SQ) return 'var(--cds-chart-muted)';
+  const nom = Object.keys(CP_COULEURS).find((k) => (prog || '').startsWith(k));
+  if (nom) return CP_COULEURS[nom];
   const i = cpProgrammes().filter((x) => x !== CP_SQ).indexOf(prog);
   return dash.colors[Math.max(0, i) % dash.colors.length];
 };
@@ -237,8 +247,10 @@ const cpOuvrir = (vue) => { dash.setParams({ vue }); dash.setLink(vue); };
 for (const b of document.querySelectorAll('.cp [data-vue]')) b.addEventListener('click', () => cpOuvrir(b.dataset.vue));
 for (const a of document.querySelectorAll('.cp a[data-aller]')) a.addEventListener('click', (ev) => { ev.preventDefault(); cpOuvrir(a.dataset.aller); });
 {
+  // à chaque ouverture : page d'accueil (ou l'onglet du lien), scénario médian, programmes tirés au hasard ;
+  // les choix d'une visite précédente ne sont pas repris
   const h = (location.hash || '').replace('#', '');
-  if (CP_VUES.includes(h)) dash.setParams({ vue: h });
+  dash.setParams({ vue: CP_VUES.includes(h) ? h : 'presentation', scenario: null, programme: null, programme_b: null, groupe: null });
 }
 window.cpImpression = false;
 dash.onData(() => {
@@ -247,6 +259,11 @@ dash.onData(() => {
   for (const s of document.querySelectorAll('.cp .f-annee')) s.value = String(p.annee);
   for (const b of document.querySelectorAll('.cp [data-vue]')) b.setAttribute('aria-selected', String(b.dataset.vue === p.vue));
   for (const s of document.querySelectorAll('.cp section.vue')) s.hidden = !cpImpression && s.id !== p.vue;
+  // page d'accueil : sans en-tête, filtres ni encadré de lecture
+  const accueil = p.vue === 'presentation' && !cpImpression;
+  for (const id of ['entete', 'limites', 'filtres']) { const el = document.getElementById(id); if (el) el.hidden = accueil; }
+  if (window.cpVuePrecedente !== undefined && window.cpVuePrecedente !== p.vue) window.scrollTo(0, 0);
+  window.cpVuePrecedente = p.vue;
   const prog = cpProgDetail();
   for (const el of document.querySelectorAll('.cp .resume-prog')) el.hidden = el.dataset.prog !== prog;
 });
@@ -267,8 +284,15 @@ dash.draw('f_prog', (sel) => {
   sel.value = cpProgDetail() || '';
   sel.onchange = () => dash.setParams({ programme: sel.value || null, groupe: null });
 });
-dash.draw('l_def_prog', (el) => cpValeur(el, 'traj', cpProgDetail(), 'deficit', { suffixe: ' %' }));
-dash.draw('l_def_sq', (el) => cpValeur(el, 'traj', CP_SQ, 'deficit', { suffixe: ' %' }));
+dash.draw('l_def_prog', (el) => cpValeur(el, 'traj', cpProgDetail(), 'deficit_reaction_marches', { suffixe: ' %' }));
+dash.draw('l_def_sq', (el) => cpValeur(el, 'traj', CP_SQ, 'deficit_reaction_marches', { suffixe: ' %' }));
+// dette aux taux du statu quo (26/11/2026) : la dette que crée le solde primaire, sans réaction des marchés au programme
+dash.draw('l_dts_prog', (el) => {
+  const v = cpValeur(el, 'traj', cpProgDetail(), 'dette_pib_taux_sq', { d: 0, suffixe: ' %' });
+  const r = cpLigneTraj(CP_SQ);
+  cpClasse(el, v, r ? Number(r.dette_pib_taux_sq) : null, 'bas', 0.5);
+});
+dash.draw('l_dts_sq', (el) => cpValeur(el, 'traj', CP_SQ, 'dette_pib_taux_sq', { d: 0, suffixe: ' %' }));
 dash.draw('l_esp', (el) => {
   const v = cpValeur(el, 'traj', cpProgDetail(), 'ecart_solde_primaire_pib', { d: 2, signe: true });
   cpClasse(el, v, 0, 'haut');
