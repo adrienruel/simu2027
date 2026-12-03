@@ -1629,4 +1629,4 @@ docs/consommation.md). Tests : tests/test_consommation.py.
 - Après : productivité 0,4 / 0,7 / 1,0 / 1,2 %, fonds de capitalisation dans la macro et la micro, mesures de prix annotées et corrigées,
   TVA calée sur la micro recalculée. Monte Carlo de 600 tirages, micro des 11 programmes (Mélenchon et Tondelier en parties),
   vieillissement, exports, droits du fonds, fiabilité de la micro, entreprises, réconciliation, comparateur, site et archive.
-- Suite de tests : 399 passent.
+- Suite de tests : 397 passent.
