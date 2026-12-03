@@ -146,12 +146,16 @@ consommation_prix:
     unite: sans_unite
     statut: SOURCE
     source: "Benedek, De Mooij, Keen et Wingender (2015, FMI WP/15/214) : répercussion proche de 100 % pour les changements du taux normal"
+    url: "https://www.imf.org/en/Publications/WP/Issues/2016/12/31/Estimating-VAT-Pass-Through-43322"
+    page: "résumé et conclusions : répercussion finale d'environ 100 % pour le taux normal, d'environ 30 % pour les taux réduits"
     note: "Part du changement de TVA qui passe dans le prix payé par le ménage."
   repercussion_taux_reduit:
     valeur: {crise: 0.3, prudent: 0.3, median: 0.3, optimiste: 0.3}
     unite: sans_unite
     statut: SOURCE
     source: "Benedek et al. (2015) : environ 30 % pour les taux réduits. Benzarti, Carloni, Harju et Kosonen (NBER WP 23849) trouvent des prix qui réagissent environ deux fois plus aux hausses qu'aux baisses de TVA : les deux études divergent sur l'asymétrie, la valeur du FMI est gardée"
+    url: "https://www.imf.org/en/Publications/WP/Issues/2016/12/31/Estimating-VAT-Pass-Through-43322"
+    page: "résumé et conclusions : répercussion finale d'environ 100 % pour le taux normal, d'environ 30 % pour les taux réduits"
     note: "Appliquée aux baisses vers un taux réduit ou nul de produits particuliers (liste de produits)."
   repartition_secteurs:
     valeur: {energie: {industrie: 0.5, commerce: 0.5}, produits: {commerce: 0.8, industrie: 0.2}}
