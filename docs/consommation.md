@@ -75,3 +75,16 @@ Premier rapprochement (médian ; micro : année 2026, statique ; macro : 2032, l
 
 Écarts de plus de 2 Md€ : Zemmour, Roussel, Glucksmann, Tondelier (le moteur compte une TVA positive, la micro une
 TVA négative ou faible). Les deux mesures ne couvrent pas le même périmètre (la macro mêle demande et offre). Bertrand non calculé.
+
+## Micro des entreprises, premier lot (03/12/2026)
+`python -m outils.entreprises_consommation [programme …]` → `sorties/micro_entreprises_consommation.csv` : pour chaque
+mesure `prix:`, variation en 2032 (médian) du chiffre d'affaires hors taxe, de l'excédent brut et de l'IS par secteur
+(Ésane) et par taille (MIC, PME, GE/ETI) de la population d'entreprises. Le chiffre d'affaires est réparti selon
+`consommation_prix.repartition_secteurs` (HYPOTHESE) puis au prorata du chiffre d'affaires ; l'EBE suit le taux d'EBE de
+la cellule, plus les marges gardées quand la baisse de TVA n'est pas répercutée ; l'IS suit le taux marginal.
+
+Exemples (Md€, 2032, médian) : RN-FIS-01 : +5,6 de chiffre d'affaires, dont 2,8 dans la grande industrie et les ETI de
+l'énergie, +0,5 d'EBE, +0,07 d'IS. RN-FIS-02 : +1,8 d'EBE (la part non répercutée), +0,37 d'IS, dont 0,27 dans les GE/ETI :
+le macro donnait +0,35 (même ordre). PCF-FIS-07 : pas de chiffre d'affaires calculé (prix bloqué).
+Limites : pas d'emploi (compté par le canal de demande), pas d'investissement (deuxième lot), énergie en partie importée
+(valeur ajoutée nationale surestimée), correspondance produits/secteurs approchée.

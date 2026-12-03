@@ -153,6 +153,12 @@ consommation_prix:
     statut: SOURCE
     source: "Benedek et al. (2015) : environ 30 % pour les taux réduits. Benzarti, Carloni, Harju et Kosonen (NBER WP 23849) trouvent des prix qui réagissent environ deux fois plus aux hausses qu'aux baisses de TVA : les deux études divergent sur l'asymétrie, la valeur du FMI est gardée"
     note: "Appliquée aux baisses vers un taux réduit ou nul de produits particuliers (liste de produits)."
+  repartition_secteurs:
+    valeur: {energie: {industrie: 0.5, commerce: 0.5}, produits: {commerce: 0.8, industrie: 0.2}}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Sans source vérifiée : électricité et gaz (production, négoce) rangés dans l'industrie d'Ésane, carburants dans le commerce (distribution) ; produits de première nécessité : commerce de détail pour l'essentiel, industrie agroalimentaire pour le reste"
+    note: "Secteurs d'Ésane de la population d'entreprises (outils/entreprises_consommation.py). Le chiffre d'affaires en plus est réparti entre ces secteurs puis entre tailles au prorata du chiffre d'affaires. Une partie de l'énergie vendue est importée : la valeur ajoutée nationale gagnée est donc surestimée (limite)."
   delai_annees:
     valeur: 5
     unite: annees

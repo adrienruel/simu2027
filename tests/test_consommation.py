@@ -46,3 +46,19 @@ def test_sans_changement_de_taux_rien():
     p = Parametres(programme="le_pen")
     x = {"id": "T", "debut": 2028, "prix": {"famille": "energie", "tva_avant": 0.2, "tva_apres": 0.2}}
     assert consommation.suites(p, "median", x, {2030: 1.0}, "t") == []
+
+
+def test_micro_entreprises_somme_au_chiffre_d_affaires_du_module():
+    """Le chiffre d'affaires réparti entre secteurs et tailles retombe sur celui de moteur/consommation.py ; la baisse
+    de TVA gardée dans les marges se retrouve dans l'excédent brut."""
+    from outils import entreprises_consommation as ec
+    from outils import entreprises_mesures as em
+    base = em.Base()
+    lignes = [l for l in ec.effets("le_pen", base) if l["mesure"] == "RN-FIS-01"]
+    p = Parametres(programme="le_pen")
+    x, serie = next((x, s) for x, s in ec.mesures_prix("le_pen", p, "median") if x["id"] == "RN-FIS-01")
+    attendu = consommation.chiffre_affaires(p, "median", x, serie)[ec.ANNEE]
+    assert sum(l["ca_md"] for l in lignes) == pytest.approx(attendu, abs=0.01)
+    lignes2 = [l for l in ec.effets("le_pen", base) if l["mesure"] == "RN-FIS-02"]
+    x2, serie2 = next((x, s) for x, s in ec.mesures_prix("le_pen", p, "median") if x["id"] == "RN-FIS-02")
+    assert sum(l["ebe_md"] for l in lignes2) == pytest.approx(-serie2[ec.ANNEE] * 0.7, rel=0.05)  # (1 − 0,3) × coût statique
