@@ -146,3 +146,18 @@ Limites : le facteur est calé à 2032 au médian et appliqué à tous les scén
 de forts désaccords (Tondelier : la micro voit une TVA négative, la macro positive ; Zemmour et Le Pen : micro 2 à 2,5 fois
 plus haute) ; la micro superpose des déciles de revenu et de niveau de vie.
 Sorties à régénérer (comparateur, Monte Carlo, micro, manifeste) : plusieurs heures, pas encore lancé.
+
+## Améliorations de la micro (branche `consommation-v2`, 03/12/2026)
+Faites pendant la première régénération complète, sans OpenFisca (mémoire occupée) : codées et testées sur des données
+synthétiques (`tests/test_flux_menages.py`, `tests/test_consommation.py`), à valider sur OpenFisca après la régénération.
+
+| # | Point | État |
+|---|---|---|
+| 1 | Poids par décile (personnes, unités de consommation) | Fait : colonnes `personnes_millions` et `uc_millions` dans les déciles de la micro ; `Base.deciles_tva` les utilise |
+| 2 | Déciles incohérents (revenu / niveau de vie) | Fait en code : `outils/flux_menages.py` et `Base.flux_entreprises` répartissent salaires, dividendes et consommation sur les ménages de la micro puis les classent par niveau de vie ; à lancer |
+| 3 | Consommation par décile et par poste (BDF 2017) | À faire : la courbe de consommation reste un coefficient et un exposant ; les clés BDF servent déjà à répartir le gain des mesures de prix |
+| 4 | Épargne et prix dans la micro | À préciser : la fonction de consommation contient déjà une épargne implicite (exposant 0,79 : 50 à 80 % du gain consommé selon le décile) ; il manque le volume des mesures de prix dans la micro |
+| 5 | Population d'entreprises sur données individuelles | À faire (données non disponibles) |
+| 6 | Emploi et salaires dans la micro des entreprises | À faire |
+| 7 | TVA induite année par année | Fait côté moteur : `micro_tva_annees.csv` (programme, scénario, année, facteur), prioritaire sur le facteur constant ; à produire avec la micro vieillie |
+| 8 | Facteur de calage borné, constant | Fait côté moteur (voir 7) ; le fichier annuel n'est pas encore produit |
