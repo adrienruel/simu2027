@@ -50,3 +50,28 @@ RN-FIS-01 (TVA énergie à 5,5 %), RN-FIS-02 (TVA à 0 % sur les produits de bas
   heures. Tant que ce n'est pas fait, `tests/test_sorties.py` échoue sur la branche.
 - La répercussion de 30 % rend l'impulsion de demande (qui compte tout le gain) un peu forte pour les taux zéro.
 - La micro (OpenFisca) garde des volumes fixes : à aligner.
+
+## Micro : TVA induite par le revenu disponible (03/12/2026)
+`Base.tva_induite` (`outils/openfisca_mesures.py`) applique la fonction de consommation du moteur au niveau de vie de
+chaque ménage (puis × unités de consommation) et prend la variation hors taxe au taux moyen de TVA. Colonne
+`tva_induite_ensemble_md` dans `sorties/micro/<programme>_deciles.csv` (à la prochaine régénération de la micro).
+
+Premier rapprochement (médian ; micro : année 2026, statique ; macro : 2032, lignes « effet macro » et « effet d'offre »
+× part de la TVA dans les recettes, 13,5 %) :
+
+| Programme | TVA induite micro (Md€) | TVA implicite macro (Md€) |
+|---|---|---|
+| Mélenchon | 7,9 | 10,2 |
+| Zemmour | 7,2 | 3,3 |
+| Arthaud | 6,8 | 4,7 |
+| Lisnard | 5,7 | 5,1 |
+| Roussel | 4,5 | 7,9 |
+| Attal | 2,4 | 1,6 |
+| Le Pen | 1,7 | 0,9 |
+| Glucksmann | 1,5 | 4,7 |
+| Philippe | 0,5 | 0,1 |
+| Retailleau | −0,3 | 0,3 |
+| Tondelier | −1,0 | 3,9 |
+
+Écarts de plus de 2 Md€ : Zemmour, Roussel, Glucksmann, Tondelier (le moteur compte une TVA positive, la micro une
+TVA négative ou faible). Les deux mesures ne couvrent pas le même périmètre (la macro mêle demande et offre). Bertrand non calculé.
