@@ -1,0 +1,52 @@
+# Consommation : volumes, TVA en retour et marges (roadmap 3.1)
+
+Ajouté le 03/12/2026 (branche `consommation`). Code : `moteur/consommation.py` ; paramètres : `consommation_prix.*`
+(`parametres/commun/economie.yaml`) ; tests : `tests/test_consommation.py`.
+
+## Ce que fait le module
+Une mesure marquée `prix:` change le prix payé par les ménages. Avant, le moteur ne chiffrait que le coût statique
+(volumes fixes). Trois effets s'ajoutent, avec la même règle pour tous les programmes :
+
+1. **Volume** : q = − élasticité × répercussion × (τ1 − τ0)/(1 + τ0). L'élasticité passe linéairement du court terme au
+   long terme en `delai_annees` (5 ans).
+2. **TVA en retour** : M × τ1/(τ1 − τ0) × q (M : montant statique, négatif pour une baisse ; nulle si le nouveau taux
+   est 0). Ligne « TVA en retour : volumes achetés qui changent ».
+3. **Marges des entreprises** : la part de la baisse non répercutée (1 − répercussion) reste aux entreprises, qui paient
+   l'IS dessus (taux effectif d'`entreprises.retour_is_charges`). Ligne « impôt sur les sociétés : baisse de TVA gardée
+   dans les marges ».
+4. **Prix bloqué** (annotation `baisse_relative`, `part_fiscale_apres`) : la baisse du prix payé donne un volume en plus ;
+   recette en plus = − M × élasticité × k (k : fiscalité par litre après le blocage rapportée au prix du statu quo).
+
+Une hausse de prix prend l'élasticité du scénario miroir (règle commune : on reste prudent). Le chiffre d'affaires du
+secteur (hors taxe) est donné par `consommation.chiffre_affaires`.
+
+Pas d'effet de revenu ni d'emploi dans le module : le pouvoir d'achat gagné est déjà dans l'impulsion de demande
+(instrument « consommation », `moteur/offre.py`).
+
+## Sources et statut
+- Élasticités de l'énergie : Labandeira, Labeaga et López-Otero (2017, *Energy Policy* 102, tableau 4) : −0,22 à court
+  terme, −0,60 à −0,65 à long terme (HYPOTHESE encadrée).
+- Répercussion : Benedek, De Mooij, Keen et Wingender (2015, FMI WP/15/214) : ≈ 100 % pour le taux normal, ≈ 30 % pour
+  les taux réduits. Benzarti, Carloni, Harju et Kosonen (NBER WP 23849) trouvent des prix qui réagissent environ deux fois
+  plus aux hausses qu'aux baisses : les deux études divergent sur l'asymétrie.
+- Produits de première nécessité : pas de source vérifiée (HYPOTHESE, 0 en crise).
+- Fiscalité par litre après le blocage (k = 0,37) : HYPOTHESE (≈ 0,65 € de taxes pour un prix de 1,75 €).
+
+## Mesures annotées
+RN-FIS-01 (TVA énergie à 5,5 %), RN-FIS-02 (TVA à 0 % sur les produits de base, τ0 moyen 7,9 % : 25 Md€ à 5,5 % et
+5 Md€ à 20 %), PCF-FIS-06 (idem), PCF-FIS-07 (carburant bloqué à 1,50 €, baisse de 14,3 % du prix payé).
+À faire : taxes spécifiques (accises, ZEM-FIS-01b), hausses de TVA (REC-40, RET-ENE-02b), puis le module entreprises.
+
+## Résultats (médian, Md€ par an)
+| Mesure | Coût statique 2029 | TVA en retour 2029 → 2040 | IS sur marges |
+|---|---|---|---|
+| RN-FIS-01 | −12,0 | +0,17 → +0,38 | 0 (répercussion 100 %) |
+| RN-FIS-02 | −2,5 | 0 | +0,35 |
+| PCF-FIS-06 | −2,0 | 0 | +0,28 |
+| PCF-FIS-07 | −8,0 | +0,8 → +1,85 | 0 |
+
+## Limites
+- Les sorties publiées (comparaison_*.csv, micro, incertitude) ne sont pas régénérées : le calcul complet prend plusieurs
+  heures. Tant que ce n'est pas fait, `tests/test_sorties.py` échoue sur la branche.
+- La répercussion de 30 % rend l'impulsion de demande (qui compte tout le gain) un peu forte pour les taux zéro.
+- La micro (OpenFisca) garde des volumes fixes : à aligner.

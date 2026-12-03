@@ -543,6 +543,10 @@ class ProgrammeSimple:
                 r_is = rc["taux_is_effectif"] * rc["part_marge"] * part
                 liste.append(Mesure(f"{x['id']} — impôt sur les sociétés : charges déductibles des entreprises", "recettes",
                                     {t: -r_is * v for t, v in serie.items()}, note=court))
+            if x.get("prix"):
+                # roadmap 3.1 (03/12/2026) : volumes achetés, TVA en retour et marges des entreprises, règle commune
+                from moteur import consommation as _conso
+                liste.extend(_conso.suites(p, s, x, serie, court))
             if x.get("taux_is"):
                 # roadmap 4.3 (22/11/2026) : taux de l'IS changé ; les bénéfices des groupes multinationaux se
                 # déplacent (semi-élasticité de la base au taux, Beer, de Mooij et Liu, 2018), règle commune.

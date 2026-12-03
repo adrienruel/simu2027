@@ -122,7 +122,7 @@ roussel_mesures:
     source: "Fête de l'Humanité (12/09/2026) : exonération des héritages sous 200 000 € ; taxation des plus gros, sans barème"
     note: "Même ordre que melenchon_mesures.successions : l'exonération coûte sûrement (la plupart des successions taxées ont moins de 200 000 € par héritier), la hausse en haut rapporte selon le barème."
   tva_produits:
-    valeur: {id: PCF-FIS-06, instrument: consommation, libelle: "TVA supprimée sur les produits de première nécessité", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
+    valeur: {id: PCF-FIS-06, instrument: consommation, libelle: "TVA supprimée sur les produits de première nécessité", prix: {famille: produits, tva_avant: 0.079, tva_apres: 0.0, repercussion: reduit}, poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
              montant: {crise: -3.0, prudent: -2.5, median: -2.0, optimiste: -1.5}}
     unite: md_eur
     annee_euros: 2026
@@ -130,7 +130,7 @@ roussel_mesures:
     source: "pcf.fr, « 10 propositions »"
     note: "Même estimation que le_pen_mesures.tva_produits (liste non publiée)."
   carburants:
-    valeur: {id: PCF-FIS-07, instrument: consommation, libelle: "Prix des carburants bloqué à 1,50 € le litre, maîtrise publique de TotalEnergies", poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
+    valeur: {id: PCF-FIS-07, instrument: consommation, libelle: "Prix des carburants bloqué à 1,50 € le litre, maîtrise publique de TotalEnergies", prix: {famille: energie, baisse_relative: -0.143, part_fiscale_apres: 0.37}, poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
              montant: {crise: -14.0, prudent: -12.0, median: -8.0, optimiste: -5.0}}
     unite: md_eur
     annee_euros: 2026
