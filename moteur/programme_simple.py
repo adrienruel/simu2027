@@ -746,6 +746,12 @@ class ProgrammeSimple:
         # roadmap 5.6 : prélèvements des ménages sur les revenus que l'incidence des entreprises leur apporte
         if p.val("entreprises.incidence_retour_budget"):
             liste.extend(retour_incidence(p, s, liste, c.details_offre, y, c.part_rec))
+        # 03/12/2026 : TVA de la consommation induite, niveau de la micro (moteur/consommation.py)
+        from moteur import consommation as _conso
+        if _conso.calage_tva_micro():
+            _tva, _rec = sq.tva(p, s), sq.recettes(p, s)
+            liste.extend(_conso.tva_calee_micro(p, s, self.nom, liste,
+                                                lambda t: _tva[max(t, 2029)]["total"] / _rec[max(t, 2029)]))
         # postes publics : leur production entre au PIB à leur coût quand le multiplicateur s'est éteint (A3)
         cout_postes = c.cout_postes
         d_npm = production_non_marchande(p, s, cout_postes, TOUTES) if c.actif else {t: cout_postes[t] for t in TOUTES}

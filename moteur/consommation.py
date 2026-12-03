@@ -85,3 +85,43 @@ def suites(p, s: str, x: dict, serie: dict, court: str) -> list:
         out.append(Mesure(f"{ident} — impôt sur les sociétés : baisse de TVA gardée dans les marges", "recettes",
                           {t: -v * (1.0 - rep) * rc["taux_is_effectif"] for t, v in serie.items()}, note=court))
     return out
+
+
+# --- TVA de la consommation induite par le revenu des ménages, calée sur la micro (03/12/2026) -------------------------
+_CALAGE: dict | None = None
+LIGNES_MACRO = ("Effet macro : multiplicateur", "Effet d'offre : impôts et transferts")
+
+
+def calage_tva_micro() -> dict[str, float]:
+    """{programme: facteur} lu dans parametres/donnees/micro_tva_2026.csv (outils/micro_tva.py) : TVA induite de la micro
+    (effet direct sur les ménages, OpenFisca, plus les flux venus des entreprises) rapportée à la TVA implicite de la
+    macro (part de la TVA dans les recettes × effets macro), médian 2032, bornée à [0,5 ; 2]."""
+    global _CALAGE
+    if _CALAGE is None:
+        import csv
+        from moteur.parametres import RACINE
+        _CALAGE = {}
+        f = RACINE / "parametres" / "donnees" / "micro_tva_2026.csv"
+        if f.exists():
+            with f.open(encoding="utf-8") as g:
+                _CALAGE = {l["programme"]: float(l["facteur"]) for l in csv.DictReader(g)}
+    return _CALAGE
+
+
+def tva_calee_micro(p, s: str, nom: str, liste: list, part_tva) -> list:
+    """Ligne « TVA de la consommation, calée sur la micro » : le niveau vient de la micro (consommation des ménages
+    selon leur revenu, par décile), la dynamique de la macro. Les lignes d'effet macro comptent déjà la TVA au taux moyen
+    de la part de la TVA dans les recettes ; on ajoute (facteur − 1) fois cette TVA implicite. Ni double compte avec la
+    macro (même base), ni effet sur le PIB (le multiplicateur et l'offre ne changent pas)."""
+    k = calage_tva_micro().get(nom)
+    if k is None or abs(k - 1.0) < 1e-9:
+        return []
+    base = {}
+    for m in liste:
+        if m.nature == "effet_macro" and m.poste == "recettes" and m.nom.startswith(LIGNES_MACRO):
+            for t, v in m.valeurs.items():
+                base[t] = base.get(t, 0.0) + v
+    if not base:
+        return []
+    return [Mesure(f"Effet macro : TVA de la consommation, calée sur la micro (facteur {k:.2f})", "recettes",
+                   {t: (k - 1.0) * part_tva(t) * v for t, v in base.items()}, nature="effet_macro")]

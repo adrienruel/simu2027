@@ -47,7 +47,7 @@ def bilan(nom: str, tva_directe: float | None = None) -> list[dict]:
         lignes.append({"programme": nom, "bloc": bloc, "poste": poste, "md": round(md, 2), "source": source, "note": note})
 
     # A. entreprises
-    m = ie.montant_entreprises(p, prog, s)[t]
+    m = ie.montant_entreprises(p, prog, s).get(t, 0.0)
     ajout("A", "Laissé aux entreprises (impôts en moins)", m, "macro", "mesures de l'instrument capital_entreprises, avec retour d'IS")
     micro = [l for l in _lire(RACINE / "sorties" / "micro_entreprises.csv") if l["programme"] == nom]
     if micro:

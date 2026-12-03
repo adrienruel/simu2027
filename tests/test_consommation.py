@@ -85,3 +85,17 @@ def test_reconciliation_incidence_identite():
     from outils import reconciliation as rec
     b = {l["poste"]: l["md"] for l in rec.bilan("lisnard")}
     assert b["Vers les ménages : total"] == pytest.approx(b["Laissé aux entreprises (impôts en moins)"], abs=0.02)
+
+
+def test_tva_calee_sur_la_micro():
+    """La ligne calée vaut (facteur − 1) × TVA implicite des effets macro ; sans entrée de calage, aucune ligne."""
+    p = Parametres(programme="lisnard")
+    k = consommation.calage_tva_micro()["lisnard"]
+    ms = noyau.charger("lisnard").mesures(p)["median"]
+    ligne = next(m for m in ms if m.nom.startswith("Effet macro : TVA de la consommation, calée"))
+    macro = sum(m.valeurs[2032] for m in ms if m.nature == "effet_macro" and m.poste == "recettes"
+                and m.nom.startswith(consommation.LIGNES_MACRO))
+    from moteur import statu_quo as sq
+    part = sq.tva(p, "median")[2032]["total"] / sq.recettes(p, "median")[2032]
+    assert ligne.valeurs[2032] == pytest.approx((k - 1.0) * part * macro)
+    assert consommation.tva_calee_micro(p, "median", "inconnu", ms, lambda t: part) == []

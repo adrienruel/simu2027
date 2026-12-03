@@ -117,3 +117,32 @@ Lecture : l'écart de 10,6 Md€ en A vient du classement : −13,7 Md€ d'imp�
 (LIS-FIS-01) sont à l'instrument « cout_travail » (effet par l'emploi, pas par l'incidence), et l'IS à 20 % vaut −8,3 Md€
 dans le moteur (part variable de 0 à 5 points laissée aux collectivités) contre −13,2 Md€ en micro (part locale non
 comptée). L'identité B = A (macro) tient. En D, la macro compte 2,4 Md€ de TVA de moins que la micro (−32 %).
+
+## TVA de la consommation, calée sur la micro (03/12/2026, dans le moteur)
+Décision d'Adrien du 03/12/2026 : le moteur garde la dynamique de la macro et prend le niveau de la TVA induite à la micro
+(pas de moyenne des deux : voir l'échange du jour, effets de bord d'une moyenne).
+- `outils/micro_tva.py` → `parametres/donnees/micro_tva_2026.csv` : par programme, TVA induite micro (effet direct OpenFisca
+  + flux venus des entreprises) ÷ TVA implicite de la macro (part de la TVA dans les recettes × effets macro), médian 2032,
+  facteur borné à [0,5 ; 2].
+- `moteur/consommation.tva_calee_micro` ajoute la ligne « Effet macro : TVA de la consommation, calée sur la micro » =
+  (facteur − 1) × TVA implicite des lignes d'effet macro et d'offre. Le PIB ne change pas ; seule la TVA est recalée.
+  Appliquée par ProgrammeSimple et par Tondelier. Les programmes sans entrée (Bertrand) n'ont pas de ligne.
+
+| Programme | TVA micro | TVA macro | Facteur | Solde 2037 (médian, % du PIB) |
+|---|---|---|---|---|
+| Arthaud | 6,5 | 4,7 | 1,38 | |
+| Attal | 2,5 | 1,6 | 1,55 | |
+| Glucksmann | 1,2 | 4,7 | 0,50 (borné) | |
+| Le Pen | 2,4 | 0,9 | 2,00 (borné) | −8,58 → −8,52 |
+| Lisnard | 7,4 | 5,1 | 1,47 | −8,25 → −8,14 |
+| Mélenchon | 6,6 | 10,2 | 0,64 | −17,10 → −17,22 |
+| Philippe | 1,2 | 0,1 | 2,00 (borné) | |
+| Retailleau | 0,2 | 0,3 | 0,55 | |
+| Roussel | 4,1 | 7,9 | 0,52 | |
+| Tondelier | −1,8 | 3,9 | 0,50 (borné) | −8,19 → −8,23 |
+| Zemmour | 7,2 | 3,3 | 2,00 (borné) | −8,47 → −8,29 |
+
+Limites : le facteur est calé à 2032 au médian et appliqué à tous les scénarios et toutes les années ; les bornes cachent
+de forts désaccords (Tondelier : la micro voit une TVA négative, la macro positive ; Zemmour et Le Pen : micro 2 à 2,5 fois
+plus haute) ; la micro superpose des déciles de revenu et de niveau de vie.
+Sorties à régénérer (comparateur, Monte Carlo, micro, manifeste) : plusieurs heures, pas encore lancé.
