@@ -966,7 +966,8 @@ def main(programmes=None):
 
 def _ecrire(chemin, lignes):
     with chemin.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(lignes[0]))
+        champs = list(dict.fromkeys(k for l in lignes for k in l))  # union : les fichiers réunis peuvent différer
+        w = csv.DictWriter(f, fieldnames=champs, restval="")
         w.writeheader()
         w.writerows(lignes)
     from outils import trace
