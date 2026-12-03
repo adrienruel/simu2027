@@ -53,13 +53,13 @@ zemmour_mesures:
 
   # ---------------------------------------------------------------- fiscalité
   accise_carburants:
-    valeur: {id: ZEM-FIS-01b, instrument: consommation, libelle: "Accise sur les carburants baissée d'un tiers", prix: {famille: energie, baisse_relative: -0.142, part_fiscale_apres: 0.426}, poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
+    valeur: {id: ZEM-FIS-01b, instrument: consommation, libelle: "Accise sur les carburants baissée d'un tiers", prix: {famille: energie, baisse_relative: -0.142, part_fiscale_apres: 0.379}, poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
              montant: {crise: -12.0, prudent: -11.8, median: -11.5, optimiste: -11.2}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : accise sur les carburants routiers ≈ 30 Md€ (État et régions, DGDDI 2024) ; un tiers ≈ 10 Md€, plus la TVA sur l'accise (20 %) ≈ 2 Md€, moins un peu de volume en plus (élasticité-prix ≈ −0,3)"
-    note: "Volumes de carburant en plus et fiscalité sur ces volumes : moteur/consommation.py (03/12/2026). Accise ≈ 0,62 € le litre sur un prix de 1,75 € TTC, soit 42,5 % du prix ; un tiers de moins : prix −14,2 % ; fiscalité restante après la baisse (accise + TVA) ≈ 42,6 % du prix d'avant (HYPOTHESE, mêmes ordres de grandeur que PCF-FIS-07). Pas d'effet sur l'inflation dans cette passe."
+    note: "Volumes de carburant en plus et fiscalité sur ces volumes : moteur/consommation.py (03/12/2026). Accise ≈ 0,62 € le litre sur un prix de 1,75 € TTC, soit 42,5 % du prix ; un tiers de moins : prix −14,2 % ; fiscalité restante après la baisse (accise 0,413 € + TVA 0,250 € sur un prix de 1,50 €) ≈ 37,9 % du prix d'avant (HYPOTHESE, mêmes ordres de grandeur que PCF-FIS-07). Pas d'effet sur l'inflation dans cette passe."
 
   # ---------------------------------------------------------------- préférence nationale et immigration
   preference_famille:

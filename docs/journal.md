@@ -1595,3 +1595,12 @@ docs/consommation.md). Tests : tests/test_consommation.py.
     en moins des cotisations obligatoires), C3 (même règle de rendement pour la macro et les droits par décile), C4 (élasticité du
     prix bloqué lue dans le mauvais scénario), C5 (part fiscale de Zemmour 0,379), C6 (poids de demande des lignes de prix),
     C7 (base hors taxe de la hausse de TVA). Test du point fixe à remplacer par un cas où les deux voies diffèrent.
+
+- **Relecture, suite (03/12/2026, soir) : C4 à C7 corrigés.** C4 : un prix bloqué à la baisse prend l'élasticité de son propre scénario
+  (avant : le miroir, donc le médian prenait celle du prudent et la crise celle de l'optimiste) ; volume positif quand le prix baisse,
+  recette = M × k × volume / d (même résultat qu'avant au signe près : deux erreurs qui s'annulaient). Zemmour, crise : fiscalité
+  sur les volumes 2,1 Md€ en 2037 (avant ≈ 2,5 de façon incohérente avec le scénario). C5 : part fiscale de la baisse d'accise de
+  Zemmour 0,426 → 0,379 (accise 0,413 € + TVA 0,250 € sur un prix de 1,50 €). C6 : les lignes de volumes et de TVA en retour pèsent
+  dans la demande comme la consommation (0,55), la ligne d'IS comme le capital des entreprises (0,3). C7 : la part non répercutée
+  baisse la base hors taxe : marge absorbée (1 − rép.) × M / (1 + τ1) ; IS au taux effectif des employeurs soumis à l'IS ; nouvelle
+  ligne « TVA : prix hors taxe qui baisse (ou monte) ». Tondelier, médian 2030 : IS −0,48 Md€, TVA −0,53 Md€ (avant IS −0,64).

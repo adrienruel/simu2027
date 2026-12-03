@@ -41,8 +41,8 @@ def volume(p, s: str, x: dict, t: int) -> float:
     """Variation relative du volume acheté l'année t (+ = plus de consommation)."""
     y = x["prix"]
     if "baisse_relative" in y:  # prix bloqué : la baisse du prix payé est donnée directement
-        d = float(y["baisse_relative"])
-        return _elasticite(p, s, y["famille"], t, int(x["debut"]), d < 0) * d
+        d = float(y["baisse_relative"])  # < 0 : le prix payé baisse, le volume monte ; une hausse du prix prend le miroir
+        return -_elasticite(p, s, y["famille"], t, int(x["debut"]), d > 0) * d
     t0, t1 = float(y["tva_avant"]), float(y["tva_apres"])
     hausse = t1 > t0
     dprix = _repercussion(p, s, y) * (t1 - t0) / (1.0 + t0)
@@ -67,7 +67,7 @@ def suites(p, s: str, x: dict, serie: dict, court: str) -> list:
         # coût statique M = − d × P0 × V ; recette en plus = q × V × k × P0 = − M × q × k / d, avec q = élasticité × d
         d, k = float(y["baisse_relative"]), float(y["part_fiscale_apres"])
         return [Mesure(f"{x['id']} — fiscalité sur les volumes de carburant en plus", "recettes",
-                       {t: -v * k * volume(p, s, x, t) / d for t, v in serie.items()}, note=court)]
+                       {t: v * k * volume(p, s, x, t) / d for t, v in serie.items()}, note=court, demande="consommation")]
     t0, t1 = float(y["tva_avant"]), float(y["tva_apres"])
     if t1 == t0:
         return []
@@ -76,14 +76,20 @@ def suites(p, s: str, x: dict, serie: dict, court: str) -> list:
     out = []
     if r:  # nouveau taux nul : la TVA en retour est nulle, pas de ligne
         out.append(Mesure(f"{ident} — TVA en retour : volumes achetés qui changent", "recettes",
-                          {t: v * r * volume(p, s, x, t) for t, v in serie.items()}, note=court))
+                          {t: v * r * volume(p, s, x, t) for t, v in serie.items()}, note=court, demande="consommation"))
     rep = _repercussion(p, s, y)
     if rep < 1.0:
         rc = p.val("entreprises.retour_is_charges")
-        # montant statique négatif (baisse) : la part non répercutée, (1 − rep), reste aux entreprises ; l'IS prend
-        # son taux effectif dessus (+ pour une baisse). Même signe que la mesure : − M × (1 − rep) × taux.
+        # La part non répercutée (1 − rep) baisse le prix hors taxe : (1 − rep) × M / (1 + τ1) de marge absorbée (hausse) ou
+        # gardée (baisse), M étant le montant statique TTC. L'IS prend son taux effectif sur les employeurs soumis à l'IS ;
+        # la TVA perd (ou gagne) τ1 fois cette variation de la base hors taxe (relecture du 03/12/2026, C7).
+        marge = {t: (1.0 - rep) * v / (1.0 + t1) for t, v in serie.items()}
         out.append(Mesure(f"{ident} — impôt sur les sociétés : variation de TVA non répercutée, absorbée par les marges", "recettes",
-                          {t: -v * (1.0 - rep) * rc["taux_is_effectif"] for t, v in serie.items()}, note=court))
+                          {t: -m * rc["taux_is_effectif"] * rc["part_employeurs_is"] for t, m in marge.items()}, note=court,
+                          demande="capital_entreprises"))
+        if t1 > 0:
+            out.append(Mesure(f"{ident} — TVA : prix hors taxe qui baisse (ou monte) avec la part non répercutée", "recettes",
+                              {t: -t1 * m for t, m in marge.items()}, note=court, demande="consommation"))
     return out
 
 
