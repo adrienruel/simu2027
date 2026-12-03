@@ -62,3 +62,26 @@ def test_micro_entreprises_somme_au_chiffre_d_affaires_du_module():
     lignes2 = [l for l in ec.effets("le_pen", base) if l["mesure"] == "RN-FIS-02"]
     x2, serie2 = next((x, s) for x, s in ec.mesures_prix("le_pen", p, "median") if x["id"] == "RN-FIS-02")
     assert sum(l["ebe_md"] for l in lignes2) == pytest.approx(-serie2[ec.ANNEE] * 0.7, rel=0.05)  # (1 − 0,3) × coût statique
+
+
+def test_comportement_entreprises_investissement_et_coefficients():
+    """La micro répartit la réponse du moteur : coefficients de taille de moyenne 1 (pondérée par l'investissement) ;
+    une baisse de l'IS fait monter l'investissement, un peu moins que le moteur (taux réduit, déficitaires)."""
+    import numpy as np
+    from outils import entreprises_comportement as ec
+    from outils import entreprises_mesures as em
+    base = em.Base()
+    rho = ec.coefficients_taille(base)
+    inv = np.array([e["investissement"] for e in base.pop], dtype=float)
+    pis = np.array([e["part_is"] for e in base.pop], dtype=float)
+    w = base.w * inv * pis
+    assert (w @ rho) / w.sum() == pytest.approx(1.0)
+    ens = next(l for l in ec.effets("lisnard", base) if l["mesure"] == "LIS-FIS-03" and l["taille"] == "ensemble")
+    assert 0 < ens["investissement_en_plus_md"] < ens["macro_investissement_en_plus_md"]
+
+
+def test_reconciliation_incidence_identite():
+    """Le bilan A-D : ce qui arrive aux ménages (salaires + prix + actionnaires) égale le montant laissé aux entreprises."""
+    from outils import reconciliation as rec
+    b = {l["poste"]: l["md"] for l in rec.bilan("lisnard")}
+    assert b["Vers les ménages : total"] == pytest.approx(b["Laissé aux entreprises (impôts en moins)"], abs=0.02)

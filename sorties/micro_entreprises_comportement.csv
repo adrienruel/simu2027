@@ -1,0 +1,5 @@
+programme,mesure,taille,part_investissement,baisse_cout_capital_pct,investissement_en_plus_md,macro_baisse_cout_pct,macro_investissement_en_plus_md
+lisnard,LIS-FIS-03,MIC,0.091,0.656,0.115,,
+lisnard,LIS-FIS-03,PME,0.185,1.387,0.376,,
+lisnard,LIS-FIS-03,GE_ETI,0.724,1.622,1.259,,
+lisnard,LIS-FIS-03,ensemble,1.0,1.49,1.75,1.746,2.134

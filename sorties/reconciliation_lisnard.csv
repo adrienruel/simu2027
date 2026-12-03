@@ -1,0 +1,12 @@
+programme,bloc,poste,md,source,note
+lisnard,A,Laissé aux entreprises (impôts en moins),23.61,macro,"mesures de l'instrument capital_entreprises, avec retour d'IS"
+lisnard,A,"Impôts des entreprises en moins, toutes mesures",34.25,micro entreprises,"IS et impôts de production de la population d'entreprises, législation à 2030"
+lisnard,B,Vers les ménages : salaires,3.15,incidence,
+lisnard,B,Vers les ménages : prix,7.32,incidence,
+lisnard,B,Vers les ménages : actionnaires,13.14,incidence,
+lisnard,B,Vers les ménages : total,23.61,incidence,
+lisnard,C,"Niveau de vie des ménages, effet direct",90.64,micro OpenFisca,hors flux des entreprises
+lisnard,D,TVA induite : effet direct,5.74,micro OpenFisca (exacte),
+lisnard,D,TVA induite : flux venus des entreprises,1.7,"micro, déciles superposés",
+lisnard,D,TVA induite : total micro,7.44,micro,
+lisnard,D,TVA implicite de la macro,5.07,macro,37.5 Md€ d'effets macro × part de la TVA 0.135

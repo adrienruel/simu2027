@@ -88,3 +88,32 @@ l'énergie, +0,5 d'EBE, +0,07 d'IS. RN-FIS-02 : +1,8 d'EBE (la part non répercu
 le macro donnait +0,35 (même ordre). PCF-FIS-07 : pas de chiffre d'affaires calculé (prix bloqué).
 Limites : pas d'emploi (compté par le canal de demande), pas d'investissement (deuxième lot), énergie en partie importée
 (valeur ajoutée nationale surestimée), correspondance produits/secteurs approchée.
+
+## Micro des entreprises, deuxième lot : investissement (03/12/2026)
+`python -m outils.entreprises_comportement [programme]` → `sorties/micro_entreprises_comportement.csv`. Pour les mesures
+d'impôt sur les bénéfices, chaque entreprise voit son coût du capital (1 − τz)/(1 − τ) baisser selon son taux marginal
+(réduit, normal, ou zéro si déficitaire) et investit en plus : élasticité du moteur (`macro.elasticite_invest`) ×
+coefficient de taille (élasticités relatives de `entreprises_tailles.csv`, normalisées à 1 en moyenne) × baisse du coût.
+Lisnard, IS à 20 % (médian, par an à plein effet) : micro +1,75 Md€ d'investissement contre +2,13 Md€ pour le moteur
+(−18 %) : le moteur applique le taux normal à toute la baisse, alors que beaucoup d'entreprises sont au taux réduit ou
+déficitaires. 72 % de l'investissement en plus vient des grandes entreprises et des ETI.
+
+## Réconciliation entreprises, ménages, macro et micro (03/12/2026)
+`python -m outils.reconciliation [programme]` → `sorties/reconciliation_<programme>.csv` (2032, médian, Md€).
+Lisnard :
+
+| Bloc | Poste | Md€ |
+|---|---|---|
+| A | Impôts des entreprises en moins, vu par la macro (instrument capital_entreprises, avec retour d'IS) | 23,6 |
+| A | Idem, vu par la micro (toutes mesures) | 34,3 |
+| B | Vers les ménages : salaires / prix / actionnaires (total) | 3,1 / 7,3 / 13,1 (23,6) |
+| C | Gain de niveau de vie direct des ménages (micro OpenFisca) | 90,6 |
+| D | TVA induite par l'effet direct (micro) | 5,7 |
+| D | TVA induite par les flux venus des entreprises (déciles superposés) | 1,7 |
+| D | TVA induite totale (micro) | 7,4 |
+| D | TVA implicite de la macro | 5,1 |
+
+Lecture : l'écart de 10,6 Md€ en A vient du classement : −13,7 Md€ d'impôts de production assis sur la masse salariale
+(LIS-FIS-01) sont à l'instrument « cout_travail » (effet par l'emploi, pas par l'incidence), et l'IS à 20 % vaut −8,3 Md€
+dans le moteur (part variable de 0 à 5 points laissée aux collectivités) contre −13,2 Md€ en micro (part locale non
+comptée). L'identité B = A (macro) tient. En D, la macro compte 2,4 Md€ de TVA de moins que la micro (−32 %).
