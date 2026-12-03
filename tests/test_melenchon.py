@@ -110,3 +110,30 @@ def test_trente_deux_heures_penibles(p, prog):
     cle = "LFI-EMP-10 — 32 heures (métiers pénibles ou de nuit) : emplois perdus par le coût horaire"
     pr, op = ctx["prudent"]["emplois_canaux"][2035][cle], ctx["optimiste"]["emplois_canaux"][2035][cle]
     assert pr < op < 0
+
+
+def test_contre_budget_lfi_2026_transcrit_et_tags():
+    """Contre-budget LFI 2026 (24/10/2025) : les lignes transcrites retrouvent le tableau d'équilibre du document
+    (recettes 183,6, pertes de recettes 4,5, dépenses 167,9 Md€ à l'arrondi près) et chaque ligne rapprochée d'une mesure
+    porte son montant annoncé dans le programme (champ `annonce`)."""
+    import csv
+    from pathlib import Path
+
+    from moteur import noyau
+    from moteur.parametres import Parametres
+    racine = Path(__file__).resolve().parent.parent
+    with open(racine / "programmes" / "melenchon" / "contre_budget_2026-10-24.csv", encoding="utf-8") as f:
+        lignes = list(csv.DictReader(f))
+    somme = {}
+    for r in lignes:
+        somme[r["type"]] = somme.get(r["type"], 0.0) + float(r["md"])
+    assert abs(somme["recette"] - 183.6) < 0.2 and abs(somme["perte_recette"] - 4.5) < 0.05
+    assert abs(somme["depense"] - 167.9) < 0.3
+    prog = noyau.charger("melenchon")
+    pt = prog.pt
+    attendu = {r["tag"].split(":", 1)[1] for r in lignes if r["tag"].startswith("annonce:")}
+    avec = {k for k, v in pt.items() if k.startswith("melenchon_mesures.") and isinstance(v.valeur, dict) and "annonce" in v.valeur}
+    assert attendu == avec
+    for k in avec:
+        a = pt[k].valeur["annonce"]
+        assert a["annee"] == 2026 and "24/10/2025" in a["source"] and a["md"] > 0

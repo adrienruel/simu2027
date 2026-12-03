@@ -155,14 +155,14 @@ melenchon_mesures:
     statut: HYPOTHESE
     source: "Encadrement : passage du PFU (12,8 %) au barème : ≈ 3 à 4 Md€ en statique, lu comme +6,6 points sur les dividendes et les intérêts (3,5 Md€ / 0,53 Md€ par point : lecture). Roadmap 4.4 (22/11/2026) : montant calculé par la règle commune (moteur/capital_dirigeants.recette_pfu) ; avant, prudent au quart du statique"
   isf:
-    valeur: {id: LFI-REC-05, instrument: capital_menages, libelle: "ISF rétabli et renforcé, volet climatique (à la place de l'IFI)", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+    valeur: {id: LFI-REC-05, annonce: {md: 15, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 61"}, instrument: capital_menages, libelle: "ISF rétabli et renforcé, volet climatique (à la place de l'IFI)", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: 1.5, prudent: 2.5, median: 3.5, optimiste: 4.5}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : ISF 2017 ≈ 4,2 Md€, IFI ≈ 2,2 Md€ (DGFiP) ; gain net sur l'IFI ≈ 2 Md€ (tondelier_mesures.isf_climatique) ; « renforcé » : barème non donné, +0,5 Md€ en prudent"
   zucman:
-    valeur: {id: LFI-REC-06, instrument: capital_menages, libelle: "Taxe Zucman : garantie d'impôt de 2 % sur les patrimoines de plus de 100 M€ ; exit tax renforcée", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+    valeur: {id: LFI-REC-06, annonce: {md: 20, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 61"}, instrument: capital_menages, libelle: "Taxe Zucman : garantie d'impôt de 2 % sur les patrimoines de plus de 100 M€ ; exit tax renforcée", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: 3.0, prudent: 5.0, median: 8.0, optimiste: 12.0}}
     unite: md_eur
     annee_euros: 2026
@@ -170,7 +170,7 @@ melenchon_mesures:
     source: "Même chiffrage que tondelier_mesures.zucman (≈ 20 Md€ en statique, G. Zucman, 2025 ; prudent au quart)"
     note: "L'exit tax renforcée est comptée comme une réduction de l'exil, sans recette propre."
   successions:
-    valeur: {id: LFI-REC-07, instrument: successions, libelle: "Successions : dons et héritages cumulés sur la vie, héritage maximal de 12 M€, exonération en dessous de 150 000 €", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2029,
+    valeur: {id: LFI-REC-07, annonce: {md: 10, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 61"}, instrument: successions, libelle: "Successions : dons et héritages cumulés sur la vie, héritage maximal de 12 M€, exonération en dessous de 150 000 €", poste: recettes, moteur: "recette:successions", debut: 2028, plein: 2029,
              montant: {crise: -2.5, prudent: -1.0, median: 1.5, optimiste: 4.0}}
     unite: md_eur
     annee_euros: 2026
@@ -185,7 +185,7 @@ melenchon_mesures:
     statut: HYPOTHESE
     source: "Encadrement : hôtellerie de luxe, yachts et jets privés ≈ 8 à 10 Md€ de dépenses taxables en France ; taux majoré de 10 points sur une partie (droit de l'Union : un taux unique au-dessus du taux normal n'est pas autorisé, prudent bas)"
   niches_suppression:
-    valeur: {id: LFI-REC-09, instrument: travail, incidence: haut, libelle: "Niches fiscales injustes, inefficaces ou nuisibles supprimées", poste: recettes, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: LFI-REC-09, annonce: {md: 3, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: travail, incidence: haut, libelle: "Niches fiscales injustes, inefficaces ou nuisibles supprimées", poste: recettes, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: 0.5, prudent: 1.0, median: 2.0, optimiste: 3.0}}
     unite: md_eur
     annee_euros: 2026
@@ -199,14 +199,14 @@ melenchon_mesures:
     statut: HYPOTHESE
     source: "Encadrement : réductions d'impôt non remboursables ≈ 5 Md€ (dons, investissement locatif, souscriptions) ; part perdue par les foyers non imposables ou peu imposés ≈ 15 à 25 %"
   impot_universel:
-    valeur: {id: LFI-REC-10, instrument: capital_entreprises, libelle: "Impôt universel sur les entreprises (activité réalisée en France) et sur les particuliers expatriés", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2029,
+    valeur: {id: LFI-REC-10, annonce: {md: 26, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: capital_entreprises, libelle: "Impôt universel sur les entreprises (activité réalisée en France) et sur les particuliers expatriés", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2029,
              montant: {crise: 1.0, prudent: 1.5, median: 3.0, optimiste: 5.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Même chiffrage que tondelier_mesures.is_minimal (répartition des bénéfices mondiaux contraire aux conventions fiscales : recouvrement partiel en prudent) ; impôt des expatriés : faible (conventions)"
   is_progressif:
-    valeur: {id: LFI-REC-11, instrument: capital_entreprises, taux_is: true, libelle: "IS progressif et modulé selon l'usage des bénéfices (dividendes ou réinvestissement)", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2028,
+    valeur: {id: LFI-REC-11, annonce: {md: 5, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: capital_entreprises, taux_is: true, libelle: "IS progressif et modulé selon l'usage des bénéfices (dividendes ou réinvestissement)", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2028,
              montant: {crise: 0.0, prudent: 0.0, median: 0.5, optimiste: 1.0}}
     unite: md_eur
     annee_euros: 2026
@@ -228,14 +228,14 @@ melenchon_mesures:
     source: "Encadrement : fraude à l'arbitrage de dividendes (« CumCum ») ≈ 1 à 3 Md€ par an (commission des finances du Sénat, 2023), loi de finances 2025 qui en ferme déjà une partie ; CJIP ≈ 0,3 à 1 Md€ par an d'amendes ponctuelles perdues"
     note: "Économie déclarative : estimée par le modèle (règle). Phase B5 (12/11/2026, nuit) : la part « moyens du contrôle » (0,3 / 0,5 / 1,5 / 3 Md€) passe par le canal commun (melenchon_canaux.fraude, 5 000 agents) ; reste l'arbitrage de dividendes, en partie déjà fermé par la loi de finances 2025, moins les amendes des CJIP perdues."
   ttf:
-    valeur: {id: LFI-REC-14, instrument: capital_menages, libelle: "Taxe réelle sur les transactions financières ; rachats d'actions taxés ; avantages fiscaux des LBO supprimés", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+    valeur: {id: LFI-REC-14, annonce: {md: 4, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: capital_menages, libelle: "Taxe réelle sur les transactions financières ; rachats d'actions taxés ; avantages fiscaux des LBO supprimés", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: 0.6, prudent: 1.0, median: 2.0, optimiste: 3.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : TTF ≈ 2 Md€ au taux de 0,4 % (loi de finances pour 2025), extension aux opérations intrajournalières et aux dérivés avec forte baisse des volumes ; taxe de 8 % sur les rachats d'actions des grandes entreprises ≈ 0,4 Md€ (PLF 2025, amendement) ; LBO : 0,2"
   cir:
-    valeur: {id: LFI-REC-15, instrument: capital_entreprises, libelle: "Crédit d'impôt recherche supprimé", poste: recettes, moteur: pib, debut: 2028, plein: 2029,
+    valeur: {id: LFI-REC-15, annonce: {md: 3, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: capital_entreprises, libelle: "Crédit d'impôt recherche supprimé", poste: recettes, moteur: pib, debut: 2028, plein: 2029,
              montant: {crise: 6.5, prudent: 7.0, median: 7.3, optimiste: 7.6}}
     unite: md_eur
     annee_euros: 2026
@@ -243,7 +243,7 @@ melenchon_mesures:
     source: "Encadrement : CIR ≈ 7,6 Md€ (MESR, PLF 2026) ; prudent : un peu moins (recherche privée réduite, assiette de l'IS)"
     note: "Remplacé par des dotations aux universités et aux instituts (LFI-EDU-08, comptées en dépense)."
   cvae_remplacee:
-    valeur: {id: LFI-REC-16, deductible_is: true, instrument: capital_entreprises, libelle: "Nouvel impôt sur les entreprises (chiffre d'affaires, empreinte écologique) pour les éco-régions, à la place de la CVAE", poste: recettes, moteur: pib, debut: 2029, plein: 2030,
+    valeur: {id: LFI-REC-16, annonce: {md: 11, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 63"}, deductible_is: true, instrument: capital_entreprises, libelle: "Nouvel impôt sur les entreprises (chiffre d'affaires, empreinte écologique) pour les éco-régions, à la place de la CVAE", poste: recettes, moteur: pib, debut: 2029, plein: 2030,
              montant: {crise: 5.0, prudent: 6.0, median: 7.0, optimiste: 8.0}}
     unite: md_eur
     annee_euros: 2026
@@ -251,7 +251,7 @@ melenchon_mesures:
     source: "Encadrement : CVAE ≈ 8 Md€ au taux de 0,75 % (Fipeco, 29/10/2025 ; statu_quo.cvae_rendement_2027) ; statu quo : CVAE supprimée en 2030, donc l'impôt nouveau est une recette en plus"
     note: "Rendement non donné (p. 60) : arbitrage au niveau de l'ancienne CVAE, prudent un peu dessous (impôt de production)."
   taxe_habitation:
-    valeur: {id: LFI-REC-17, libelle: "Taxe d'habitation progressive rétablie (80 % des ménages exonérés)", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
+    valeur: {id: LFI-REC-17, annonce: {md: 8, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 63"}, libelle: "Taxe d'habitation progressive rétablie (80 % des ménages exonérés)", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
              montant: {crise: 5.5, prudent: 6.0, median: 6.5, optimiste: 7.0}}
     unite: md_eur
     annee_euros: 2026
@@ -273,7 +273,7 @@ melenchon_mesures:
     statut: HYPOTHESE
     source: "Encadrement : déduction des versements sur les plans d'épargne retraite ≈ 2 à 3 Md€ (Voies et moyens, PLF 2026) ; versements réduits ensuite"
   heures_sup:
-    valeur: {id: LFI-REC-20, instrument: travail, incidence: milieu, libelle: "Heures supplémentaires majorées « cotisations incluses » : exonération de cotisations supprimée", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+    valeur: {id: LFI-REC-20, annonce: {md: 3.3, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: travail, incidence: milieu, libelle: "Heures supplémentaires majorées « cotisations incluses » : exonération de cotisations supprimée", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
              montant: {crise: 1.8, prudent: 2.0, median: 2.2, optimiste: 2.4}}
     unite: md_eur
     annee_euros: 2026
@@ -295,14 +295,14 @@ melenchon_mesures:
     statut: HYPOTHESE
     note: "Assiette mal connue (unités de compte et fonds investis hors de France) ; prudent bas."
   kerosene_fossiles:
-    valeur: {id: LFI-REC-23, instrument: consommation, libelle: "Niches du kérosène et subventions aux énergies fossiles supprimées", poste: recettes, moteur: pib, debut: 2028, plein: 2030,
+    valeur: {id: LFI-REC-23, annonce: {md: 3, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 62"}, instrument: consommation, libelle: "Niches du kérosène et subventions aux énergies fossiles supprimées", poste: recettes, moteur: pib, debut: 2028, plein: 2030,
              montant: {crise: 1.2, prudent: 1.8, median: 2.3, optimiste: 2.8}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : dépenses fiscales défavorables au climat ≈ 8 Md€ (budget vert) ; remboursement de TICPE aux transporteurs routiers ≈ 1,3 Md€, gazole non routier agricole ≈ 1,4 Md€ ; kérosène des vols intérieurs ≈ 0,3 Md€ (le kérosène des vols internationaux relève des conventions) ; même ordre que tondelier_mesures.niches_fossiles"
   taxe_kilometrique:
-    valeur: {id: LFI-REC-24, instrument: consommation, libelle: "Taxe kilométrique aux frontières et droits de douane écologiques", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
+    valeur: {id: LFI-REC-24, annonce: {md: 1.75, annee: 2026, source: "Contre-budget LFI 2026 (« Budget 2026 pour une bifurcation écologique et sociale », 24/10/2025), p. 63"}, instrument: consommation, libelle: "Taxe kilométrique aux frontières et droits de douane écologiques", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
              montant: {crise: 0.0, prudent: 0.5, median: 1.5, optimiste: 2.5}}
     unite: md_eur
     annee_euros: 2026

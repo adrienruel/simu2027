@@ -1513,3 +1513,10 @@ Roadmap : `claude/Roadmap_simulation_globale_2026-11-20.md` (projet). Point de d
 - **Régénération réelle** de toutes les sorties (Monte-Carlo 600 tirages par borne, micro de 11 programmes, ménages types, comparaison) ; Mélenchon et Tondelier calculés en 4 parties (mémoire). Fichiers orphelins `tondelier_20xx_vieillissement*` supprimés. Bertrand reste hors des sorties publiées.
 - **Le Pen** (déficit 2037) : médian 8,6 % du PIB (statu quo 6,8), prudent 11,3 % (7,9) ; dette 2037 médian 159 %, prudent 179 % ; emploi 2037 médian −563 k, prudent −866 k.
 - Tests : 382 passés ; vérification de traçabilité vide.
+
+## 03/12/2026 — LFI : contre-budget 2026 transcrit, montants annoncés étiquetés
+
+- Document lu en entier (68 pages) ; 143 lignes chiffrées transcrites (`programmes/melenchon/contre_budget_2026-10-24.csv`), totaux conformes au tableau d'équilibre (recettes 183,5 / 183,6 ; dépenses 167,8 / 167,9). Le contre-budget 2027 n'est pas trouvé : on s'en tient à celui de 2026 (décision d'Adrien).
+- 13 mesures Mélenchon portent `annonce` : 4 en rouge (ISF, successions, impôt universel, IS progressif), 5 en orange (Zucman, TTF, CVAE, niches, heures supplémentaires), 4 sans alerte. Détail : `docs/lfi_contre_budget.md`.
+- `annonce` devient un champ documentaire de la traçabilité (aucun calcul ne le lit ; empreinte vérifiée identique). Manifeste ré-estampillé, `export_comparaison` relancé. Seuil arrondi à 9 décimales : une alerte orange de plus chez Le Pen (RN-CB-032, rapport exactement 1,5).
+- Test ajouté : `test_contre_budget_lfi_2026_transcrit_et_tags`.

@@ -21,9 +21,9 @@ def verdict(p: Parametres, annonce: float, estime: float) -> str:
     s = p.val("alertes_annonces.seuils")
     if annonce <= 0:
         return ""
-    if estime <= 0.0 or annonce / estime >= s["tres_surestime"]:
+    if estime <= 0.0 or round(annonce / estime, 9) >= s["tres_surestime"]:
         return "tres_surestime"
-    if annonce / estime >= s["surestime"]:
+    if round(annonce / estime, 9) >= s["surestime"]:
         return "surestime"
     return ""
 
