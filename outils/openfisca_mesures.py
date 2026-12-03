@@ -848,6 +848,35 @@ class Base:
         w = self.wm
         return {"tva_md": float(t * (w * dc).sum() / 1e9), "conso_ht_md": float((w * dc).sum() / 1e9), "dc": dc}
 
+    def flux_entreprises(self, montants: dict) -> np.ndarray:
+        """Flux des entreprises (salaires, actionnaires, prix : Md€) reçus par chaque ménage de la micro, € par an
+        (outils/flux_menages.py) : salaires du privé, dividendes et plus-values, consommation du ménage."""
+        from moteur.systeme_actuel import consommation_actuelle_ht
+        from outils import flux_menages as fm
+        s = self.s
+        m = s["menage"]
+        n = s["n_menages"]
+        priv = np.array([l["statut"] != "agent_public" for l in self.lignes], float)
+        sal = np.bincount(m, weights=priv * np.array([l["salaire_brut"] for l in self.lignes]), minlength=n)
+        cap = np.bincount(m, weights=np.array([l["dividendes"] + l["plus_values"] for l in self.lignes]), minlength=n)
+        e0 = self.etat0
+        p = Parametres()
+        uc = np.maximum(e0["uc"], 1e-9)
+        conso = np.array([consommation_actuelle_ht(max(v, 0.0), p) for v in e0["rd"] / uc]) * uc
+        return fm.flux_par_menage(montants, sal, cap, conso, self.wm)
+
+    def deciles_tva(self, e1: dict, flux: np.ndarray | None = None) -> list[dict]:
+        """TVA induite par décile de niveau de vie (Md€ par an), effet direct plus flux des entreprises s'il est donné ;
+        avec les personnes et les unités de consommation de chaque décile."""
+        from moteur.systeme_actuel import consommation_actuelle_ht
+        from outils import flux_menages as fm
+        p = Parametres()
+        e0 = self.etat0
+        uc = np.maximum(e0["uc"], 1e-9)
+        rd1 = e1["rd"] + (flux if flux is not None else 0.0)
+        return fm.tva_par_decile(e0["rd"] / uc, rd1 / np.maximum(e1["uc"], 1e-9), uc, self.wm, self.wm * self.pers_m,
+                                 lambda v: consommation_actuelle_ht(v, p), p.val("systeme_actuel.taux_tva_moyen"))
+
     def deciles(self, e1: dict) -> list[dict]:
         """Variation du niveau de vie par décile de niveau de vie initial (personnes pondérées)."""
         e0 = self.etat0
@@ -864,6 +893,8 @@ class Base:
             out.append({"decile": d + 1, "niveau_vie_avant": float((w * nv0)[m].sum() / w[m].sum()),
                         "variation_eur_an": float((w * (nv1 - nv0))[m].sum() / w[m].sum()),
                         "variation_pct": float((w * (nv1 - nv0))[m].sum() / (w * nv0)[m].sum() * 100),
+                        "personnes_millions": float(w[m].sum() / 1e6),
+                        "uc_millions": float((self.wm * e0["uc"])[m].sum() / 1e6),
                         "gagnants_pct": float(w[m & (nv1 - nv0 > 10)].sum() / w[m].sum() * 100),
                         "perdants_pct": float(w[m & (nv1 - nv0 < -10)].sum() / w[m].sum() * 100)})
         return out

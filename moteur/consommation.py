@@ -108,13 +108,42 @@ def calage_tva_micro() -> dict[str, float]:
     return _CALAGE
 
 
+_CALAGE_ANNEES: dict | None = None
+
+
+def calage_tva_annees() -> dict[tuple[str, str, int], float]:
+    """{(programme, scénario, année): facteur} lu dans parametres/donnees/micro_tva_annees.csv (colonnes programme,
+    scenario, annee, facteur ; scenario vide : tous les scénarios), sans bornes : facteur par année et par scénario
+    quand la micro vieillie est disponible. Prioritaire sur le facteur constant de `calage_tva_micro`."""
+    global _CALAGE_ANNEES
+    if _CALAGE_ANNEES is None:
+        import csv
+        from moteur.parametres import RACINE
+        _CALAGE_ANNEES = {}
+        f = RACINE / "parametres" / "donnees" / "micro_tva_annees.csv"
+        if f.exists():
+            with f.open(encoding="utf-8") as g:
+                for l in csv.DictReader(g):
+                    _CALAGE_ANNEES[(l["programme"], l.get("scenario", ""), int(l["annee"]))] = float(l["facteur"])
+    return _CALAGE_ANNEES
+
+
+def facteur_tva(nom: str, s: str, t: int) -> float | None:
+    """Facteur de calage de la TVA pour un programme, un scénario et une année (année la plus proche si l'année manque)."""
+    ann = calage_tva_annees()
+    mine = {a: v for (n, sc, a), v in ann.items() if n == nom and sc in (s, "")}
+    if mine:
+        a = min(mine, key=lambda x: abs(x - t))
+        return mine[a]
+    return calage_tva_micro().get(nom)
+
+
 def tva_calee_micro(p, s: str, nom: str, liste: list, part_tva) -> list:
     """Ligne « TVA de la consommation, calée sur la micro » : le niveau vient de la micro (consommation des ménages
     selon leur revenu, par décile), la dynamique de la macro. Les lignes d'effet macro comptent déjà la TVA au taux moyen
     de la part de la TVA dans les recettes ; on ajoute (facteur − 1) fois cette TVA implicite. Ni double compte avec la
     macro (même base), ni effet sur le PIB (le multiplicateur et l'offre ne changent pas)."""
-    k = calage_tva_micro().get(nom)
-    if k is None or abs(k - 1.0) < 1e-9:
+    if nom not in calage_tva_micro() and not any(n == nom for (n, _, _) in calage_tva_annees()):
         return []
     base = {}
     for m in liste:
@@ -123,5 +152,6 @@ def tva_calee_micro(p, s: str, nom: str, liste: list, part_tva) -> list:
                 base[t] = base.get(t, 0.0) + v
     if not base:
         return []
-    return [Mesure(f"Effet macro : TVA de la consommation, calée sur la micro (facteur {k:.2f})", "recettes",
-                   {t: (k - 1.0) * part_tva(t) * v for t, v in base.items()}, nature="effet_macro")]
+    k0 = facteur_tva(nom, s, 2032)
+    return [Mesure(f"Effet macro : TVA de la consommation, calée sur la micro (facteur {k0:.2f} en 2032)", "recettes",
+                   {t: (facteur_tva(nom, s, t) - 1.0) * part_tva(t) * v for t, v in base.items()}, nature="effet_macro")]

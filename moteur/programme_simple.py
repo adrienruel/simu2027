@@ -748,7 +748,7 @@ class ProgrammeSimple:
             liste.extend(retour_incidence(p, s, liste, c.details_offre, y, c.part_rec))
         # 03/12/2026 : TVA de la consommation induite, niveau de la micro (moteur/consommation.py)
         from moteur import consommation as _conso
-        if _conso.calage_tva_micro():
+        if _conso.calage_tva_micro() or _conso.calage_tva_annees():
             _tva, _rec = sq.tva(p, s), sq.recettes(p, s)
             liste.extend(_conso.tva_calee_micro(p, s, self.nom, liste,
                                                 lambda t: _tva[max(t, 2029)]["total"] / _rec[max(t, 2029)]))

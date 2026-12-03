@@ -98,4 +98,14 @@ def test_tva_calee_sur_la_micro():
     from moteur import statu_quo as sq
     part = sq.tva(p, "median")[2032]["total"] / sq.recettes(p, "median")[2032]
     assert ligne.valeurs[2032] == pytest.approx((k - 1.0) * part * macro)
+    assert "facteur" in ligne.nom
     assert consommation.tva_calee_micro(p, "median", "inconnu", ms, lambda t: part) == []
+
+
+def test_facteur_par_annee_et_scenario(monkeypatch):
+    """Un fichier par année et par scénario, sans bornes, passe avant le facteur constant ; année la plus proche."""
+    monkeypatch.setattr(consommation, "_CALAGE_ANNEES", {("lisnard", "median", 2030): 3.0, ("lisnard", "", 2040): 0.2})
+    assert consommation.facteur_tva("lisnard", "median", 2031) == 3.0
+    assert consommation.facteur_tva("lisnard", "crise", 2041) == 0.2
+    monkeypatch.setattr(consommation, "_CALAGE_ANNEES", {})
+    assert consommation.facteur_tva("lisnard", "median", 2032) == consommation.calage_tva_micro()["lisnard"]
