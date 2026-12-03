@@ -804,8 +804,8 @@
   "micro_droits_fonds.csv": {
    "sha256": "0c7cc11ace110b4cdd0c13fc97265f70e2bab2483086db39fd99be3d6f0fc94d",
    "script": "outils.export_droits_fonds",
-   "date": "2026-12-03T17:42:15Z",
-   "commit": "15d98bc",
+   "date": "2026-12-03T18:12:51Z",
+   "commit": "b35491d",
    "code_non_commite": true,
    "parametres": "a6945a07b0f7ad72"
   },

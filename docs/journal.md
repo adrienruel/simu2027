@@ -1617,3 +1617,9 @@ docs/consommation.md). Tests : tests/test_consommation.py.
     décile et dans le revenu du fonds de Lisnard. PIB du fonds en plus, médian, 2050 : Philippe 21,6 Md€ (avant 7,6), Retailleau,
     Le Pen, Zemmour 9,8 (avant 4,3), Lisnard 39 (avant 9,8). Effet haut, à signaler au comparateur. Retailleau, optimiste 2073 :
     déficit −0,415 (avant 0,179).
+
+- **TVA calée sur la micro, recalculée (03/12/2026, soir) :** les effets macro ont changé (productivité 0,4 / 0,7 / 1,0 / 1,2 %, fonds dans la
+  macro), donc la TVA implicite de la macro aussi ; `parametres/donnees/micro_tva_2026.csv` refait pour les 11 programmes (OpenFisca,
+  environ une minute chacun). Facteurs : Retailleau 0,55 → 0,61 (micro +0,19, macro +0,31 Md€) ; Lisnard 1,47 → 1,39 ; Mélenchon
+  0,64 → 0,63 ; Arthaud 1,37 ; Attal 1,54 ; Roussel 0,51 ; Philippe, Le Pen, Zemmour 2,00 (borné : micro 1,3 à 7,2 contre macro 0,2 à
+  3,2) ; Glucksmann et Tondelier 0,50 (borné). Retailleau, optimiste 2073 : déficit −0,433.
