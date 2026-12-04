@@ -245,7 +245,7 @@ for (const s of document.querySelectorAll('.cp .f-annee')) s.addEventListener('c
 // onglets
 const cpOuvrir = (vue) => { dash.setParams({ vue }); dash.setLink(vue); };
 for (const b of document.querySelectorAll('.cp [data-vue]')) b.addEventListener('click', () => cpOuvrir(b.dataset.vue));
-for (const a of document.querySelectorAll('.cp a[data-aller]')) a.addEventListener('click', (ev) => { ev.preventDefault(); cpOuvrir(a.dataset.aller); });
+for (const a of document.querySelectorAll('.cp a[data-aller]')) a.addEventListener('click', (ev) => { ev.preventDefault(); cpOuvrir(a.dataset.aller); if (a.dataset.section) setTimeout(() => { const e = document.getElementById(a.dataset.section); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 250); });
 {
   // à chaque ouverture : page d'accueil (ou l'onglet du lien), scénario médian, programmes tirés au hasard ;
   // les choix d'une visite précédente ne sont pas repris
