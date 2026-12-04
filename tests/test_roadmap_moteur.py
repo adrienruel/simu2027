@@ -126,7 +126,7 @@ def test_groupes_ex_aequo():
 def test_point_fixe_baisse_ecart_taux():
     """R3.1 (option macro.point_fixe_baisse_spread, activée le 26/11/2026 par décision d'Adrien) : la baisse de l'écart
     de taux est celle que gagne la trajectoire qu'elle produit ; désactivée, on retrouve les deux passes d'avant. Seul
-    l'optimiste de Retailleau bouge parmi les cas mesurés le 25/11."""
+    l'optimiste de Lisnard bouge depuis le 04/12/2026 (avant : celui de Retailleau)."""
     import dataclasses
 
     from moteur import reaction_marches
@@ -136,23 +136,16 @@ def test_point_fixe_baisse_ecart_taux():
     q = p.avec()
     cle = "macro.point_fixe_baisse_spread"
     q.remplacer(cle, dataclasses.replace(q[cle], valeur=False))  # q : deux passes, comme avant le 26/11
-    a = noyau.simuler(q, noyau.charger("retailleau"), scenarios=("prudent", "optimiste"))
-    b = noyau.simuler(p, noyau.charger("retailleau"), scenarios=("prudent", "optimiste"))
+    # 04/12/2026 : avec la productivité 0,4 / 0,7 / 1,0 / 1,2 %, l'optimiste de Retailleau n'oscille plus et le point fixe ne change plus
+    # rien pour lui ; le cas qui l'exerce est l'optimiste de Lisnard (4 passes, déficit 2073 de −1,18 sans point fixe, −1,38 avec)
+    a = noyau.simuler(q, noyau.charger("lisnard"), scenarios=("prudent", "optimiste"))
+    b = noyau.simuler(p, noyau.charger("lisnard"), scenarios=("prudent", "optimiste"))
     assert all(a["prudent"][t]["deficit"] == b["prudent"][t]["deficit"] for t in a["prudent"])
-    # 29/11/2026 : 2,475 et 4,417 (productivité médiane du COR, recalages sur la micro, résidence) ; garde contre les
-    # cycles (noyau._deux_passes), 8 passes sans cycle
-    # valeurs mesurées le 27/11/2026 (nuit) : nouveau nucléaire et prix de l'électricité, BCE hors du calcul, 2027-2028
-    # projetées, barème commun de l'assurance chômage (avant, le même jour : 2,939 et 4,853 ; 26/11 : 2,618 et 4,575)
-    # 03/12/2026 : 2,592 et 4,566 (TVA de la consommation calée sur la micro : facteur 0,55 pour Retailleau)
-    # 03/12/2026 (soir) : 2,291 et 4,198 (investissements du fonds de capitalisation dans la macro : capital en plus), puis
-    # 0,178 et 0,178 avec la productivité 0,4 / 0,7 / 1,0 / 1,2 % : l'optimiste de Retailleau (1,2 %) n'oscille plus
-    # (2 passes) ; la garde contre les cycles garde sa borne (≤ 10 passes) mais ne s'exerce plus sur ce cas
-    assert b["optimiste"][2073]["deficit"] == pytest.approx(-0.433, abs=1e-3)
-    assert a["optimiste"][2073]["deficit"] == pytest.approx(-0.433, abs=1e-3)
+    assert a["optimiste"][2073]["deficit"] != b["optimiste"][2073]["deficit"]  # le point fixe change le résultat
+    assert b["optimiste"][2073]["deficit"] == pytest.approx(-1.381, abs=2e-3)
+    assert a["optimiste"][2073]["deficit"] == pytest.approx(-1.182, abs=2e-3)
     passes = b["optimiste"][2073]["passes_ecart_taux"]
-    # 27/11/2026 (nuit) : dans la variante, l'optimiste de Retailleau atteint la borne de 10 passes (oscillation de la
-    # baisse gagnée, dernière passe gardée) ; ouvert dans docs/journal.md
-    assert 2 <= passes <= 10
+    assert 3 <= passes <= 10  # garde contre les cycles (noyau._deux_passes) : 10 passes au plus
     # cohérence : la baisse publiée est celle que la trajectoire publiée gagne
     # (seulement si le point fixe est atteint ; sinon la dernière passe est gardée, comme le dit noyau._deux_passes)
     gagne = noyau.baisse_ecart_taux(p, "optimiste", b["optimiste"], None)

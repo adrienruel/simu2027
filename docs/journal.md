@@ -1630,3 +1630,6 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   TVA calée sur la micro recalculée. Monte Carlo de 600 tirages, micro des 11 programmes (Mélenchon et Tondelier en parties),
   vieillissement, exports, droits du fonds, fiabilité de la micro, entreprises, réconciliation, comparateur, site et archive.
 - Suite de tests : 397 passent.
+
+- **04/12/2026 :** test du point fixe réécrit sur l'optimiste de Lisnard (4 passes, déficit 2073 de −1,18 sans point fixe, −1,38 avec) ;
+  mention d'un effet haut pour les fonds de capitalisation dans la méthode du comparateur (`index.html`).
