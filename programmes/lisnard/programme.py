@@ -79,7 +79,8 @@ class Lisnard(ProgrammeSimple):
             stock = stock * (1 + r_f) + verse[t]
         out += [Mesure("LIS-RET-01 — fonds public de capitalisation : achat d'actifs (la dette brute ne baisse pas)", "participations",
                        {t: -(verse[t] + revenu[t]) for t in ANNEES}),
-                Mesure("LIS-RET-01 — fonds public de capitalisation : revenu des actifs", "recettes", dict(revenu)),
+                Mesure("LIS-RET-01 — fonds public de capitalisation : revenu des actifs", "recettes", dict(revenu),
+                       demande="capital_menages"),  # relecture 04/12 : personne ne paie ce revenu comme un impôt (poids 0,2, pas 1,0)
                 Mesure("LIS-RET-01 — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
                        physique={"fonds_investi_net_md": {t: k_ep * verse[t] for t in ANNEES}})]
         e = sq.effectifs(p, s)

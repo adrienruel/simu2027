@@ -7,6 +7,9 @@
 # part des pensions au-delà de 2 000 € (LIS-RET-01, RET-04), garantie des jeunes recalée (LFI-PRE-02).
 
 expliques:
+  le_pen.RN-FIS-02: "Écart apparu le 04/12/2026 : la micro applique désormais la répercussion de la baisse de TVA sur les prix (partielle) à la liste de produits qu'elle code ; le moteur garde le montant du contre-budget. À reprendre avec la liste exacte des produits à 0 %."
+  roussel.PCF-FIS-06: "Écart apparu le 04/12/2026 : la micro applique la répercussion (partielle) de la baisse de TVA et ne code qu'une partie des produits de première nécessité ; le moteur garde le montant chiffré par le programme. À reprendre avec la liste des produits."
+  tondelier.REC-40: "Écart apparu le 04/12/2026 : la micro applique la répercussion des hausses et baisses de TVA sur les prix et ne code que certains des produits visés (taux relevés et réduits) ; le moteur garde le montant du programme. À reprendre avec la liste des produits."
   arthaud.ART-ECO-01: "Périmètre : OpenFisca ne voit que les ménages (prélèvements en plus et prestations en moins sur les salaires relevés) ; le moteur compte aussi la hausse de la masse salariale des employeurs publics, l'IS sur les marges réduites et le coût des emplois perdus."
   roussel.PCF-SAL-01: "Périmètre, comme ART-ECO-01 : côté ménages seulement dans OpenFisca ; le moteur ajoute la masse salariale publique, l'IS sur les marges et les emplois perdus."
   melenchon.LFI-SAL-01: "Périmètre, comme ART-ECO-01 : côté ménages seulement dans OpenFisca ; le moteur ajoute la masse salariale publique, l'IS sur les marges et les emplois perdus."

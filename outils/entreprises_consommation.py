@@ -60,7 +60,8 @@ def effets(nom: str, base: em.Base, s: str = SCENARIO, t: int = ANNEE) -> list[d
         ca = consommation.chiffre_affaires(p, s, x, serie).get(t, 0.0)
         garde = 0.0
         if "baisse_relative" not in y and consommation._repercussion(p, s, y) < 1.0:
-            garde = -serie[t] * (1.0 - consommation._repercussion(p, s, y))  # marges gardées (Md€)
+            # marges gardées (Md€), hors taxe (relecture du 04/12/2026, C7 : division par 1 + τ1, comme moteur/consommation)
+            garde = -serie[t] * (1.0 - consommation._repercussion(p, s, y)) / (1.0 + float(y["tva_apres"]))
         for secteur, part in rep_sect[y["famille"]].items():
             m = sect == secteur
             poids_ca = base.w * base.ca
@@ -81,7 +82,7 @@ def effets(nom: str, base: em.Base, s: str = SCENARIO, t: int = ANNEE) -> list[d
 def main(programmes=None) -> None:
     base = em.Base()
     lignes = []
-    for nom in programmes or ["le_pen", "roussel"]:
+    for nom in programmes or ["le_pen", "roussel", "zemmour", "retailleau"]:
         lignes += effets(nom, base)
     for l in lignes:
         print(f"{l['programme']:8s} {l['mesure']:10s} {l['secteur']:20s} {l['taille']:7s} CA {l['ca_md']:+7.3f}  "

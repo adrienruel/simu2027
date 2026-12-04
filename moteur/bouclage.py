@@ -40,7 +40,7 @@ from __future__ import annotations
 from . import statu_quo as sq
 from .noyau import ANNEES
 
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 HORIZON = 60
 
 

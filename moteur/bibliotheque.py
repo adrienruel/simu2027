@@ -374,11 +374,12 @@ def capitalisation_obligatoire(p: Parametres, s: str, c: dict, ident: str) -> tu
            # versements au fonds (parts salariale, employeur et publique) : investis dans le capital des entreprises, PIB en
            # plus (03/12/2026, moteur/capital.fonds_investi, décision d'Adrien : le fonds est dans la macro)
            Mesure(f"{ident} — investissements du fonds de capitalisation (capital en plus)", "recettes", {}, "physique",
-                  physique={"fonds_investi_md": {t: total[t] for t in ANNEES}}),
+                  physique={"fonds_investi_entrants_md": {t: total[t] for t in ANNEES}}),
            # épargne forcée : la consommation baisse de la part des cotisations privées qui ne remplace pas de l'épargne
-           # volontaire (consommation.eviction_epargne_volontaire) ; demande seulement, sans effet sur le solde
+           # volontaire (consommation.eviction_epargne_volontaire) ; demande seulement, sans effet sur le solde. Part salariale seule :
+           # la part employeur passe par le coût du travail et l'IS (relecture du 04/12, double compte à 0,85)
            Mesure(f"{ident} — consommation en moins : cotisations de capitalisation du privé", "recettes", {}, "physique",
-                  physique={"demande_md": {t: -(1 - ev) * (1 - pp * pe) * total[t] for t in ANNEES}}),
+                  physique={"demande_md": {t: -(1 - ev) * (1 - pe) * total[t] for t in ANNEES}}),
            # charge déductible des employeurs privés : IS en moins (règle commune, entreprises.retour_is_charges)
            Mesure(f"{ident} — impôt sur les sociétés : charges déductibles des entreprises", "recettes",
                   {t: -r_is * pe * (1 - pp) * total[t] for t in ANNEES})]

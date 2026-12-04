@@ -13,17 +13,19 @@ def _mesure(nom_prog, prefixe, s, contient):
     return None
 
 
-def test_tva_energie_baisse_rend_de_la_tva():
-    """Une baisse de TVA sur l'énergie augmente les volumes : la TVA en retour est positive et croît avec le délai."""
+def test_tva_energie_baisse_nette_des_achats_deplaces():
+    """Une baisse de TVA sur l'énergie augmente les volumes, mais la TVA du volume en plus (5,5 % du prix hors taxe) est
+    inférieure à celle des achats qu'il remplace (TVA moyenne ≈ 11 % du TTC) : la TVA en retour est nette, négative et
+    petite (relecture du 04/12/2026), et croît avec le délai."""
     x = _mesure("le_pen", "RN-FIS-01", "median", "TVA en retour")
-    assert x is not None and x.valeurs[2029] > 0 and x.valeurs[2040] > x.valeurs[2029]
+    assert x is not None and x.valeurs[2029] < 0 and x.valeurs[2040] < x.valeurs[2029]
     statique = _mesure("le_pen", "RN-FIS-01", "median", "TVA de 20 %")
-    # la TVA en retour reste un petit retour (moins de 5 % du coût statique) : élasticités de court terme faibles
-    assert x.valeurs[2040] < 0.05 * abs(statique.valeurs[2040])
+    assert abs(x.valeurs[2040]) < 0.05 * abs(statique.valeurs[2040])
 
 
-def test_taux_zero_pas_de_tva_en_retour_mais_marges():
-    assert _mesure("le_pen", "RN-FIS-02", "median", "TVA en retour") is None
+def test_taux_zero_tva_des_achats_deplaces_et_marges():
+    m0 = _mesure("le_pen", "RN-FIS-02", "median", "TVA en retour")
+    assert m0 is not None and m0.valeurs[2029] <= 0  # plus de TVA sur le volume en plus, mais celle des achats déplacés se perd
     m = _mesure("le_pen", "RN-FIS-02", "median", "marges")
     assert m is not None and m.valeurs[2029] > 0  # la part non répercutée paie de l'IS
 
@@ -88,22 +90,48 @@ def test_reconciliation_incidence_identite():
 
 
 def test_tva_calee_sur_la_micro():
-    """La ligne calée vaut (facteur − 1) × TVA implicite des effets macro ; sans entrée de calage, aucune ligne."""
-    p = Parametres(programme="lisnard")
-    k = consommation.calage_tva_micro()["lisnard"]
-    ms = noyau.charger("lisnard").mesures(p)["median"]
+    """La ligne calée vaut (facteur − 1) × TVA implicite du multiplicateur des ménages seuls (ni offre, ni dépense de
+    l'État, ni fonds) ; sans entrée de calage, aucune ligne (relecture du 04/12/2026). Programme calé (facteur dans les bornes) : Le Pen."""
+    p = Parametres(programme="le_pen")
+    k = consommation.calage_tva_micro()["le_pen"]
+    consommation.BASES_MENAGES_ACTIVES = True
+    try:
+        ms = noyau.charger("le_pen").mesures(p)["median"]
+        base = consommation.BASES_MENAGES[("le_pen", p.jeton, "median")]
+    finally:
+        consommation.BASES_MENAGES_ACTIVES = False
     ligne = next(m for m in ms if m.nom.startswith("Effet macro : TVA de la consommation, calée"))
-    macro = sum(m.valeurs[2032] for m in ms if m.nature == "effet_macro" and m.poste == "recettes"
-                and m.nom.startswith(consommation.LIGNES_MACRO))
     from moteur import statu_quo as sq
     part = sq.tva(p, "median")[2032]["total"] / sq.recettes(p, "median")[2032]
-    assert ligne.valeurs[2032] == pytest.approx((k - 1.0) * part * macro)
-    assert consommation.tva_calee_micro(p, "median", "inconnu", ms, lambda t: part) == []
+    assert ligne.valeurs[2032] == pytest.approx((k - 1.0) * part * base[2032])
+    assert consommation.tva_calee_micro(p, "median", "inconnu", {2032: 1.0}, {2032: 1.0}, lambda t: part) == []
+
+
+def test_base_menages_exclut_la_depense_de_l_etat():
+    """L'impulsion des ménages ne contient ni la dépense de l'État, ni l'éducation, ni le capital des entreprises."""
+    from moteur import offre
+    from moteur.noyau import Mesure
+    p = Parametres()
+    dep = Mesure("dépense", "sante", {2030: 10.0})
+    transfert = Mesure("transfert", "famille", {2030: 10.0})
+    assert offre.impulsion_menages(p, [dep], [2030])[2030] == 0.0
+    assert offre.impulsion_menages(p, [transfert], [2030])[2030] > 0.0
+
+
+def test_miroir_median_symetrique_et_table_unique():
+    """Décision du 04/12/2026 : le médian lit sa propre colonne dans les deux sens ; une seule table dans le moteur."""
+    from moteur.miroir import MIROIR
+    assert MIROIR == {"crise": "optimiste", "prudent": "median", "median": "median", "optimiste": "crise"}
+    import pathlib
+    import re
+    for f in pathlib.Path("moteur").glob("*.py"):
+        assert not re.search(r"^_?MIROIR *= *\{", f.read_text(encoding="utf-8"), re.M) or f.name == "miroir.py", f.name
 
 
 def test_fonds_investi_dans_le_capital():
     """03/12/2026 : les versements d'un fonds de capitalisation s'investissent dans le capital (hors éviction de
-    l'épargne volontaire) et produisent du PIB ; sans versement, rien."""
+    l'épargne volontaire) et produisent du PIB ; sans versement, rien. 04/12/2026 : rendement décroissant et pensions
+    versées (le capital sort du fonds à la liquidation)."""
     from moteur import capital
     from moteur.parametres import Parametres
     from moteur.noyau import ANNEES
@@ -112,11 +140,19 @@ def test_fonds_investi_dans_le_capital():
     ev = p.val("consommation.eviction_epargne_volontaire", "median")
     assert r["flux"][2030] == pytest.approx(10.0 * (1 - ev))
     assert r["capital"][2050] > r["capital"][2030] > 0
-    # le rendement du fonds est réinvesti : K_t = K_(t−1) × (1 + r) + flux_t
+    # le rendement du fonds est réinvesti, un peu moins que r (rendement décroissant) : K_t ≤ K_(t−1) × (1 + r) + flux_t
     r_f = p.val("fonds_capitalisation.rendement_financier", "median")
-    assert r["capital"][2031] == pytest.approx(r["capital"][2030] * (1 + r_f) + r["flux"][2031])
-    assert r["pib"][2050] == pytest.approx(r["capital"][2050] * capital.valeur_euro(p, "median"))
+    borne = r["capital"][2031] - r["flux"][2031]
+    assert 0.97 * r["capital"][2030] * (1 + r_f) < borne <= r["capital"][2030] * (1 + r_f)
+    assert r["pib"][2050] < r["capital"][2050] * capital.valeur_euro(p, "median")  # produit marginal décroissant
     assert all(v == 0 for v in capital.fonds_investi(p, "median", {}, ANNEES)["pib"].values())
+    # pensions : rien tant que personne n'est à la retraite (entrants : première cohorte après 44 ans), puis des rentes
+    assert r["pensions"][2030] == 0 and r["pensions"][2073] > r["pensions"][2050] > 0
+    e = capital.fonds_investi(p, "median", {}, ANNEES, None, {t: 10.0 for t in ANNEES})
+    assert max(e["pensions"][t] for t in range(2029, 2072)) == 0
+    # un fonds public de réserve ne verse rien et cumule ses versements
+    n = capital.fonds_investi(p, "median", {}, ANNEES, {t: 5.0 for t in ANNEES})
+    assert n["reserve"][2073] == pytest.approx(n["capital"][2073]) and n["pensions"][2073] == 0
 
 
 def test_droits_du_fonds_par_decile():

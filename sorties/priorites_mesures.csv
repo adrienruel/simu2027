@@ -2,53 +2,53 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 1,philippe,PHI-FIS-01,"Impôts de production −50 Md€, compensés par 50 Md€ d'aides aux entreprises en moins",-1.4111,2,True,True,False,False,4.2334
 2,lisnard,LIS-FIS-01,"Impôts de production −40 Md€, en commençant par la C3S",-1.1289,2,True,True,False,False,3.3867
 3,zemmour,ZEM-FIS-01,Supprimer la CSG sur les revenus du travail,-2.8455,0,False,False,False,False,2.8455
-4,melenchon,LFI-PRE-01,Garantie d'autonomie : revenu au seuil de pauvreté,-1.2612,1,True,False,False,False,2.5225
+4,melenchon,LFI-PRE-01,Garantie d'autonomie : revenu au seuil de pauvreté,-1.3992,1,True,False,False,False,2.7983
 5,lisnard,LIS-ECO-02,"120 Md€ rendus aux actifs par la baisse des cotisations (≈ 400 € net par mois), 40 Md€ aux impôts de production, 40 Md€ à la dette",-2.2894,0,False,False,False,False,2.2894
-6,philippe,PHI-FIS-01b,… compensés par 50 Md€ d'aides aux entreprises en moins,0.6348,2,True,True,False,False,1.9043
-7,melenchon,LFI-SAN-01,"« 100 % Sécu », complémentaires intégrées",-0.9268,1,True,False,False,False,1.8537
-8,roussel,PCF-SAN-01,Soins prescrits remboursés à 100 %,-0.9268,1,True,False,False,False,1.8537
-9,roussel,PCF-RET-03,CSG sur les retraites supprimée,-0.9225,1,True,False,False,False,1.845
-10,arthaud,ART-EMP-02,Répartition du travail entre tous sans perte de salaire,-1.8231,0,False,False,False,False,1.8231
-11,roussel,PCF-EMP-01,32 heures sans diminution de salaire,-1.7187,0,False,False,False,False,1.7187
-12,arthaud,ART-ECO-01,SMIC à 2 200 € net par mois,-1.3415,0,False,False,False,False,1.3415
-13,attal,ATT-ECO-01,Droit au brut : +250 € net par mois au salaire médian (cotisations salariales supprimées),-1.3005,0,False,False,False,False,1.3005
-14,melenchon,LFI-RET-01,"Réforme de 2023 abrogée, puis retraite à 60 ans à taux plein pour 40 annuités",-1.2823,0,False,False,False,False,1.2823
-15,roussel,PCF-RET-01,"Retraite à 60 ans à taux plein, réforme de 2023 abrogée",-1.2823,0,False,False,False,False,1.2823
-16,melenchon,LFI-RET-03,Pensions des carrières complètes au moins au SMIC revalorisé,-0.6376,1,True,False,False,False,1.2752
-17,tondelier,FP-02,+10 % pour les catégories C et B et les catégories A ayant perdu du pouvoir d'achat ; enseignants +15 % sur le quinquennat ; chercheurs +10 % dès la première année,-0.5805,1,True,False,False,False,1.161
-18,tondelier,REC-11,Baisse de l'IR des tranches les plus basses,-0.29,3,True,True,False,True,1.16
-19,tondelier,SAN-01,"Soins essentiels remboursés à 100 %, franchises supprimées, mutuelles cantonnées aux soins optionnels",-0.374,2,True,False,False,True,1.1221
-20,arthaud,ART-SP-01,Embauches massives dans les services publics,-0.2797,3,True,True,False,True,1.119
-21,melenchon,LFI-PRE-03,AAH au niveau du SMIC,-0.3593,2,True,True,False,False,1.078
-22,retailleau,RET-INT-01,"Défense à 100 Md€ en fin de quinquennat, Livre blanc, réserve territorialisée",-0.5268,1,True,False,False,False,1.0536
-23,melenchon,LFI-PRE-02,Garantie d'autonomie des jeunes détachés du foyer fiscal parental,-0.5198,1,True,False,False,False,1.0396
-24,tondelier,REC-37,"Exonérations de cotisations au-delà de 1,6 SMIC et sur les heures supplémentaires supprimées ; montants nominalisés et désindexés",0.4943,1,True,False,False,False,0.9887
-25,roussel,PCF-TRA-01,"Ferroviaire : +15 Md€ par an, petites lignes, fret doublé, billets −30 %, SNCF renationalisée",-0.4939,1,True,False,False,False,0.9877
-26,melenchon,LFI-EDU-10,Conscription citoyenne écologique de neuf mois au SMIC revalorisé,-0.4619,1,True,False,False,False,0.9238
-27,glucksmann,GLU-INT-03,"Aide publique au développement à 0,7 % du RNB",-0.2996,2,True,False,False,True,0.8988
-28,melenchon,LFI-COL-12,"Aide publique au développement à 0,7 % du RNB",-0.2996,2,True,False,False,True,0.8988
-29,tondelier,UE-02,"Aide publique à la coopération — retour vers 0,7 % du PNB",-0.2996,2,True,False,False,True,0.8988
-30,melenchon,LFI-COL-10,Dépense publique culturelle à 1 % du PIB,-0.2963,2,True,False,False,True,0.8889
-31,philippe,PHI-SOC-01,"Allocation familiale unique de 350 € par mois dès le premier enfant, dégressive avec le revenu",-0.2932,2,True,True,False,False,0.8796
-32,roussel,PCF-RET-02,Pensions indexées sur le salaire moyen,-0.8654,0,False,False,False,False,0.8654
-33,le_pen,RN-FIS-01,"TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité",-0.4139,1,True,False,False,False,0.8279
-34,tondelier,COT-04,CSG +1 point et rendue progressive (équilibre de l'assurance maladie),0.4139,1,True,False,False,False,0.8277
-35,philippe,PHI-RET-05,"Capitalisation collective généralisée à tous les salariés, sur le modèle des fonctionnaires",-0.2634,2,True,False,True,False,0.7902
+6,zemmour,ZEM-FIS-01b,Baisser de 40 centimes par litre les taxes sur les carburants,-0.5604,3,True,True,False,True,2.2416
+7,philippe,PHI-FIS-01b,… compensés par 50 Md€ d'aides aux entreprises en moins,0.6348,2,True,True,False,False,1.9043
+8,melenchon,LFI-SAN-01,"« 100 % Sécu », complémentaires intégrées",-0.9268,1,True,False,False,False,1.8537
+9,roussel,PCF-SAN-01,Soins prescrits remboursés à 100 %,-0.9268,1,True,False,False,False,1.8537
+10,roussel,PCF-RET-03,CSG sur les retraites supprimée,-0.9194,1,True,False,False,False,1.8388
+11,arthaud,ART-EMP-02,Répartition du travail entre tous sans perte de salaire,-1.8231,0,False,False,False,False,1.8231
+12,roussel,PCF-EMP-01,32 heures sans diminution de salaire,-1.7187,0,False,False,False,False,1.7187
+13,arthaud,ART-ECO-01,SMIC à 2 200 € net par mois,-1.3415,0,False,False,False,False,1.3415
+14,attal,ATT-ECO-01,Droit au brut : +250 € net par mois au salaire médian (cotisations salariales supprimées),-1.3005,0,False,False,False,False,1.3005
+15,melenchon,LFI-RET-01,"Réforme de 2023 abrogée, puis retraite à 60 ans à taux plein pour 40 annuités",-1.2823,0,False,False,False,False,1.2823
+16,roussel,PCF-RET-01,"Retraite à 60 ans à taux plein, réforme de 2023 abrogée",-1.2823,0,False,False,False,False,1.2823
+17,melenchon,LFI-RET-03,Pensions des carrières complètes au moins au SMIC revalorisé,-0.6376,1,True,False,False,False,1.2752
+18,tondelier,FP-02,+10 % pour les catégories C et B et les catégories A ayant perdu du pouvoir d'achat ; enseignants +15 % sur le quinquennat ; chercheurs +10 % dès la première année,-0.5805,1,True,False,False,False,1.161
+19,tondelier,REC-11,Baisse de l'IR des tranches les plus basses,-0.2882,3,True,True,False,True,1.1529
+20,tondelier,SAN-01,"Soins essentiels remboursés à 100 %, franchises supprimées, mutuelles cantonnées aux soins optionnels",-0.374,2,True,False,False,True,1.1221
+21,arthaud,ART-SP-01,Embauches massives dans les services publics,-0.2797,3,True,True,False,True,1.119
+22,melenchon,LFI-PRE-02,Garantie d'autonomie des jeunes détachés du foyer fiscal parental,-0.544,1,True,False,False,False,1.0881
+23,melenchon,LFI-PRE-03,AAH au niveau du SMIC,-0.3593,2,True,True,False,False,1.078
+24,retailleau,RET-INT-01,"Défense à 100 Md€ en fin de quinquennat, Livre blanc, réserve territorialisée",-0.5268,1,True,False,False,False,1.0536
+25,tondelier,REC-37,"Exonérations de cotisations au-delà de 1,6 SMIC et sur les heures supplémentaires supprimées ; montants nominalisés et désindexés",0.4943,1,True,False,False,False,0.9887
+26,roussel,PCF-TRA-01,"Ferroviaire : +15 Md€ par an, petites lignes, fret doublé, billets −30 %, SNCF renationalisée",-0.4939,1,True,False,False,False,0.9877
+27,melenchon,LFI-EDU-10,Conscription citoyenne écologique de neuf mois au SMIC revalorisé,-0.4619,1,True,False,False,False,0.9238
+28,glucksmann,GLU-INT-03,"Aide publique au développement à 0,7 % du RNB",-0.2996,2,True,False,False,True,0.8988
+29,melenchon,LFI-COL-12,"Aide publique au développement à 0,7 % du RNB",-0.2996,2,True,False,False,True,0.8988
+30,tondelier,UE-02,"Aide publique à la coopération — retour vers 0,7 % du PNB",-0.2996,2,True,False,False,True,0.8988
+31,melenchon,LFI-COL-10,Dépense publique culturelle à 1 % du PIB,-0.2963,2,True,False,False,True,0.8889
+32,philippe,PHI-SOC-01,"Allocation familiale unique de 350 € par mois dès le premier enfant, dégressive avec le revenu",-0.2932,2,True,True,False,False,0.8796
+33,le_pen,RN-FIS-01,"TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité",-0.4368,1,True,False,False,False,0.8735
+34,roussel,PCF-RET-02,Pensions indexées sur le salaire moyen,-0.8654,0,False,False,False,False,0.8654
+35,tondelier,COT-04,CSG +1 point et rendue progressive (équilibre de l'assurance maladie),0.4139,1,True,False,False,False,0.8277
 36,zemmour,ZEM-FIS-02,Supprimer les droits de succession,-0.7863,0,False,False,False,False,0.7863
 37,le_pen,RN-FIS-04,"CFE, CVAE et C3S supprimées",-0.3852,1,True,False,False,False,0.7704
 38,lisnard,LIS-ECO-07,"CSG sur les revenus d'activité de 9,2 % à 6,6 %",-0.7496,0,False,False,False,False,0.7496
 39,glucksmann,GLU-RET-01,"Abroger la réforme de 2023, retour à 62 ans",-0.6819,0,False,False,False,False,0.6819
 40,le_pen,RN-RET-01,"Réforme de 2023 abrogée : 62 ans et 42 annuités, 60 ans pour les carrières commencées avant 20 ans",-0.6819,0,False,False,False,False,0.6819
 41,tondelier,RET-01,Retour immédiat à 62 ans (abrogation de la réforme de 2023),-0.6819,0,False,False,False,False,0.6819
-42,melenchon,LFI-LOG-05,Isolation d'au moins 700 000 logements par an,-0.3292,1,True,False,False,False,0.6585
-43,roussel,PCF-TRA-02,Transports en commun gratuits partout (10 Md€ par an),-0.3245,1,True,False,False,False,0.649
-44,tondelier,PRE-15,"Assurance chômage — réformes du calcul de l'ARE abrogées, allocations indexées sur l'inflation",-0.2128,2,True,False,False,True,0.6385
-45,roussel,PCF-FIS-07,"Carburant bloqué à 1,50 € le litre, maîtrise publique de TotalEnergies",-0.3147,1,True,False,False,False,0.6294
+42,roussel,PCF-FIS-07,"Carburant bloqué à 1,50 € le litre, maîtrise publique de TotalEnergies",-0.3354,1,True,False,False,False,0.6707
+43,melenchon,LFI-LOG-05,Isolation d'au moins 700 000 logements par an,-0.3292,1,True,False,False,False,0.6585
+44,roussel,PCF-TRA-02,Transports en commun gratuits partout (10 Md€ par an),-0.3245,1,True,False,False,False,0.649
+45,tondelier,PRE-15,"Assurance chômage — réformes du calcul de l'ARE abrogées, allocations indexées sur l'inflation",-0.2128,2,True,False,False,True,0.6385
 46,lisnard,LIS-FIS-03,"Impôt sur les sociétés à 20 %, part de 0 à 5 % aux collectivités",-0.3092,1,True,False,False,False,0.6184
-47,zemmour,ZEM-FIS-01b,Baisser d'un tiers l'accise sur les carburants,-0.3075,1,True,False,False,False,0.615
-48,le_pen,RN-REC-01,Recherche publique relevée (+9 Md€),-0.2963,1,True,False,False,False,0.5926
-49,melenchon,LFI-INV-01,Plan global de rénovation des infrastructures pour l'adaptation,-0.1975,2,True,False,False,True,0.5926
-50,lisnard,LIS-RET-01,Capitalisation obligatoire amorcée par la désindexation des pensions au-delà de ≈ 2 000 €,0.5615,0,False,False,False,False,0.5615
+47,le_pen,RN-REC-01,Recherche publique relevée (+9 Md€),-0.2963,1,True,False,False,False,0.5926
+48,melenchon,LFI-INV-01,Plan global de rénovation des infrastructures pour l'adaptation,-0.1975,2,True,False,False,True,0.5926
+49,lisnard,LIS-RET-01,Capitalisation obligatoire amorcée par la désindexation des pensions au-delà de ≈ 2 000 €,0.5615,0,False,False,False,False,0.5615
+50,philippe,PHI-RET-05,"Capitalisation collective généralisée à tous les salariés, sur le modèle des fonctionnaires",-0.2634,1,True,False,False,False,0.5268
 51,roussel,PCF-PAR-02,"Fonds public de 500 Md€ sur cinq ans, dont 100 Md€ par an pour la transition",0.2634,1,True,False,False,False,0.5268
 52,glucksmann,GLU-SOC-02,Service civique obligatoire de dix mois,-0.2596,1,True,False,False,False,0.5192
 53,roussel,PCF-FIS-03,Impôt sur le revenu à neuf tranches,-0.2538,1,True,False,False,False,0.5076
@@ -82,8 +82,8 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 81,glucksmann,GLU-EMP-02,Abroger la réforme de l'assurance chômage,-0.1965,1,True,False,False,False,0.3929
 82,melenchon,LFI-EMP-01,Garantie d'emploi pour les chômeurs de longue durée,-0.1299,2,True,False,False,True,0.3897
 83,roussel,PCF-EMP-02,"Sécurité d'emploi ou de formation à la place du RSA : emploi ou formation au SMIC, fin du chômage de longue durée en cinq ans",-0.1299,2,True,False,False,True,0.3897
-84,tondelier,REC-13,Suppression de l'abattement de 10 % des retraités,0.1835,1,True,False,False,False,0.367
-85,tondelier,REC-20/21,Capital : CSG +3 points et flat tax +3 points (cumulées),0.1222,2,True,True,False,False,0.3667
+84,tondelier,REC-20/21,Capital : CSG +3 points et flat tax +3 points (cumulées),0.1222,2,True,True,False,False,0.3667
+85,tondelier,REC-13,Suppression de l'abattement de 10 % des retraités,0.1831,1,True,False,False,False,0.3662
 86,le_pen,RN-CB-095,AAH toujours au-dessus du seuil de pauvreté,-0.1187,2,True,True,False,False,0.3562
 87,le_pen,RN-CB-094,Part fiscale pleine dès le deuxième enfant,-0.1185,2,True,False,True,False,0.3556
 88,melenchon,LFI-REC-16,CVAE remplacée par un impôt progressif selon le chiffre d'affaires et l'empreinte écologique,0.1778,1,True,False,False,False,0.3556
@@ -118,7 +118,7 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 117,le_pen,RN-FIS-06,"Successions des familles modestes exonérées, donations de 100 000 € tous les dix ans, pacte Dutreil renforcé",-0.1391,1,True,False,False,False,0.2783
 118,tondelier,REC-41,"Électricité — accise unifiée avec le gaz, TVA de l'abonnement baissée, tarif progressif",-0.0922,2,True,False,False,True,0.2766
 119,zemmour,ZEM-RET-01,"Reporter l'âge de départ, introduire une part de capitalisation",0.2761,0,False,False,False,False,0.2761
-120,lisnard,LIS-SOC-01,Quotient familial déplafonné,-0.1366,1,True,False,False,False,0.2733
+120,lisnard,LIS-SOC-01,Quotient familial déplafonné,-0.1358,1,True,False,False,False,0.2715
 121,attal,ATT-EDU-01,"Enseignants +200 € net par mois, jusqu'à +500 € en milieu de carrière",-0.0904,2,True,True,False,False,0.2711
 122,melenchon,LFI-PRE-06,Congé d'accueil de 20 semaines par parent,-0.1352,1,True,False,False,False,0.2705
 123,arthaud,ART-INT-01,Opposition à la hausse du budget militaire,0.2663,0,False,False,False,False,0.2663
@@ -133,7 +133,7 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 132,glucksmann,GLU-EDU-01,Loi de programmation de l'école sur cinq ans (revalorisation),-0.0834,2,True,True,False,False,0.2502
 133,melenchon,LFI-EDU-07,Bâti scolaire rénové et adapté,-0.0823,2,True,False,False,True,0.2469
 134,melenchon,LFI-INV-03,Plan vélo rétabli ; leasing social,-0.0823,2,True,False,False,True,0.2469
-135,le_pen,RN-FIS-03,Impôt sur le revenu supprimé pour les moins de 30 ans (jusqu'à quatre SMIC),-0.1231,1,True,False,False,False,0.2462
+135,le_pen,RN-FIS-03,Impôt sur le revenu supprimé pour les moins de 30 ans (jusqu'à quatre SMIC),-0.1224,1,True,False,False,False,0.2449
 136,glucksmann,GLU-ECO-01,Porter le SMIC à 1 600 € net en deux ans,-0.2442,0,False,False,False,False,0.2442
 137,tondelier,PRE-12,Allocations familiales d'un même montant dès le premier enfant ; majoration dès 14 ans,-0.0803,2,True,False,False,True,0.241
 138,glucksmann,GLU-ENE-03,"Facture indexée sur le coût de production, hausse de taxe de 2024 annulée",-0.1176,1,True,False,False,False,0.2352
@@ -164,9 +164,9 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 163,melenchon,LFI-SAN-06,Sécurité sociale funéraire,-0.0889,1,True,False,False,False,0.1778
 164,melenchon,LFI-LOG-02,Aides aux HLM rétablies,-0.0593,2,True,False,False,True,0.1778
 165,philippe,PHI-EMP-06,Heures au-delà de 35 h exonérées de tous impôts et cotisations du salarié,-0.0593,2,True,True,False,False,0.1778
-166,tondelier,REC-40,"TVA verte — taux réduits pour la première nécessité et les produits écologiques, taux relevés pour le luxe et les produits nocifs",0.0874,1,True,False,False,False,0.1748
+166,tondelier,REC-40,"TVA verte — taux réduits pour la première nécessité et les produits écologiques, taux relevés pour le luxe et les produits nocifs",0.0885,1,True,False,False,False,0.1769
 167,le_pen,RN-FAM-01,"Soutien aux mères isolées doublé, contrôles renforcés",-0.0866,1,True,False,False,False,0.1731
-168,le_pen,RN-FIS-02,TVA à 0 % sur une centaine de produits de première nécessité,-0.0856,1,True,False,False,False,0.1713
+168,le_pen,RN-FIS-02,TVA à 0 % sur une centaine de produits de première nécessité,-0.0861,1,True,False,False,False,0.1722
 169,melenchon,LFI-SAN-09,"Déserts médicaux : centres de santé publics, médecins publics",-0.0828,1,True,False,False,False,0.1655
 170,roussel,PCF-FIS-05,"Héritages de moins de 200 000 € exonérés, gros héritages taxés",-0.0549,2,True,False,True,False,0.1648
 171,melenchon,LFI-REC-05,"ISF rétabli et renforcé, volet climatique",0.0823,1,True,False,False,False,0.1646
@@ -191,8 +191,8 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 190,tondelier,MIS-11,"Agriculture — revenu garanti trois ans en contrat de transition, aide au maintien bio, plan de transition de l'élevage (rachat de dettes), dotation nouvel agriculteur ; 15 % des aides réorientées vers les services environnementaux",-0.0494,2,True,False,False,True,0.1482
 191,glucksmann,GLU-ECO-03,Tripler le chèque énergie pour les ménages dépendant de la voiture,-0.0724,1,True,False,False,False,0.1449
 192,melenchon,LFI-INV-08,Service public du réemploi,-0.0724,1,True,False,False,False,0.1449
-193,melenchon,LFI-PRE-07,"ASF déconjugalisée et revalorisée, pensions alimentaires défiscalisées",-0.0477,2,True,False,True,False,0.1432
-194,roussel,PCF-FIS-06,TVA supprimée sur les produits de première nécessité,-0.0714,1,True,False,False,False,0.1427
+193,roussel,PCF-FIS-06,TVA supprimée sur les produits de première nécessité,-0.0718,1,True,False,False,False,0.1435
+194,melenchon,LFI-PRE-07,"ASF déconjugalisée et revalorisée, pensions alimentaires défiscalisées",-0.0477,2,True,False,True,False,0.1432
 195,le_pen,RN-CB-064,"Suramortissement industriel et agricole (robotisation, numérique)",-0.0691,1,True,False,False,False,0.1383
 196,le_pen,RN-CB-077,"Dotation de l'audiovisuel public réduite puis privatisation (sauf franceinfo, Arte, outre-mer)",0.0691,1,True,False,False,False,0.1383
 197,melenchon,LFI-PRE-11,Prime de vie chère étendue (outre-mer),-0.0455,2,True,False,True,False,0.1366
@@ -282,8 +282,8 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 281,philippe,PHI-INT-02b,Service militaire volontaire de 3 000 à 50 000 places,-0.0395,1,True,False,False,False,0.079
 282,retailleau,RET-LOG-06,"Statut du bailleur privé (amortissement de 4 %, PFU)",-0.0263,2,True,False,True,False,0.079
 283,tondelier,REC-23,"Taxe sur les transactions financières portée à 0,7 %, assiette élargie",0.0263,2,True,False,True,False,0.079
-284,tondelier,REC-10,Tranche d'IR à 60 % au-delà de 250 000 €,0.0391,1,True,False,False,False,0.0782
-285,glucksmann,GLU-EDU-05,"Parcoursup repensé, capital formation universel (chantier)",-0.026,2,True,False,True,False,0.0779
+284,glucksmann,GLU-EDU-05,"Parcoursup repensé, capital formation universel (chantier)",-0.026,2,True,False,True,False,0.0779
+285,tondelier,REC-10,Tranche d'IR à 60 % au-delà de 250 000 €,0.0383,1,True,False,False,False,0.0767
 286,melenchon,LFI-COL-06,"Justice : recrutements, aide juridictionnelle, tribunaux de proximité",-0.025,2,True,False,False,True,0.0751
 287,le_pen,RN-CB-080,Aides à l'apprentissage réservées aux formations avant la licence,0.0362,1,True,False,False,False,0.0724
 288,melenchon,LFI-COL-03,Services publics essentiels à 15-30 minutes,-0.0353,1,True,False,False,False,0.0705
@@ -351,7 +351,7 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 350,tondelier,FP-08,"Universités — financement « durable et suffisant », recrutements BIATSS et enseignants-chercheurs ; 150 000 logements étudiants sur le quinquennat",-0.0165,2,True,False,False,True,0.0494
 351,glucksmann,GLU-SOC-01,Statut des parents seuls,-0.0162,2,True,False,True,False,0.0487
 352,philippe,PHI-SOC-07,« Plan Marshall » pour la garde d'enfants,-0.0243,1,True,False,False,False,0.0487
-353,philippe,PHI-FIS-02,"Pas d'impôt sur le revenu trois ans après une naissance (4e au 6e décile et début du 7e), réduction de 3 000 € par an au-dessus (≈ 3 Md€ par an)",-0.0483,0,False,False,False,False,0.0483
+353,philippe,PHI-FIS-02,"Pas d'impôt sur le revenu trois ans après une naissance (4e au 6e décile et début du 7e), réduction de 3 000 € par an au-dessus (≈ 3 Md€ par an)",-0.048,0,False,False,False,False,0.048
 354,lisnard,LIS-ECO-04,Entreprises nouvelles exonérées de cotisations et de CFE pendant 12 mois,-0.024,1,True,False,False,False,0.0479
 355,le_pen,RN-CB-082,Compensation des coûts indirects du carbone des industries électro-intensives supprimée,0.023,1,True,False,False,False,0.0461
 356,melenchon,LFI-EMP-06,Burn-out reconnu en maladie professionnelle ; cancérogènes du CIRC,-0.023,1,True,False,False,False,0.0461
@@ -529,7 +529,7 @@ rang,programme,id,intitule,effet_prudent_pt_pib,fragilites,sans_source,lecture,n
 528,retailleau,RET-RET-02,Part de capitalisation (1 % du salaire brut),-0.0087,0,False,False,False,False,0.0087
 529,glucksmann,GLU-SEC-04,Doubler les Maisons de la justice et du droit,-0.0042,1,True,False,False,False,0.0083
 530,philippe,PHI-OM-03,Navires de la Marine aux Antilles doublés,-0.004,1,True,False,False,False,0.0079
-531,retailleau,RET-ENE-02b,TVA normale sur le solaire,0.0025,2,True,False,True,False,0.0075
+531,retailleau,RET-ENE-02b,TVA normale sur le solaire,0.0025,2,True,False,True,False,0.0076
 532,glucksmann,GLU-LOG-05,Taxer plus fortement la vacance longue,0.0033,1,True,False,False,False,0.0066
 533,glucksmann,GLU-INS-06,« Bon pour la démocratie »,-0.0033,1,True,False,False,False,0.0066
 534,glucksmann,GLU-TER-02b,Encadrement des cabinets de conseil,0.0033,1,True,False,False,False,0.0066

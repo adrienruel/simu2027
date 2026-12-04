@@ -136,14 +136,16 @@ def test_point_fixe_baisse_ecart_taux():
     q = p.avec()
     cle = "macro.point_fixe_baisse_spread"
     q.remplacer(cle, dataclasses.replace(q[cle], valeur=False))  # q : deux passes, comme avant le 26/11
-    # 04/12/2026 : avec la productivité 0,4 / 0,7 / 1,0 / 1,2 %, l'optimiste de Retailleau n'oscille plus et le point fixe ne change plus
+    # 04/12/2026, après le médian symétrique, l'OAT à 4,75 % et les fonds avec sortie de capital : le cas qui l'exerce est
+    # l'optimiste de Retailleau (3 passes, déficit 2073 de 3,99 sans point fixe, 3,84 avec ; Lisnard ne bouge plus).
+    # Avant : avec la productivité 0,4 / 0,7 / 1,0 / 1,2 %, l'optimiste de Retailleau n'oscille plus et le point fixe ne change plus
     # rien pour lui ; le cas qui l'exerce est l'optimiste de Lisnard (4 passes, déficit 2073 de −1,18 sans point fixe, −1,38 avec)
-    a = noyau.simuler(q, noyau.charger("lisnard"), scenarios=("prudent", "optimiste"))
-    b = noyau.simuler(p, noyau.charger("lisnard"), scenarios=("prudent", "optimiste"))
+    a = noyau.simuler(q, noyau.charger("retailleau"), scenarios=("prudent", "optimiste"))
+    b = noyau.simuler(p, noyau.charger("retailleau"), scenarios=("prudent", "optimiste"))
     assert all(a["prudent"][t]["deficit"] == b["prudent"][t]["deficit"] for t in a["prudent"])
     assert a["optimiste"][2073]["deficit"] != b["optimiste"][2073]["deficit"]  # le point fixe change le résultat
-    assert b["optimiste"][2073]["deficit"] == pytest.approx(-1.381, abs=2e-3)
-    assert a["optimiste"][2073]["deficit"] == pytest.approx(-1.182, abs=2e-3)
+    assert b["optimiste"][2073]["deficit"] == pytest.approx(3.835, abs=2e-3)
+    assert a["optimiste"][2073]["deficit"] == pytest.approx(3.982, abs=2e-3)
     passes = b["optimiste"][2073]["passes_ecart_taux"]
     assert 3 <= passes <= 10  # garde contre les cycles (noyau._deux_passes) : 10 passes au plus
     # cohérence : la baisse publiée est celle que la trajectoire publiée gagne

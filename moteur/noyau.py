@@ -432,7 +432,7 @@ def trajectoire(p: Parametres, s: str, mesures: list[Mesure] | None = None, cont
     return out
 
 
-_MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR as _MIROIR  # table unique (04/12/2026)
 
 
 def _retroaction_active(p: Parametres) -> bool:

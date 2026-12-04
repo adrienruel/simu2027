@@ -13,7 +13,7 @@ dash.draw('t_annonces', (tb) => {
 });
 
 // variantes communes de la dette
-const VARIANTES_DETTE = ['centrale', 'avec_reaction_marches', 'taux_long_3_3', 'economie_2026_en_2029'];
+const VARIANTES_DETTE = ['centrale', 'avec_reaction_marches', 'taux_long_1', 'taux_long_3', 'taux_long_4', 'economie_2026_en_2029'];
 dash.calc('variantes_tab', {
   inputs: ['dette_variantes'],
   title: 'Variantes de la dette par programme',
@@ -34,7 +34,9 @@ dash.draw('v_annee2', (el) => { el.textContent = String(cpProche([2032, 2037, 20
 const varSq = (el, v) => cpValeurCle(el, 'variantes_tab', CP_SQ, 'deficit_' + v, { annee: cpProche([2032, 2037, 2050]) });
 dash.draw('v_sq_c', (el) => varSq(el, 'centrale'));
 dash.draw('v_sq_p', (el) => varSq(el, 'avec_reaction_marches'));
-dash.draw('v_sq_t', (el) => varSq(el, 'taux_long_3_3'));
+dash.draw('v_sq_t1', (el) => varSq(el, 'taux_long_1'));
+dash.draw('v_sq_t3', (el) => varSq(el, 'taux_long_3'));
+dash.draw('v_sq_t4', (el) => varSq(el, 'taux_long_4'));
 dash.draw('v_sq_g', (el) => varSq(el, 'economie_2026_en_2029'));
 dash.draw('t_variantes', (tb) => {
   const d = dash.data('variantes_tab');

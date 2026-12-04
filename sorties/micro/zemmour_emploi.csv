@@ -3,10 +3,10 @@ zemmour,ZEM-FIS-02,crise,480,0.079,-20.6
 zemmour,ZEM-FIS-02,prudent,720,0.118,-20.6
 zemmour,ZEM-FIS-02,median,1733,0.294,-20.6
 zemmour,ZEM-FIS-02,optimiste,3035,0.545,-20.6
-zemmour,ZEM-FIS-01b,crise,201,0.024,-11.5
-zemmour,ZEM-FIS-01b,prudent,302,0.036,-11.5
-zemmour,ZEM-FIS-01b,median,756,0.092,-11.5
-zemmour,ZEM-FIS-01b,optimiste,1404,0.172,-11.5
+zemmour,ZEM-FIS-01b,crise,362,0.04,-19.2
+zemmour,ZEM-FIS-01b,prudent,543,0.06,-19.2
+zemmour,ZEM-FIS-01b,median,1361,0.152,-19.2
+zemmour,ZEM-FIS-01b,optimiste,2530,0.285,-19.2
 zemmour,ZEM-RET-01,crise,0,0.0,0.0
 zemmour,ZEM-RET-01,prudent,0,0.0,0.0
 zemmour,ZEM-RET-01,median,0,0.0,0.0

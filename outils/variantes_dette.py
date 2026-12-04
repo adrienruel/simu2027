@@ -5,7 +5,7 @@
   (moteur/decomposition.py) entre 2029 et une année (« depuis_2029 ») et, pour les programmes, l'écart au statu quo
   la même année (« ecart_statu_quo ») ;
 - sorties/comparaison_variantes_dette.csv : déficit, dette et écart au statu quo dans trois variantes communes, à
-  côté du calcul central : sans prime de dette, taux long à 3,3 %, et 2027-2028 projetées avec la croissance de la
+  côté du calcul central : sans prime de dette, taux long à 1 %, 3 % et 4 %, et 2027-2028 projetées avec la croissance de la
   Banque de France (variante de la décision D3). Chaque variante s'applique au statu quo comme aux programmes.
 
     python -m outils.variantes_dette
@@ -25,7 +25,10 @@ VARIANTES = {
     "centrale": {},
     # 27/11/2026 : le calcul principal est sans prime de dette (DÉCISION d'Adrien) ; la variante remet la réaction
     "avec_reaction_marches": "reaction_marches",
-    "taux_long_3_3": {"macro.taux_long_terme": 0.033},
+    # 04/12/2026 : le taux long du calcul central est 4,75 % (décision d'Adrien) ; trois taux alternatifs communs
+    "taux_long_1": {"macro.taux_long_terme": 0.01},
+    "taux_long_3": {"macro.taux_long_terme": 0.03},
+    "taux_long_4": {"macro.taux_long_terme": 0.04},
     # 27/11/2026 (décision D3) : le calcul publié prend la croissance de la Banque de France pour 2027 et 2028 ;
     # la variante remet l'ancienne convention (économie de 2026 placée en 2029, croissance nulle)
     "economie_2026_en_2029": {"calendrier.croissance_2027_2028": {2027: 0.0, 2028: 0.0}},
@@ -33,7 +36,9 @@ VARIANTES = {
 LIBELLES_VARIANTES = {
     "centrale": "Calcul publié",
     "avec_reaction_marches": "Avec la réaction des marchés (prime de dette, baisse de l'écart de taux)",
-    "taux_long_3_3": "Taux long à 3,3 % (au lieu de 4 %)",
+    "taux_long_1": "Taux long à 1 % (au lieu de 4,75 %)",
+    "taux_long_3": "Taux long à 3 % (au lieu de 4,75 %)",
+    "taux_long_4": "Taux long à 4 % (au lieu de 4,75 %)",
     "economie_2026_en_2029": "Économie de 2026 placée en 2029 (croissance nulle en 2027 et 2028)",
 }
 

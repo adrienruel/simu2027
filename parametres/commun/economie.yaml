@@ -434,7 +434,7 @@ macro:
     statut: SOURCE
     source: "Taux normal de l'IS, article 219 du code général des impôts (25 % depuis 2022)"
   taux_apparent_2029: {valeur: 0.027, unite: taux, statut: SOURCE, source: "Charge d'intérêts des APU ≈ 3,2 % du PIB"}
-  taux_long_terme: {valeur: 0.04, unite: taux, statut: SOURCE, source: "OAT à 10 ans à 4,01 % le 24 juillet 2026, plus haut depuis 2008 (Banque de France, cité par ABC Bourse, 29/07/2026)", note: "Taux nominal de long terme de la dette avant tout effet des réformes, pris au niveau du marché. L'effet attendu des réformes sur les taux est porté par macro.baisse_spread, selon le scénario. Corrigé le 29/10/2026.", url: "https://www.abcbourse.com/analyses/chronique-l_oat_a_10_ans_repasse_la_barre_des_4__un_seuil_inedit_depuis_2009-1592", page: "Chronique du 29/07/2026 (OAT 10 ans 4,014 %, Bund 3,22 % le 24 juillet ; données mensuelles de la Banque de France)"}
+  taux_long_terme: {valeur: 0.0475, unite: taux, statut: SOURCE, source: "OAT à 10 ans : 4,70 % le 10/11/2026 et environ 4,75 % mi-novembre (Trading Economics), après un pic à 5,07 % en séance le 21/10/2026, plus haut depuis 2002 (Saxo Banque, 22/10/2026) ; moyenne octobre-novembre 4,7 à 4,85 %", note: "Taux nominal de long terme de la dette avant tout effet des réformes, pris au niveau du marché. L'effet attendu des réformes sur les taux est porté par macro.baisse_spread, selon le scénario. Corrigé le 29/10/2026, puis relevé de 4,0 à 4,75 % le 04/12/2026 (relecture indépendante : 4,0 % était le pic du 24/07/2026, l'OAT est à 4,7 % depuis septembre). DÉCISION d'Adrien du 04/12/2026 : 4,75 % constant. Pas de prévision officielle publiée : les swaps prévoient la BCE à 2,72 % en décembre et 3,20 % fin 2027 (Trading Economics, octobre 2026), soit environ 75 points de base de resserrement, et Pictet voit 5 à 6 % avant la présidentielle : le constant est donc plutôt bas, à relever si la BCE resserre.", url: "https://tradingeconomics.com/france/government-bond-yield/news/600708", page: "Dépêche du 10/11/2026 (OAT 10 ans 4,70 %, plus bas depuis septembre) ; pic de 5,07 % : https://www.home.saxo/fr-fr/content/articles/macro/oat-10y-22102026"}
   annees_taux_long_terme: {valeur: 6, unite: sans_unite, statut: HYPOTHESE, source: "Encadrement : durée de vie moyenne de la dette négociable de l'État de 8 ans et 184 jours au 31/12/2025 (AFT, bulletin mensuel de juillet 2026)", note: "Durée de vie moyenne de la dette ≈ 8,5 ans (AFT) ; 6 ans prudent. Depuis le 21/11/2026, ne sert plus qu'à la montée de l'écart de taux du scénario de crise (macro.ecart_taux_scenario), et au taux de base si macro.taux_apparent_refinancement est faux."}
   ecart_taux_scenario:
     valeur: {crise: 0.005, prudent: 0.0, median: 0.0, optimiste: 0.0}
@@ -1522,6 +1522,28 @@ assurance_chomage:
 
 # --- Fonds de capitalisation (03/12/2026) ------------------------------------------------------------------------
 fonds_capitalisation:
+  liquidation:
+    valeur: {age_entree: 20, age_depart: 64, duree_rente: 20}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Encadrement : âge moyen conjoncturel de départ à la retraite ≈ 63 à 64 ans (COR, rapport annuel de juin 2026) ; espérance de vie à 64 ans ≈ 22 ans (Insee, bilan démographique) ; première cotisation à 20 ans"
+    note: "Ajouté le 04/12/2026 (relecture indépendante : le capital des fonds croissait sans fin, 544 Md€ en 2073 pour Philippe, sans jamais verser de pension). Les droits arrivent à liquidation à 64 ans (44 ans de cotisation possibles) et sont versés en une rente de 20 ans (stock décroissant de 2 / 20 = 10 % par an)."
+  capital_snf_pib:
+    valeur: 2.2
+    unite: sans_unite
+    statut: SOURCE
+    source: "Insee Première n° 2135 (novembre 2026) : actifs non financiers des sociétés non financières 6 597 Md€ fin 2025, soit ≈ 2,2 fois le PIB (≈ 3 000 Md€)"
+    url: "https://www.insee.fr/fr/statistiques/9111734"
+    page: "Tableau du patrimoine des secteurs institutionnels fin 2025 (actifs non financiers des SNF : 6 597 Md€)"
+    note: "Ajouté le 04/12/2026. Capital des entreprises auquel on rapporte le capital d'un fonds de capitalisation pour faire baisser son rendement (produit marginal décroissant). Terrains et constructions compris : le capital productif au sens étroit est plus petit, donc le rendement baisserait plus vite."
+  part_du_capital:
+    valeur: 0.32
+    unite: sans_unite
+    statut: SOURCE
+    source: "Taux de marge des sociétés non financières 32,2 % en 2025 (Insee, Les comptes de la Nation en 2025, Insee Première n° 2105)"
+    url: "https://www.insee.fr/fr/statistiques/fichier/version-html/8996855/IP2105.pdf"
+    page: "Taux de marge des SNF 2025"
+    note: "Ajouté le 04/12/2026. Part du capital dans la valeur ajoutée (alpha) : le produit marginal du capital varie comme K^(alpha − 1)."
   rendement_financier:
     valeur: {crise: 0.022, prudent: 0.028, median: 0.032, optimiste: 0.036}
     unite: taux

@@ -255,8 +255,8 @@ melenchon:
     operations: [{parametre: {chemin: prestations_sociales.prestations_etat_de_sante.invalidite.aah.montant, valeur: 1700}}]
     note: "AAH portée à 1 700 € (SMIC net revalorisé du programme) ; plafond de ressources relevé d'autant par la formule d'OpenFisca."
   LFI-PRE-01:
-    operations: [{formule: {nom: garantie_niveau_vie, seuil_mensuel: 1337}}]
-    note: "Complément qui porte le niveau de vie du ménage (revenu disponible par unité de consommation, après les autres mesures de la même simulation) à 1 337 € par mois ; recours complet (prestation automatique, p. 72)."
+    operations: [{formule: {nom: garantie_niveau_vie, seuil_relatif: 0.6}}]
+    note: "Complément qui porte le niveau de vie du ménage (revenu disponible par unité de consommation, après les autres mesures de la même simulation) à 60 % de la médiane (le seuil de pauvreté ; 04/12/2026, décision d'Adrien : 1 337 € par mois était le seuil de 2024, en euros de 2026 il vaut au moins 1 391 € et monte avec la médiane) ; recours complet (prestation automatique, p. 72)."
 
   LFI-REC-01:
     operations:
@@ -269,7 +269,7 @@ melenchon:
     operations: [{population: {individualiser: true}}]
     note: "Impôt individualisé : chaque membre d'un couple marié ou pacsé déclare seul, les enfants à charge de la personne de référence (lecture la plus simple ; le programme ne dit pas à qui vont les parts des enfants)."
   LFI-PRE-02:
-    operations: [{formule: {nom: garantie_niveau_vie, seuil_mensuel: 1337, champ: etudiants}}]
+    operations: [{formule: {nom: garantie_niveau_vie, seuil_relatif: 0.6, champ: etudiants}}]
     note: "Garantie d'autonomie des jeunes détachés : niveau de vie des ménages d'étudiants porté au même seuil que la garantie des autres ménages (LFI-PRE-01) ; ces étudiants restent à charge du foyer fiscal des parents dans la population (la demi-part perdue n'est pas comptée, comme dans le moteur)."
   LFI-SAL-01:
     operations: [{population: {smic_net_2027: 1700, diffusion: 1.4}}]

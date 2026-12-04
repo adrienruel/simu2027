@@ -7,8 +7,8 @@ A. Entreprises : ce que les impôts des entreprises changent, vu par la macro (m
 B. Des entreprises aux ménages : salaires, prix, actionnaires (même montant que A côté macro : contrôle d'identité).
 C. Ménages, effet direct : gain de niveau de vie de la micro OpenFisca (sorties/micro/<programme>_deciles.csv).
 D. TVA induite : sur l'effet direct (OpenFisca, exacte) + sur les flux venus des entreprises (par décile, fonction de
-   consommation du moteur) ; comparée à la TVA implicite de la macro (part de la TVA dans les recettes × lignes
-   « effet macro » et « effet d'offre »).
+   consommation du moteur) ; comparée à la TVA implicite de la macro sur le même périmètre (part de la TVA dans les recettes ×
+   multiplicateur des seules mesures qui passent par le revenu des ménages, 04/12/2026).
 
 Les déciles de l'incidence sont des déciles de revenu avant impôts, ceux de la micro des déciles de niveau de vie : on
 les superpose tels quels (limite documentée dans moteur/incidence_entreprises.py).
@@ -74,11 +74,15 @@ def bilan(nom: str, tva_directe: float | None = None) -> list[dict]:
     ajout("D", "TVA induite : flux venus des entreprises", tva_inc, "micro, déciles superposés")
     if tva_directe is not None:
         ajout("D", "TVA induite : total micro", tva_directe + tva_inc, "micro")
-    mesures = prog.mesures(p)[s]
-    macro = sum(x.valeurs.get(t, 0.0) for x in mesures
-                if x.nature == "effet_macro" and ("multiplicateur" in x.nom or "Effet d'offre" in x.nom))
+    # TVA implicite de la macro sur le périmètre de la micro (relecture du 04/12/2026) : multiplicateur des seules mesures
+    # qui passent par le revenu des ménages, sans la dépense de l'État ni l'offre ni le fonds
+    from moteur import consommation as _conso
+    _conso.BASES_MENAGES_ACTIVES = True
+    prog.mesures(p)
+    base = _conso.BASES_MENAGES.get((nom, p.jeton, s), {})
+    macro = base.get(t, 0.0)
     part = sq.tva(p, s)[t]["total"] / sq.recettes(p, s)[t]
-    ajout("D", "TVA implicite de la macro", macro * part, "macro", f"{macro:.1f} Md€ d'effets macro × part de la TVA {part:.3f}")
+    ajout("D", "TVA implicite de la macro", macro * part, "macro", f"{macro:.1f} Md€ de recettes du multiplicateur des ménages × part de la TVA {part:.3f}")
     return lignes
 
 

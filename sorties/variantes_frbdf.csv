@@ -39,11 +39,11 @@ impots_directs,simu2027 prudent,A2,-0.826,-0.399,0.487
 impots_directs,simu2027 prudent,A3,-0.876,-0.598,0.442
 impots_directs,simu2027 prudent,A5,-0.81,-0.644,0.493
 impots_directs,simu2027 prudent,A10,-0.872,-0.661,0.472
-impots_directs,simu2027 median,A1,-0.397,-0.093,0.773
-impots_directs,simu2027 median,A2,-0.799,-0.394,0.505
-impots_directs,simu2027 median,A3,-0.838,-0.594,0.466
-impots_directs,simu2027 median,A5,-0.756,-0.641,0.526
-impots_directs,simu2027 median,A10,-0.788,-0.665,0.523
+impots_directs,simu2027 median,A1,-0.41,-0.096,0.766
+impots_directs,simu2027 median,A2,-0.824,-0.399,0.491
+impots_directs,simu2027 median,A3,-0.874,-0.601,0.447
+impots_directs,simu2027 median,A5,-0.81,-0.652,0.497
+impots_directs,simu2027 median,A10,-0.873,-0.682,0.478
 cotisations_employeurs,FR-BDF,A1,-0.02,-0.04,0.91
 cotisations_employeurs,FR-BDF,A2,-0.13,-0.21,0.84
 cotisations_employeurs,FR-BDF,A3,-0.31,-0.39,0.74
@@ -54,11 +54,11 @@ cotisations_employeurs,simu2027 prudent,A2,-0.548,-1.005,0.628
 cotisations_employeurs,simu2027 prudent,A3,-0.756,-1.0,0.494
 cotisations_employeurs,simu2027 prudent,A5,-0.966,-1.1,0.362
 cotisations_employeurs,simu2027 prudent,A10,-1.288,-1.121,0.181
-cotisations_employeurs,simu2027 median,A1,-0.15,-0.383,0.922
-cotisations_employeurs,simu2027 median,A2,-0.452,-0.911,0.693
-cotisations_employeurs,simu2027 median,A3,-0.619,-0.869,0.587
-cotisations_employeurs,simu2027 median,A5,-0.759,-0.906,0.503
-cotisations_employeurs,simu2027 median,A10,-0.962,-0.811,0.406
+cotisations_employeurs,simu2027 median,A1,-0.2,-0.433,0.889
+cotisations_employeurs,simu2027 median,A2,-0.547,-1.006,0.63
+cotisations_employeurs,simu2027 median,A3,-0.754,-1.005,0.498
+cotisations_employeurs,simu2027 median,A5,-0.964,-1.11,0.368
+cotisations_employeurs,simu2027 median,A10,-1.288,-1.137,0.193
 tva,FR-BDF,A1,-0.16,-0.03,0.76
 tva,FR-BDF,A2,-0.27,-0.09,0.74
 tva,FR-BDF,A3,-0.34,-0.14,0.73
@@ -69,8 +69,8 @@ tva,simu2027 prudent,A2,-0.657,-0.423,0.612
 tva,simu2027 prudent,A3,-0.716,-0.527,0.545
 tva,simu2027 prudent,A5,-0.804,-0.4,0.508
 tva,simu2027 prudent,A10,-0.779,-0.263,0.545
-tva,simu2027 median,A1,-0.31,-0.114,1.027
-tva,simu2027 median,A2,-0.636,-0.414,0.627
-tva,simu2027 median,A3,-0.687,-0.516,0.566
-tva,simu2027 median,A5,-0.76,-0.387,0.54
-tva,simu2027 median,A10,-0.714,-0.243,0.591
+tva,simu2027 median,A1,-0.32,-0.119,1.021
+tva,simu2027 median,A2,-0.655,-0.423,0.616
+tva,simu2027 median,A3,-0.714,-0.53,0.55
+tva,simu2027 median,A5,-0.801,-0.407,0.516
+tva,simu2027 median,A10,-0.779,-0.276,0.553

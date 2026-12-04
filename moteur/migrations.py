@@ -38,7 +38,7 @@ def _profil(p: Parametres) -> list[float]:
     return [x / tot for x in w]
 
 
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 
 
 def variation(p: Parametres, s: str, decl: dict) -> float:

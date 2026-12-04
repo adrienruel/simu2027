@@ -158,3 +158,9 @@ Sorties à régénérer (comparateur, Monte Carlo, micro, manifeste) : plusieurs
     entreprises (0,3) ;
   - la part non répercutée baisse la base hors taxe : marge absorbée = (1 − répercussion) × montant / (1 + τ1), IS au taux effectif des
     employeurs soumis à l'IS, et une ligne de TVA sur ce prix hors taxe qui baisse (ou monte).
+
+## Calage de la TVA sur la micro (04/12/2026)
+
+Facteur = TVA micro / TVA macro sur le périmètre des ménages seuls. Appliqué seulement s'il est entre 0,5 et 2 : Glucksmann 0,69, Le Pen 1,25,
+Roussel 0,86, Tondelier 0,65. Hors bornes (facteur 1, écart publié dans `micro_tva_2026.csv`) : Arthaud, Attal, Lisnard, Mélenchon, Philippe,
+Retailleau, Zemmour.

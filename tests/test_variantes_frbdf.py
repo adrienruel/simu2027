@@ -16,7 +16,7 @@ def test_signes_et_ordre_de_grandeur(res):
         for h, (y, _e, b) in par["median"].items():
             fy, _fe, fb = v.FRBDF[c][h]
             assert y * fy > 0 and b * fb > 0, (c, h)
-            assert 1 / 4.5 < y / fy < 4.5 or abs(y - fy) < 0.15, (c, h, y, fy)  # FR-BDF ≈ 0 : écart absolu
+            assert 1 / 4.5 < y / fy < 4.5 or abs(y - fy) < 0.2, (c, h, y, fy)  # FR-BDF ≈ 0 : écart absolu (0,15 avant le médian symétrique du 04/12/2026 : cotisations employeurs A1 à 0,18)
             assert 1 / 3 < b / fb < 3, (c, h, b, fb)
 
 

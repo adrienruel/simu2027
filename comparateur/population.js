@@ -105,7 +105,7 @@ dash.draw('t_redis', (tb) => {
   for (const r of rows) {
     const estSq = r.programme === CP_SQ;
     const c = (k, s) => (estSq || !sq ? '' : cpComparer(Number(r[k]), Number(sq[k]), 'bas', s));
-    cpLigneTableau(tb, r.cle, [[r.programme], [cpFmt(Number(r.pauvrete_pct), 1), c('pauvrete_pct', 0.1)], [estSq ? '—' : cpFmt(Number(r.pauvrete_pct_sq), 1)],
+    cpLigneTableau(tb, r.cle, [[r.programme + (!estSq && Number(r.couverture_menages_pct) < 80 ? ' (couverture partielle)' : '')], [cpFmt(Number(r.pauvrete_pct), 1), c('pauvrete_pct', 0.1)], [estSq ? '—' : cpFmt(Number(r.pauvrete_pct_sq), 1)],
       [cpFmt(Number(r.gini), 3), c('gini', 0.0015)], [cpFmt(Number(r.d9_d1), 2), c('d9_d1', 0.01)], [cpFmt(Number(r.mediane), 0)],
       [estSq ? '—' : cpFmt(Number(r.couverture_menages_pct), 0) + ' %'], [estSq ? '—' : (r.mesures_codees || '—')]],
     (estSq ? 'sq' : '') + (r.programme === cpProgDetail() ? ' choisi' : ''));
@@ -179,10 +179,58 @@ dash.onData(() => {
   for (const el of document.querySelectorAll('.cp .dec-absents')) el.hidden = !ok || a;
 });
 dash.draw('cv_part', (el) => cpValeurCle(el, 'couverture_tab', cpProgDetail(), 'part_codee_pct', { cle: cpProgDetail(), d: 0 }));
+// mention visible quand la microsimulation ne couvre pas 80 % du budget ménages du programme
+dash.draw('r_pauv_mention', (el) => {
+  const d = dash.data('couverture_tab');
+  const r = d.status === 'ok' ? d.data.find((x) => x.cle === cpProgDetail()) : null;
+  const partielle = r && Number.isFinite(r.part_codee_pct) && r.part_codee_pct < 80;
+  el.hidden = !partielle;
+  el.textContent = partielle ? `couverture partielle : ${Math.round(r.part_codee_pct)} % du budget ménages codé, lecture prudente` : '';
+});
 dash.draw('cv_lourdes', (el) => {
   const d = dash.data('couverture_tab');
   const prog = cpProgDetail();
   const r = d.status === 'ok' ? d.data.find((x) => x.cle === prog) : null;
   el.dataset.where = `cle=${encodeURIComponent(prog || '')}`;
   el.textContent = r && r.plus_lourdes_non_codees ? r.plus_lourdes_non_codees : '—';
+});
+
+
+// droits accumulés dans les fonds de capitalisation, par décile (micro, scénario médian ; 2037 ou 2050)
+window.cpAnneeDroits = () => cpProche([2037, 2050]);
+dash.draw('df_annee', (el) => { el.textContent = String(cpAnneeDroits()); });
+const DF_SLUG = { philippe: 'Philippe', retailleau: 'Retailleau', le_pen: 'Le Pen', zemmour: 'Zemmour' };
+dash.draw('c_droits_fonds', (el) => {
+  const d = dash.data('droits_fonds');
+  if (!cpPret(el, d)) return;
+  el.replaceChildren();
+  const prog = cpProgDetail(), an = cpAnneeDroits();
+  const slug = Object.keys(DF_SLUG).find((k) => (prog || '').startsWith(DF_SLUG[k]));
+  const rows = slug ? d.data.filter((r) => r.programme === slug && Number(r.annee) === an)
+    .map((r) => ({ k: Number(r.decile), v: Number(r.droits_eur_par_uc), md: Number(r.droits_md) })).sort((x, y) => x.k - y.k) : [];
+  if (!rows.length) {
+    d3.select(el).append('p').attr('class', 'note').text(`${prog || 'Ce programme'} : pas de droits individuels dans un fonds de capitalisation chiffré.`);
+    return;
+  }
+  const W = Math.max(280, el.clientWidth), H = 220, ml = 56, mb = 26, mt = 8;
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+    .attr('aria-label', `Droits accumulés dans le fonds par décile en ${an}, ${prog}`);
+  const x = d3.scaleBand(rows.map((r) => r.k), [ml, W - 8]).padding(0.2);
+  const y = d3.scaleLinear([0, d3.max(rows, (r) => r.v)], [H - mb, mt]).nice();
+  svg.append('g').attr('transform', `translate(${ml},0)`).call(d3.axisLeft(y).ticks(4).tickFormat((v) => cpFmt(v, 0)))
+    .call((g) => { g.select('.domain').style('stroke', 'var(--cds-chart-axis)'); g.selectAll('text').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)'); });
+  svg.append('g').attr('transform', `translate(0,${H - mb})`).call(d3.axisBottom(x).tickFormat((k) => `D${k}`))
+    .call((g) => { g.select('.domain').style('stroke', 'var(--cds-chart-axis)'); g.selectAll('text').style('fill', 'var(--cds-text-secondary)').style('font-size', 'var(--cds-font-size-caption)'); });
+  const tip = d3.select(el).append('div').attr('class', 'tip').style('display', 'none');
+  svg.selectAll('rect.df').data(rows).join('rect').attr('class', 'df').attr('x', (r) => x(r.k)).attr('width', x.bandwidth())
+    .attr('y', (r) => y(r.v)).attr('height', (r) => y(0) - y(r.v)).attr('rx', 2).style('fill', cpCouleur(prog))
+    .on('pointermove', (ev, r) => {
+      tip.style('display', null).selectAll('*').remove();
+      tip.append('div').attr('class', 't').text(`Décile ${r.k}, ${an}`);
+      tip.append('div').text(`${cpFmt(r.v, 0)} € par unité de consommation`);
+      tip.append('div').text(`${cpFmt(r.md, 1)} Md€ au total`);
+      const [mx, my] = d3.pointer(ev, el);
+      const bw = el.clientWidth, tw = tip.node().offsetWidth;
+      tip.style('left', `${Math.max(0, Math.min(bw - tw, mx + 12))}px`).style('top', `${my + 14}px`);
+    }).on('pointerleave', () => tip.style('display', 'none'));
 });

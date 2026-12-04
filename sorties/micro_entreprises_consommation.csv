@@ -23,3 +23,15 @@ roussel,PCF-FIS-07,industrie,GE_ETI,0.0,0.0,0.0
 roussel,PCF-FIS-07,commerce,MIC,0.0,0.0,0.0
 roussel,PCF-FIS-07,commerce,PME,0.0,0.0,0.0
 roussel,PCF-FIS-07,commerce,GE_ETI,0.0,0.0,0.0
+zemmour,ZEM-FIS-01b,industrie,MIC,0.0,0.0,0.0
+zemmour,ZEM-FIS-01b,industrie,PME,0.0,0.0,0.0
+zemmour,ZEM-FIS-01b,industrie,GE_ETI,0.0,0.0,0.0
+zemmour,ZEM-FIS-01b,commerce,MIC,0.0,0.0,0.0
+zemmour,ZEM-FIS-01b,commerce,PME,0.0,0.0,0.0
+zemmour,ZEM-FIS-01b,commerce,GE_ETI,0.0,0.0,0.0
+retailleau,RET-ENE-02b,commerce,MIC,-0.001,-0.006,-0.0
+retailleau,RET-ENE-02b,commerce,PME,-0.001,-0.012,-0.003
+retailleau,RET-ENE-02b,commerce,GE_ETI,-0.003,-0.031,-0.007
+retailleau,RET-ENE-02b,industrie,MIC,-0.0,-0.0,-0.0
+retailleau,RET-ENE-02b,industrie,PME,-0.0,-0.001,-0.0
+retailleau,RET-ENE-02b,industrie,GE_ETI,-0.001,-0.01,-0.002

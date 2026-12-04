@@ -814,11 +814,11 @@ tondelier_emploi:
     statut: HYPOTHESE
     note: "Part du montant de chaque mesure qui paie des postes nouveaux (le reste : primes, temps de travail des personnes déjà en poste). 32 heures : embauches compensatrices à l'hôpital (la mesure est déjà au budget). AESH : moitié titularisations sans emploi nouveau. Hausses de salaires (FP-01, FP-02) : aucun poste."
   garantie_emploi:
-    valeur: {eligibles: 150000, recours: {crise: 0.2, prudent: 0.3, median: 0.3, optimiste: 0.4}, eviction: 0.1, part_venant_du_chomage: 0.5, debut: 2028, plein: 2032}
+    valeur: {eligibles: 150000, recours: {crise: 0.2, prudent: 0.3, median: 0.3, optimiste: 0.4}, part_venant_du_chomage: 0.5, debut: 2028, plein: 2032}
     unite: sans_unite
     statut: HYPOTHESE
     source: "Paramètres de la mesure PRE-17 (tondelier_mesures.tzcld) : environ 150 000 chômeurs de longue durée de 55 ans et plus, recours de 30 % (évaluation de Territoires zéro chômeur de longue durée, Dares)"
-    note: "Emplois créés = éligibles × recours ; éviction de 10 % (les entreprises à but d'emploi ne doivent pas concurrencer l'emploi existant) ; la moitié des personnes recrutées vient du chômage, l'autre de l'inactivité (halo). Coût déjà net des prestations évitées dans la mesure : pas d'effet budgétaire en plus."
+    note: "Emplois créés = éligibles × recours ; éviction : règle commune des postes publics (emploi_public.eviction_privee ; décision d'Adrien du 04/12/2026, avant : 10 %, valeur de l'évaluation de Territoires zéro chômeur pour 3 300 salariés) ; la moitié des personnes recrutées vient du chômage, l'autre de l'inactivité (halo). Coût déjà net des prestations évitées dans la mesure : pas d'effet budgétaire en plus."
 
 # --- Canaux déclarés (moteur/canaux_declares.py) : effets ouverts à tous les programmes, barème commun -----------
 tondelier_canaux:

@@ -321,7 +321,10 @@ class Base:
     revenu disponible de son ménage entre la situation réelle et son contrefactuel ; sa valeur pour les finances
     publiques, la différence de coût du travail moins ce gain."""
 
-    def __init__(self, lignes=None, emploi: bool = True):
+    def __init__(self, lignes=None, emploi: bool = True, indice_prestations: float = 1.0):
+        # indice_prestations : montant des minima et prestations en unités de salaire de 2026, relativement à 2026 (vieillissement :
+        # prestations indexées sur les prix, salaires réels qui montent ; 1 = barème de 2026, relecture du 04/12/2026)
+        self.indice_prestations = indice_prestations
         self.lignes = lignes or op.lire()
         self.sim, self.s = op.simulation(self.lignes)
         self.rec = Parametres().val("microsimulation.recours")
@@ -495,6 +498,9 @@ class Base:
                     percu[k] = 0 * percu[k]
                 ajust_f = ajust_f - ancien + nouveau
         rd = rd + np.bincount(self.fam_men, weights=ajust_f, minlength=s["n_menages"])
+        if self.indice_prestations != 1.0:
+            ajust_i = (self.indice_prestations - 1.0) * sum(percu[k] for k in ("rsa", "ppa", "asf", "aide_logement", "af", "aspa"))
+            rd = rd + np.bincount(self.fam_men, weights=ajust_i, minlength=s["n_menages"])
         fonds = 0.0
         for x in post:
             if x["nom"] == "capitalisation":
@@ -523,7 +529,18 @@ class Base:
                 # niveau de vie porté au seuil, ménages dont la personne de référence n'est pas étudiante (champ de
                 # l'Insee ; les jeunes ont leur propre mesure)
                 champ = self.menage_etudiant if x.get("champ") == "etudiants" else ~self.menage_etudiant
-                rd = rd + champ * np.maximum(0.0, x["seuil_mensuel"] * 12 * uc - rd)
+                if "seuil_relatif" in x:
+                    # seuil = part de la médiane du niveau de vie (champ de l'Insee, personnes pondérées), comme le seuil de
+                    # pauvreté : suit l'année de la population et les autres mesures (relecture du 04/12/2026, décision
+                    # d'Adrien : 1 337 € était le seuil de 2024). Remonter les ménages sous le seuil ne déplace pas la médiane.
+                    hors = ~self.menage_etudiant
+                    nv, w = (rd / np.maximum(uc, 1e-9))[hors], (self.wm * self.pers_m)[hors]
+                    o = np.argsort(nv)
+                    mediane = float(nv[o][np.searchsorted(np.cumsum(w[o]) / w.sum(), 0.5)])
+                    seuil_annuel = float(x["seuil_relatif"]) * mediane
+                else:
+                    seuil_annuel = x["seuil_mensuel"] * 12
+                rd = rd + champ * np.maximum(0.0, seuil_annuel * uc - rd)
         cout_i = sim.calculate_add("cout_du_travail", an)
         comp = {k: float((self.wf * percu[k]).sum()) / 1e9 for k in ("rsa", "ppa", "asf", "aide_logement", "af", "aspa")}
         comp["aah"] = float((self.pp * sim.calculate_add("aah", an)).sum()) / 1e9
@@ -547,6 +564,13 @@ class Base:
         (COICOP de l'enquête), par exemple 0722 carburants, 045 électricité, gaz et combustibles, 0451 électricité,
         011 alimentation. Montant donné directement par montant_md, ou lu dans le moteur (programme, mesure)."""
         md = float(x["montant_md"]) if "montant_md" in x else montant_moteur(x["programme"], x["mesure"])
+        # relecture du 04/12/2026 : une variation de TVA non répercutée n'arrive pas toute aux ménages (le prix baisse de
+        # répercussion × variation), le reste est une marge des entreprises (micro_entreprises_consommation) : pas de double compte
+        if "montant_md" not in x:
+            y = _prix_mesure(x["programme"], x["mesure"])
+            if y is not None and "baisse_relative" not in y:
+                from moteur import consommation
+                md *= consommation._repercussion(Parametres(programme=x["programme"]), SCENARIO_REFERENCE, y)
         return self._repartir(md, self.cle_consommation(rd, uc, x), "consommation", x)
 
     # -- clés de répartition des montants du moteur (25/11/2026 : séparées du montant pour que les ménages types
@@ -849,11 +873,13 @@ class Base:
         return {"tva_md": float(t * (w * dc).sum() / 1e9), "conso_ht_md": float((w * dc).sum() / 1e9), "dc": dc}
 
     def deciles(self, e1: dict) -> list[dict]:
-        """Variation du niveau de vie par décile de niveau de vie initial (personnes pondérées)."""
+        """Variation du niveau de vie par décile de niveau de vie initial (personnes pondérées), dans le champ de l'Insee :
+        sans les ménages dont la personne de référence est étudiante (relecture du 04/12/2026 : ils faisaient environ 30 %
+        du premier décile, 89 % sans revenu, et faussaient ses variations ; même champ que la pauvreté et le Gini)."""
         e0 = self.etat0
         nv0 = e0["rd"] / np.maximum(e0["uc"], 1e-9)
         nv1 = e1["rd"] / np.maximum(e1["uc"], 1e-9)
-        w = self.wm * self.pers_m
+        w = self.wm * self.pers_m * (~self.menage_etudiant)
         o = np.argsort(nv0)
         cum = np.cumsum(w[o]) / w.sum()
         dec = np.empty(len(o), int)
@@ -867,6 +893,15 @@ class Base:
                         "gagnants_pct": float(w[m & (nv1 - nv0 > 10)].sum() / w[m].sum() * 100),
                         "perdants_pct": float(w[m & (nv1 - nv0 < -10)].sum() / w[m].sum() * 100)})
         return out
+
+
+def _prix_mesure(nom: str, ident: str) -> dict | None:
+    """Annotation `prix:` de la mesure du programme (moteur/consommation.py), None sans annotation."""
+    for cle, par in Parametres(programme=nom).items():
+        x = par.valeur
+        if cle.startswith(f"{nom}_mesures.") and isinstance(x, dict) and x.get("id") == ident and "prix" in x:
+            return x["prix"]
+    return None
 
 
 def montant_moteur(nom: str, ident: str, s: str = SCENARIO_REFERENCE) -> float:
@@ -917,6 +952,14 @@ def main(programmes=None):
                 for f in sorted(cache.glob(f"{nom}_{suffixe}_part*.csv")):
                     with f.open(encoding="utf-8") as g:
                         lignes += list(csv.DictReader(g))
+                # relecture du 04/12 : un fichier de partie périmé (autre découpage) doublait des lignes, et la dernière lue
+                # l'emportait : on refuse plutôt que de publier un doublon
+                vus = set()
+                for l in lignes:
+                    cle = (l.get("programme"), l.get("mesure"), l.get("scenario"))
+                    if cle in vus:
+                        raise ValueError(f"{nom}_{suffixe} : ligne en double {cle} (fichier de partie périmé dans {cache} ?)")
+                    vus.add(cle)
                 _ecrire(dossier / f"{nom}_{suffixe}.csv", lignes)
             continue
         base = base or Base()

@@ -75,7 +75,10 @@ def test_rho1_dixieme_centile_retrouve_le_prudent():
     rythme du refinancement : de −0,04 (Bertrand) à −0,87 (Mélenchon, dont le déficit de 30 % du PIB rend les intérêts
     plus sensibles à la dette nouvelle) ; seuil relevé de 0,8 à 0,9 point. 26/11/2026 (roadmap du moteur R0.5,
     DÉCISION d'Adrien) : Mélenchon 0,917, effet de la table des emplois recalculée sur la population recalée du 25/11
-    (micro_emploi_2026.csv : 0,857 → 0,918 à elle seule ; LFI-PRE-01 surtout) ; seuil relevé à 0,95 point."""
+    (micro_emploi_2026.csv : 0,857 → 0,918 à elle seule ; LFI-PRE-01 surtout) ; seuil relevé à 0,95 point. 04/12/2026 (médian symétrique, DÉCISION d'Adrien) : le tirage lit sa colonne médiane
+    dans les deux sens, donc le 10e centile prend la valeur prudente aussi pour les effets favorables, que le prudent publié
+    lit au médian (MIROIR[prudent] = médian) : écart attendu de −1,45 (Mélenchon), −1,32 (Arthaud), −1,05 (Tondelier),
+    −0,94 (Roussel) ; seuil relevé à 1,5 point."""
     from moteur import noyau
     noms = inc.programmes()
     base, propres, listes = inc._preparer(noms)
@@ -90,7 +93,7 @@ def test_rho1_dixieme_centile_retrouve_le_prudent():
         if nom in propres:
             prog.pt = inc.tirer_z(propres[nom], z, listes[nom])
         t = noyau.simuler(p, prog, scenarios=("median",), contrefactuel=False)["median"][2037]["deficit"]
-        assert abs((t - t_sq) - (pub - pub_sq)) < 0.95, nom
+        assert abs((t - t_sq) - (pub - pub_sq)) < 1.5, nom
 
 
 def test_loi_sourcee_remplace_les_colonnes_de_scenario(monkeypatch):

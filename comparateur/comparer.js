@@ -19,10 +19,10 @@ for (const b of document.querySelectorAll('.cp .f-inverser')) b.addEventListener
 
 // indicateurs : [clé, libellé, source, champ, décimales, sens (plus bas ou plus haut = mieux), unité, type de clé]
 dash.calc('comparaison', {
-  inputs: ['traj', 'croissance', 'demographie', 'redistribution', 'ecologie'],
+  inputs: ['traj', 'croissance', 'demographie', 'redistribution', 'ecologie', 'annonces'],
   title: 'Deux programmes côte à côte',
   description: "Indicateurs clés des deux programmes choisis et du statu quo, au scénario et à l'année choisis (démographie : 2030 au plus tôt ; pauvreté : année calculée la plus proche, scénario prudent). Colonne « écart » : programme B moins programme A.",
-  fn: (traj, croissance, demographie, redistribution, ecologie) => {
+  fn: (traj, croissance, demographie, redistribution, ecologie, annonces) => {
     const prm = dash.params();
     const scen = prm.scenario || 'Médian', an = Number(prm.annee || 2037);
     const progs = [...new Set(traj.map((r) => r.programme))].filter((x) => x !== 'Statu quo');
@@ -30,7 +30,7 @@ dash.calc('comparaison', {
     const a = progs.includes(prm.programme) ? prm.programme : progs[Math.floor(window.CP_ALEA * progs.length)];
     const autres = progs.filter((x) => x !== a);
     const b = autres.includes(prm.programme_b) ? prm.programme_b : autres[Math.floor(window.CP_ALEA_B * autres.length)];
-    const src = { traj, croissance, demographie, redistribution, ecologie };
+    const src = { traj, croissance, demographie, redistribution, ecologie, annonces };
     const anDemo = Math.min(2072, Math.max(2030, an));
     const anMicro = [2029, 2032, 2037, 2050].reduce((x, y) => (Math.abs(y - an) < Math.abs(x - an) ? y : x));
     const val = (s, champ, type, prog) => {
@@ -38,12 +38,14 @@ dash.calc('comparaison', {
       let r;
       if (type === 'traj') r = rows.find((x) => x.programme === prog && x.scenario === scen && Number(x.annee) === an);
       else if (type === 'demo') r = rows.find((x) => x.cle === `${prog}|${scen}|${anDemo}`);
+      else if (type === 'ann') r = rows.find((x) => x.programme === prog && x.scenario === scen);
       else if (type === 'micro') r = rows.find((x) => x.cle === `${prog}|${anMicro}`);
       else r = rows.find((x) => x.cle === `${prog}|${scen}|${an}`);
       return r && r[champ] !== '' && r[champ] != null ? Number(r[champ]) : null;
     };
     return [
       ['esp', "Écart de solde primaire au statu quo (points de PIB)", 'traj', 'ecart_solde_primaire_pib', 2, 'haut', '', 'traj'],
+      ['deficit_tenue', "Déficit en 2032 si l'économie annoncée était entièrement tenue (% du PIB, variante)", 'annonces', 'deficit_si_tenue', 1, 'bas', ' %', 'ann'],
       ['dette_tsq', 'Dette aux taux du statu quo (% du PIB)', 'traj', 'dette_pib_taux_sq', 0, 'bas', ' %', 'traj'],
       ['deficit_tsq', 'Déficit aux taux du statu quo (% du PIB)', 'traj', 'deficit_taux_sq', 1, 'bas', ' %', 'traj'],
       ['deficit', 'Déficit au sens de Maastricht, avec la réaction des marchés (% du PIB)', 'traj', 'deficit_reaction_marches', 1, 'bas', ' %', 'traj'],
@@ -59,7 +61,7 @@ dash.calc('comparaison', {
       ['migration', 'Solde migratoire (milliers par an)', 'demographie', 'solde_migratoire_milliers', 0, null, '', 'demo'],
       ['fecondite', 'Fécondité (enfants par femme)', 'demographie', 'fecondite', 2, null, '', 'demo'],
       ['dependance', '65 ans ou plus pour 100 personnes de 20 à 64 ans', 'demographie', 'dependance_65_20_64', 1, 'bas', '', 'demo'],
-      ['pauvrete', 'Pauvreté (%), microsimulation, scénario médian', 'redistribution', 'pauvrete_pct', 1, 'bas', ' %', 'micro'],
+      ['pauvrete', 'Pauvreté (%), microsimulation, scénario médian (couverture partielle pour certains programmes : voir Population)', 'redistribution', 'pauvrete_pct', 1, 'bas', ' %', 'micro'],
       ['emissions', 'Émissions par habitant (t CO₂e)', 'ecologie', 'territoriales_hab_t', 2, 'bas', '', 'cle'],
       ['empreinte', 'Empreinte par habitant (t CO₂e)', 'ecologie', 'empreinte_hab_t', 2, 'bas', '', 'cle'],
       ['snbc', 'Dépassement cumulé des budgets carbone (Mt)', 'ecologie', 'ecart_snbc_cumule_mt', 0, 'bas', '', 'cle'],

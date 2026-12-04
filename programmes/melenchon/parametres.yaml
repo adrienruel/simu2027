@@ -92,10 +92,10 @@ melenchon_temps_travail:
 
 melenchon_emplois_aides:
   garantie_emploi:
-    valeur: {emplois: 240000, eviction: {crise: 0.2, prudent: 0.15, median: 0.1, optimiste: 0.05}, debut: 2028, plein: 2031}
+    valeur: {emplois: 240000, eviction: {crise: 1.5, prudent: 1.0, median: 0.5, optimiste: 0.25}, debut: 2028, plein: 2031}
     unite: sans_unite
     statut: HYPOTHESE
-    source: "Emplois : ≈ 600 000 chômeurs de longue durée × 40 % (melenchon_mesures.garantie_emploi) ; éviction faible : emplois « utiles à la bifurcation écologique ou à l'action sociale » non concurrents, comme Territoires zéro chômeur (éviction 10 %, tondelier_emploi.garantie_emploi)"
+    source: "Emplois : ≈ 600 000 chômeurs de longue durée × 40 % (melenchon_mesures.garantie_emploi) ; éviction : règle commune des postes publics (emploi_public.eviction_privee, décision d'Adrien du 04/12/2026, relecture indépendante : l'éviction de 10 % de Territoires zéro chômeur vaut pour 3 300 salariés, pas pour 240 000 emplois)"
     note: "Emplois venus du chômage (pas de l'inactivité), comptés hors de l'éviction commune des postes publics ; leurs prélèvements sont dans la part fp de la mesure."
   emploi_jeune:
     valeur: {emplois: 150000, eviction: {crise: 0.5, prudent: 0.4, median: 0.3, optimiste: 0.2}, debut: 2028, plein: 2031}
@@ -335,15 +335,15 @@ melenchon_mesures:
   # ================================================================ PRESTATIONS
   garantie_autonomie:
     valeur: {id: LFI-PRE-01, instrument: transferts_actifs, libelle: "Garantie d'autonomie : revenu de chaque ménage porté au seuil de pauvreté (1 337 € pour une personne seule)", poste: pauvrete, moteur: "salaire", debut: 2028, plein: 2029,
-             montant: {crise: 44.61, prudent: 39.04, median: 33.46, optimiste: 27.88}}
+             montant: {crise: 49.49, prudent: 43.31, median: 37.12, optimiste: 30.93}}
     unite: md_eur
     annee_euros: 2026
     statut: DECISION
     source: "Encadrement : Insee (enquête Revenus fiscaux et sociaux 2022) : 9,1 millions de personnes sous le seuil de 60 %, intensité de la pauvreté (écart médian) ≈ 20 % du seuil ; écart moyen plus grand (queue basse) ≈ 25 % ; ≈ 6 millions d'unités de consommation × ≈ 320 € par mois × 12 ≈ 23 Md€ en euros de 2026, avant le recours plus élevé (prestation automatique, p. 72) et la baisse d'activité au voisinage du seuil (taux marginal de 100 %) ; Institut Montaigne (2022, garantie à 1 063 €) : 15 Md€"
-    note: "Arbitrage : seuil appliqué au niveau de vie du ménage (définition de l'Insee), pas au revenu individuel ; un seuil individuel (« individualisation des droits », p. 72) coûterait plusieurs fois plus. Remplace la hausse « immédiate » des minima sociaux (p. 57). Les allocataires de l'AAH (portée au SMIC) sont au-dessus du seuil. Suit les salaires (seuil de pauvreté) : moteur « salaire » depuis le 27/11/2026 (analyse indépendante : « bloc:pauvrete » restait à plat, −1,8 Md€ en 2037 et −6,2 Md€ en 2050). Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 33.46 (avant 24.0), autres scénarios à la même proportion."
+    note: "Recalé le 04/12/2026 sur la microsimulation : seuil de 60 % de la médiane du niveau de vie (hors ménages étudiants), 37,1 Md€ au médian (33,5 avant), scénarios dans les mêmes proportions. Arbitrage : seuil appliqué au niveau de vie du ménage (définition de l'Insee), pas au revenu individuel ; un seuil individuel (« individualisation des droits », p. 72) coûterait plusieurs fois plus. Remplace la hausse « immédiate » des minima sociaux (p. 57). Les allocataires de l'AAH (portée au SMIC) sont au-dessus du seuil. Suit les salaires (seuil de pauvreté) : moteur « salaire » depuis le 27/11/2026 (analyse indépendante : « bloc:pauvrete » restait à plat, −1,8 Md€ en 2037 et −6,2 Md€ en 2050). Recalé le 29/11/2026 sur la micro corrigée des masses officielles (outils/fiabilite_micro.py, DÉCISION d'Adrien) : médian 33.46 (avant 24.0), autres scénarios à la même proportion."
   garantie_jeunes:
     valeur: {id: LFI-PRE-02, instrument: transferts_actifs, libelle: "Garantie d'autonomie pour les jeunes détachés du foyer fiscal de leurs parents", poste: pauvrete, moteur: "salaire", debut: 2028, plein: 2030,
-             montant: {crise: 18.44, prudent: 16.09, median: 13.74, optimiste: 11.39}}
+             montant: {crise: 19.30, prudent: 16.84, median: 14.38, optimiste: 11.92}}
     unite: md_eur
     annee_euros: 2026
     statut: DECISION

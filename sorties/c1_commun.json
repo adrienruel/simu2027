@@ -1,68 +1,68 @@
 [
  {
   "cle": "cohortes.effet_composition_salaires",
-  "deficit_2037": 0.003124596937865931,
-  "deficit_2050": -0.021786584850981505,
+  "deficit_2037": 0.0032766416893110772,
+  "deficit_2050": -0.02213928142160171,
   "note": "Part retenue de l'effet de composition : des actifs plus âgés gagnent plus en moyenne (profil de l'Insee en coupe). La croissance tendancielle de la productivité (COR, 0,7 %) est une moyenne par actif qui contient déjà une partie de cet effet : le compter en entier risque un double compte. Prudent e"
  },
  {
   "cle": "inactifs.etudiants",
-  "deficit_2037": 0.0011605217854855354,
-  "deficit_2050": 0.0032958509360545563,
+  "deficit_2037": 0.0011906422413057172,
+  "deficit_2050": 0.0035608680709042773,
   "note": "Valeur sans source, à sourcer."
  },
  {
   "cle": "budget_etat.cas_pensions_2026",
-  "deficit_2037": -0.0005331072047987107,
-  "deficit_2050": -0.0004817721073759884,
+  "deficit_2037": -0.0005434166496103288,
+  "deficit_2050": -0.0005812894794772205,
   "note": "45,5 Md€ en 2024 + 4 points de taux (B6)."
  },
  {
   "cle": "systeme_actuel.apl/montant_plein",
-  "deficit_2037": 0.0004911748574984998,
-  "deficit_2050": 0.0013949235425201323,
+  "deficit_2037": 0.0005039229285257463,
+  "deficit_2050": 0.0015070884184336109,
   "note": ""
  },
  {
   "cle": "systeme_actuel.taxe_fonciere/exposant",
-  "deficit_2037": -0.00022946521871514136,
-  "deficit_2050": 0.00012652091342246763,
+  "deficit_2037": -0.00023354936290687078,
+  "deficit_2050": 0.00010953818579650942,
   "note": "Taxe foncière et locale estimée = coefficient × net^exposant."
  },
  {
   "cle": "anciennes_pensions.couples/part_en_couple",
-  "deficit_2037": 7.017676612619539e-05,
-  "deficit_2050": -0.0011171998445407283,
+  "deficit_2037": 7.151855965403797e-05,
+  "deficit_2050": -0.0011413508596032074,
   "note": "Imposition commune des couples de retraités de l'ancien système, calculée par le moteur année par année (le gain grandit quand les pensions gelées baissent en euros constants). Hypothèses prises prudentes faute de source (elles maximisent le gain des couples, donc la perte de recette) : 60 % des ret"
  },
  {
   "cle": "systeme_actuel.exoneration_taxe_fonciere_prive",
-  "deficit_2037": 2.59800389290632e-05,
-  "deficit_2050": 0.00011111953284803633,
+  "deficit_2037": 2.6248702109654687e-05,
+  "deficit_2050": 0.00011753782129453327,
   "note": "Seuil reconstitué entre 17 956 et 18 978 € de revenu net. Rien d'équivalent pour les agents publics."
  },
  {
   "cle": "systeme_actuel.taxe_fonciere/coef_prive",
-  "deficit_2037": -2.122047350994194e-05,
-  "deficit_2050": 1.0287716567525251e-05,
+  "deficit_2037": -2.1627383541833467e-05,
+  "deficit_2050": 8.598487122313259e-06,
   "note": "Taxe foncière et locale estimée = coefficient × net^exposant."
  },
  {
   "cle": "systeme_actuel.apl/revenu_extinction",
-  "deficit_2037": 1.8701247051389203e-05,
-  "deficit_2050": 5.311104570981939e-05,
+  "deficit_2037": 1.9186623819500426e-05,
+  "deficit_2050": 5.738167020830076e-05,
   "note": ""
  },
  {
   "cle": "systeme_actuel.apl/revenu_plein",
-  "deficit_2037": 1.1919874499000116e-05,
-  "deficit_2050": 3.385212751361166e-05,
+  "deficit_2037": 1.2229245856865134e-05,
+  "deficit_2050": 3.6574154979263085e-05,
   "note": ""
  },
  {
   "cle": "systeme_actuel.taxe_fonciere/coef_public",
-  "deficit_2037": -4.446090068555009e-06,
-  "deficit_2050": 1.2037879137949403e-08,
+  "deficit_2037": -4.478568704335828e-06,
+  "deficit_2050": -3.109106376797399e-07,
   "note": "Taxe foncière et locale estimée = coefficient × net^exposant."
  },
  {
@@ -128,7 +128,7 @@
  {
   "cle": "macro.annees_ia",
   "deficit_2037": 0.0,
-  "deficit_2050": -0.0854168081083646,
+  "deficit_2050": -0.09593559402982699,
   "note": ""
  },
  {

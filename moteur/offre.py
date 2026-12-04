@@ -59,7 +59,7 @@ EMPLOI = {"travail": (None, 1.0), "cout_travail": (1.0, 0.0), "capital_entrepris
           "capital_menages": (0.0, 0.0), "successions": (0.0, 0.0), "consommation": (0.5, 0.0),
           "transferts_actifs": (1.0, 1.0), "investissement_public": (0.5, 0.0), "education": (0.0, 0.0),
           "recherche": (0.0, 0.0)}
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 # instruments dont l'effet sur le PIB (hors part d'emploi, EMPLOI) passe par la productivité : le salaire moyen monte,
 # et avec lui les dépenses indexées ; le solde n'en garde que le dividende de productivité du statu quo
 PRODUCTIVITE = ("capital_entreprises", "capital_menages", "successions", "investissement_public", "education", "recherche")
@@ -74,20 +74,36 @@ def actif(p: Parametres) -> bool:
 
 
 # ------------------------------------------------------------------------------------------------ demande
+def cle_demande(m: Mesure) -> str:
+    """Clé de demande.poids d'une mesure."""
+    if m.demande:
+        return m.demande
+    if m.instrument:
+        return m.instrument if m.instrument != "transferts_actifs" else "transferts_cibles"
+    if m.poste == "recettes":
+        return "autre_recette"
+    if m.poste == "retraites":
+        return "retraites"
+    if m.poste in TRANSFERTS_CIBLES:
+        return "transferts_cibles"
+    return "depense"
+
+
 def poids_demande(p: Parametres, m: Mesure) -> float:
     """Poids d'une mesure dans l'impulsion budgétaire (1 : dépense publique)."""
-    w = p.val("demande.poids")
-    if m.demande:
-        return w[m.demande]
-    if m.instrument:
-        return w[m.instrument] if m.instrument != "transferts_actifs" else w["transferts_cibles"]
-    if m.poste == "recettes":
-        return w["autre_recette"]
-    if m.poste == "retraites":
-        return w["retraites"]
-    if m.poste in TRANSFERTS_CIBLES:
-        return w["transferts_cibles"]
-    return w["depense"]
+    return p.val("demande.poids")[cle_demande(m)]
+
+
+# Clés dont l'impulsion passe d'abord par le revenu des ménages (premier tour) : le périmètre de la micro, pour caler la TVA
+# induite (moteur/consommation.py, relecture du 04/12/2026). Hors dépense de l'État, éducation, recherche et capital des
+# entreprises, que la micro ne voit pas.
+CLES_MENAGES = ("transferts_cibles", "retraites", "travail", "cout_travail", "consommation", "capital_menages", "successions",
+                "autre_recette")
+
+
+def impulsion_menages(p: Parametres, mesures: list[Mesure], annees) -> dict[int, float]:
+    """Impulsion de demande des seules mesures qui passent par le revenu des ménages (voir CLES_MENAGES)."""
+    return impulsion(p, [m for m in mesures if m.nature == "physique" or cle_demande(m) in CLES_MENAGES], annees)
 
 
 def impulsion(p: Parametres, mesures: list[Mesure], annees) -> dict[int, float]:
@@ -554,20 +570,30 @@ def effets(p: Parametres, s: str, mesures: list[Mesure], annees_avant=(2027, 202
         out["detail"][f"{i}:{inc}" if inc else i] = {"points_pib": pts, "effet_pib_pct": effet}
     # fonds de capitalisation (03/12/2026) : versements déclarés par les mesures (physique « fonds_investi_md »)
     # investis dans le capital des entreprises ; PIB en plus au rendement du capital, avec son dividende de productivité
-    flux_fonds = {t: 0.0 for t in annees}
+    flux_fonds = {t: 0.0 for t in annees}      # tous les salariés cotisent (Philippe)
+    flux_entrants = {t: 0.0 for t in annees}   # seuls les nouveaux entrants cotisent (Retailleau, Le Pen, Zemmour)
     flux_net = {t: 0.0 for t in annees}  # déjà net d'éviction (fonds public financé par une économie de dépense)
     for m in mesures:
-        for cle, cible in (("fonds_investi_md", flux_fonds), ("fonds_investi_net_md", flux_net)):
+        for cle, cible in (("fonds_investi_md", flux_fonds), ("fonds_investi_entrants_md", flux_entrants),
+                           ("fonds_investi_net_md", flux_net)):
             for t, v in (m.physique.get(cle) or {}).items():
                 if t in cible:
                     cible[t] += v
-    if any(flux_fonds.values()) or any(flux_net.values()):
+    if any(flux_fonds.values()) or any(flux_entrants.values()) or any(flux_net.values()):
         from . import capital
-        r_f = capital.fonds_investi(p, s, flux_fonds, annees, flux_net)
+        r_f = capital.fonds_investi(p, s, flux_fonds, annees, flux_net, flux_entrants)
         for t in annees:
             out["dpib"][t] += r_f["pib"][t]
             dpib_productivite[t] += r_f["pib"][t]
-        out["detail"]["fonds_investi"] = {"flux_md": r_f["flux"], "capital_md": r_f["capital"], "pib_md": r_f["pib"]}
+        if any(flux_net.values()):
+            # fonds public : son rendement est déjà une recette du fonds (revenu des actifs) : le dividende de productivité ne
+            # le compte pas une seconde fois (relecture du 04/12/2026) ; l'usure du capital n'est pas un revenu non plus
+            r0 = sq._v(p, "fonds_capitalisation.rendement_financier", s)
+            usure = sq._v(p, "macro.usure_capital", s)
+            for t in annees:
+                dpib_productivite[t] -= (r0 + usure) * r_f["reserve"][t]
+        out["detail"]["fonds_investi"] = {"flux_md": r_f["flux"], "capital_md": r_f["capital"], "pib_md": r_f["pib"],
+                                          "pensions_md": r_f["pensions"]}
     part_rec = {t: rec[max(t, 2029)] / y[max(t, 2029)] for t in annees}
     div = sq.dividende_programme(p, s, {t: dpib_productivite[t] for t in ANNEES})  # profil du programme (A1)
     valeurs = {t: (out["dpib"][t] - dpib_productivite[t]) * part_rec[t] + dpib_productivite[t] * div[max(t, 2029)]

@@ -47,14 +47,16 @@ def _salaries_par_decile() -> tuple[np.ndarray, np.ndarray]:
 
 
 def droits(p: Parametres, nom: str) -> dict[int, float]:
-    """Droits cumulés (Md€ de 2026) par année : versements capitalisés au rendement net réel du capital."""
+    """Droits acquis cumulés (Md€ de 2026) par année : versements capitalisés au rendement net réel du capital, avant les
+    pensions versées et la baisse du rendement que compte le moteur (capital du fonds dans la macro, moteur/capital.fonds_investi)."""
     r = p.val("fonds_capitalisation.rendement_financier", SCENARIO)
     mesures = noyau.charger(nom).mesures(p)[SCENARIO]
     verse = {t: 0.0 for t in ANNEES}
     for m in mesures:
-        for t, v in (m.physique.get("fonds_investi_md") or {}).items():
-            if t in verse:
-                verse[t] += v
+        for cle in ("fonds_investi_md", "fonds_investi_entrants_md"):
+            for t, v in (m.physique.get(cle) or {}).items():
+                if t in verse:
+                    verse[t] += v
     out, stock = {}, 0.0
     for t in ANNEES:
         stock = stock * (1 + r) + verse[t]

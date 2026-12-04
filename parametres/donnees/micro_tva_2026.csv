@@ -1,12 +1,12 @@
-programme,tva_micro_md,tva_macro_md,facteur
-arthaud,6.53,4.78,1.366
-attal,2.46,1.6,1.537
-glucksmann,1.24,4.69,0.5
-le_pen,2.37,0.93,2.0
-lisnard,7.46,5.35,1.394
-melenchon,6.54,10.31,0.634
-philippe,1.25,0.19,2.0
-retailleau,0.19,0.31,0.613
-roussel,4.08,8.05,0.507
-tondelier,-1.8,3.95,0.5
-zemmour,7.15,3.18,2.0
+programme,tva_micro_md,tva_macro_md,facteur,rapport,ecart_md,statut
+arthaud,6.53,1.34,1.0,4.873,5.19,hors bornes : pas de calage
+attal,2.45,0.78,1.0,3.141,1.67,hors bornes : pas de calage
+glucksmann,1.24,1.8,0.689,0.689,-0.56,cale
+le_pen,2.23,1.79,1.246,1.246,0.44,cale
+lisnard,7.45,3.38,1.0,2.204,4.07,hors bornes : pas de calage
+melenchon,7.4,2.82,1.0,2.624,4.58,hors bornes : pas de calage
+philippe,1.24,-0.42,1.0,-2.952,1.66,hors bornes : pas de calage
+retailleau,0.19,-0.17,1.0,-1.118,0.36,hors bornes : pas de calage
+roussel,3.98,4.65,0.856,0.856,-0.67,cale
+tondelier,-1.55,-2.4,0.646,0.646,0.85,cale
+zemmour,7.75,3.85,1.0,2.013,3.9,hors bornes : pas de calage

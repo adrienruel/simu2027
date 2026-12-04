@@ -53,13 +53,13 @@ zemmour_mesures:
 
   # ---------------------------------------------------------------- fiscalité
   accise_carburants:
-    valeur: {id: ZEM-FIS-01b, instrument: consommation, libelle: "Accise sur les carburants baissée d'un tiers", prix: {famille: energie, baisse_relative: -0.142, part_fiscale_apres: 0.379}, poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
-             montant: {crise: -12.0, prudent: -11.8, median: -11.5, optimiste: -11.2}}
+    valeur: {id: ZEM-FIS-01b, instrument: consommation, libelle: "Taxes sur les carburants baissées de 40 centimes par litre", prix: {famille: energie, baisse_relative: -0.2286, part_fiscale_apres: 0.292}, poste: recettes, moteur: "recette:accises_et_taxes_sur_produits", debut: 2028, plein: 2028,
+             montant: {crise: -19.2, prudent: -19.2, median: -19.2, optimiste: -19.2}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Encadrement : accise sur les carburants routiers ≈ 30 Md€ (État et régions, DGDDI 2024) ; un tiers ≈ 10 Md€, plus la TVA sur l'accise (20 %) ≈ 2 Md€, moins un peu de volume en plus (élasticité-prix ≈ −0,3)"
-    note: "Volumes de carburant en plus et fiscalité sur ces volumes : moteur/consommation.py (03/12/2026). Accise ≈ 0,62 € le litre sur un prix de 1,75 € TTC, soit 42,5 % du prix ; un tiers de moins : prix −14,2 % ; fiscalité restante après la baisse (accise 0,413 € + TVA 0,250 € sur un prix de 1,50 €) ≈ 37,9 % du prix d'avant (HYPOTHESE, mêmes ordres de grandeur que PCF-FIS-07). Pas d'effet sur l'inflation dans cette passe."
+    source: "Zemmour, Le JDD, 15/11/2026 : « On réduit également les taxes sur le carburant de 40 centimes par litre » (cité par Selectra, 22/11/2026 : https://selectra.info/energie/actualites/marche/taxes-carburant-40-centimes-plein-candidats-2027) ; le tract du 06/10/2026 disait « un tiers » de l'accise. Encadrement : accise sur les carburants routiers ≈ 30 Md€ (État et régions, DGDDI 2024), soit ≈ 48 milliards de litres vendus"
+    note: "DÉCISION d'Adrien du 04/12/2026 (relecture indépendante : 25 centimes, 11,5 Md€, sous-chiffraient l'annonce) : 40 centimes TTC à la pompe, TVA en moins comprise (le candidat ne dit pas si c'est l'accise ; en accise, 48 centimes, ≈ 23 Md€). Montant statique, sans volume (même montant dans tous les scénarios : le volume en plus et la fiscalité sur ce volume sont ajoutés par moteur/consommation.py, qui comptait déjà l'effet de volume que l'ancien montant contenait). Prix 1,75 € TTC : −0,40 € = −22,86 % ; accise ramenée de 0,62 à 0,287 € (baisse de 0,333 € plus 20 % de TVA), TVA 0,225 € : fiscalité restante 0,512 € ≈ 29,2 % du prix d'avant. Pas d'effet sur l'inflation dans cette passe."
 
   # ---------------------------------------------------------------- préférence nationale et immigration
   preference_famille:
@@ -322,11 +322,11 @@ zemmour_mesures:
 # renouvelables) : relecture neutre n° 2, point 8 (Zemmour comptait zéro).
 zemmour_ecologie:
   accise_carburants:
-    valeur: {id: ZEM-FIS-01b, libelle: "Accise sur les carburants baissée d'un tiers : consommation en hausse", secteur: transports, debut: 2028, plein: 2032, effet_mt: {crise: 7.2, prudent: 6.0, median: 4.2, optimiste: 3.0}}
+    valeur: {id: ZEM-FIS-01b, libelle: "Taxes sur les carburants baissées de 40 centimes : consommation en hausse", secteur: transports, debut: 2028, plein: 2032, effet_mt: {crise: 11.5, prudent: 9.6, median: 6.7, optimiste: 4.8}}
     unite: mt_co2e
     statut: HYPOTHESE
     source: "Même élasticité que le_pen_ecologie.tva_energie (Labandeira et al., Energy Policy, 2017 : −0,3 à −0,6 à long terme) ; Citepa, Secten 2026 : transport routier ≈ 110 Mt"
-    note: "Accise ≈ 0,60 € par litre, un tiers en moins avec la TVA sur l'accise ≈ −0,24 €, soit ≈ −13 % du prix TTC, pour les ménages et les entreprises (tout le transport routier, pas seulement les voitures comme la TVA du RN). Élasticité implicite du chiffrage du RN (≈ 0,42 au prudent) : 110 × 13 % × 0,42 ≈ 6 Mt ; crise × 1,2, médian 0,29, optimiste 0,21."
+    note: "Relevé le 04/12/2026 de 4,2 à 6,7 Mt (médian) avec le passage à 40 centimes (−22,9 % du prix TTC au lieu de −14 %, ×1,6). Avant : accise ≈ 0,60 € par litre, un tiers en moins avec la TVA sur l'accise ≈ −0,24 €, soit ≈ −13 % du prix TTC, pour les ménages et les entreprises (tout le transport routier, pas seulement les voitures comme la TVA du RN). Élasticité implicite du chiffrage du RN (≈ 0,42 au prudent) : 110 × 13 % × 0,42 ≈ 6 Mt ; crise × 1,2, médian 0,29, optimiste 0,21."
   anah:
     valeur: {id: ZEM-KNA-08, libelle: "Anah et MaPrimeRénov' supprimées", secteur: batiments, debut: 2028, plein: 2050, effet_mt: {crise: 1.52, prudent: 1.19, median: 0.85, optimiste: 0.68}}
     unite: mt_co2e

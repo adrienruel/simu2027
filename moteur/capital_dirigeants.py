@@ -21,7 +21,7 @@ from __future__ import annotations
 
 from .parametres import Parametres
 
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 
 
 def recette_pfu(p: Parametres, s: str, points: float = 0.0, points_csg: float = 0.0) -> dict[str, float]:

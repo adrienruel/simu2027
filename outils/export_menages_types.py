@@ -112,6 +112,7 @@ class Types(om.Base):
     """Ménages types : mêmes réformes et mêmes règles que la population, recours complet, nationalité française."""
 
     def __init__(self, bornes: dict, pop: om.Base | None = None):
+        self.indice_prestations = 1.0  # pas de vieillissement pour les ménages types (le constructeur parent n'est pas appelé)
         # population de la microsimulation : les montants du moteur répartis par une clé (consommation, patrimoine,
         # salaires, enfants, pensions, allocations de chômage) se rapportent à ses totaux, et les déciles et tranches
         # de revenu à ses seuils (25/11/2026 : avant, chaque ménage type recevait tout le montant national)

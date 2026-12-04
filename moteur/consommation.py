@@ -7,7 +7,9 @@ pour tous les programmes :
 1. Le volume acheté bouge : q = élasticité × répercussion × variation du prix (élasticité de court terme la première
    année, de long terme après `consommation_prix.delai_annees`, Labandeira et al. 2017 pour l'énergie).
 2. La TVA en retour : la base hors taxe change de q, au nouveau taux. Avec M le montant statique (négatif pour une
-   baisse), τ0 l'ancien taux et τ1 le nouveau : TVA en retour = M × τ1 / (τ1 − τ0) × q (zéro si le nouveau taux est 0).
+   baisse), τ0 l'ancien taux et τ1 le nouveau : TVA en retour = M / (τ1 − τ0) × q × (τ1 − (1 + τ1) × κ), où κ = τ/(1 + τ) est la part de la TVA moyenne dans le
+   prix TTC : le volume en plus remplace d'autres achats, qui perdent leur TVA (relecture du 04/12/2026 ; avant, la TVA
+   du volume en plus n'était pas nette de celle des achats déplacés).
 3. Les marges : la part de la baisse de TVA qui ne passe pas dans le prix (1 − répercussion) reste aux entreprises,
    qui paient l'IS dessus (taux effectif d'`entreprises.retour_is_charges`). Une hausse non répercutée fait l'inverse.
 
@@ -19,8 +21,14 @@ from __future__ import annotations
 
 from moteur.noyau import Mesure
 
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 FAMILLES = {"energie": "energie", "produits": "produits"}
+
+
+def _kappa(p) -> float:
+    """Part de la TVA dans le prix TTC d'un achat moyen (τ / (1 + τ), taux moyen de la TVA du système actuel)."""
+    tau = float(p.val("systeme_actuel.taux_tva_moyen"))
+    return tau / (1.0 + tau)
 
 
 def _elasticite(p, s: str, famille: str, t: int, debut: int, hausse: bool) -> float:
@@ -65,17 +73,23 @@ def suites(p, s: str, x: dict, serie: dict, court: str) -> list:
     if "baisse_relative" in y:
         # prix bloqué (baisse relative d du prix payé, k = fiscalité par unité après le blocage / prix du statu quo) :
         # coût statique M = − d × P0 × V ; recette en plus = q × V × k × P0 = − M × q × k / d, avec q = élasticité × d
+        # Net de la TVA des achats déplacés (relecture du 04/12/2026) : le volume en plus est payé par moins d'autres achats,
+        # qui portaient la TVA moyenne (κ = τ/(1 + τ) du prix TTC) ; le multiplicateur dépense déjà le gain sur le panier moyen.
         d, k = float(y["baisse_relative"]), float(y["part_fiscale_apres"])
-        return [Mesure(f"{x['id']} — fiscalité sur les volumes de carburant en plus", "recettes",
-                       {t: v * k * volume(p, s, x, t) / d for t, v in serie.items()}, note=court, demande="consommation")]
+        kap = _kappa(p)
+        return [Mesure(f"{x['id']} — fiscalité sur les volumes de carburant en plus, nette de la TVA des achats déplacés", "recettes",
+                       {t: v * volume(p, s, x, t) / d * (k - kap * (1.0 + d)) for t, v in serie.items()}, note=court,
+                       demande="consommation")]
     t0, t1 = float(y["tva_avant"]), float(y["tva_apres"])
     if t1 == t0:
         return []
-    r = t1 / (t1 - t0) if t1 > 0 else 0.0
+    # TVA du volume en plus (nouveau taux t1 sur la base hors taxe v / (t1 − t0)), moins celle des achats déplacés
+    # (relecture du 04/12/2026 : le gain est déjà dépensé par le multiplicateur sur le panier moyen)
+    r = (t1 - (1.0 + t1) * _kappa(p)) / (t1 - t0)
     ident = x["id"]
     out = []
-    if r:  # nouveau taux nul : la TVA en retour est nulle, pas de ligne
-        out.append(Mesure(f"{ident} — TVA en retour : volumes achetés qui changent", "recettes",
+    if r:
+        out.append(Mesure(f"{ident} — TVA en retour : volumes achetés qui changent, nette de la TVA des achats déplacés", "recettes",
                           {t: v * r * volume(p, s, x, t) for t, v in serie.items()}, note=court, demande="consommation"))
     rep = _repercussion(p, s, y)
     if rep < 1.0:
@@ -93,15 +107,17 @@ def suites(p, s: str, x: dict, serie: dict, court: str) -> list:
     return out
 
 
-# --- TVA de la consommation induite par le revenu des ménages, calée sur la micro (03/12/2026) -------------------------
+# --- TVA de la consommation induite par le revenu des ménages, calée sur la micro (03/12/2026, refondue le 04/12/2026) ----
 _CALAGE: dict | None = None
-LIGNES_MACRO = ("Effet macro : multiplicateur", "Effet d'offre : impôts et transferts")
+BASES_MENAGES_ACTIVES = False  # vrai pour le calage (outils/micro_tva.py), qui lit BASES_MENAGES même sans calage
+BASES_MENAGES: dict = {}  # (programme, jeton des paramètres, scénario) → {année : PIB en plus par le revenu des ménages × part des recettes}
 
 
 def calage_tva_micro() -> dict[str, float]:
     """{programme: facteur} lu dans parametres/donnees/micro_tva_2026.csv (outils/micro_tva.py) : TVA induite de la micro
     (effet direct sur les ménages, OpenFisca, plus les flux venus des entreprises) rapportée à la TVA implicite de la
-    macro (part de la TVA dans les recettes × effets macro), médian 2032, bornée à [0,5 ; 2]."""
+    macro sur le même périmètre (voir base_menages), médian 2032. Hors de [0,5 ; 2], ou de signe contraire : facteur 1 et
+    écart publié (relecture du 04/12/2026 ; avant, le facteur était borné et cachait l'écart)."""
     global _CALAGE
     if _CALAGE is None:
         import csv
@@ -114,20 +130,32 @@ def calage_tva_micro() -> dict[str, float]:
     return _CALAGE
 
 
-def tva_calee_micro(p, s: str, nom: str, liste: list, part_tva) -> list:
+def base_menages(p, s: str, liste_demande: list, actif: bool) -> dict:
+    """PIB en plus (Md€) que l'impulsion des seuls ménages (premier tour : transferts, pensions, travail, cotisations,
+    consommation, capital des ménages) produit par le multiplicateur : le périmètre de la TVA de la micro. Relecture du
+    04/12/2026 : avant, la TVA de la macro comptait aussi la dépense de l'État et l'offre, que la micro ne voit pas, et un
+    programme qui dépense avait un facteur trop bas, un programme qui baisse les impôts des ménages un facteur trop haut."""
+    from . import offre, bouclage
+    from .programme_simple import multiplicateur
+    annees = range(2027, 2074)
+    imp = offre.impulsion_menages(p, liste_demande, annees)
+    if not actif:
+        return {t: 0.0 for t in annees}
+    ms = [m for m in liste_demande if m.nature == "physique" or offre.cle_demande(m) in offre.CLES_MENAGES]
+    return (bouclage.reponse(p, s, imp, annees, ms)["dpib"] if bouclage.actif(p) else multiplicateur(p, s, imp, annees))
+
+
+def tva_calee_micro(p, s: str, nom: str, dpib_menages: dict, part_rec: dict, part_tva) -> list:
     """Ligne « TVA de la consommation, calée sur la micro » : le niveau vient de la micro (consommation des ménages
-    selon leur revenu, par décile), la dynamique de la macro. Les lignes d'effet macro comptent déjà la TVA au taux moyen
-    de la part de la TVA dans les recettes ; on ajoute (facteur − 1) fois cette TVA implicite. Ni double compte avec la
-    macro (même base), ni effet sur le PIB (le multiplicateur et l'offre ne changent pas)."""
+    selon leur revenu, par décile), la dynamique de la macro. On ajoute (facteur − 1) fois la TVA implicite du seul
+    multiplicateur des ménages (base_menages × part des recettes × part de la TVA) : ni l'offre, ni la dépense de l'État,
+    ni le fonds ne reçoivent le facteur. Pas d'effet sur le PIB."""
     k = calage_tva_micro().get(nom)
     if k is None or abs(k - 1.0) < 1e-9:
         return []
-    base = {}
-    for m in liste:
-        if m.nature == "effet_macro" and m.poste == "recettes" and m.nom.startswith(LIGNES_MACRO):
-            for t, v in m.valeurs.items():
-                base[t] = base.get(t, 0.0) + v
-    if not base:
+    base = {t: dpib_menages[t] * part_rec[t] for t in dpib_menages if t in part_rec}
+    if not any(base.values()):
         return []
-    return [Mesure(f"Effet macro : TVA de la consommation, calée sur la micro (facteur {k:.2f})", "recettes",
+    return [Mesure(f"Effet macro : TVA de la consommation, calée sur la micro (facteur {str(round(k, 2)).replace('.', ',')} ; "
+                   "calage seulement entre 0,5 et 2)", "recettes",
                    {t: (k - 1.0) * part_tva(t) * v for t, v in base.items()}, nature="effet_macro")]

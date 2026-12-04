@@ -49,7 +49,7 @@ def test_variantes(p, sq):
     assert all(abs(x["taux_prime"]) < 1e-12 or x["taux_prime"] == p.val("macro.prime_dette_bornes")[0] for x in sq["prudent"].values())
     avec = noyau.simuler(vd._variante(p, vd.VARIANTES["avec_reaction_marches"]), scenarios=["prudent"])["prudent"]
     assert avec[2050]["taux_prime"] > 0.01 and avec[2050]["deficit"] > sq["prudent"][2050]["deficit"]
-    bas = noyau.simuler(vd._variante(p, vd.VARIANTES["taux_long_3_3"]), scenarios=["prudent"])["prudent"]
+    bas = noyau.simuler(vd._variante(p, vd.VARIANTES["taux_long_3"]), scenarios=["prudent"])["prudent"]
     assert bas[2040]["deficit"] < sq["prudent"][2040]["deficit"]
     # 27/11/2026 (D3) : le calcul publié projette 2027-2028 (Banque de France) ; la variante remet l'économie de 2026
     # en 2029 : dette de départ plus haute, flux inchangés

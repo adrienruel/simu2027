@@ -40,3 +40,11 @@ Pas de part investie à l'étranger ; tout le PIB du fonds compté en productivi
 `tva_calee_micro` multiplie aussi la ligne d'offre du fonds, et le facteur de Retailleau a été calé avant le fonds
 (`parametres/donnees/micro_tva_2026.csv` à régénérer) ; droits répartis sur tous les salariés du privé, alors que Retailleau, Le Pen et
 Zemmour ne couvrent que les entrants.
+
+## Sortie du capital et rendement décroissant (04/12/2026)
+
+Le capital n'est plus un stock qui s'accumule seul : les rentes sont versées à partir de 64 ans, sur 20 ans (`fonds_capitalisation.liquidation`,
+HYPOTHÈSE) ; le fonds des « tous les salariés » (Philippe) liquide ses lots de 1 à 44 ans, ceux des nouveaux entrants (Retailleau, Le Pen, Zemmour)
+44 ans après la première cotisation ; la réserve de Lisnard, publique, n'a pas de sortie. Le rendement baisse avec le capital accumulé :
+f = (1 + K / (capital des SNF × PIB))^(part du capital − 1), avec un capital des SNF à 2,2 fois le PIB (Insee Première n°2135) et une part du capital
+de 0,32 (taux de marge des SNF, Insee). Les droits par décile sont les droits acquis avant sorties et rendements décroissants.

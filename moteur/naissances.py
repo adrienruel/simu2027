@@ -31,7 +31,7 @@ from . import statu_quo as sq
 from .parametres import Parametres
 
 ANNEES_PLEIN = range(2032, 2037)
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 
 
 def est_soutien(m) -> bool:

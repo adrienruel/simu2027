@@ -38,7 +38,7 @@ ANNEES_AVANT = (2027, 2028)
 TOUTES = (*ANNEES_AVANT, *ANNEES)
 
 
-MIROIR = {"crise": "optimiste", "prudent": "median", "median": "prudent", "optimiste": "crise"}
+from .miroir import MIROIR  # table unique (04/12/2026)
 
 
 def generosite(p, s: str, liste: list, volume=()) -> dict | None:
@@ -144,6 +144,7 @@ class _Scenario:
     idx: dict
     w: dict
     liste: list = field(default_factory=list)
+    dpib_menages: dict = field(default_factory=dict)  # PIB en plus par le revenu des ménages seuls (calage de la TVA, 04/12/2026)
     volume: set = field(default_factory=set)
     crees: dict = field(default_factory=lambda: {t: 0.0 for t in ANNEES})
     supprimes: dict = field(default_factory=lambda: {t: 0.0 for t in ANNEES})
@@ -533,7 +534,7 @@ class ProgrammeSimple:
             liste.append(Mesure(f"{x['id']} — {x['libelle']}", x["poste"], serie, note=court,
                                 instrument=x.get("instrument", ""), incidence=x.get("incidence", ""),
                                 enfants=x.get("enfants"), fonds=x.get("fonds", ""),
-                                cout_place=x.get("cout_place", 0.0)))
+                                cout_place=x.get("cout_place", 0.0), demande=x.get("demande", "")))
             if x.get("fonds") == "versement":
                 # fonds de capitalisation alimenté par l'État (Philippe) : versements investis dans le capital (03/12/2026)
                 liste.append(Mesure(f"{x['id']} — investissements du fonds de capitalisation (capital en plus)", "recettes",
@@ -666,6 +667,11 @@ class ProgrammeSimple:
         dpib = c.dpib = (rep["dpib"] if rep else multiplicateur(p, s, cout_net, TOUTES)) if actif else {t: 0.0 for t in TOUTES}
         part_rec = c.part_rec = {t: rec_sq[t] / y[t] for t in ANNEES}
         part_rec.update({t: part_rec[2029] for t in ANNEES_AVANT})
+        # TVA calée sur la micro (04/12/2026) : multiplicateur des seules mesures qui passent par le revenu des ménages
+        from moteur import consommation as _conso
+        if _conso.calage_tva_micro() or _conso.BASES_MENAGES_ACTIVES:
+            c.dpib_menages = _conso.base_menages(p, s, list(liste), actif)
+            _conso.BASES_MENAGES[(self.nom, p.jeton, s)] = {t: v * part_rec[t] for t, v in c.dpib_menages.items() if t in part_rec}
         if actif:
             liste.append(Mesure("Effet macro : multiplicateur sur l'impulsion budgétaire des mesures", "recettes",
                                 {t: dpib[t] * part_rec[t] for t in TOUTES}, nature="effet_macro"))
@@ -754,7 +760,7 @@ class ProgrammeSimple:
         from moteur import consommation as _conso
         if _conso.calage_tva_micro():
             _tva, _rec = sq.tva(p, s), sq.recettes(p, s)
-            liste.extend(_conso.tva_calee_micro(p, s, self.nom, liste,
+            liste.extend(_conso.tva_calee_micro(p, s, self.nom, c.dpib_menages, c.part_rec,
                                                 lambda t: _tva[max(t, 2029)]["total"] / _rec[max(t, 2029)]))
         # postes publics : leur production entre au PIB à leur coût quand le multiplicateur s'est éteint (A3)
         cout_postes = c.cout_postes

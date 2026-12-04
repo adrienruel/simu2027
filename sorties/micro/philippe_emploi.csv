@@ -9,7 +9,7 @@ philippe,PHI-SOC-02,median,0,0.0,-0.2
 philippe,PHI-SOC-02,optimiste,0,0.0,-0.2
 philippe,PHI-FIS-05,crise,-132,0.005,-0.1
 philippe,PHI-FIS-05,prudent,-67,0.003,-0.1
-philippe,PHI-FIS-05,median,-26,0.001,-0.1
+philippe,PHI-FIS-05,median,-67,0.003,-0.1
 philippe,PHI-FIS-05,optimiste,-17,0.001,-0.1
 philippe,PHI-EMP-06,crise,0,-0.0,-1.5
 philippe,PHI-EMP-06,prudent,0,-0.0,-1.5
@@ -21,7 +21,7 @@ philippe,PHI-EMP-02,median,190,0.008,2.852
 philippe,PHI-EMP-02,optimiste,351,0.016,2.852
 philippe,PHI-RET-01,crise,-258,-0.004,10.231
 philippe,PHI-RET-01,prudent,-136,-0.002,10.231
-philippe,PHI-RET-01,median,-54,-0.001,10.231
+philippe,PHI-RET-01,median,-136,-0.002,10.231
 philippe,PHI-RET-01,optimiste,-36,-0.001,10.231
 philippe,PHI-FIS-02,crise,938,0.02,-1.746
 philippe,PHI-FIS-02,prudent,1407,0.03,-1.746
@@ -29,7 +29,7 @@ philippe,PHI-FIS-02,median,3552,0.076,-1.746
 philippe,PHI-FIS-02,optimiste,6667,0.142,-1.746
 philippe,PHI-SOC-01,crise,-59327,-1.514,-7.737
 philippe,PHI-SOC-01,prudent,-31499,-0.806,-7.737
-philippe,PHI-SOC-01,median,-12445,-0.319,-7.737
+philippe,PHI-SOC-01,median,-31499,-0.806,-7.737
 philippe,PHI-SOC-01,optimiste,-8297,-0.213,-7.737
 philippe,PHI-SOC-06,crise,28422,0.266,2.343
 philippe,PHI-SOC-06,prudent,42633,0.398,2.343

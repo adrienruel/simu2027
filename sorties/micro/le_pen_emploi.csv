@@ -11,10 +11,10 @@ le_pen,RN-EMP-02,crise,0,0.0,-0.4
 le_pen,RN-EMP-02,prudent,0,0.0,-0.4
 le_pen,RN-EMP-02,median,0,0.0,-0.4
 le_pen,RN-EMP-02,optimiste,0,0.0,-0.4
-le_pen,RN-FIS-02,crise,61,0.004,-2.5
-le_pen,RN-FIS-02,prudent,91,0.007,-2.5
-le_pen,RN-FIS-02,median,228,0.016,-2.5
-le_pen,RN-FIS-02,optimiste,423,0.031,-2.5
+le_pen,RN-FIS-02,crise,18,0.001,-0.75
+le_pen,RN-FIS-02,prudent,27,0.002,-0.75
+le_pen,RN-FIS-02,median,69,0.005,-0.75
+le_pen,RN-FIS-02,optimiste,127,0.009,-0.75
 le_pen,RN-ENE-03,crise,0,0.0,0.0
 le_pen,RN-ENE-03,prudent,0,0.0,0.0
 le_pen,RN-ENE-03,median,0,0.0,0.0
@@ -25,7 +25,7 @@ le_pen,RN-FIS-01,median,722,0.076,-12.0
 le_pen,RN-FIS-01,optimiste,1335,0.142,-12.0
 le_pen,RN-RET-01,crise,-3082,0.007,-22.803
 le_pen,RN-RET-01,prudent,-1629,0.003,-22.803
-le_pen,RN-RET-01,median,-642,0.001,-22.803
+le_pen,RN-RET-01,median,-1629,0.003,-22.803
 le_pen,RN-RET-01,optimiste,-428,0.001,-22.803
 le_pen,RN-RET-03,crise,0,0.0,0.0
 le_pen,RN-RET-03,prudent,0,0.0,0.0
@@ -37,7 +37,7 @@ le_pen,RN-FIS-03,median,11424,0.253,-4.214
 le_pen,RN-FIS-03,optimiste,21493,0.474,-4.214
 le_pen,RN-FAM-01,crise,-372,-0.013,-3.412
 le_pen,RN-FAM-01,prudent,-197,-0.007,-3.412
-le_pen,RN-FAM-01,median,-78,-0.003,-3.412
+le_pen,RN-FAM-01,median,-197,-0.007,-3.412
 le_pen,RN-FAM-01,optimiste,-52,-0.002,-3.412
 le_pen,RN-IMM-01,crise,2586,0.022,1.591
 le_pen,RN-IMM-01,prudent,3879,0.033,1.591

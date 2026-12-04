@@ -117,8 +117,8 @@ def test_reformes_structurelles_bareme():
     g = {s: gain(p, lib, s, 2045) for s in ("crise", "prudent", "median", "optimiste")}
     assert g["crise"] == 0 < g["prudent"] < g["median"] < g["optimiste"]
     r = {s: gain(p, reg, s, 2045) for s in ("crise", "prudent", "median", "optimiste")}
-    assert r["crise"] < r["prudent"] < r["median"] < r["optimiste"] == 0
-    assert abs(r["prudent"] + g["median"]) < 1e-12  # miroir
+    assert r["crise"] < r["prudent"] <= r["median"] < r["optimiste"] == 0  # médian symétrique (04/12/2026) : prudent = médian pour une réforme défavorable
+    assert abs(r["prudent"] + g["median"]) < 1e-12 and abs(r["median"] + g["median"]) < 1e-12  # miroir, médian symétrique
     assert gain(p, {"pmr": 5}, "median", 2045) == gain(p, {"pmr": 2}, "median", 2045)  # plafond
     # effet à 10 ans de l'OCDE au médian
     assert abs(gain(p, lib, "median", 2037) - 0.0102) < 1e-12

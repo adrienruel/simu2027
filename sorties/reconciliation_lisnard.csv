@@ -5,8 +5,8 @@ lisnard,B,Vers les ménages : salaires,3.17,incidence,
 lisnard,B,Vers les ménages : prix,7.38,incidence,
 lisnard,B,Vers les ménages : actionnaires,13.27,incidence,
 lisnard,B,Vers les ménages : total,23.82,incidence,
-lisnard,C,"Niveau de vie des ménages, effet direct",90.64,micro OpenFisca,hors flux des entreprises
+lisnard,C,"Niveau de vie des ménages, effet direct",94.14,micro OpenFisca,hors flux des entreprises
 lisnard,D,TVA induite : effet direct,5.74,micro OpenFisca (exacte),
-lisnard,D,TVA induite : flux venus des entreprises,1.72,"micro, déciles superposés",
-lisnard,D,TVA induite : total micro,7.46,micro,
-lisnard,D,TVA implicite de la macro,5.35,macro,39.7 Md€ d'effets macro × part de la TVA 0.135
+lisnard,D,TVA induite : flux venus des entreprises,1.71,"micro, déciles superposés",
+lisnard,D,TVA induite : total micro,7.45,micro,
+lisnard,D,TVA implicite de la macro,3.38,macro,25.0 Md€ de recettes du multiplicateur des ménages × part de la TVA 0.135

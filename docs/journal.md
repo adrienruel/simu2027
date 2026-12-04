@@ -1635,3 +1635,25 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   mention d'un effet haut pour les fonds de capitalisation dans la méthode du comparateur (`index.html`).
 - **04/12/2026 :** carte « Droits accumulés dans le fonds de capitalisation » dans la vue Population du comparateur (barres par décile,
   `comparaison_droits_fonds.csv`, 2037 ou 2050 selon l'année choisie, scénario médian) ; message pour les programmes sans fonds chiffré.
+
+## 04/12/2026 (soir) — Décisions d'Adrien et régénération complète
+
+- **Médian symétrique :** `moteur/miroir.py` est la table unique (prudent ↔ médian, crise ↔ optimiste), importée par tous les modules (dix copies avant).
+  Conséquence : le prudent et le médian lisent le même multiplicateur, et le Monte Carlo ne dépasse jamais 1,0 pour le multiplicateur.
+  Limites non corrigées : cliquet du multiplicateur (le sien ou celui du miroir selon le signe de la variation) ; réaction des marchés non lissée.
+- **OAT à 4,75 % constant** (`macro.taux_long_terme`) : Trading Economics (10/11/2026), pic Saxo à 5,07 % (21/10) ; prévisions : swaps BCE 2,72 % / 3,20 %,
+  Pictet 5–6 %. Le niveau absolu des déficits dépend surtout de ce taux : variantes publiées à 1 %, 3 % et 4 % (`outils/variantes_dette.py`).
+  Statu quo médian 2037 : déficit 3,2 % (1 %), 5,1 % (3 %), 6,2 % (4 %), 7,1 % (4,75 %).
+- **Fonds de capitalisation, sortie du capital :** rentes versées de 64 ans à 20 ans de rente, rendement décroissant avec le capital
+  (capital des SNF 2,2 fois le PIB, part du capital 0,32), trois types de flux (tous les salariés, nouveaux entrants, réserve publique de Lisnard).
+- **TVA calée :** facteur micro/macro sur le périmètre ménages seuls, appliqué à la seule ligne des ménages ; hors de [0,5 ; 2], facteur 1 et écart publié
+  (Arthaud, Attal, Lisnard, Mélenchon, Philippe, Retailleau, Zemmour). Le retour de TVA est net des achats déplacés (κ = τ/(1+τ), τ moyen 0,125).
+- **Micro :** étudiants exclus du premier décile ; garantie de niveau de vie à 60 % de la médiane (LFI-PRE-01 : 37,1 Md€ au médian, 33,5 avant ;
+  LFI-PRE-02 : 14,4) ; éviction des emplois garantis par la règle commune ({1,5 ; 1,0 ; 0,5 ; 0,25}) ; prestations vieillies comme le moteur
+  (indice des salaires) ; Zemmour : carburants −40 centimes TTC (ZEM-FIS-01b, source Selectra/JDD 15/11).
+- **Pauvreté de Le Pen** publiée avec la mention de couverture partielle (73 % du budget ménages codé, seuil 80 %).
+- **Limites ouvertes :** Roussel (carburant bloqué), Zemmour (IFI, impôts de production à vérifier), seuils de l'Aspa, annonces du RN (RN-ETA-01/02),
+  taux de réalisation d'Attal, écarts micro/macro des TVA (RN-FIS-02, PCF-FIS-06, REC-40, expliqués dans `ecarts_micro_macro.yaml`),
+  économies annoncées non détaillées comptées à zéro (variante « si tenue » publiée).
+- **Site :** encart sur le rôle des taux, ligne « si l'économie annoncée était tenue » dans Comparer, résumés « En bref » recalculés (déficit 2037 médian).
+- Suite de tests : 399 tests.

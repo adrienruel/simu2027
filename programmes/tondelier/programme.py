@@ -180,7 +180,7 @@ class Tondelier:
                     postes[t] += parts[m.note] * m.valeurs.get(t, 0.0) * 1e9 / (cout * w[t] / w[2029])
         g = self.v("emploi.garantie_emploi")
         rec = g["recours"][s]
-        tz = {t: g["eligibles"] * rec * (1 - g["eviction"]) * min(1.0, max(0.0, (t - g["debut"] + 1) / (g["plein"] - g["debut"] + 1)))
+        tz = {t: g["eligibles"] * rec * (1 - ev) * min(1.0, max(0.0, (t - g["debut"] + 1) / (g["plein"] - g["debut"] + 1)))
               for t in ANNEES}
         pts = self.effet_ac(s)
         actifs_sq = {t: e[t]["emploi"] + e[t]["chomeurs"] for t in ANNEES}
@@ -358,6 +358,11 @@ class Tondelier:
             dpib = rep["dpib"] if rep else multiplicateur(p, s, cout_net, annees)
             part_rec = {t: rec_sq[t] / y[t] for t in ANNEES}
             part_rec.update({t: part_rec[2029] for t in ANNEES_AVANT})
+            from moteur import consommation as _conso
+            dpib_menages = {}
+            if _conso.calage_tva_micro() or _conso.BASES_MENAGES_ACTIVES:  # TVA calée sur la micro (04/12/2026)
+                dpib_menages = _conso.base_menages(p, s, list(liste), bool(self.v("macro.multiplicateur_actif")))
+                _conso.BASES_MENAGES[(self.nom, p.jeton, s)] = {t: v * part_rec[t] for t, v in dpib_menages.items() if t in part_rec}
             if self.v("macro.multiplicateur_actif"):
                 liste.append(Mesure("Effet macro : multiplicateur sur l'impulsion budgétaire des mesures", "recettes",
                                     {t: dpib[t] * part_rec[t] for t in annees}, nature="effet_macro"))
@@ -433,7 +438,7 @@ class Tondelier:
             from moteur import consommation as _conso
             if _conso.calage_tva_micro():
                 _tva, _rec = sq.tva(p, s), sq.recettes(p, s)
-                liste.extend(_conso.tva_calee_micro(p, s, self.nom, liste,
+                liste.extend(_conso.tva_calee_micro(p, s, self.nom, dpib_menages, part_rec,
                                                     lambda t: _tva[max(t, 2029)]["total"] / _rec[max(t, 2029)]))
             # dette de fin 2028 : mesures de 2027 et 2028 (recettes et dépenses), effet macro compris
             avant = sum(-(m.valeurs.get(t, 0.0)) if m.poste == "recettes" else m.valeurs.get(t, 0.0)

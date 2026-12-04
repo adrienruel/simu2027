@@ -8,9 +8,11 @@ poids de 2026) sur les marges que donne le moteur pour ce programme cette année
   chômeurs (taux de chômage du programme) ; retraités (série du COR, retraités totaux, rapportée à 2026) ;
 - ménages : leur nombre suit la population adulte.
 
-Revenus en unités de 2026 : le moteur fait suivre les salaires aux barèmes (statu quo à législation constante,
-statu_quo.recettes_par_impot) ; garder les revenus et la législation de 2026 revient à la même convention, en euros
-« de salaire » de 2026. OpenFisca calcule ensuite le système actuel et les mesures codées du programme.
+Revenus en unités de 2026 : le moteur fait suivre les salaires aux barèmes fiscaux (statu quo à législation constante,
+statu_quo.recettes_par_impot) ; garder les revenus et le barème de l'impôt de 2026 revient à la même convention, en
+euros « de salaire » de 2026. Les minima et prestations (RSA, prime d'activité, aides au logement, allocations
+familiales, ASF, ASPA) sont indexés sur les prix : leur montant en unités de salaire baisse du gain de salaire réel
+depuis 2029 (indice_prestations, relecture du 04/12/2026). OpenFisca calcule ensuite le système actuel et les mesures codées du programme.
 
 Écrit sorties/micro_vieillissement.csv (budget des mesures codées, IR, CSG, pauvreté, Gini, rapport D9/D1) et
 sorties/micro_vieillissement_deciles.csv.
@@ -172,7 +174,11 @@ def main(noms):
             del base26
         for annee in annees:
             lg = recaler(lignes0, prog, p, annee, traj, emploi_ref, seniors=ec_sen[annee] if ec_sen else None)
-            base = om.Base(lg, emploi=False)
+            # prestations indexées sur les prix comme dans le moteur (statu_quo : dépenses de prestations rapportées aux
+            # salaires en baisse) : en unités de salaire de 2026, leur montant baisse du gain de salaire réel depuis 2029
+            # (relecture du 04/12/2026, décision d'Adrien ; avant : barèmes de 2026 suivant les salaires)
+            sal = sq.salaires(p, noyau.SCENARIO_REFERENCE)
+            base = om.Base(lg, emploi=False, indice_prestations=sal[2029] / sal[annee])
             base.annee = annee  # opérations qui dépendent de l'année (indexation des pensions, gels qui s'éteignent)
             i0 = indicateurs(base, base.etat0)
             ligne = {"programme": nom, "annee": annee, **{f"{k}_sq": round(v, 3) for k, v in i0.items()}}
