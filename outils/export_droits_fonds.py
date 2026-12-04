@@ -7,7 +7,7 @@ Les versements du moteur (clé physique `fonds_investi_md`) sont capitalisés au
 Retailleau, Le Pen et Zemmour ; même cotisation par salarié chez Philippe, comme le régime additionnel des
 fonctionnaires). Le revenu disponible ne change pas : ce sont des droits, pas un revenu de l'année.
 
-    python -m outils.export_droits_fonds            écrit sorties/micro_droits_fonds.csv
+    python -m outils.export_droits_fonds            écrit sorties/micro_droits_fonds.csv et sorties/comparaison_droits_fonds.csv (site)
 """
 from __future__ import annotations
 
@@ -78,8 +78,10 @@ def main() -> list[dict]:
         w = csv.DictWriter(f, fieldnames=list(lignes[0]))
         w.writeheader()
         w.writerows(lignes)
+    # même contenu pour le site du comparateur (recopie des comparaison_*.csv)
+    (RACINE / "sorties" / "comparaison_droits_fonds.csv").write_text(sortie.read_text(encoding="utf-8"), encoding="utf-8")
     from outils import trace
-    trace.enregistrer(["micro_droits_fonds.csv"], script="outils.export_droits_fonds")
+    trace.enregistrer(["micro_droits_fonds.csv", "comparaison_droits_fonds.csv"], script="outils.export_droits_fonds")
     return lignes
 
 

@@ -1633,3 +1633,5 @@ docs/consommation.md). Tests : tests/test_consommation.py.
 
 - **04/12/2026 :** test du point fixe réécrit sur l'optimiste de Lisnard (4 passes, déficit 2073 de −1,18 sans point fixe, −1,38 avec) ;
   mention d'un effet haut pour les fonds de capitalisation dans la méthode du comparateur (`index.html`).
+- **04/12/2026 :** carte « Droits accumulés dans le fonds de capitalisation » dans la vue Population du comparateur (barres par décile,
+  `comparaison_droits_fonds.csv`, 2037 ou 2050 selon l'année choisie, scénario médian) ; message pour les programmes sans fonds chiffré.

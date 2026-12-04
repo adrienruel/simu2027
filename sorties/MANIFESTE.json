@@ -73,6 +73,14 @@
    "code_non_commite": true,
    "parametres": "a6945a07b0f7ad72"
   },
+  "comparaison_droits_fonds.csv": {
+   "sha256": "106bd1bdc32d3e5d176a109f4d0f8ac1e69245313e26a1a41f90681738e38eae",
+   "script": "outils.export_droits_fonds",
+   "date": "2026-12-04T08:04:27Z",
+   "commit": "116dbce",
+   "code_non_commite": true,
+   "parametres": "a6945a07b0f7ad72"
+  },
   "comparaison_ecarts.csv": {
    "sha256": "a743475971534c11940162b0ea153e1cbd56cad44612dc6d830fba5a7163c355",
    "script": "outils.export_comparaison",
@@ -804,8 +812,8 @@
   "micro_droits_fonds.csv": {
    "sha256": "0c7cc11ace110b4cdd0c13fc97265f70e2bab2483086db39fd99be3d6f0fc94d",
    "script": "outils.export_droits_fonds",
-   "date": "2026-12-03T23:00:20Z",
-   "commit": "0d71126",
+   "date": "2026-12-04T08:04:27Z",
+   "commit": "116dbce",
    "code_non_commite": true,
    "parametres": "a6945a07b0f7ad72"
   },
