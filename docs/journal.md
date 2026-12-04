@@ -1657,3 +1657,6 @@ docs/consommation.md). Tests : tests/test_consommation.py.
   économies annoncées non détaillées comptées à zéro (variante « si tenue » publiée).
 - **Site :** encart sur le rôle des taux, ligne « si l'économie annoncée était tenue » dans Comparer, résumés « En bref » recalculés (déficit 2037 médian).
 - Suite de tests : 399 tests.
+- **Sélecteur de taux dans l'onglet Économie (04/12/2026) :** `outils/export_trajectoire_taux.py` écrit `comparaison_trajectoire_taux.csv` (trajectoires complètes
+  par année au taux central 4,75 % et à 4 %, 3 %, 1 %, pour le statu quo et tous les programmes). Le sélecteur change les graphiques de finances publiques
+  et le tableau de synthèse ; la décomposition du déficit et les autres onglets restent au taux central.

@@ -242,6 +242,7 @@ window.cpComparer = (v, ref, sens, seuil = 0.05) => {
 // filtres
 for (const b of document.querySelectorAll('.cp .seg button[data-scen]')) b.addEventListener('click', () => dash.setParams({ scenario: b.dataset.scen }));
 for (const s of document.querySelectorAll('.cp .f-annee')) s.addEventListener('change', () => dash.setParams({ annee: Number(s.value) }));
+for (const s of document.querySelectorAll('.cp .f-taux')) s.addEventListener('change', () => dash.setParams({ taux: s.value === 'central' ? null : s.value }));
 // onglets
 const cpOuvrir = (vue) => { dash.setParams({ vue }); dash.setLink(vue); };
 for (const b of document.querySelectorAll('.cp [data-vue]')) b.addEventListener('click', () => cpOuvrir(b.dataset.vue));
@@ -250,13 +251,14 @@ for (const a of document.querySelectorAll('.cp a[data-aller]')) a.addEventListen
   // à chaque ouverture : page d'accueil (ou l'onglet du lien), scénario médian, programmes tirés au hasard ;
   // les choix d'une visite précédente ne sont pas repris
   const h = (location.hash || '').replace('#', '');
-  dash.setParams({ vue: CP_VUES.includes(h) ? h : 'presentation', scenario: null, programme: null, programme_b: null, groupe: null });
+  dash.setParams({ vue: CP_VUES.includes(h) ? h : 'presentation', scenario: null, programme: null, programme_b: null, groupe: null, taux: null });
 }
 window.cpImpression = false;
 dash.onData(() => {
   const p = cpParams();
   for (const b of document.querySelectorAll('.cp .seg button[data-scen]')) b.setAttribute('aria-pressed', String(b.dataset.scen === p.scenario));
   for (const s of document.querySelectorAll('.cp .f-annee')) s.value = String(p.annee);
+  for (const s of document.querySelectorAll('.cp .f-taux')) s.value = window.cpTaux ? cpTaux() : 'central';
   for (const b of document.querySelectorAll('.cp [data-vue]')) b.setAttribute('aria-selected', String(b.dataset.vue === p.vue));
   for (const s of document.querySelectorAll('.cp section.vue')) s.hidden = !cpImpression && s.id !== p.vue;
   // page d'accueil : sans en-tête, filtres ni encadré de lecture

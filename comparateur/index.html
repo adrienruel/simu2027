@@ -32,6 +32,8 @@
   .cp section.vue { display: grid; gap: var(--cds-gap-lg); }
   .cp section.vue[hidden] { display: none; }
   .cp .vue-intro { display: grid; gap: var(--cds-gap-xs); }
+  .cp .choix-taux { display: grid; gap: var(--cds-gap-xs); padding-bottom: var(--cds-gap-xs); }
+  .cp .choix-taux .note { margin: 0; }
   .cp .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; }
   .cp .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: var(--cds-gap-md); }
   .cp .note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.45; max-width: 100ch; }
@@ -667,6 +669,14 @@
   <!-- ===================== ÉCONOMIE ===================== -->
   <section class="vue" id="economie" role="tabpanel" aria-label="Économie" hidden>
     <div class="vue-intro">
+      <div class="choix-taux">
+        <label class="champ" for="f-taux"><span>Taux long de la dette (OAT à 10 ans)</span>
+          <select id="f-taux" class="dash-select f-taux">
+            <option value="central">4,75 % (calcul central)</option><option value="4">4 %</option><option value="3">3 %</option><option value="1">1 %</option>
+          </select>
+        </label>
+        <p class="note">Le taux long est déterminant pour la dette et le déficit de tous les programmes, statu quo compris. Il s'applique ici aux graphiques et au tableau de synthèse de l'onglet (finances publiques) ; la décomposition du déficit, plus bas, et les autres onglets restent au taux central.</p>
+      </div>
       <p class="lead">En <b data-draw="l_annee">—</b>, scénario <b data-draw="l_scen">—</b> : le PIB de <b data-draw="l_prog">—</b> est <b data-draw="e_pib_prog" data-source="croissance" data-field="ecart_pib_pct">—</b> par rapport au statu quo, avec une croissance de <b data-draw="e_crois_prog" data-source="croissance" data-field="croissance_pct">—</b> cette année-là (statu quo : <b data-draw="e_crois_sq" data-source="croissance" data-field="croissance_pct">—</b>).</p>
     </div>
 
@@ -700,37 +710,37 @@
       <div class="card" id="c-esp">
         <h3>Écart de solde primaire au statu quo</h3>
         <p class="note">Points de PIB, 2029-2060, scénario choisi ; au-dessus de zéro, le programme améliore les comptes hors intérêts. La mesure la plus robuste.</p>
-        <div class="chart" data-draw="c_esp" data-source="traj"></div>
+        <div class="chart" data-draw="c_esp" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-dette-tsq">
         <h3>Dette aux taux du statu quo</h3>
         <p class="note">% du PIB, 2029-2060, scénario choisi. La dette que crée le solde primaire du programme, intérêts compris, aux mêmes taux que sans réforme : ni prime de dette, ni écart de taux, ni baisse d'écart propres au programme. S'endetter coûte quand même : la dette en plus porte intérêt. Au-delà de 200 %, une trajectoire n'a plus valeur de prévision.</p>
-        <div class="chart" data-draw="c_dette_tsq" data-source="traj"></div>
+        <div class="chart" data-draw="c_dette_tsq" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-deficit-tsq">
         <h3>Déficit aux taux du statu quo</h3>
         <p class="note">% du PIB, 2029-2060, scénario choisi : déficit primaire plus les intérêts de cette dette, au taux du statu quo.</p>
-        <div class="chart" data-draw="c_deficit_tsq" data-source="traj"></div>
+        <div class="chart" data-draw="c_deficit_tsq" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-deficit">
         <h3>Déficit au sens de Maastricht, avec la réaction des marchés</h3>
         <p class="note">% du PIB, 2029-2060, scénario choisi. En plus : la prime de dette, l'écart de taux et la baisse d'écart que le modèle prête au programme. C'est la référence des règles européennes, et la partie la plus incertaine du chiffrage.</p>
-        <div class="chart" data-draw="c_deficit" data-source="traj"></div>
+        <div class="chart" data-draw="c_deficit" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-dette">
         <h3>Dette publique, avec la réaction des marchés</h3>
         <p class="note">% du PIB, 2029-2060, scénario choisi. Au-delà de 200 %, une trajectoire n'a plus valeur de prévision.</p>
-        <div class="chart" data-draw="c_dette" data-source="traj"></div>
+        <div class="chart" data-draw="c_dette" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-primaire">
         <h3>Solde primaire</h3>
         <p class="note">% du PIB, hors intérêts : au-dessus de zéro, l'État dégage de quoi payer une partie de ses intérêts.</p>
-        <div class="chart" data-draw="c_primaire" data-source="traj"></div>
+        <div class="chart" data-draw="c_primaire" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-depenses">
         <h3>Dépenses hors intérêts et recettes : <span data-draw="l_prog">—</span></h3>
         <p class="note">% du PIB, programme choisi et statu quo. Trait plein : dépenses hors intérêts ; pointillés : recettes.</p>
-        <div class="chart" data-draw="c_depenses" data-source="traj"></div>
+        <div class="chart" data-draw="c_depenses" data-source="traj_eco"></div>
       </div>
     </section>
 

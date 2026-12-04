@@ -1,6 +1,30 @@
 // Économie : synthèse, croissance, déficit, dette, solde primaire, décomposition du déficit
+// Trajectoires au taux long choisi dans l'onglet Économie (sélecteur « taux »). Au taux central, ce sont celles de l'export
+// principal ; sinon, les colonnes de finances publiques sont remplacées par celles du calcul au taux choisi
+// (comparaison_trajectoire_taux.csv), les autres colonnes (emploi, chômage, population…) ne dépendent pas du taux.
+const COLS_TAUX = ['deficit', 'dette_pib', 'solde_primaire_pib', 'interets_pib', 'recettes_pib', 'depenses_primaires_pib', 'ecart_solde_primaire_pib',
+  'deficit_taux_sq', 'dette_pib_taux_sq', 'deficit_reaction_marches', 'dette_pib_reaction_marches'];
+window.cpTaux = () => { const t = dash.params().taux; return ['4', '3', '1'].includes(t) ? t : 'central'; };
+dash.calc('traj_eco', {
+  inputs: ['traj', 'traj_taux'],
+  title: 'Trajectoires au taux long choisi',
+  description: "Trajectoires de finances publiques par programme, scénario et année au taux long choisi dans l'onglet Économie (4,75 % central, ou 4 %, 3 %, 1 %).",
+  fn: (traj, traj_taux) => {
+    const t = cpTaux();
+    if (t === 'central') return traj;
+    const idx = new Map();
+    for (const r of traj_taux) if (r.taux === t) idx.set(r.programme + '|' + r.scenario + '|' + r.annee, r);
+    return traj.map((r) => {
+      const v = idx.get(r.programme + '|' + r.scenario + '|' + r.annee);
+      if (!v) return r;
+      const o = { ...r };
+      for (const c of COLS_TAUX) o[c] = v[c];
+      return o;
+    });
+  },
+});
 dash.calc('synthese', {
-  inputs: ['traj'],
+  inputs: ['traj_eco'],
   title: 'Synthèse par programme',
   description: 'Écart de solde primaire au statu quo, dette aux taux du statu quo, déficit, solde primaire et dette de chaque programme à quelques dates, première année où la dette dépasse 200 % du PIB, et années hors plausibilité.',
   fn: (traj) => {
@@ -60,18 +84,18 @@ dash.draw('c_croissance', (el) => {
 });
 
 // finances publiques
-dash.draw('c_dette', cpParProgramme('traj', 'dette_pib_reaction_marches', ' %', true, 'bas', { dec: 0 }));
-dash.draw('c_dette_tsq', cpParProgramme('traj', 'dette_pib_taux_sq', ' %', true, 'bas', { dec: 0 }));
-dash.draw('c_deficit_tsq', cpParProgramme('traj', 'deficit_taux_sq', ' %', true, 'bas'));
-dash.draw('c_deficit', cpParProgramme('traj', 'deficit_reaction_marches', ' %', true, 'bas'));
-dash.draw('c_primaire', cpParProgramme('traj', 'solde_primaire_pib', ' %', true, 'haut'));
+dash.draw('c_dette', cpParProgramme('traj_eco', 'dette_pib_reaction_marches', ' %', true, 'bas', { dec: 0 }));
+dash.draw('c_dette_tsq', cpParProgramme('traj_eco', 'dette_pib_taux_sq', ' %', true, 'bas', { dec: 0 }));
+dash.draw('c_deficit_tsq', cpParProgramme('traj_eco', 'deficit_taux_sq', ' %', true, 'bas'));
+dash.draw('c_deficit', cpParProgramme('traj_eco', 'deficit_reaction_marches', ' %', true, 'bas'));
+dash.draw('c_primaire', cpParProgramme('traj_eco', 'solde_primaire_pib', ' %', true, 'haut'));
 dash.draw('c_esp', (el) => {
-  const d = dash.data('traj');
+  const d = dash.data('traj_eco');
   if (!cpPret(el, d)) return;
   cpLignes(el, cpProgrammes().filter((x) => x !== CP_SQ).map((prog) => cpSerie(d, prog, 'ecart_solde_primaire_pib')), ' pt', true, 'haut', 2);
 });
 dash.draw('c_depenses', (el) => {
-  const d = dash.data('traj');
+  const d = dash.data('traj_eco');
   if (!cpPret(el, d)) return;
   const prog = cpProgDetail();
   const s = [];

@@ -217,6 +217,14 @@
    "code_non_commite": true,
    "parametres": "31c556d6a41767a4"
   },
+  "comparaison_trajectoire_taux.csv": {
+   "sha256": "d7dc16de2b32140b35a09a312529a31c455828c1c40682e127b3eb02818bf569",
+   "script": "outils.export_trajectoire_taux",
+   "date": "2026-12-04T15:16:52Z",
+   "commit": "4b1975e",
+   "code_non_commite": true,
+   "parametres": "31c556d6a41767a4"
+  },
   "comparaison_variante_fonds.csv": {
    "sha256": "6ef8beca2c7f52aef42f43bc706ee71a9a5050f13b40f1de80d94f39b6a40732",
    "script": "outils.variante_fonds_apu",
