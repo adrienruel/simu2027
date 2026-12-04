@@ -48,8 +48,8 @@ dash.calc('comparaison', {
       ['deficit_tenue', "Déficit en 2032 si l'économie annoncée était entièrement tenue (% du PIB, variante)", 'annonces', 'deficit_si_tenue', 1, 'bas', ' %', 'ann'],
       ['dette_tsq', 'Dette aux taux du statu quo (% du PIB)', 'traj', 'dette_pib_taux_sq', 0, 'bas', ' %', 'traj'],
       ['deficit_tsq', 'Déficit aux taux du statu quo (% du PIB)', 'traj', 'deficit_taux_sq', 1, 'bas', ' %', 'traj'],
-      ['deficit', 'Déficit au sens de Maastricht, avec la réaction des marchés (% du PIB)', 'traj', 'deficit_reaction_marches', 1, 'bas', ' %', 'traj'],
-      ['dette', 'Dette, avec la réaction des marchés (% du PIB)', 'traj', 'dette_pib_reaction_marches', 0, 'bas', ' %', 'traj'],
+      ['deficit', 'Déficit au sens de Maastricht (% du PIB)', 'traj', 'deficit', 1, 'bas', ' %', 'traj'],
+      ['dette', 'Dette (% du PIB)', 'traj', 'dette_pib', 0, 'bas', ' %', 'traj'],
       ['recettes', 'Recettes publiques (% du PIB)', 'traj', 'recettes_pib', 1, null, ' %', 'traj'],
       ['depenses', 'Dépenses hors intérêts (% du PIB)', 'traj', 'depenses_primaires_pib', 1, null, ' %', 'traj'],
       ['pib', 'PIB, écart au statu quo (%)', 'croissance', 'ecart_pib_pct', 1, 'haut', ' %', 'cle'],
@@ -93,7 +93,7 @@ const deuxSeries = (source, col, unite, zero, sens, dec, o = {}) => (el) => {
   cpLignes(el, s, unite, zero, sens, dec);
 };
 dash.draw('c_cmp_esp', deuxSeries('traj', 'ecart_solde_primaire_pib', ' pt', true, 'haut', 2, { sansSq: true }));
-dash.draw('c_cmp_deficit', deuxSeries('traj', 'deficit_reaction_marches', ' %', true, 'bas', 1));
+dash.draw('c_cmp_deficit', deuxSeries('traj', 'deficit', ' %', true, 'bas', 1));
 dash.draw('c_cmp_dette_tsq', deuxSeries('traj', 'dette_pib_taux_sq', ' %', true, 'bas', 0));
 dash.draw('c_cmp_chomage', deuxSeries('traj', 'chomage', ' %', true, 'bas', 1));
 dash.draw('c_cmp_pib', deuxSeries('croissance', 'ecart_pib_pct', ' %', true, 'haut', 1, { sansSq: true }));

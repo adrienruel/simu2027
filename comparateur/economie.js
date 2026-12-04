@@ -3,7 +3,7 @@
 // principal ; sinon, les colonnes de finances publiques sont remplacées par celles du calcul au taux choisi
 // (comparaison_trajectoire_taux.csv), les autres colonnes (emploi, chômage, population…) ne dépendent pas du taux.
 const COLS_TAUX = ['deficit', 'dette_pib', 'solde_primaire_pib', 'interets_pib', 'recettes_pib', 'depenses_primaires_pib', 'ecart_solde_primaire_pib',
-  'deficit_taux_sq', 'dette_pib_taux_sq', 'deficit_reaction_marches', 'dette_pib_reaction_marches'];
+  'deficit_taux_sq', 'dette_pib_taux_sq'];
 window.cpTaux = () => { const t = dash.params().taux; return ['4', '3', '1'].includes(t) ? t : 'central'; };
 dash.calc('traj_eco', {
   inputs: ['traj', 'traj_taux'],
@@ -33,11 +33,11 @@ dash.calc('synthese', {
       const cle = r.programme + '|' + r.scenario;
       const x = par.get(cle) || { cle, programme: r.programme, scenario: r.scenario, annee_200: null };
       const an = Number(r.annee);
-      if (an === 2029) { x.deficit_2029 = Number(r.deficit_reaction_marches); x.hors_2029 = r.hors_plausibilite === '1'; }
+      if (an === 2029) { x.deficit_2029 = Number(r.deficit); x.hors_2029 = r.hors_plausibilite === '1'; }
       if (an === 2032) x.esp_2032 = Number(r.ecart_solde_primaire_pib);
-      if (an === 2037) { x.esp_2037 = Number(r.ecart_solde_primaire_pib); x.deficit_2037 = Number(r.deficit_reaction_marches); x.sp_2037 = Number(r.solde_primaire_pib); x.dette_2037 = Number(r.dette_pib_reaction_marches); x.dts_2037 = r.dette_pib_taux_sq == null || r.dette_pib_taux_sq === '' ? null : Number(r.dette_pib_taux_sq); x.pib_eq_2037 = Number(r.pib_pour_equilibrer_pct); x.hors_2037 = r.hors_plausibilite === '1'; }
-      if (an === 2050) { x.deficit_2050 = Number(r.deficit_reaction_marches); x.dette_2050 = Number(r.dette_pib_reaction_marches); x.hors_2050 = r.hors_plausibilite === '1'; }
-      if (Number(r.dette_pib_reaction_marches) > 200 && (x.annee_200 === null || an < x.annee_200)) x.annee_200 = an;
+      if (an === 2037) { x.esp_2037 = Number(r.ecart_solde_primaire_pib); x.deficit_2037 = Number(r.deficit); x.sp_2037 = Number(r.solde_primaire_pib); x.dette_2037 = Number(r.dette_pib); x.dts_2037 = r.dette_pib_taux_sq == null || r.dette_pib_taux_sq === '' ? null : Number(r.dette_pib_taux_sq); x.pib_eq_2037 = Number(r.pib_pour_equilibrer_pct); x.hors_2037 = r.hors_plausibilite === '1'; }
+      if (an === 2050) { x.deficit_2050 = Number(r.deficit); x.dette_2050 = Number(r.dette_pib); x.hors_2050 = r.hors_plausibilite === '1'; }
+      if (Number(r.dette_pib) > 200 && (x.annee_200 === null || an < x.annee_200)) x.annee_200 = an;
       par.set(cle, x);
     }
     return [...par.values()];
@@ -84,10 +84,10 @@ dash.draw('c_croissance', (el) => {
 });
 
 // finances publiques
-dash.draw('c_dette', cpParProgramme('traj_eco', 'dette_pib_reaction_marches', ' %', true, 'bas', { dec: 0 }));
+dash.draw('c_dette', cpParProgramme('traj_eco', 'dette_pib', ' %', true, 'bas', { dec: 0 }));
 dash.draw('c_dette_tsq', cpParProgramme('traj_eco', 'dette_pib_taux_sq', ' %', true, 'bas', { dec: 0 }));
 dash.draw('c_deficit_tsq', cpParProgramme('traj_eco', 'deficit_taux_sq', ' %', true, 'bas'));
-dash.draw('c_deficit', cpParProgramme('traj_eco', 'deficit_reaction_marches', ' %', true, 'bas'));
+dash.draw('c_deficit', cpParProgramme('traj_eco', 'deficit', ' %', true, 'bas'));
 dash.draw('c_primaire', cpParProgramme('traj_eco', 'solde_primaire_pib', ' %', true, 'haut'));
 dash.draw('c_esp', (el) => {
   const d = dash.data('traj_eco');
@@ -132,3 +132,6 @@ dash.draw('c_decomp', (el) => {
     .filter((x) => x.nom !== 'Autres intérêts' || Math.abs(x.v) >= 0.005);
   cpBarres(el, rows, { bon: 'negatif', aria: `Écart de déficit de ${prog} avec le statu quo en ${an}, par composante` });
 });
+
+const LIB_TAUX = { central: '4,75 % (calcul central)', 4: '4 %', 3: '3 %', 1: '1 %' };
+dash.draw('l_taux', (el) => { el.textContent = LIB_TAUX[cpTaux()]; });

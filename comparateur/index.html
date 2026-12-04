@@ -181,7 +181,7 @@
     <summary>À lire avant les chiffres</summary>
     <ul>
       <li>La page s'ouvre sur le scénario médian, le plus proche d'une prévision. Le prudent cumule des hypothèses défavorables, l'optimiste des hypothèses favorables ; l'onglet « Fiabilité » montre la fourchette.</li>
-      <li>La mesure la plus solide est l'écart de solde primaire au statu quo (hors intérêts) : il dit ce que le programme change. Vient ensuite la dette aux taux du statu quo : la dette que crée ce solde primaire, intérêts compris, mais aux mêmes taux que sans réforme, sans parier sur la réaction des marchés au programme (prime de dette, écart de taux). Le déficit au sens de Maastricht ajoute cette réaction : c'est la référence des règles européennes, mais la partie la plus incertaine du chiffrage. Les niveaux de déficit et de dette au-delà de 2037 n'ont pas valeur de prévision, et les années où la dette dépasse 200 % du PIB sont en italique gris : un ajustement serait forcé bien avant.</li>
+      <li>La mesure la plus solide est l'écart de solde primaire au statu quo (hors intérêts) : il dit ce que le programme change. Vient ensuite la dette aux taux du statu quo : la dette que crée ce solde primaire, intérêts compris, mais aux mêmes taux que sans réforme, sans parier sur la réaction des marchés au programme (prime de dette, écart de taux). Le déficit au sens de Maastricht est calculé sans cette réaction, qui n'est qu'une variante (onglet Fiabilité). Les niveaux de déficit et de dette au-delà de 2037 n'ont pas valeur de prévision, et les années où la dette dépasse 200 % du PIB sont en italique gris : un ajustement serait forcé bien avant.</li>
       <li>Le niveau absolu des déficits et de la dette dépend surtout du taux long (4,75 % retenu) et de la dérive des intérêts du statu quo : il est mauvais pour tous les programmes. Seul l'écart au statu quo, de chaque programme, dit ce qu'il change ; le tableau des variantes de taux (<a href="#fiabilite" data-aller="fiabilite" data-section="variantes-dette">onglet Fiabilité, « Le classement tient-il avec d'autres taux ? »</a>) donne les résultats à 1 %, 3 % et 4 %.</li>
       <li>La TVA que rapporte la consommation est calée sur la microsimulation seulement quand le rapport micro/macro reste entre 0,5 et 2 (Glucksmann, Le Pen, Roussel, Tondelier). Hors de ces bornes (Arthaud, Attal, Lisnard, Mélenchon, Philippe, Retailleau, Zemmour), le calage n'est pas appliqué et l'écart est publié : la TVA de ces programmes est la moins sûre.</li>
       <li>Les économies annoncées sans détail ne sont pas comptées : seules les mesures nommées le sont, avec un taux de réalisation. Pour chaque programme, la ligne « si l'économie annoncée était entièrement tenue » (Comparer, Fiabilité) donne la variante.</li>
@@ -289,8 +289,8 @@
         <div class="tuile"><span class="t-lab">Écart de solde primaire au statu quo (points de PIB)</span><b class="t-val" data-draw="r_esp" data-source="traj" data-field="ecart_solde_primaire_pib">—</b><span class="t-sq">rang <span data-draw="r_rang" data-source="rangs" data-field="rang">—</span> sur <span data-draw="r_classes" data-source="rangs" data-field="classes">—</span></span></div>
         <div class="tuile"><span class="t-lab">Dette aux taux du statu quo (% du PIB)</span><b class="t-val" data-draw="r_dts" data-source="traj" data-field="dette_pib_taux_sq">—</b><span class="t-sq">statu quo : <span data-draw="r_dts_sq" data-source="traj" data-field="dette_pib_taux_sq">—</span></span></div>
         <div class="tuile"><span class="t-lab">Déficit aux taux du statu quo (% du PIB)</span><b class="t-val" data-draw="r_dfs" data-source="traj" data-field="deficit_taux_sq">—</b><span class="t-sq">statu quo : <span data-draw="r_dfs_sq" data-source="traj" data-field="deficit_taux_sq">—</span></span></div>
-        <div class="tuile"><span class="t-lab">Déficit au sens de Maastricht, avec la réaction des marchés (% du PIB)</span><b class="t-val" data-draw="r_def" data-source="traj" data-field="deficit">—</b><span class="t-sq">statu quo : <span data-draw="r_def_sq" data-source="traj" data-field="deficit">—</span></span></div>
-        <div class="tuile"><span class="t-lab">Dette, avec la réaction des marchés (% du PIB)</span><b class="t-val" data-draw="r_dette" data-source="traj" data-field="dette_pib">—</b><span class="t-sq">statu quo : <span data-draw="r_dette_sq" data-source="traj" data-field="dette_pib">—</span></span></div>
+        <div class="tuile"><span class="t-lab">Déficit au sens de Maastricht (% du PIB)</span><b class="t-val" data-draw="r_def" data-source="traj" data-field="deficit">—</b><span class="t-sq">statu quo : <span data-draw="r_def_sq" data-source="traj" data-field="deficit">—</span></span></div>
+        <div class="tuile"><span class="t-lab">Dette (% du PIB)</span><b class="t-val" data-draw="r_dette" data-source="traj" data-field="dette_pib">—</b><span class="t-sq">statu quo : <span data-draw="r_dette_sq" data-source="traj" data-field="dette_pib">—</span></span></div>
         <div class="tuile"><span class="t-lab">PIB, écart au statu quo</span><b class="t-val" data-draw="r_pib" data-source="croissance" data-field="ecart_pib_pct">—</b><span class="t-sq">euros constants de 2026</span></div>
         <div class="tuile"><span class="t-lab">Chômage (%)</span><b class="t-val" data-draw="r_chom" data-source="traj" data-field="chomage">—</b><span class="t-sq">statu quo : <span data-draw="r_chom_sq" data-source="traj" data-field="chomage">—</span></span></div>
         <div class="tuile"><span class="t-lab">Emploi, écart au statu quo (milliers)</span><b class="t-val" data-draw="r_emploi" data-source="traj" data-field="ecart_emploi_milliers">—</b><span class="t-sq">personnes en emploi</span></div>
@@ -633,7 +633,7 @@
         <div class="chart" data-draw="c_cmp_dette_tsq" data-source="traj"></div>
       </div>
       <div class="card" id="c-cmp-deficit">
-        <h3>Déficit au sens de Maastricht, avec la réaction des marchés</h3>
+        <h3>Déficit au sens de Maastricht</h3>
         <p class="note">% du PIB, 2029-2060, avec le statu quo en pointillés.</p>
         <div class="chart" data-draw="c_cmp_deficit" data-source="traj"></div>
       </div>
@@ -675,14 +675,14 @@
             <option value="central">4,75 % (calcul central)</option><option value="4">4 %</option><option value="3">3 %</option><option value="1">1 %</option>
           </select>
         </label>
-        <p class="note">Le taux long est déterminant pour la dette et le déficit de tous les programmes, statu quo compris. Il s'applique ici aux graphiques et au tableau de synthèse de l'onglet (finances publiques) ; la décomposition du déficit, plus bas, et les autres onglets restent au taux central.</p>
+        <p class="note"><b>Taux affiché : <span data-draw="l_taux">4,75 % (calcul central)</span>.</b> Le taux long est déterminant pour la dette et le déficit de tous les programmes, statu quo compris. Il s'applique ici aux graphiques et au tableau de synthèse de l'onglet (finances publiques) ; la décomposition du déficit, plus bas, et les autres onglets restent au taux central.</p>
       </div>
       <p class="lead">En <b data-draw="l_annee">—</b>, scénario <b data-draw="l_scen">—</b> : le PIB de <b data-draw="l_prog">—</b> est <b data-draw="e_pib_prog" data-source="croissance" data-field="ecart_pib_pct">—</b> par rapport au statu quo, avec une croissance de <b data-draw="e_crois_prog" data-source="croissance" data-field="croissance_pct">—</b> cette année-là (statu quo : <b data-draw="e_crois_sq" data-source="croissance" data-field="croissance_pct">—</b>).</p>
     </div>
 
     <section class="card" id="synthese">
       <h2>Les programmes en un coup d'œil</h2>
-      <p class="note">Scénario choisi. Programmes classés par l'écart de solde primaire au statu quo en 2037, en points de PIB : au-dessus de zéro, le programme améliore les comptes hors intérêts ; c'est la comparaison la plus robuste. Dette aux taux du statu quo : la dette que crée ce solde primaire, sans réaction des marchés au programme. Déficit (au sens de Maastricht, avec cette réaction) et solde primaire en % du PIB ; dette en % du PIB ; en italique gris, les valeurs d'une année où la dette dépasse 200 % du PIB, sans valeur de prévision. Dernière colonne : PIB qu'il faudrait encore en plus, au-delà des effets déjà comptés (demande et offre), pour que le programme ne dégrade pas le solde primaire par rapport au statu quo (« aucun » : il l'améliore déjà).</p>
+      <p class="note">Scénario choisi. Programmes classés par l'écart de solde primaire au statu quo en 2037, en points de PIB : au-dessus de zéro, le programme améliore les comptes hors intérêts ; c'est la comparaison la plus robuste. Dette aux taux du statu quo : la dette que crée ce solde primaire, sans réaction des marchés au programme. Déficit (au sens de Maastricht, sans réaction des marchés) et solde primaire en % du PIB ; dette en % du PIB ; en italique gris, les valeurs d'une année où la dette dépasse 200 % du PIB, sans valeur de prévision. Dernière colonne : PIB qu'il faudrait encore en plus, au-delà des effets déjà comptés (demande et offre), pour que le programme ne dégrade pas le solde primaire par rapport au statu quo (« aucun » : il l'améliore déjà).</p>
       <div class="scroll-x">
         <table data-source="synthese" data-row-key="cle">
           <thead><tr><th data-field="programme">Programme</th><th data-field="esp_2032">Écart de solde primaire 2032</th><th data-field="esp_2037">Écart de solde primaire 2037</th><th data-field="dts_2037">Dette 2037 aux taux du statu quo</th><th data-field="deficit_2029">Déficit 2029</th><th data-field="deficit_2037">Déficit 2037</th><th data-field="deficit_2050">Déficit 2050</th><th data-field="sp_2037">Solde primaire 2037</th><th data-field="dette_2037">Dette 2037</th><th data-field="dette_2050">Dette 2050</th><th data-field="annee_200">Dette &gt; 200 %</th><th data-field="pib_eq_2037">PIB en plus pour équilibrer (2037)</th></tr></thead>
@@ -723,12 +723,12 @@
         <div class="chart" data-draw="c_deficit_tsq" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-deficit">
-        <h3>Déficit au sens de Maastricht, avec la réaction des marchés</h3>
-        <p class="note">% du PIB, 2029-2060, scénario choisi. En plus : la prime de dette, l'écart de taux et la baisse d'écart que le modèle prête au programme. C'est la référence des règles européennes, et la partie la plus incertaine du chiffrage.</p>
+        <h3>Déficit au sens de Maastricht</h3>
+        <p class="note">% du PIB, 2029-2060, scénario choisi. Calcul publié, sans réaction des marchés ; il inclut la baisse de l'écart de taux que le modèle prête au programme (règle commune). Au taux long choisi en haut de l'onglet.</p>
         <div class="chart" data-draw="c_deficit" data-source="traj_eco"></div>
       </div>
       <div class="card" id="c-dette">
-        <h3>Dette publique, avec la réaction des marchés</h3>
+        <h3>Dette publique</h3>
         <p class="note">% du PIB, 2029-2060, scénario choisi. Au-delà de 200 %, une trajectoire n'a plus valeur de prévision.</p>
         <div class="chart" data-draw="c_dette" data-source="traj_eco"></div>
       </div>
@@ -1138,15 +1138,15 @@
 </main>
 
 <script src="d3.min.js"></script>
-<script src="dash-shim.js"></script>
-<script src="commun.js"></script>
-<script src="ensemble.js"></script>
-<script src="economie.js"></script>
-<script src="emploi.js"></script>
-<script src="population.js"></script>
-<script src="ecologie.js"></script>
-<script src="fiabilite.js"></script>
-<script src="comparer.js"></script>
-<script src="menages.js"></script>
+<script src="dash-shim.js?v=20261204b"></script>
+<script src="commun.js?v=20261204b"></script>
+<script src="ensemble.js?v=20261204b"></script>
+<script src="economie.js?v=20261204b"></script>
+<script src="emploi.js?v=20261204b"></script>
+<script src="population.js?v=20261204b"></script>
+<script src="ecologie.js?v=20261204b"></script>
+<script src="fiabilite.js?v=20261204b"></script>
+<script src="comparer.js?v=20261204b"></script>
+<script src="menages.js?v=20261204b"></script>
 </body>
 </html>

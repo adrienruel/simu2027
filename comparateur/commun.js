@@ -286,8 +286,8 @@ dash.draw('f_prog', (sel) => {
   sel.value = cpProgDetail() || '';
   sel.onchange = () => dash.setParams({ programme: sel.value || null, groupe: null });
 });
-dash.draw('l_def_prog', (el) => cpValeur(el, 'traj', cpProgDetail(), 'deficit_reaction_marches', { suffixe: ' %' }));
-dash.draw('l_def_sq', (el) => cpValeur(el, 'traj', CP_SQ, 'deficit_reaction_marches', { suffixe: ' %' }));
+dash.draw('l_def_prog', (el) => cpValeur(el, 'traj', cpProgDetail(), 'deficit', { suffixe: ' %' }));
+dash.draw('l_def_sq', (el) => cpValeur(el, 'traj', CP_SQ, 'deficit', { suffixe: ' %' }));
 // dette aux taux du statu quo (26/11/2026) : la dette que crée le solde primaire, sans réaction des marchés au programme
 dash.draw('l_dts_prog', (el) => {
   const v = cpValeur(el, 'traj', cpProgDetail(), 'dette_pib_taux_sq', { d: 0, suffixe: ' %' });

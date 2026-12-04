@@ -62,8 +62,8 @@ const tuileTraj = (nom, champ, d, sens, seuil) => {
 };
 tuileTraj('r_dts', 'dette_pib_taux_sq', 0, 'bas', 0.5);
 tuileTraj('r_dfs', 'deficit_taux_sq', 1, 'bas');
-tuileTraj('r_def', 'deficit_reaction_marches', 1, 'bas');
-tuileTraj('r_dette', 'dette_pib_reaction_marches', 0, 'bas', 0.5);
+tuileTraj('r_def', 'deficit', 1, 'bas');
+tuileTraj('r_dette', 'dette_pib', 0, 'bas', 0.5);
 tuileTraj('r_chom', 'chomage', 1, 'bas');
 tuileTraj('r_pop', 'population_millions', 1, null);
 dash.draw('r_esp', (el) => { const v = cpValeur(el, 'traj', cpProgDetail(), 'ecart_solde_primaire_pib', { d: 2, signe: true }); cpClasse(el, v, 0, 'haut'); });
