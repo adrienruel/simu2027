@@ -43,7 +43,7 @@ SCENARIO_REFERENCE = "median"
 POSTES = ("recettes", "participations")  # en plus des blocs de dépense du statu quo
 CONTEXTE = ("pib", "inflation", "taux_supplementaire", "chomage", "dette_depart", "emploi", "emplois_canaux",
             "pib_hors_consommation", "inflation_taux", "taux_marche", "inflation_bouclage", "prix_bouclage", "facture_energie",
-            "chomeurs_depenses", "generosite_chomage")
+            "importations_evitees", "chomeurs_depenses", "generosite_chomage")
 # generosite_chomage : {année: (facteur du bloc chômage, facteur du bloc pauvreté)} coût d'un chômeur du programme
 # rapporté à celui du statu quo (roadmap 5.4, emploi.generosite_programme)
 # chomeurs_depenses : {année: personnes} chômeurs en plus (+) ou en moins (−) du programme par rapport au statu quo
@@ -51,6 +51,8 @@ CONTEXTE = ("pib", "inflation", "taux_supplementaire", "chomage", "dette_depart"
 # canaux dont la mesure compte déjà le budget, ni les seniors, ni la démographie ; le noyau y ajoute les chômeurs de la
 # baisse ou de la hausse du PIB par les taux (rétroaction de la phase E1)
 # facture_energie : {année: Md€} importations de pétrole et de gaz en plus dues aux mesures (bouclage.facture_energie)
+# importations_evitees : {année: Md€} importations remplacées par la production française sous l'effet du canal commun
+# du prix relatif des importations (moteur/prix_relatif.py), ajoutées à la balance commerciale (DÉCISION du 12/12/2026)
 # prix_bouclage : {année: fraction} niveau des prix en plus du statu quo dû au programme, pour la balance commerciale
 # inflation_bouclage : {année: points} inflation due au programme (moteur/bouclage.py) ; les pensions, revalorisées
 # au 1er janvier sur l'inflation passée, perdent cette année-là autant de pouvoir d'achat (phase E2)
@@ -398,7 +400,8 @@ def trajectoire(p: Parametres, s: str, mesures: list[Mesure] | None = None, cont
             "taux_apparent": nominal, "taux_bce": bce, "taux_base": taux_base, "taux_fisher": fisher, "taux_prime": taux_prime,
             "taux_scenario": taux_scen, "dette_debut": dette_prec, "ecart_marche": marche_t, "pib_taux": dy_r, "erosion_pensions": erosion,
             "balance_commerciale": _balance(p, s, y[t], ctx.get("prix_bouclage", {}).get(t, 0.0), t)
-                                   - ctx.get("facture_energie", {}).get(t, 0.0) / y[t] * 100,
+                                   - ctx.get("facture_energie", {}).get(t, 0.0) / y[t] * 100
+                                   + (ctx["importations_evitees"][t] / y[t] * 100 if "importations_evitees" in ctx else 0.0),
             "facture_energie": ctx.get("facture_energie", {}).get(t, 0.0), "solde_primaire": rec - primaire, "solde": solde, "dette": dette,
             "participations": part, "deficit": -maastricht * 100, "dette_pib": dette / y[t] * 100,
             "chomage": chom[t] + flux["chomage"] - (_okun(p, s, dy_r, y[t], e[t]) if retro else 0.0), "inflation": infl[t] * 100,

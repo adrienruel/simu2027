@@ -1457,3 +1457,34 @@ assurance_chomage:
     source: "Banque de France, Bulletin n° 264/1 (2026), p. 12 : environ deux tiers des effets de 2023 supposés durables"
     note: "Médian : effet estimé par la Banque de France ; prudent : ses deux tiers durables ; crise : un tiers. Une hausse du chômage prend le scénario miroir (règle du multiplicateur d'une relance) : entière en crise et au prudent."
 
+
+# --- Canal commun du prix relatif des importations (12/12/2026, moteur/prix_relatif.py) -------------------------
+prix_relatif:
+  elasticite:
+    valeur: {crise: 0.5, prudent: 1.0, median: 1.5, optimiste: 2.0}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Encadrement : Feenstra, Luck, Obstfeld et Russ, « In Search of the Armington Elasticity », Review of Economics and Statistics 100(1), 2018 (NBER WP 20063) : l'élasticité « macro » entre produit national et importé est souvent plus faible que l'élasticité « micro » entre fournisseurs étrangers, et proche de 1 pour une grande partie des biens"
+    note: "DÉCISION d'Adrien du 12/12/2026 (Q5) : fourchette crise 0,5 / prudent 1 / médian 1,5 / optimiste 2, à resserrer quand une estimation française sera trouvée. Le report vers la production française est proportionnel à cette élasticité : c'est l'hypothèse qui pèse le plus sur le canal."
+  part_importee:
+    valeur: {macf: 0.5, manufactures_hors_macf: 0.64}
+    unite: taux
+    statut: HYPOTHESE
+    source: "Encadrement : Insee Première n° 1756 (« Le made in France : 81 % de la consommation totale des ménages, mais 36 % seulement de leurs achats de biens manufacturés », 2019, données 2015) : contenu en importations des biens manufacturés consommés par les ménages 64,1 % (https://insee.fr/fr/statistiques/4166056)"
+    note: "Part importée m de la demande intérieure de la catégorie, dans le report σ × (1 − m) × surcoût. manufactures_hors_macf : 0,64, contenu importé des biens manufacturés consommés par les ménages (Insee, 2015). macf (acier, aluminium, ciment, engrais, hydrogène, électricité) : 0,5, HYPOTHÈSE sans source, à remplacer par les taux de pénétration du tableau des entrées-sorties de l'Insee (produits C24, C23, C20)."
+  emissions_importees:
+    valeur: {macf: 17.0, manufactures_hors_macf: 128.0}
+    unite: sans_unite
+    statut: SOURCE
+    source: "SDES, L'empreinte carbone de la France de 1990 à 2024 : 284 Mt CO2e d'émissions importées en 2024 ; Rexecode, Repères n° 21 (juillet 2026) : produits manufacturés 51 % des émissions importées, mécanisme d'ajustement carbone aux frontières actuel 6 %"
+    url: "https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2024"
+    page: "émissions importées, 284 Mt CO2e (2024) ; parts : Rexecode, Repères n° 21, https://www.rexecode.fr/media/documents/reperes/reperes-21-les-emissions-importees-angle-mort-de-la-decarbonation-francaise-juillet-2026"
+    note: "Mt CO2e par an, constantes (HYPOTHÈSE : ni la décarbonation des fournisseurs ni la baisse des volumes importés ne sont suivies). macf : 6 % × 284 ≈ 17 Mt ; manufactures_hors_macf : 51 % × 284 − 17 ≈ 128 Mt. Les produits d'extraction (pétrole, gaz, minerais, 21 %) sont hors du canal : la France n'en produit presque pas, et la facture énergétique est déjà suivie (bouclage.energie_importee)."
+  part_hors_ue:
+    valeur: 0.75
+    unite: taux
+    statut: SOURCE
+    source: "SDES, L'empreinte carbone de la France de 1990 à 2024 : les pays de l'Union européenne sont à l'origine d'environ un quart des émissions importées (2023)"
+    url: "https://www.statistiques.developpement-durable.gouv.fr/lempreinte-carbone-de-la-france-de-1990-2024"
+    page: "répartition par origine (2023) : Union européenne ≈ un quart des émissions importées"
+    note: "Part des émissions importées soumise à un prix du carbone aux frontières de l'Union, appliquée à toutes les catégories faute de ventilation par produit."

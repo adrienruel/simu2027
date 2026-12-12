@@ -231,6 +231,21 @@ def reponse(p, s: str, cout_net: dict, annees, mesures=None, physiques=None) -> 
     fel = facture_electricite(p, physiques if physiques is not None else mesures, annees)
     w_fe = p.val("bouclage.energie_importee")["poids_demande"]
     cout_net = {t: cout_net[t] - w_fe * (fe[t] + fel[t]) for t in annees}
+    # canal commun du prix relatif des importations (12/12/2026, moteur/prix_relatif.py) : demande reportée vers la
+    # production française (impulsion générique, poids 1) ; surcoût hors budget national payé par les résidents :
+    # profil de Mésange d'une hausse de TVA (demande et prix, inflation importée), ou poids de la consommation
+    from . import prix_relatif
+    pr_rel = prix_relatif.effets(p, s, physiques if physiques is not None else mesures, annees)
+    if pr_rel:
+        cout_net = {t: cout_net[t] + pr_rel["demande"][t] for t in annees}
+        if any(pr_rel["taxe_ue"].values()):
+            if profils_actifs(p):
+                ser = profils.setdefault(("consommation", ""), {t: 0.0 for t in annees})
+                for t in annees:
+                    ser[t] -= pr_rel["taxe_ue"][t]
+            else:
+                w_c = p.val("demande.poids")["consommation"]
+                cout_net = {t: cout_net[t] - w_c * pr_rel["taxe_ue"][t] for t in annees}
     y = sq.pib(p, s)
     annees = list(annees)
     # g : impulsion en fraction du PIB ; les réponses unitaires sont en % pour 1 % de PIB, donc m × g × h est une
@@ -321,7 +336,7 @@ def reponse(p, s: str, cout_net: dict, annees, mesures=None, physiques=None) -> 
         if dpib[t] > 0 and apres[t] < dpib[t] and emplois[t] > 0:
             emplois[t] *= apres[t] / dpib[t]
     return {"dpib": apres, "dpib_avant_capacite": dpib, "prix": prix, "inflation": infl, "emplois": emplois,
-            "facture_energie": fe,
+            "facture_energie": fe, **({"prix_relatif": pr_rel} if pr_rel else {}),
             "inflation_taux": infl_t, "taux_marche": taux}
 
 
@@ -336,7 +351,9 @@ def contexte(p, s: str, rep: dict | None, inflation_programme: dict | None = Non
             "taux_marche": {t: rep["taux_marche"].get(t, 0.0) for t in ANNEES},
             "inflation_bouclage": {t: rep["inflation"].get(t, 0.0) for t in ANNEES},
             "prix_bouclage": {t: rep["prix"].get(t, 0.0) for t in ANNEES},
-            "facture_energie": {t: rep.get("facture_energie", {}).get(t, 0.0) for t in ANNEES}}
+            "facture_energie": {t: rep.get("facture_energie", {}).get(t, 0.0) for t in ANNEES},
+            **({"importations_evitees": {t: rep["prix_relatif"]["demande"].get(t, 0.0) for t in ANNEES}}
+               if rep.get("prix_relatif") else {})}
 
 
 def forme_production_non_marchande(p, tau: int) -> float:
