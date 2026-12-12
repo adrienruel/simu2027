@@ -50,11 +50,17 @@ lisnard_retraites:
     unite: sans_unite
     statut: DECISION
   desindexation_part:
-    valeur: {crise: 0.65, prudent: 0.65, median: 0.65, optimiste: 0.65}
+    valeur: {crise: 0.59, prudent: 0.59, median: 0.59, optimiste: 0.59}
     unite: taux
-    statut: DECISION
-    source: "Fiche « Questions » (03/10/2026) : amorçage de la capitalisation par la désindexation des pensions au-delà d'environ 2 000 € par mois. Part de la masse des pensions versée aux retraités au-delà de 2 000 € brut : 65 % (DÉCISION d'Adrien du 28/11/2026, contrôle micro/macro : 71 % dans la population synthétique, qui a un peu trop de hautes pensions ; Drees, Les retraités et les retraites 2025, fiche 5 : pension moyenne de droit direct 1 666 € fin 2023, 8 % au-delà de 3 000 € fin 2020). Avant le 28/11 : 0,30 à 0,45, encadrement non retrouvé dans les publications de la Drees"
-    note: "Économie non chiffrée par le candidat : estimée. Lecture : les pensions de plus de 2 000 € ne sont pas revalorisées de 2028 à 2032 (le quinquennat), puis le sont de nouveau ; la perte de niveau s'éteint avec les retraités concernés (durée moyenne ≈ 18 ans). Le fonds de capitalisation amorcé est public (comme le Fonds de réserve pour les retraites) : l'économie reste dans les comptes publics."
+    statut: HYPOTHESE
+    source: "La Gazette (10/12/2026) : « désindexation partielle et provisoire » des pensions au-delà de 2 200 € (Fiche « Questions » du 03/10/2026 : au-delà d'environ 2 000 €). Part de la masse des pensions versée aux retraités au-delà de 2 200 € brut : 64,7 % dans la population synthétique (parametres/donnees/population_synthetique_2026.csv), ramenée comme au seuil de 2 000 € (DÉCISION d'Adrien du 28/11/2026 : 65 % retenus pour 71,4 % dans la population, qui a un peu trop de hautes pensions) : 64,7 × 65 / 71,4 ≈ 59 %"
+    note: "Mis à jour le 12/12/2026 (veille). Avant : 0,65 au seuil de 2 000 € (DÉCISION d'Adrien du 28/11/2026). Économie non chiffrée par le candidat : estimée. Le fonds de capitalisation amorcé est public (comme le Fonds de réserve pour les retraites) : l'économie reste dans les comptes publics. La perte de niveau s'éteint avec les retraités concernés (durée moyenne ≈ 18 ans)."
+  desindexation_intensite:
+    valeur: {crise: 0.5, prudent: 0.5, median: 0.5, optimiste: 0.5}
+    unite: taux
+    statut: HYPOTHESE
+    source: "La Gazette (10/12/2026) : désindexation « partielle », sans taux"
+    note: "Lecture à valider par Adrien : pensions concernées revalorisées de la moitié de l'inflation (part de l'inflation non rendue : 0,5). Autre lecture possible : seule la part de la pension au-delà de 2 200 € n'est pas revalorisée (≈ 20 % de la masse dans la population synthétique, soit ≈ 18 % une fois ramenée : effet un peu plus faible, 0,18 au lieu de 0,59 × 0,5 = 0,30)."
   desindexation_annees:
     valeur: 5
     unite: annees
@@ -156,7 +162,7 @@ lisnard_mesures:
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "CNEWS (28/10/2026) : plus de 400 000 suppressions, 200 000 à 300 000 redéploiements ; réalisés (règle commune depuis la relecture neutre du 11/11/2026 : précédent de la RGPP) : 120 000 (crise), 200 000 (prudent), 300 000 (médian), 400 000 (optimiste) ; 55 000 € par poste ; 45 % État, 35 % collectivités, 20 % hôpitaux (même ventilation que retailleau_mesures)"
+    source: "La Gazette (10/12/2026) : 450 000 postes d'agents publics supprimés (« presque un point de PIB », 30 Md€ annoncés, non repris) ; CNEWS (28/10/2026) : plus de 400 000 suppressions, 200 000 à 300 000 redéploiements ; réalisés (règle commune depuis la relecture neutre du 11/11/2026 : précédent de la RGPP) : 120 000 (crise), 200 000 (prudent), 300 000 (médian), 400 000 (optimiste) ; 55 000 € par poste ; 45 % État, 35 % collectivités, 20 % hôpitaux (même ventilation que retailleau_mesures)"
   postes_collectivites:
     valeur: {id: LIS-TER-07, libelle: "Effectifs publics −12 % : collectivités", poste: collectivites, moteur: pib, debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -2.31, prudent: -3.85, median: -5.78, optimiste: -7.7}}

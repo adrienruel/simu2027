@@ -294,6 +294,30 @@ philippe_mesures:
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : courtes peines appliquées : +5 000 à 10 000 détenus × ≈ 40 000 € par an ; juges de paix ≈ 1 000 postes ; site du 12/11/2026 : établissements de réinsertion et de soin pour mineurs condamnés, ≈ 20 à 30 de plus × 2 à 4 M€ par an (centre éducatif fermé ≈ 3 M€, loi de programmation pour Mayotte : 14 M€ d'investissement) : +0,05 à 0,1 Md€"
+  prisons_invest:
+    valeur: {id: PHI-SEC-14, libelle: "30 000 places de prison en plus (construction)", poste: investissement, moteur: pib, debut: 2028, plein: 2029, fin: 2032,
+             montant: {crise: 1.35, prudent: 1.2, median: 1.05, optimiste: 0.9}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (18/11/2026, conférence de presse) : 30 000 places de prison à construire"
+    note: "Même encadrement que lisnard_mesures.prisons_invest (≈ 200 000 € par place, programme 15 000 places du statu quo) : ≈ 6 Md€ sur le quinquennat, au-delà du statu quo ; × 1,5 (30 000 places contre 20 000). Veille du 12/12/2026."
+  prisons_fonctionnement:
+    valeur: {id: PHI-SEC-14b, libelle: "30 000 places de prison : fonctionnement (surveillants)", poste: etat_missions, moteur: "bloc:autres", debut: 2030, plein: 2033, fp: true,
+             montant: {crise: 1.0, prudent: 0.8, median: 0.6, optimiste: 0.45}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : ≈ 40 000 € par détenu et par an (Lisnard, LIS-SEC-03b) ; ≈ 84 000 détenus pour ≈ 62 000 places (2025) : une partie des places neuves résorbe la surpopulation, au coût marginal du personnel (≈ 20 000 à 30 000 € par place)"
+    note: "Les détenus en plus des courtes peines et des peines planchers sont déjà dans philippe_mesures.justice (5 000 à 10 000 × 40 000 €) : seules les places en plus sont comptées ici, au coût du personnel (15 000 à 33 000 € par place)."
+  notaire_primo:
+    valeur: {id: PHI-LOG-03, libelle: "Droits de mutation supprimés au premier achat des moins de 35 ans", poste: recettes, moteur: "recette:droits_de_mutation", debut: 2028, plein: 2028,
+             montant: {crise: -2.6, prudent: -2.3, median: -2.0, optimiste: -1.7}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (18/11/2026) : suppression des frais de notaire pour le premier achat des moins de 35 ans (7 000 € de moins pour une maison de 100 000 €)"
+    note: "Les frais de notaire sont surtout des droits de mutation (≈ 5,8 % du prix, départements et communes, ≈ 20 Md€ au statu quo) ; les émoluments du notaire ne sont pas un impôt. Encadrement : ≈ 300 000 à 350 000 primo-accédants par an, dont ≈ 55 % de moins de 35 ans, ≈ 80 % dans l'ancien (le neuf paie ≈ 0,7 %) ; prix moyen ≈ 200 000 à 230 000 € : ≈ 140 000 à 160 000 achats × ≈ 12 000 à 13 000 € ≈ 1,7 à 2,6 Md€. Compensation des collectivités par l'État : sans effet sur le solde public d'ensemble. Effet sur les prix et les volumes non compté."
   canadairs:
     valeur: {id: PHI-SEC-08, libelle: "Canadairs construits en France, réserves communales, formation aux premiers secours", poste: investissement, moteur: pib, debut: 2028, plein: 2031,
              montant: {crise: 0.4, prudent: 0.3, median: 0.25, optimiste: 0.2}}

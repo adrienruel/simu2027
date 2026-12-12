@@ -166,8 +166,8 @@ lisnard:
     note: "Prestations non contributives réservées aux résidents depuis cinq ans : familles étrangères hors UE arrivées depuis moins de cinq ans (le versement à l'étranger n'est pas dans la population)."
 
   LIS-RET-01:
-    operations: [{population: {pensions: {seuil_mensuel: 2000, facteur: 0.924, fin: 2032}}}]
-    note: "Pensions de plus de 2 000 € brut non revalorisées de 2028 à 2032 : (1 / 1,016)^5 = 0,924 de niveau (inflation de 2028 du moteur), qui s'éteint ensuite avec ces retraités."
+    operations: [{population: {pensions: {seuil_mensuel: 2200, facteur: 0.961, fin: 2032}}}]
+    note: "Pensions de plus de 2 200 € brut revalorisées de la moitié de l'inflation de 2028 à 2032 (veille du 12/12/2026 : « désindexation partielle et provisoire », La Gazette, 10/12/2026 ; lisnard_retraites.desindexation_intensite) : (1 / 1,016)^2,5 = 0,961 de niveau (inflation de 2028 du moteur), qui s'éteint ensuite avec ces retraités. Avant : au-delà de 2 000 €, facteur 0,924."
 
 roussel:
   PCF-FIS-02:
@@ -423,6 +423,9 @@ glucksmann:
   GLU-FIS-03:
     operations: [{formule: {nom: patrimoine, composante: net, tranches: ["P99"], programme: glucksmann, mesure: GLU-FIS-03}}]
     note: "Derniers trous (22/11/2026), règle commune : montant du moteur réparti selon le patrimoine net moyen des tranches P99 (Histoire de vie et Patrimoine 2020-2021)."
+  GLU-REV-02:
+    operations: [{formule: {nom: patrimoine, composante: net, tranches: ["P99"], programme: glucksmann, mesure: GLU-REV-02}}]
+    note: "Veille du 12/12/2026 : même règle que GLU-FIS-03 (patrimoine net moyen des tranches P99) ; contribution d'une seule année (2028)."
   GLU-FIS-05:
     operations: [{formule: {nom: consommation, postes: ["0722", "073"], programme: glucksmann, mesure: GLU-FIS-05}}]
     note: "Derniers trous (22/11/2026), règle commune : montant du moteur réparti selon la dépense des déciles pour les postes 0722, 073 (Budget de famille 2017) ; postes approchés."
@@ -457,6 +460,7 @@ attal:
     note: "Roadmap 3.4 (22/11/2026) : la population n'a ni la durée d'indemnisation ni l'ancienneté ; le montant du moteur (à plein effet) se répartit au prorata de l'allocation des chômeurs. L'emploi passe par le canal de l'assurance chômage du programme, pas par la micro."
   ATT-ECO-01:
     operations:
-      - {parametre: {chemin: prelevements_sociaux.contributions_sociales.csg.activite.taux_global, ajout: -0.0475}}
-      - {parametre: {chemin: prelevements_sociaux.contributions_sociales.csg.activite.deductible, ajout: -0.0475}}
-    note: "« Droit au brut » : 52 Md€ de cotisations salariales en moins, proportionnelles au salaire (lecture du moteur). Codé comme une baisse de 4,75 points de la part déductible de la CSG d'activité (52 / 100,7 × 9,2 points), qui a la même assiette et la même déductibilité que les cotisations salariales ; les droits à retraite ne changent pas."
+      - {parametre: {chemin: prelevements_sociaux.contributions_sociales.csg.activite.taux_global, ajout: -0.0713}}
+      - {parametre: {chemin: prelevements_sociaux.contributions_sociales.csg.activite.deductible, ajout: -0.0527}}
+      - {parametre: {chemin: prelevements_sociaux.contributions_sociales.csg.activite.imposable, ajout: -0.0186}}
+    note: "« Droit au brut » (veille du 12/12/2026 : CSG sur les salaires supprimée jusqu'à 270 € net par mois, France 2, 19/11/2026) : 78 Md€ en moins sur 100,7 Md€ de CSG d'activité (bibliotheque.csg_activite) × 9,2 points = 7,13 points, répartis entre parts déductible et non déductible dans leur proportion (6,8 / 9,2) : 5,27 et 1,86 point. Baisse proportionnelle au salaire : le plafond de 270 € n'est pas représenté (les hauts salaires sont un peu avantagés). Avant : 4,75 points de la seule part déductible (52 Md€ de cotisations salariales)."

@@ -28,10 +28,12 @@ def test_programme_disponible_et_chiffre(p, prog):
 
 
 def test_fiche_complete_et_mesures_renvoyees():
-    """112 mesures recensées (plus les lignes « b ») ; chaque ligne chiffrée renvoie à la fiche."""
+    """112 mesures recensées (plus les lignes « b »), plus les 7 de la « révolution écologique » du 09/11/2026 (GLU-REV,
+    veille du 12/12/2026) ; chaque ligne chiffrée renvoie à la fiche."""
     fiche = yaml.safe_load((RACINE / "programmes" / "glucksmann" / "mesures.yaml").read_text(encoding="utf-8"))
     ids = {m["id"] for m in fiche["mesures"]}
-    assert len({i for i in ids if not i.endswith("b")}) == 112
+    assert len({i for i in ids if not i.endswith("b") and not i.startswith("GLU-REV")}) == 112
+    assert len({i for i in ids if i.startswith("GLU-REV")}) == 7
     assert all(m["traitement"] for m in fiche["mesures"])
     prog = noyau.charger("glucksmann")
     for cle, par in prog.pt.items():

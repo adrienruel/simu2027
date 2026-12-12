@@ -62,10 +62,11 @@ def test_120_md_rendus_aux_actifs(p, prog):
 
 
 def test_retraite_a_65_ans_et_desindexation(p, prog):
-    """65 ans (décision du 07/11/2026) : seniors en emploi ; pensions au-delà de 2 000 € gelées cinq ans, économie
+    """65 ans (décision du 07/11/2026) : seniors en emploi ; pensions au-delà de 2 200 € revalorisées à moitié cinq ans, économie
     estimée (non chiffrée par le candidat), qui s'éteint ensuite."""
     c = prog.contexte(p)["prudent"]["emplois_canaux"][2040]
     assert c["Seniors : emploi (âge de la retraite)"] > 30000
     d = next(x for x in prog.mesures(p)["prudent"] if x.nom.startswith("LIS-RET-01 — pensions"))
-    # 28/11/2026 : 65 % de la masse des pensions au-delà de 2 000 € (DÉCISION d'Adrien, avant 35 %) : ≈ −20 Md€ en 2032
-    assert -25 < d.valeurs[2032] < -15 and abs(d.valeurs[2060]) < 0.3 * abs(d.valeurs[2032])
+    # 12/12/2026 (veille) : 59 % de la masse au-delà de 2 200 €, moitié de l'inflation non rendue : ≈ −9 Md€ en 2032
+    # (avant : 65 % au-delà de 2 000 €, gel complet, ≈ −20 Md€)
+    assert -12 < d.valeurs[2032] < -6 and abs(d.valeurs[2060]) < 0.3 * abs(d.valeurs[2032])

@@ -43,6 +43,68 @@ le_pen_mesures:
     statut: HYPOTHESE
     source: "Même encadrement que melenchon_mesures.duree_decote (LFI-RET-02 : 43 → 40 annuités et décote supprimée, +3 % des pensions du statu quo au prudent, atteints vers 2055), au prorata d'une année sur trois (règle commune par année de durée en moins)"
     note: "Ajouté le 27/11/2026 (analyse indépendante, I3) : le retour à la loi d'avant 2023 était chiffré avec la durée de 43 ans de la réforme Touraine, comme Tondelier et Glucksmann qui la gardent, alors que Le Pen annonce 42 annuités. Les départs à 60 ans pour les carrières commencées avant 20 ans restent dans le profil d'âge."
+  # ---------------------------------------------------------------- réforme des retraites présentée le 17/11/2026 (veille du 12/12/2026)
+  # Le solde annoncé (coût brut de 18,6 Md€ en 2032, économies de 5,8 et 2,7 Md€, +4,7 Md€ net) n'est pas repris :
+  # chaque mesure nommée est estimée. La moitié des excédents de l'Unédic affectée aux retraites est un transfert
+  # interne aux administrations publiques (sans effet sur le solde) ; la validation d'un trimestre par un mi-temps au
+  # lieu de 150 heures au SMIC a un effet de sens incertain (non chiffré) ; les huit trimestres par enfant pour les
+  # mères existent déjà (majoration de durée d'assurance du régime général).
+  paliers:
+    valeur: {id: RN-RET-05, libelle: "Départ entre 60 et 62 ans par paliers de six mois selon l'âge d'entrée dans l'emploi (entrées de 20 à 23 ans)", poste: retraites, moteur: pensions, debut: 2028, plein: 2030,
+             montant: {crise: 1.0, prudent: 0.8, median: 0.5, optimiste: 0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (17/11/2026, conférence de presse de Marine Le Pen et Jordan Bardella) : cinq paliers de six mois entre 60 et 62 ans, 40 annuités pour les entrées avant 20 ans, 42 après 23 ans, paliers intermédiaires non détaillés"
+    note: "Le profil d'âge de RN-RET-01 (loi d'avant 2023) a déjà 60 ans avant 20 ans et 62 ans après. En plus : les entrées de 20 à 23 ans (≈ 20 à 25 % d'une génération) peuvent partir de 60 ans et demi à 61 ans et demi. La durée exigée (40 à 42 annuités) limite le gain : seuls ceux qui l'ont avant 62 ans partent plus tôt, sans décote. Encadrement : ≈ 800 000 départs par an × 20 % × un tiers qui a la durée × ≈ 1 an plus tôt × ≈ 20 000 € de pension ≈ 1 Md€ (crise) ; 0,3 Md€ si la durée exigée suit le palier (optimiste). L'emploi des seniors perdu n'est pas compté ici (le canal commun ne lit que le profil d'âge de RN-RET-01) : coût sous-estimé."
+  decote:
+    valeur: {id: RN-RET-06, libelle: "Décote portée à 5 % par trimestre manquant (au lieu de 1,25 %), plafonnée à 50 % ; taux plein à 67 ans gardé", poste: retraites, moteur: pensions, debut: 2028, plein: 2055,
+             montant: {crise: -2.0, prudent: -3.0, median: -4.0, optimiste: -5.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (17/11/2026) : décote de 5 % par trimestre manquant, plafonnée à 50 % ; départ à taux plein à 67 ans même sans tous les trimestres"
+    note: "Estimation propre (le chiffre annoncé de 2,7 Md€ n'est pas repris). Encadrement : pensions de droit direct ≈ 350 Md€ ; ≈ 7 à 10 % des pensions des nouveaux retraités sont liquidées avec une décote, de ≈ 10 % en moyenne (≈ 8 trimestres à 1,25 %, Drees, Les retraités et les retraites, ordre de grandeur à vérifier) ; à 5 % par trimestre la même décote vaudrait ≈ 40 % : −2 à −3 % de la masse des pensions à maturité sans changement de comportement (≈ 7 à 10 Md€). Beaucoup attendront le taux plein (jusqu'à 67 ans) : la pension est versée moins longtemps, mais une partie des départs différés vient avec un emploi (recettes non comptées, prudence). Prudent et crise : la moitié ou moins de l'effet statique (les décotes moyennes baissent quand la sanction monte). Montée avec les générations de nouveaux retraités (maturité vers 2055, comme RN-RET-04)."
+  majorations_enfants:
+    valeur: {id: RN-RET-07, libelle: "Majoration de pension pour trois enfants supprimée peu à peu pour les pères (10 %), portée à 12 % pour les mères", poste: retraites, moteur: pensions, debut: 2028, plein: 2060,
+             montant: {crise: -3.0, prudent: -3.5, median: -4.0, optimiste: -4.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (17/11/2026) : suppression progressive de la majoration des pères de trois enfants ou plus, hausse à 12 % pour les mères"
+    note: "Encadrement : majorations de pension pour trois enfants ≈ 8 à 9 Md€ par an tous régimes (Cour des comptes et Drees, ordre de grandeur à vérifier), proportionnelles à la pension, donc versées pour ≈ 60 à 65 % aux hommes : −4,8 à −5,9 Md€ pour les pères, +0,6 à +0,7 Md€ pour les mères (10 % → 12 % : +20 % de leur part). Net −4 à −5 Md€ à maturité, pour les nouveaux retraités seulement (« progressive ») : montée jusque vers 2060. Crise : suppression plus lente ou partielle."
+  droits_chomage:
+    valeur: {id: RN-RET-08, libelle: "Droits à retraite acquis au titre du chômage réduits", poste: retraites, moteur: pensions, debut: 2028, plein: 2055,
+             montant: {crise: -0.2, prudent: -0.3, median: -0.5, optimiste: -0.7}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (17/11/2026) : réduction des droits acquis au titre des périodes de chômage, sans détail"
+    note: "Économie nommée sans chiffre : estimée (règle commune). Les trimestres assimilés du chômage ne changent la pension que pour ceux à qui il manque de la durée (décote) ; sans les modalités, quelques centaines de millions à maturité."
+  apa_aspa:
+    valeur: {id: RN-RET-09, libelle: "APA et Aspa suspendues au-delà de 3 000 € de pension", poste: collectivites, moteur: pib, debut: 2028, plein: 2029,
+             montant: {crise: -0.05, prudent: -0.1, median: -0.15, optimiste: -0.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Public Sénat (17/11/2026) : APA et Aspa suspendues pour les pensions supérieures à 3 000 € (avec la moitié des excédents de l'Unédic : 9,7 Md€ annoncés, non repris)"
+    note: "L'Aspa est déjà réservée aux retraités sous ≈ 1 034 € par mois : rien à économiser. APA ≈ 7 Md€ (départements) ; au-delà de 3 000 € de revenus, la participation de l'allocataire atteint déjà ≈ 90 % du plan d'aide : ≈ 5 % des allocataires pour une petite part de la dépense, 0,05 à 0,2 Md€."
+  outre_mer:
+    valeur: {id: RN-OM-01, libelle: "Effort de l'État dans les outre-mer relevé de 10 % (loi de programmation sur douze ans)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2032,
+             montant: {crise: 2.3, prudent: 1.8, median: 1.2, optimiste: 0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "LCP (27/11/2026) : relèvement de 10 % de l'effort de l'État dans les outre-mer, « près de trois milliards d'euros sur le quinquennat » selon Jordan Bardella"
+    note: "Le chiffre annoncé n'est pas repris. « Effort de l'État » au sens du document de politique transversale Outre-mer : ≈ 23 Md€ (crédits et dépenses fiscales), d'où 2,3 Md€ par an (crise) ; lu sur une assiette plus étroite (≈ 6 Md€, missions Outre-mer et crédits propres aux territoires), 0,6 Md€ (optimiste). Montée sur le quinquennat."
+  continuite_territoriale:
+    valeur: {id: RN-OM-02, libelle: "Bouclier tarifaire : un aller-retour par an vers l'Hexagone à prix encadré pour chaque résident des outre-mer", poste: etat_missions, moteur: pib, debut: 2028, plein: 2029,
+             montant: {crise: 0.5, prudent: 0.4, median: 0.3, optimiste: 0.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "LCP (27/11/2026) : aller-retour annuel garanti à prix encadré"
+    note: "Encadrement : ≈ 2,2 millions d'habitants dans les départements d'outre-mer ; ≈ 20 à 40 % font le voyage une année donnée ; aide de ≈ 300 à 500 € par billet, moins l'aide à la continuité territoriale existante (≈ 0,05 Md€, Ladom)."
   # ---------------------------------------------------------------- fiscalité et pouvoir d'achat
   tva_energie:
     valeur: {id: RN-FIS-01, instrument: consommation, libelle: "TVA de 20 % à 5,5 % sur les carburants, le fioul, le gaz et l'électricité", poste: recettes, moteur: "recette:tva", debut: 2028, plein: 2028,
