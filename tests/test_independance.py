@@ -1,5 +1,6 @@
-"""Le comparateur ne garde rien du programme de test supprimé le 20/11/2026 (à refaire un jour sur le noyau commun
-comme un programme ordinaire), et les sorties publiées se recalculent à l'identique."""
+"""Le programme « Écologie de droite », supprimé le 20/11/2026 puis refait le 12/12/2026 sur le noyau commun comme un
+programme ordinaire (programmes/ecologie_de_droite/), reste NON PUBLIÉ : absent de programmes/publies.yaml, du
+comparateur, des sorties publiées et du reste du dépôt ; et les sorties publiées se recalculent à l'identique."""
 import csv
 import re
 import subprocess
@@ -8,14 +9,15 @@ import textwrap
 from pathlib import Path
 
 import pytest
+import yaml
 
 from moteur import noyau
 from moteur.parametres import RACINE, Parametres
 
-# Nom du programme de test et notions qui n'appartenaient qu'à lui (02/12/2026 : plus aucune mention dans le dépôt,
-# documentation et journal compris).
+# Nom du programme et notions qui n'appartiennent qu'à lui : permis seulement dans son dossier et dans son rapport.
 TRACES = re.compile(r"[ée]cologie[ _-]de[ _-]droite|EcologieDeDroite|\bRUI\b|imp[ôo]t[ _]unique", re.IGNORECASE)
 SUFFIXES = {".py", ".yaml", ".yml", ".md", ".csv", ".json", ".jsonl", ".js", ".html", ".txt", ".bat", ".ini", ".toml"}
+PERMIS = (Path("programmes") / "ecologie_de_droite", Path("docs") / "ecologie_de_droite.md")
 
 
 def test_aucun_programme_par_defaut():
@@ -24,21 +26,25 @@ def test_aucun_programme_par_defaut():
     assert not [c for c, f in p.origine.items() if "programmes" in Path(f).parts]
 
 
-def test_plus_de_code_ni_de_sortie_du_programme_de_test():
-    assert not (RACINE / "programmes" / "ecologie_de_droite").exists()
+def test_programme_non_publie():
+    publies = yaml.safe_load((RACINE / "programmes" / "publies.yaml").read_text(encoding="utf-8"))["publies"]
+    assert "ecologie_de_droite" not in publies
+    assert "ecologie_de_droite" not in noyau.programmes_disponibles()
     assert not (RACINE / "sorties" / "ecologie_de_droite").exists()
-    assert "ecologie_de_droite" not in noyau.programmes_disponibles(tous=True)
 
 
-def test_aucune_mention_du_programme_de_test():
+def test_aucune_mention_hors_du_programme():
     trouves = []
     for f in RACINE.rglob("*"):
         if (not f.is_file() or f.suffix not in SUFFIXES or f == Path(__file__).resolve()
                 or {".git", ".venv", "__pycache__", ".pytest_cache"} & set(f.relative_to(RACINE).parts)):
             continue
+        rel = f.relative_to(RACINE)
+        if any(rel == x or x in rel.parents for x in PERMIS):
+            continue
         for n, ligne in enumerate(f.read_text(encoding="utf-8", errors="ignore").splitlines(), 1):
             if TRACES.search(ligne):
-                trouves.append(f"{f.relative_to(RACINE)}:{n}")
+                trouves.append(f"{rel}:{n}")
     assert not trouves, trouves[:20]
 
 
