@@ -1,0 +1,464 @@
+# Écologie de droite (manifeste d'Adrien, version du 5 décembre 2026) : chiffrage sur le noyau commun (12/12/2026).
+#
+# Programme de travail, NON PUBLIÉ (absent de programmes/publies.yaml, du comparateur et du site). Fiche des mesures :
+# programmes/ecologie_de_droite/mesures.yaml ; rapport : docs/ecologie_de_droite.md.
+#
+# Mêmes règles que les autres programmes : on ne reprend que les mesures, jamais les économies ni les neutralités
+# annoncées ; une économie nommée sans chiffre est estimée (fourchette), jamais mise à 0 ; dépense : crise ≥ prudent ≥
+# médian ≥ optimiste ; recette : l'inverse. Montants en Md€ de 2026 à l'économie de 2029, sauf mention.
+# Les trois blocs que le noyau ne sait pas calculer seul (impôt unique, revenu universel d'inactivité, bascule des
+# retraites) sont calculés dans programme.py et statique.py, sur la population synthétique et les tables OpenFisca du dépôt.
+
+ecologie_de_droite_mesures:
+  # ---------------------------------------------------------------------------------- 1. fiscalité des ménages
+  ifi:
+    valeur: {id: EDD-FIS-02, instrument: capital_menages, libelle: "IFI supprimé", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -2.3, prudent: -2.3, median: -2.3, optimiste: -2.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: SOURCE
+    source: "Manifeste, proposition 1 (« Taxer les revenus, jamais les stocks ») ; rendement de l'IFI ≈ 2,2 Md€ (Voies et moyens, PLF 2026)"
+  droits_mutation:
+    valeur: {id: EDD-FIS-03, instrument: capital_menages, libelle: "Droits de mutation à titre onéreux supprimés", poste: recettes, moteur: "recette:droits_de_mutation", debut: 2029, plein: 2029,
+             montant: {crise: -20.7, prudent: -20.7, median: -20.7, optimiste: -20.7}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: SOURCE
+    source: "Manifeste, proposition 1 ; recette du statu quo (structure_impots.droits_de_mutation, Insee 2025 : droits d'enregistrement 20,2 Md€), portée à l'économie de 2029"
+    note: "Date non donnée par le texte : 2029 (grande bascule). Recette surtout départementale : le manifeste laisse les collectivités lever leur propre impôt, sans montant ; rien n'est compté en face (règle : pas de recette annoncée)."
+  flat_tax:
+    valeur: {id: EDD-FIS-04, instrument: capital_menages, pfu: {points: -1.4}, libelle: "Flat tax unique de 30 % sur les intérêts, dividendes et plus-values (31,4 % aujourd'hui)", poste: recettes, moteur: pib, debut: 2029, plein: 2029}
+    unite: md_eur
+    annee_euros: 2026
+    statut: SOURCE
+    source: "Manifeste, proposition 1 ; règle commune du PFU (moteur/capital_dirigeants.recette_pfu, dividendes.pfu_actuel 31,4 %)"
+  plus_values_emission:
+    valeur: {id: EDD-FIS-04b, instrument: capital_menages, libelle: "Plus-values sur actions souscrites à l'émission exonérées (sauf dirigeant)", poste: recettes, moteur: pib, debut: 2029, plein: 2032,
+             montant: {crise: -1.0, prudent: -0.7, median: -0.5, optimiste: -0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : plus-values mobilières imposées ≈ 15 Md€ par an (population synthétique), part venue de titres souscrits à l'émission (création, augmentation de capital) inconnue ; exonération des plus-values de cession de titres de jeunes entreprises ≈ 0,1 Md€ (Voies et moyens)"
+    note: "Montée sur quatre ans : seules les actions souscrites après la réforme sont exonérées (lecture). Risque d'optimisation : titres émis pour être revendus."
+  dirigeant_actionnaire:
+    valeur: {id: EDD-FIS-04c, instrument: capital_menages, libelle: "Règle nordique du dirigeant-actionnaire : distribution au-delà d'un rendement normal imposée au barème", poste: recettes, moteur: pib, debut: 2029, plein: 2030,
+             montant: {crise: 0.3, prudent: 0.8, median: 1.5, optimiste: 2.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : dividendes des dirigeants de PME ≈ 10 à 15 Md€ (DGFiP) ; écart entre flat tax (30 %) et barème haut (63 % du coût) ; règle norvégienne (shareholder model, 2006) : forte baisse des dividendes déclarés, report en bénéfices réinvestis"
+  loyers_is:
+    valeur: {id: EDD-FIS-07, instrument: capital_menages, libelle: "Loyers imposés comme une activité : bailleur en société, IS et amortissement du bien", poste: recettes, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: -3.0, prudent: -2.0, median: -1.0, optimiste: 0.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : revenus fonciers ≈ 30 Md€ (population synthétique), imposés aujourd'hui au barème et à 17,2 % de prélèvements sociaux (≈ 9 à 11 Md€) ; demain IS à 40 % (plus l'impôt local) après amortissement du bien (2 à 3 % de la valeur par an, qui efface une grande part du bénéfice), puis flat tax sur ce qui est distribué"
+    note: "Le texte ne dit pas comment les bailleurs particuliers passent en société (apport, plus-values d'apport, droits) : lecture prudente, recette en baisse."
+  successions:
+    valeur: {id: EDD-FIS-05, instrument: successions, libelle: "Successions et donations : taux unique de 20 % sans abattement sur ce que l'héritier reçoit dans sa vie, entreprises en activité exonérées sans plafond", poste: recettes, moteur: "recette:successions", debut: 2029, plein: 2031,
+             montant: {crise: 3.0, prudent: 6.0, median: 11.0, optimiste: 16.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : droits de mutation à titre gratuit ≈ 21 Md€ ; flux transmis ≈ 300 Md€ par an (CAE, note n° 69, 2021), dont actifs professionnels ≈ 10 à 15 % ; taux unique de 20 % sur l'assiette restante ≈ 50 Md€ en statique ; évitement (assurance-vie hors champ si elle le reste, expatriation, requalification en actifs professionnels, sous-évaluation) : 40 à 80 % de l'écart"
+    note: "Mesure la plus incertaine du bloc : le texte affirme que la recette augmente « ce que le chiffrage devra établir ». La suppression de tout abattement fait payer les petites successions (20 % dès le premier euro). Le pacte Dutreil sans plafond ouvre une niche dont 1 % des bénéficiaires captent 65 % du coût (Cour des comptes, 2025)."
+
+  # ---------------------------------------------------------------------------------- 2. entreprises
+  impots_production_travail:
+    valeur: {id: EDD-ENT-01, deductible_is: 0.67, instrument: cout_travail, libelle: "Impôts de production supprimés : taxe sur les salaires, forfait social", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+             montant: {crise: -14.0, prudent: -14.0, median: -14.0, optimiste: -14.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 2 (suppression de tous les impôts de production, 1er janvier 2028) ; impôts de production du statu quo 70,9 Md€ en 2029 (structure_impots : D29 hors taxe foncière des ménages, avec taxe sur les salaires et forfait social) ; taxe sur les salaires ≈ 15 Md€ et forfait social ≈ 6 Md€, part payée par les administrations retirée (≈ 1/3, comme lisnard_mesures)"
+    note: "Versement mobilité, taxe d'apprentissage et formation : déjà dans le coût du travail (OpenFisca), donc dans le calcul de l'impôt unique."
+  impots_production_capital:
+    valeur: {id: EDD-ENT-01, deductible_is: true, instrument: capital_entreprises, libelle: "Impôts de production supprimés : C3S, CFE, CVAE restante, taxe foncière des entreprises, autres", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2028,
+             montant: {crise: -50.0, prudent: -50.0, median: -50.0, optimiste: -50.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Même source : 70,9 Md€ − 14 Md€ assis sur les salaires − ≈ 7 Md€ payés par les administrations publiques elles-mêmes (taxe foncière, CFE des opérateurs, hôpitaux)"
+  is_40:
+    valeur: {id: EDD-ENT-02, taux_is: true, instrument: capital_entreprises, libelle: "IS de l'État à 40 %, plus un impôt local sur les bénéfices (≤ 10 %) : 45 % au total", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2028,
+             montant: {crise: 47.3, prudent: 52.8, median: 55.6, optimiste: 58.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Calcul statique : IS du statu quo 69,5 Md€ en 2029 au taux de 25 % ; taux total (État 40 % + taux local moyen) : 42 % (crise, collectivités qui baissent leur taux pour attirer les entreprises), 44 %, 45 % (taux affiché par le texte), 46 % ; recette = (taux − 25 %) / 25 % × 69,5 sur base inchangée"
+    note: "Les bénéfices déplacés par les groupes (semi-élasticité commune) sont retirés par le noyau (taux_is). À 45 %, le taux affiché le plus élevé d'Europe : la semi-élasticité commune, calée sur des écarts de taux plus faibles, est une extrapolation. L'élargissement de la base par la fin de la déduction des impôts de production passe par la règle commune (deductible_is des lignes EDD-ENT-01), au taux effectif actuel."
+  amortissement_immediat:
+    valeur: {id: EDD-ENT-03, instrument: capital_entreprises, libelle: "Investissement déduit en entier l'année où il est fait (montée sur huit ans)", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2035,
+             montant: {crise: -30.0, prudent: -27.0, median: -24.0, optimiste: -21.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : FBCF des sociétés non financières ≈ 340 Md€ (Insee, comptes 2025), amortissement fiscal ≈ 270 Md€ ; base réduite de l'investissement net (≈ 60 à 80 Md€) au taux de 45 %, part des entreprises bénéficiaires ≈ 0,75 ; coût plus fort pendant la montée (les amortissements des anciens investissements continuent)"
+  interets_non_deductibles:
+    valeur: {id: EDD-ENT-04, instrument: capital_entreprises, libelle: "Intérêts d'emprunt plus déductibles", poste: recettes, moteur: "recette:impot_sur_les_societes", debut: 2028, plein: 2029,
+             montant: {crise: 10.0, prudent: 13.0, median: 16.0, optimiste: 19.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : charges d'intérêts nettes des sociétés non financières ≈ 40 à 45 Md€ (Banque de France, 2025), déjà plafonnées pour les grandes (30 % de l'EBITDA) ; au taux de 45 %, part bénéficiaire 0,75 ≈ 14 à 15 Md€ ; report vers les fonds propres, financement intragroupe hors de France"
+  jeunes_embauche:
+    valeur: {id: EDD-EMP-04, deductible_is: 0.45, instrument: cout_travail, incidence: smic, libelle: "Embauche d'un jeune au RUI : l'État verse à l'employeur une part du RUI du jeune, sans date de fin", poste: recettes, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: -1.2, prudent: -1.0, median: -0.8, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : aide à l'embauche des jeunes de 2020 (≈ 0,5 Md€ par an pour ≈ 500 000 contrats aidés de 4 000 €) ; part du RUI et durée non données par le texte : 50 % du RUI pendant un an, ≈ 150 000 à 250 000 embauches par an"
+  subventions_emploi:
+    valeur: {id: EDD-EMP-03, libelle: "Subventions à l'emploi supprimées : contrats aidés, aides au poste de l'insertion, aides au retour à l'emploi de France Travail", poste: etat_missions, moteur: pib, debut: 2029, plein: 2030,
+             montant: {crise: -1.5, prudent: -1.8, median: -2.0, optimiste: -2.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : aides au poste de l'insertion par l'activité économique ≈ 1,5 Md€, parcours emploi compétences ≈ 0,4 Md€, aides de France Travail ≈ 0,3 Md€ (PLF 2026, mission Travail et emploi) ; 138 500 salariés en insertion fin 2024 (Dares)"
+    note: "Emplois perdus : canal de programme.py (« Subventions à l'emploi supprimées »)."
+  aides_entreprises:
+    valeur: {id: EDD-ETA-04, instrument: capital_entreprises, libelle: "Aides aux entreprises devenues inutiles avec la fin des impôts de production", poste: recettes, moteur: pib, debut: 2029, plein: 2030,
+             montant: {crise: 0.5, prudent: 1.0, median: 1.5, optimiste: 2.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Même encadrement que lisnard_mesures.subventions (aides compensant des charges : 2 à 8 Md€) ; le texte ne les liste pas"
+
+  # ---------------------------------------------------------------------------------- 3. TVA écologique et santé
+  tva_ecologique_depart:
+    valeur: {id: EDD-TVA-01, instrument: consommation, libelle: "TVA écologique et santé (accises sur le mode de production, prix unique du carbone, TVA à 0 % sur l'alimentation) à rendement constant au départ", poste: recettes, moteur: pib, debut: 2028, plein: 2028,
+             montant: {crise: -10.0, prudent: -5.0, median: 0.0, optimiste: 0.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 3 : « au départ, il rapporte ce que rapportent aujourd'hui la TVA et toutes les taxes qu'il remplace » (TVA 213 Md€, accises et taxes sur les produits 126 Md€ en 2029)"
+    note: "Le simulateur ne peut pas refaire le barème produit par produit : la neutralité au départ est la définition de la mesure (médian, optimiste), pas un résultat. Prudent et crise : les taux du tableau ne bouclent pas (alimentation à 0 %, électricité à 5,5 %, carburants à 98 %, accises sur les assurances et les jeux supprimées) ou la part qui demande une révision des directives européennes (TVA modulée, accises harmonisées sur l'énergie, le tabac et l'alcool) n'est pas obtenue. L'accise carbone sur les biens importés hors de l'Union (2029) est lue dans l'enveloppe constante ; si elle s'y ajoutait, ce serait une hausse d'impôt sur la consommation, que le texte exclut. La hausse non compensée du prix du carbone après 2029 est calculée à part (programme.py)."
+
+  # ---------------------------------------------------------------------------------- 4. retraites (mesures simples)
+  pensions_hautes:
+    valeur: {id: EDD-RET-03, libelle: "Pensions baissées de 10 % sur la part au-delà de 3 000 € par mois, de 10 % de plus au-delà de 5 000 €", poste: retraites, moteur: pensions, debut: 2028, plein: 2028,
+             montant: {crise: -4.4, prudent: -4.4, median: -4.4, optimiste: -4.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Population synthétique (statique.pensions) : 1,02 % de la masse des pensions ; pensions du statu quo 428 Md€ en 2029"
+    note: "Prélèvements sur ces pensions : règle commune (taux du statu quo) ; l'impôt unique sur les pensions est calculé à part sur la masse du statu quo."
+
+  # ---------------------------------------------------------------------------------- 5. santé
+  carence_prive:
+    valeur: {id: EDD-SAN-01, libelle: "Délai de carence porté à sept jours (privé)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
+             montant: {crise: -0.5, prudent: -0.7, median: -0.9, optimiste: -1.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : indemnités journalières maladie ≈ 11 Md€ (Cnam, 2025) ; arrêts de 4 à 7 jours ≈ 10 % des jours indemnisés ; prise en charge par les employeurs (accords, prévoyance) qui en reprend une partie"
+  carence_public:
+    valeur: {id: EDD-SAN-01b, libelle: "Délai de carence porté à sept jours (fonction publique, un jour aujourd'hui)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029, fp: true,
+             montant: {crise: -0.3, prudent: -0.4, median: -0.5, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : jour de carence de 2018 ≈ 0,2 Md€ par an (Insee Analyses n° 46, 2019 : absences courtes en baisse) ; six jours de plus, sur des arrêts moins nombreux"
+  transports_sanitaires:
+    valeur: {id: EDD-SAN-02, libelle: "Transports sanitaires partagés", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2031,
+             montant: {crise: -0.15, prudent: -0.25, median: -0.35, optimiste: -0.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : transports de patients ≈ 6 Md€ (Cnam, Charges et produits 2025), transport partagé visé par la LFSS 2024 (taux de partage ≈ 15 % à 30 %)"
+  cures:
+    valeur: {id: EDD-SAN-03, libelle: "Cures thermales moins remboursées", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
+             montant: {crise: -0.05, prudent: -0.1, median: -0.15, optimiste: -0.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : cures thermales ≈ 0,3 Md€ remboursés (Cnam)"
+  fraude_sante:
+    valeur: {id: EDD-SAN-04, libelle: "IA contre la fraude, d'abord celle des professionnels de santé", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2032,
+             montant: {crise: -0.1, prudent: -0.3, median: -0.5, optimiste: -0.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : fraude détectée et stoppée par l'Assurance maladie ≈ 0,6 Md€ en 2025 ; fraude estimée des professionnels ≈ 2 à 3 Md€ (Haut Conseil du financement de la protection sociale, 2024)"
+  imagerie_ia:
+    valeur: {id: EDD-SAN-05, libelle: "IA dans l'imagerie médicale", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2033,
+             montant: {crise: 0.0, prudent: -0.1, median: -0.2, optimiste: -0.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : imagerie ≈ 5 Md€ de remboursements ; gains de productivité non établis à grande échelle"
+  gestion_caisses:
+    valeur: {id: EDD-SAN-06, libelle: "Caisses de sécurité sociale : coûts de gestion −30 % avec l'IA", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2035, fp: true, postes: true,
+             montant: {crise: -1.0, prudent: -1.8, median: -2.8, optimiste: -3.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : coûts de gestion des régimes de base ≈ 13 Md€ (Cour des comptes, LFSS 2025) ; −30 % ≈ 4 Md€ ; rythme limité par les départs à la retraite (≈ 3 % par an) ; précédents de la RGPP (réalisation 30 % à 100 %)"
+  hopitaux_admin:
+    valeur: {id: EDD-SAN-07, libelle: "Hôpitaux publics : IA dans les fonctions administratives, deux départs sur trois non remplacés", poste: sante, moteur: "bloc:sante", debut: 2028, plein: 2037, fp: true, postes: true,
+             montant: {crise: -0.3, prudent: -0.5, median: -0.8, optimiste: -1.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : personnels administratifs des hôpitaux publics ≈ 110 000 (Drees, SAE) ; départs ≈ 3 % par an ; deux sur trois non remplacés pendant dix ans ≈ 20 000 postes à 45 000 €"
+
+  # ---------------------------------------------------------------------------------- 6. État
+  postes_etat:
+    valeur: {id: EDD-ETA-01, libelle: "Effectifs de l'État −10 % hors défense, sécurité, justice, école et hôpital", poste: etat_missions, moteur: pib, debut: 2028, plein: 2032, fp: true, postes: true,
+             montant: {crise: -0.9, prudent: -1.5, median: -2.2, optimiste: -2.9}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : agents de l'État et de ses opérateurs hors défense, intérieur, justice, éducation ≈ 520 000 ; −10 % ≈ 52 000 postes à 55 000 € ≈ 2,9 Md€ ; réalisation par la règle commune (précédent de la RGPP : 30 %, 50 %, 75 %, 100 %)"
+  ia_administration:
+    valeur: {id: EDD-ETA-02, libelle: "IA dans les fonctions de gestion de l'État : deux départs sur trois non remplacés (au-delà des −10 %)", poste: etat_missions, moteur: pib, debut: 2028, plein: 2040, fp: true, postes: true,
+             montant: {crise: -0.5, prudent: -1.0, median: -1.5, optimiste: -2.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 5 : 40 % des tâches de gestion automatisées vers 2047 ; encadrement : agents de gestion de l'État hors périmètre de EDD-ETA-01 ≈ 250 000, départs ≈ 3 % par an"
+    note: "Le texte prévoit d'acheter les services d'IA à des entreprises françaises : coût d'achat non chiffré, déduit dans la fourchette."
+  achats_etat:
+    valeur: {id: EDD-ETA-03, libelle: "Achats de l'État −10 %", poste: etat_missions, moteur: pib, debut: 2028, plein: 2030,
+             montant: {crise: -0.8, prudent: -1.2, median: -1.8, optimiste: -2.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : achats civils de l'État ≈ 25 Md€ (Direction des achats de l'État, 2024) ; programmes d'achats de 2013-2017 : 1,5 à 2 Md€ d'économies déclarées en cinq ans"
+  operateurs:
+    valeur: {id: EDD-ETA-05, libelle: "Opérateurs et agences fusionnés ou supprimés", poste: etat_missions, moteur: pib, debut: 2028, plein: 2030,
+             montant: {crise: -0.5, prudent: -1.0, median: -1.5, optimiste: -2.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Même encadrement que lisnard_mesures.agences (fonctionnement hors personnel) ; aucun opérateur nommé par le texte"
+  dgfip_prefectures:
+    valeur: {id: EDD-ETA-06, libelle: "DGFiP allégée par l'impôt unique, préfectures recentrées, fin des services de l'État qui doublonnent les régions", poste: etat_missions, moteur: pib, debut: 2029, plein: 2033, fp: true, postes: true,
+             montant: {crise: -0.3, prudent: -0.6, median: -1.0, optimiste: -1.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : DGFiP ≈ 95 000 agents ; services déconcentrés hors éducation et sécurité ≈ 70 000 ; 6 000 à 25 000 postes"
+  heures_1607:
+    valeur: {id: EDD-ETA-07, libelle: "1 607 heures partout dans la fonction publique", poste: collectivites, moteur: pib, debut: 2029, plein: 2032, fp: true, postes: true,
+             montant: {crise: -0.2, prudent: -0.5, median: -0.8, optimiste: -1.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : Cour des comptes (2016-2022) : durée sous 1 607 h dans une partie des collectivités, ≈ 30 000 à 57 000 équivalents temps plein ; l'économie n'existe que si les postes ne sont pas remplacés"
+  conseil:
+    valeur: {id: EDD-ETA-08, libelle: "Cabinets de conseil divisés par deux", poste: etat_missions, moteur: pib, debut: 2028, plein: 2028,
+             montant: {crise: -0.05, prudent: -0.08, median: -0.1, optimiste: -0.12}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : conseil de l'État ≈ 0,2 à 0,25 Md€ par an (Sénat, 2022 ; Cour des comptes, 2023)"
+  audiovisuel:
+    valeur: {id: EDD-ETA-09, libelle: "Audiovisuel public recentré (conservé)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: -0.3, prudent: -0.5, median: -0.7, optimiste: -0.9}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : audiovisuel public ≈ 3,9 Md€ (PLF 2026) ; recentrage sans privatisation : 10 % à 25 %"
+  presse:
+    valeur: {id: EDD-ETA-10, libelle: "Fin des aides à la presse", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -0.1, prudent: -0.15, median: -0.2, optimiste: -0.25}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : aides directes ≈ 0,1 Md€, aide au transport postal ≈ 0,1 Md€ (programme 180), taux de TVA super réduit ≈ 0,15 Md€"
+  credits_sport_economie_ecologie:
+    valeur: {id: EDD-ETA-11, libelle: "Crédits du sport, de l'économie et de l'écologie hors énergie réduits", poste: etat_missions, moteur: pib, debut: 2028, plein: 2030,
+             montant: {crise: -0.3, prudent: -0.6, median: -1.0, optimiste: -1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : sport ≈ 0,9 Md€, économie ≈ 2 Md€ hors dette, écologie hors énergie (paysages, eau, biodiversité, risques, infrastructures) ≈ 5 Md€ ; réduction non chiffrée par le texte : 5 % à 20 %"
+  renouvelables:
+    valeur: {id: EDD-ENE-01, libelle: "Plus de contrats de soutien aux renouvelables après 2028 ; contrats en cours payés jusqu'à leur terme", poste: etat_missions, moteur: pib, debut: 2029, plein: 2035,
+             montant: {crise: -0.1, prudent: -0.4, median: -0.7, optimiste: -1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Même encadrement que lisnard_mesures.renouvelables (CRE, charges de service public des nouveaux contrats)"
+
+  # ---------------------------------------------------------------------------------- 7. école, logement, collectivités
+  prive_sous_contrat:
+    valeur: {id: EDD-EDU-01, libelle: "L'État cesse de financer l'enseignement privé sous contrat (≈ 17 % des élèves)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: -4.0, prudent: -5.0, median: -6.5, optimiste: -7.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : programme 139 (enseignement privé) ≈ 8,5 Md€ (PLF 2026), forfaits des collectivités ≈ 1,5 Md€ ; élèves qui reviennent dans le public : 15 % (optimiste) à 40 % (crise), à un coût par élève proche"
+    note: "Les rémunérations des maîtres du privé ne sont pas comptées comme des postes publics supprimés : ils restent payés, par les établissements, et imposés. Effet sur l'emploi et les familles non modélisé (frais de scolarité en hausse)."
+  prepas_pret:
+    valeur: {id: EDD-EDU-02, libelle: "Classes préparatoires payées par l'étudiant, par un prêt public remboursé selon le revenu futur", poste: etat_missions, moteur: pib, debut: 2030, plein: 2034,
+             montant: {crise: -0.2, prudent: -0.4, median: -0.6, optimiste: -0.8}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : ≈ 85 000 étudiants de classes préparatoires à ≈ 15 700 € (manifeste) ≈ 1,3 Md€ ; prêt : seule la part remboursée allège le déficit, avec retard ; non-remboursement des bas revenus (prêts contingents australiens : ≈ 20 % à 30 % jamais remboursés)"
+  annees_financees:
+    valeur: {id: EDD-EDU-03, libelle: "Cinq années financées pour une licence, trois pour un master ; au-delà l'étudiant paie", poste: etat_missions, moteur: pib, debut: 2032, plein: 2034,
+             montant: {crise: -0.05, prudent: -0.1, median: -0.2, optimiste: -0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : 12 250 € par année d'université (manifeste) ; étudiants au-delà des années financées ≈ 2 % à 5 % des inscrits"
+  education_nouvelles:
+    valeur: {id: EDD-EDU-04, libelle: "Mesures nouvelles de l'école : chefs d'établissement revalorisés, plateforme publique de soutien par l'IA, formation, classes de douze élèves étendues (6 800 postes gardés), professeurs de mathématiques revalorisés", poste: etat_missions, moteur: pib, debut: 2028, plein: 2031,
+             montant: {crise: 1.0, prudent: 0.8, median: 0.6, optimiste: 0.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : 6 800 postes à 50 000 € ≈ 0,34 Md€ ; plateforme et formation ≈ 0,1 à 0,3 Md€ ; revalorisations ciblées ≈ 0,1 à 0,3 Md€"
+    note: "Le texte les finance par « la marge de la baisse démographique ». Le statu quo baisse déjà la dépense d'éducation avec les élèves (ministeres.elasticite_eleves_etudiants) : garder cette marge pour des mesures nouvelles est une dépense par rapport au statu quo."
+  semaine_cinq_jours:
+    valeur: {id: EDD-EDU-05, libelle: "École primaire : semaine de cinq jours (transports, cantines, périscolaire des communes)", poste: collectivites, moteur: pib, debut: 2029, plein: 2030,
+             montant: {crise: 0.5, prudent: 0.4, median: 0.3, optimiste: 0.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : réforme des rythmes de 2013 : fonds d'amorçage ≈ 0,4 Md€ par an pour les communes"
+  logement_social_aides:
+    valeur: {id: EDD-LOG-01, libelle: "Fin des aides publiques au logement social (aides à la pierre, TVA réduite, exonérations), hors aides personnelles", poste: etat_missions, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: -1.5, prudent: -2.0, median: -2.5, optimiste: -3.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : aides publiques au secteur social ≈ 17 Md€ (SDES, compte du logement 2024), dont aides personnelles ≈ 8 Md€ (comptées avec le RUI) et une part hors des administrations (Action Logement) ; reste dans les comptes publics ≈ 3 à 4 Md€ ; une commune qui garde des loyers bas le paie (lecture : la moitié des communes concernées)"
+  bailleurs_sociaux_is:
+    valeur: {id: EDD-LOG-02, instrument: capital_entreprises, libelle: "Bailleurs sociaux à l'IS, loyers libres", poste: recettes, moteur: pib, debut: 2029, plein: 2032,
+             montant: {crise: 0.3, prudent: 0.6, median: 1.0, optimiste: 1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : autofinancement net des organismes HLM ≈ 2 à 3 Md€ (Banque des Territoires, Perspectives 2026) ; loyers libres : avantage de loyer ≈ 13 Md€ (manifeste, SDES), repris en partie par les bailleurs au fil des relocations"
+    note: "Les locataires du parc social paient davantage (transfert des locataires vers les bailleurs) : effet sur les ménages non modélisé ici (micro)."
+  departements:
+    valeur: {id: EDD-TER-01, libelle: "Départements supprimés en mars 2034, compétences aux régions", poste: collectivites, moteur: pib, debut: 2034, plein: 2036,
+             montant: {crise: 0.0, prudent: -0.3, median: -0.6, optimiste: -1.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : fusion des régions de 2015 sans économie nette (Cour des comptes, 2019) ; harmonisation des statuts « sur la moyenne » (manifeste) ; élus et cabinets départementaux ≈ 0,3 Md€"
+  support_local:
+    valeur: {id: EDD-TER-02, libelle: "Collectivités : un départ sur deux non remplacé dans les fonctions support (IA)", poste: collectivites, moteur: pib, debut: 2029, plein: 2037, fp: true, postes: true,
+             montant: {crise: -0.4, prudent: -0.8, median: -1.2, optimiste: -1.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : agents des fonctions support des collectivités ≈ 300 000 (DGCL) ; départs ≈ 3 % par an ; moitié non remplacée pendant neuf ans ≈ 40 000 postes à 45 000 € ≈ 1,8 Md€ ; réalisation partielle"
+  economies_locales:
+    valeur: {id: EDD-TER-03, libelle: "Collectivités : achats mutualisés, satellites, subventions et communication réduits", poste: collectivites, moteur: pib, debut: 2029, plein: 2032,
+             montant: {crise: -0.3, prudent: -0.6, median: -1.0, optimiste: -1.5}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : achats des collectivités ≈ 80 Md€ ; subventions aux associations ≈ 10 Md€ ; communication ≈ 1 Md€"
+  transports_usager:
+    valeur: {id: EDD-TER-04, libelle: "Transports en commun payés pour moitié par l'usager", poste: collectivites, moteur: pib, debut: 2029, plein: 2032,
+             montant: {crise: -1.0, prudent: -2.0, median: -3.0, optimiste: -4.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Encadrement : coûts d'exploitation des transports urbains et régionaux ≈ 20 Md€, couverts à ≈ 25 % à 30 % par les recettes tarifaires (Cour des comptes, 2023 ; GART) ; passer à 50 % ≈ 4 à 5 Md€ avant la baisse de fréquentation (élasticité ≈ −0,3 à −0,5)"
+    note: "Hausse de prix pour les usagers (ménages) et report vers la voiture : émissions dans ecologie_de_droite_ecologie.transports_usager."
+
+ecologie_de_droite_calcul:
+  impot_unique:
+    valeur: {conjugal: true, debut: 2029}
+    unite: sans_unite
+    statut: DECISION
+    source: "Manifeste, proposition 1 : ébauche de barème sur le coût employeur (0 % jusqu'à 12 500 €, 17,9 %, 51 %, 57 %, 63 % au-delà de 55 000 €), couples imposés ensemble, demi-part par enfant plafonnée à 1 000 € ; cotisations, CSG, CRDS et impôt sur le revenu supprimés au 1er janvier 2029"
+    note: "Lecture (à confirmer par Adrien) : quotient conjugal pour les couples (deux parts), comme l'impôt sur le revenu actuel ; seuils en euros de 2026, revalorisés comme les salaires. Variante sans quotient (imposition individuelle) : perte de recette plus faible d'environ 40 Md€ (statique.py). Le texte dit que les seuils seront « calibrés avec le chiffrage » : ce chiffrage prend l'ébauche telle qu'écrite."
+  rui:
+    valeur:
+      mensuel: 800.0
+      recours: {crise: 1.0, prudent: 0.95, median: 0.9, optimiste: 0.85}
+      part_etudiants: 0.455
+      remplace: {pauvrete: 1.0, chomage: 0.89, logement: 1.0, famille: 0.61, bourses_md: 2.4}
+      debut: 2029
+      etudiants_plein: 2032
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 1 : 800 € par mois, 15 % par enfant (30 % pour un parent isolé), complément au temps partiel au prorata de ce qui manque pour atteindre un SMIC à temps plein, étudiants selon les ressources des parents (bourses gardées par les inscrits de 2029) ; remplace RSA, prime d'activité, ASS, allocation chômage, aides personnelles au logement, allocations familiales et bourses ; AAH maintenue"
+    note: "Lectures : RUI individuel, sans condition de ressources du ménage (le texte n'en pose que pour les étudiants) ; allocataires de l'AAH exclus (AAH plus haute, maintenue) ; recours : la condition d'activité (7 heures par semaine) fait renoncer une partie des inactifs (non-recours au RSA ≈ 34 % selon la Drees en 2022) — 100 % à 85 %. Remplacé : bloc pauvreté (RSA 13,5 et prime d'activité 10,5), allocations chômage (bloc chômage hors contribution de l'Unédic à France Travail, ≈ 11 %), aides au logement, allocations familiales, complément familial, allocation de rentrée et de soutien familial (≈ 61 % du bloc famille ; prestation d'accueil du jeune enfant gardée), bourses (≈ 2,4 Md€). Indexation : règle commune du manifeste (le plus faible des salaires, des prix et de la croissance) : RUI constant en euros de 2026."
+  retraites:
+    valeur:
+      age_ancien: 65
+      premiere_generation_65: 1965
+      premiere_generation_nouveau: 1979
+      age_socle: 67
+      socle_mensuel: 1300.0
+      modulation_capital: {crise: 0.95, prudent: 0.92, median: 0.88, optimiste: 0.85}
+      remboursement_taux: 0.35
+      taux_cotisation_vieillesse: 0.27
+      brut_moyen_carriere: 27000.0
+      taux_emploi_carriere: 0.7
+      entree_carriere: 22
+      participations_md: 150.0
+      gel_part: 0.947
+      gel_debut: 2028
+      taux_impot_unique_pensions: 0.30
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 4 : ancien système pour les 50 ans et plus au 1er janvier 2029 (nés avant 1979), âge légal à 65 ans en 2030 ; nés en 1979 et après : socle de 1 300 € par mois à 67 ans (ou 45 annuités), modulé par les revenus du capital, et remboursement de 35 % des cotisations retraite déjà versées, crédité au départ, d'abord en participations de l'État (≈ 150 Md€) ; pensions au-dessus du minimum vieillesse gelées à partir de 2028"
+    note: "Lectures : les nés en 1979 et après perdent leurs droits de l'ancien système, remplacés par le remboursement (le texte dit aussi que « personne ne perd de droits acquis » : contradiction à lever) ; gel sur 94,7 % de la masse (population synthétique : pensions au-dessus de l'ASPA), perte de niveau qui s'éteint avec les retraités (≈ 18 ans, comme lisnard) ; modulation du socle par les revenus du capital : 5 % à 15 % de moins en moyenne (rentes du fonds encore faibles avant 2060) ; remboursement : 27 % de cotisations vieillesse sur un brut moyen de carrière de 27 000 € (euros de 2026) et un taux d'emploi sur la carrière de 70 %, années travaillées de 22 ans à 2028 ; impôt unique sur les pensions perdues ou gagnées : 30 % (taux marginal moyen du barème sur les pensions)."
+  epargne:
+    valeur: {versements_moins_50_md: 34.2, versements_tous_md: 55.2, part_publique: 0.4, debut: 2029, generations_couvertes_par_an: 0.048}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 4 : jusqu'à 10 % du revenu net après impôt crédités chaque année au fonds (nul au SMIC, 10 % à partir de deux SMIC), ≈ 6 points par le salarié, ≈ 4 par le fonds, qui reçoit les recettes non fiscales de l'État, avec « une contribution d'épargne du même montant comptée dans l'impôt » ; calcul statique.epargne_obligatoire : 34,2 Md€ pour les moins de 50 ans, 55,2 pour tous les salariés"
+    note: "Lecture : la part publique (4 points sur 10) est de l'argent public versé à un fonds hors des administrations (dépense, comme philippe_mesures.fonds) ; le fonds reçoit les recettes non fiscales de l'État, qui manquent d'autant au budget : comptées dans ces 4 points, pas en plus. Montée : 4,8 % de la masse de plus chaque année (une génération de salariés sur ≈ 21 de 50 à 70 ans)."
+  carbone:
+    valeur: {prix: {2029: 269.0, 2030: 315.0, 2037: 393.0}, pente_apres_2037: 11.1, aerien_mt: 20.0, agriculture_couverte: 1.0,
+             ratio_carburants: 0.943, ratio_chauffage: 1.214, ratio_electricite: 0.77}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 3 : valeur de l'action pour le climat (France Stratégie, rapport Quinet actualisé en 2025) : 269 € la tonne en 2029, 315 en 2030, 393 en 2037, en euros de 2026, sur tous les usages ; carburants ≈ 110 % → 98 % du prix hors taxe, gaz et fioul ≈ 40 % → 70 %, électricité ≈ 37 % → 5,5 % ; la hausse après 2029 n'est pas compensée"
+    note: "Prix prolongé après 2037 par la pente de 2030-2037 (11,1 € par an). Recette en plus de la hausse non compensée = prix × émissions du programme − 269 × émissions du statu quo (transports, bâtiments, agriculture, aérien international au départ de France ≈ 20 Mt), l'érosion de l'assiette étant comptée des deux côtés ; le statu quo du noyau fait suivre le PIB aux accises (pas d'érosion) : écart de méthode signalé."
+
+ecologie_de_droite_chomage:
+  reforme:
+    valeur: {degressivite_md: 7.0}
+    unite: sans_unite
+    statut: HYPOTHESE
+    note: "Allocation chômage remplacée par le RUI (800 € sans limite de durée) : moins généreuse que l'allocation pour la plupart des chômeurs indemnisés (≈ 1 250 € net en moyenne), plus longue pour les autres. Économie sur les chômeurs indemnisés ≈ 14 Md€ ; la moitié comptée dans le barème commun de la dégressivité (l'absence de fin de droits joue en sens inverse). Extrapolation forte du barème, calé sur une réforme de 0,4 Md€."
+
+ecologie_de_droite_canaux:
+  logement:
+    valeur: {intensite: 1.0, debut: 2029}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Barème commun logement_offre.bareme (Greenaway-McGrevy, 2025 ; SDES 2026)"
+    note: "Droit à construire opposable : tout projet conforme aux règles de sa zone autorisé de droit (réforme la plus proche du zonage d'Auckland) : intensité pleine (1). À valider par Adrien."
+  reformes_structurelles:
+    valeur: {pmr: 0, epl: 1, debut: 2029}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Égert et Gal (2017), OCDE, document de travail n° 1354"
+    note: "Protection de l'emploi : indemnités prud'homales plafonnées plus bas sans exception, contestation en six mois, licenciement économique apprécié au niveau de l'entreprise (1). Marchés de produits : professions réglementées, pharmacies, horaires des commerces hors du champ de l'indicateur (règle commune, docs/reformes_structurelles.md)."
+  adoption_ia:
+    valeur: {budget_md: non_chiffre}
+    unite: sans_unite
+    statut: HYPOTHESE
+    note: "IA dans l'administration (achetée à des entreprises françaises), sans montant : barème commun."
+
+ecologie_de_droite_ecologie:
+  renouvelables:
+    valeur: {id: "EDD-ENE-01", libelle: "Plus de contrats de soutien aux renouvelables après 2028", secteur: "energie", debut: 2029, plein: 2035, suit_intensite: false, effet_mt: {crise: 2.5, prudent: 1.5, median: 0.8, optimiste: 0.3}}
+    unite: mt_co2e
+    statut: HYPOTHESE
+    source: "Même chiffrage que lisnard_ecologie.renouvelables ; le manifeste compte sur le prix du carbone pour rendre les parcs rentables sans soutien (non modélisé : pas de prix du carbone sur l'électricité, déjà au marché européen)"
+  transports_usager:
+    valeur: {id: "EDD-TER-04", libelle: "Transports en commun payés pour moitié par l'usager : report vers la voiture", secteur: "transports", debut: 2029, plein: 2032, effet_mt: {crise: 1.0, prudent: 0.7, median: 0.5, optimiste: 0.3}}
+    unite: mt_co2e
+    statut: HYPOTHESE
+    source: "Encadrement : tarifs presque doublés, élasticité de la fréquentation −0,3 à −0,5 ; une part des trajets perdus se reporte sur la voiture (≈ 0,1 à 0,2 kg de CO2 par voyageur-km)"
+  agriculture:
+    valeur: {id: "EDD-TVA-01", libelle: "Prix du carbone sur l'agriculture, modulé selon le mode de production", secteur: "agriculture", debut: 2029, plein: 2037, effet_mt: {crise: -0.5, prudent: -1.0, median: -2.0, optimiste: -3.0}}
+    unite: mt_co2e
+    statut: HYPOTHESE
+    source: "Encadrement : viande et produits laitiers ≈ +4 points de taxe (5,5 % → ≈ 10 %), élasticité-prix de la viande ≈ −0,5 à −0,8 ; élevage ≈ 60 % des 70 Mt de l'agriculture"

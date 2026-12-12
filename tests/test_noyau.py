@@ -65,8 +65,12 @@ def test_programmes_disponibles():
     """Le comparateur prend le statu quo et les programmes de programmes/publies.yaml."""
     noms = noyau.programmes_disponibles()
     assert noms[0] == "statu_quo" and len(noms) == 12
-    # Bertrand : retiré le 28/11/2026 (plus en campagne), gardé comme programme de test
-    assert set(noyau.programmes_disponibles(tous=True)) == set(noms) | {"bertrand"}
+    # Bertrand : retiré le 28/11/2026 (plus en campagne), gardé comme programme de test ; les programmes de travail
+    # marqués non_publie (12/12/2026) restent hors du comparateur
+    tous = set(noyau.programmes_disponibles(tous=True))
+    travail = {n for n in tous - {"statu_quo"} if getattr(noyau.charger(n), "non_publie", False)}
+    assert tous == set(noms) | {"bertrand"} | travail
+    assert not travail & set(noms)
 
 
 def test_variante_fonds_commune_aux_programmes(p):
