@@ -166,8 +166,8 @@ lisnard:
     note: "Prestations non contributives réservées aux résidents depuis cinq ans : familles étrangères hors UE arrivées depuis moins de cinq ans (le versement à l'étranger n'est pas dans la population)."
 
   LIS-RET-01:
-    operations: [{population: {pensions: {seuil_mensuel: 2200, facteur: 0.961, fin: 2032}}}]
-    note: "Pensions de plus de 2 200 € brut revalorisées de la moitié de l'inflation de 2028 à 2032 (veille du 12/12/2026 : « désindexation partielle et provisoire », La Gazette, 10/12/2026 ; lisnard_retraites.desindexation_intensite) : (1 / 1,016)^2,5 = 0,961 de niveau (inflation de 2028 du moteur), qui s'éteint ensuite avec ces retraités. Avant : au-delà de 2 000 €, facteur 0,924."
+    operations: [{population: {pensions: {seuil_mensuel: 2200, programme: lisnard, mesure: LIS-RET-01, fin: 2032}}}]
+    note: "Veille du 12/12/2026 (DÉCISION d'Adrien : « partielle » = part au-delà de 2 200 € non revalorisée) : facteur calé sur le montant du moteur, réparti au prorata des pensions au-delà de 2 200 € brut, de 2028 à 2032, puis la perte s'éteint avec ces retraités. Avant : au-delà de 2 000 €, facteur 0,924."
 
 roussel:
   PCF-FIS-02:

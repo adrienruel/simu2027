@@ -9,7 +9,7 @@ pas reprises : seules les mesures nommées sont estimées.
 - **mesures calculées** : 120 Md€ rendus aux actifs (CSG de 9,2 à 6,6 % et cotisations salariales), montée en quatre ans,
   moteur/bibliotheque.baisse_prelevements_salaries ; chômage un peu plus bas (dégressivité).
 - retraites : âge porté à 65 ans (moteur/bibliotheque.report_age_legal_detail, même rythme que Bertrand), emploi des
-  seniors ; pensions au-delà de 2 000 € non revalorisées pendant le quinquennat (amorçage de la capitalisation, fonds
+  seniors ; pensions : part au-delà de 2 200 € non revalorisée pendant le quinquennat (amorçage de la capitalisation, fonds
   public : l'économie reste dans les comptes publics).
 
     python -m moteur.noyau lisnard
@@ -54,7 +54,7 @@ class Lisnard(ProgrammeSimple):
         out += [Mesure(f"LIS-RET-02 — âge de départ porté à {self.v('retraites.age_cible')} ans", "retraites", serie),
                 Mesure("LIS-RET-02 — prélèvements sur les pensions en moins", "recettes",
                        {t: taux_prel * v for t, v in serie.items()})]
-        # LIS-RET-01 : pensions au-delà de 2 200 € revalorisées en partie pendant le quinquennat (La Gazette, 10/12/2026)
+        # LIS-RET-01 : pensions au-delà de 2 200 € dont la part au-delà de 2 200 € n'est pas revalorisée pendant le quinquennat (La Gazette, 10/12/2026)
         infl = p.val("inflation.base")
         pi = infl["2028"]
         k_d = self.v("retraites.desindexation_part", s) * self.v("retraites.desindexation_intensite", s)
@@ -62,7 +62,7 @@ class Lisnard(ProgrammeSimple):
         def eco(t):  # perte de niveau cumulée, qui s'éteint avec les retraités concernés (≈ 18 ans)
             return sum(pens * k_d * pi * math.exp(-(t - a) / 18) for a in range(2028, 2028 + n) if a <= t)
         ser_d = {2027: 0.0, 2028: -eco(2028), **{t: -eco(t) * idx["pib"][t] for t in ANNEES}}
-        out += [Mesure("LIS-RET-01 — pensions au-delà de 2 200 € revalorisées en partie pendant le quinquennat", "retraites", ser_d),
+        out += [Mesure("LIS-RET-01 — pensions : part au-delà de 2 200 € non revalorisée pendant le quinquennat", "retraites", ser_d),
                 Mesure("LIS-RET-01 — prélèvements sur les pensions en moins (désindexation)", "recettes",
                        {t: taux_prel * v for t, v in ser_d.items()})]
         e = sq.effectifs(p, s)
