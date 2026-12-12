@@ -129,12 +129,27 @@ def _script_principal() -> str:
     return Path(getattr(m, "__file__", "inconnu")).stem
 
 
+def _verrouiller(verrou) -> None:
+    """Verrou exclusif sur le fichier ouvert, sous Unix (fcntl) comme sous Windows (msvcrt)."""
+    try:
+        import fcntl
+    except ImportError:  # Windows
+        import msvcrt
+        import time
+        while True:
+            try:
+                msvcrt.locking(verrou.fileno(), msvcrt.LK_NBLCK, 1)
+                return
+            except OSError:
+                time.sleep(0.05)
+    fcntl.flock(verrou, fcntl.LOCK_EX)
+
+
 def enregistrer(fichiers, script: str | None = None, note: str | None = None) -> None:
     """Inscrit au manifeste les fichiers que le script vient d'écrire (noms relatifs à sorties/, ou chemins).
 
     Verrou de fichier : plusieurs processus de la micro peuvent écrire en même temps. Un fichier hors de sorties/,
     est ignoré."""
-    import fcntl
     if isinstance(fichiers, (str, Path)):
         fichiers = [fichiers]
     noms = []
@@ -152,7 +167,7 @@ def enregistrer(fichiers, script: str | None = None, note: str | None = None) ->
     quand = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     emp = empreinte_parametres()
     with (SORTIES / ".manifeste.verrou").open("w") as verrou:
-        fcntl.flock(verrou, fcntl.LOCK_EX)
+        _verrouiller(verrou)
         m = lire()
         for nom in noms:
             m["fichiers"][nom] = {"sha256": empreinte_fichier(SORTIES / nom), "script": script, "date": quand, **c,
