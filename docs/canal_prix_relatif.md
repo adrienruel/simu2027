@@ -1,8 +1,8 @@
 # Canal commun du prix relatif des importations (spécification, 12 décembre 2026)
 
-**Statut : spécification seule, rien n'est codé.** Ce document décrit le canal avant tout développement. Aucun fichier
-de `moteur/`, `parametres/`, `programmes/` ou `sorties/` n'est modifié par cette branche. Les questions de la
-section 8 sont à trancher par Adrien avant de coder.
+**Statut : codé le 12/12/2026** (`moteur/prix_relatif.py`, `tests/test_prix_relatif.py`), après les réponses d'Adrien
+aux questions de la section 8. Aucun programme ne déclare encore de surcoût : les résultats publiés ne changent pas.
+Les sections 3 et 5 décrivent le plan initial ; la section 10 dit ce qui a été codé et en quoi il diffère.
 
 ## 1. Principe
 
@@ -98,7 +98,7 @@ emplois, solde), marquée HYPOTHESE, avec la fourchette crise / prudent / média
 - Détournement de trafic (produits importés via un autre pays de l'Union) et contournement par la transformation.
 - Le gain dépend presque proportionnellement de `σ` : l'incertitude reste large, d'où la fourchette.
 
-## 8. Questions à trancher avant le code
+## 8. Questions tranchées (DÉCISIONS d'Adrien du 12/12/2026 : les cinq recommandations, (a) partout)
 
 **Q1. Baisse des impôts de production : dans le canal ou non ?**
 - (a) Non : elle passe déjà par le prix intérieur (`bouclage`, terme de compétitivité-prix) et par le canal d'offre ;
@@ -133,3 +133,58 @@ Le Pen (RN-ECO-02, protectionnisme ciblé et taxe carbone aux frontières) les p
 1. Tables de données (part importée, teneur carbone, prix déjà payé) : ½ à 1 jour.
 2. Code du canal, option, décomposition, tests de non-régression : ≈ 1 jour.
 3. Déclaration des mesures concernées dans les programmes (selon Q3), PR séparée, puis régénération des sorties.
+
+## 10. Ce qui est codé (12/12/2026)
+
+**Déclaration.** Par les effets physiques d'une mesure (`Mesure.physique`), en Md€ de 2026 par an de surcoût payé sur
+les importations d'une catégorie, plutôt que par `Mesure.instrument` : une TVA ou une accise modulée porte déjà
+l'instrument `consommation` (offre, profil de Mésange), et une mesure n'a qu'un instrument. Deux clés :
+
+| Clé | Cas | Ce que le canal ajoute |
+|---|---|---|
+| `prix_relatif_md:<catégorie>` | surcoût déjà compté au budget national par une mesure de recettes | report vers la production française seulement |
+| `prix_relatif_ue_md:<catégorie>` | surcoût hors budget national (mesure européenne) | report, plus perte de pouvoir d'achat et hausse des prix (Q4) par le profil de Mésange d'une hausse de TVA |
+
+`prix_relatif.mesure_frontiere_carbone(p, nom, catégories, prix_en_plus, probabilite, nationale)` construit la mesure
+d'un prix du carbone aux frontières : émissions importées × part hors Union × prix en plus (€/t) × probabilité
+d'adoption (Q3).
+
+**Calcul** (`moteur/prix_relatif.effets`, appelé par `bouclage.reponse`) : cible de long terme σ × (1 − m) × surcoût,
+ajustement partiel au rythme `offre.vitesse` ; élasticité du scénario quand le surcoût monte, du scénario miroir
+quand il baisse. La demande reportée entre dans l'impulsion générique du bouclage (poids 1) ; elle est publiée en
+importations évitées (`importations_evitees` du contexte) et ajoutée à la balance commerciale (Q2).
+
+**Données** (`parametres/commun/economie.yaml`, groupe `prix_relatif`) :
+
+| Paramètre | Valeur | Statut |
+|---|---|---|
+| `elasticite` | 0,5 / 1 / 1,5 / 2 | HYPOTHESE (Q5 ; encadrement Feenstra et al., 2018) |
+| `emissions_importees` | MACF actuel 17 Mt, autres produits manufacturés 128 Mt | SOURCE (SDES 2024 : 284 Mt importées ; Rexecode : manufacturés 51 %, MACF 6 %) |
+| `part_hors_ue` | 0,75 | SOURCE (SDES : Union ≈ un quart des émissions importées) |
+| `part_importee` | MACF 0,5 ; manufacturés 0,64 | HYPOTHESE (0,64 : Insee, contenu importé des biens manufacturés consommés ; 0,5 sans source, à remplacer par le TES) |
+
+Option `macro.prix_relatif` (vrai) pour publier avec et sans le canal.
+
+**Ordre de grandeur** (prix du carbone de 100 €/t en plus sur le MACF actuel et les autres produits manufacturés,
+probabilité 0,5, soit ≈ 5,4 Md€ par an de surcoût) :
+
+| | Importations évitées (2045) | PIB (2035) | Prix (2035) |
+|---|---|---|---|
+| Recette européenne, médian | 2,5 Md€ | −0,08 % | +0,26 % |
+| Recette européenne, prudent | 1,7 Md€ | −0,10 % | +0,25 % |
+| Recette nationale (report seul), médian | 2,5 Md€ | +0,04 % | +0,04 % |
+
+Une taxe aux frontières dont la recette part à l'Union pèse comme une hausse de TVA sur les résidents : le report vers
+la production française ne compense pas la perte de pouvoir d'achat. Quand la recette reste en France, son usage
+(dépense, baisse d'un autre impôt) fait le reste, par la mesure de recettes du programme.
+
+**Pas encore fait** :
+- déclaration des mesures de Retailleau, Philippe et Le Pen (Q3) : PR séparée, après la PR 6 qui modifie ces fiches ;
+- émissions : la production relocalisée n'alimente pas encore `relocalisation_mt` ;
+- recette européenne : la baisse de la contribution française au budget de l'Union qu'elle permettrait n'est pas
+  comptée ; l'effet d'offre d'une hausse de TVA (canal d'offre, instrument `consommation`) non plus, seule la demande
+  et les prix du profil de Mésange le sont ;
+- la part importée du MACF (0,5) est à sourcer sur le tableau des entrées-sorties de l'Insee.
+
+**Sorties.** Les nouveaux paramètres changent l'empreinte des paramètres : `tests/test_sorties.py` demande une
+régénération des sorties, à faire après la PR 6. Les chiffres ne changent pas (`test_non_regression_programme`).
