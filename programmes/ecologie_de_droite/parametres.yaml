@@ -368,11 +368,11 @@ ecologie_de_droite_mesures:
 
 ecologie_de_droite_calcul:
   impot_unique:
-    valeur: {conjugal: true, debut: 2029}
+    valeur: {conjugal: true, debut: 2029, bareme: [[0, 0.0], [12500, 0.51], [24000, 0.51], [40000, 0.57], [55000, 0.63]]}
     unite: sans_unite
-    statut: DECISION
+    statut: HYPOTHESE
     source: "Manifeste, proposition 1 : ébauche de barème sur le coût employeur (0 % jusqu'à 12 500 €, 17,9 %, 51 %, 57 %, 63 % au-delà de 55 000 €), couples imposés ensemble, demi-part par enfant plafonnée à 1 000 € ; cotisations, CSG, CRDS et impôt sur le revenu supprimés au 1er janvier 2029"
-    note: "Lecture (à confirmer par Adrien) : quotient conjugal pour les couples (deux parts), comme l'impôt sur le revenu actuel ; seuils en euros de 2026, revalorisés comme les salaires. Variante sans quotient (imposition individuelle) : perte de recette plus faible d'environ 40 Md€ (statique.py). Le texte dit que les seuils seront « calibrés avec le chiffrage » : ce chiffrage prend l'ébauche telle qu'écrite."
+    note: "Barème (bouton principal, liste de [seuil bas en euros de 2026, taux marginal]) révisé le 12/12/2026 à la demande d'Adrien : l'ébauche du texte (17,9 % de 12 500 à 24 000 €) perdait ≈ 155 Md€ de recettes sur ce que remplace l'impôt unique ; seule la deuxième tranche change (51 % dès 12 500 €, au lieu de 17,9 % puis 51 %), les autres seuils et taux sont ceux du texte, plafond de 63 % respecté. Écart statique −9 Md€ (docs/ecologie_de_droite.md). Ébauche d'origine : [[0, 0.0], [12500, 0.179], [24000, 0.51], [40000, 0.57], [55000, 0.63]]. Lecture (à confirmer par Adrien) : quotient conjugal pour les couples (deux parts), comme l'impôt sur le revenu actuel ; seuils en euros de 2026, revalorisés comme les salaires. Variante sans quotient (imposition individuelle) : perte de recette plus faible d'environ 40 Md€ (statique.py). Le texte dit que les seuils seront « calibrés avec le chiffrage » : ce chiffrage prend l'ébauche telle qu'écrite."
   rui:
     valeur:
       mensuel: 800.0

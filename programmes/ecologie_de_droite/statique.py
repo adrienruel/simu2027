@@ -19,33 +19,34 @@ from functools import lru_cache
 from moteur.distribution import DONNEES
 from moteur.systeme_actuel import _interp, _table_openfisca
 
-# ébauche de barème du manifeste (coût employeur, euros de 2026) : (seuil bas, taux marginal)
-BAREME = ((0.0, 0.0), (12_500.0, 0.179), (24_000.0, 0.51), (40_000.0, 0.57), (55_000.0, 0.63))
+# barème de l'impôt unique (coût employeur, euros de 2026) ; valeur par défaut, le bouton est ecologie_de_droite_calcul.impot_unique.bareme : (seuil bas, taux marginal)
+BAREME = ((0.0, 0.0), (12_500.0, 0.51), (24_000.0, 0.51), (40_000.0, 0.57), (55_000.0, 0.63))  # barème révisé (12/12/2026) ; ébauche du texte : 17,9 % de 12 500 à 24 000 €
 DEMI_PART_PLAFOND = 1_000.0  # avantage d'une demi-part par enfant, plafonné
 RUI_ANNUEL = 800.0 * 12
 SMIC_BRUT_ANNUEL = 1_823.03 * 12  # SMIC brut 2026 à temps plein (35 h)
 VERSANTS = {"etat_civils": 0.38, "etat_militaires": 0.07, "territoriale": 0.29, "hospitaliere": 0.26}
 
 
-def bareme(r: float) -> float:
+def bareme(r: float, tranches=None) -> float:
+    tranches = tranches or BAREME
     impot = 0.0
-    for i, (seuil, taux) in enumerate(BAREME):
-        haut = BAREME[i + 1][0] if i + 1 < len(BAREME) else float("inf")
+    for i, (seuil, taux) in enumerate(tranches):
+        haut = tranches[i + 1][0] if i + 1 < len(tranches) else float("inf")
         if r > seuil:
             impot += (min(r, haut) - seuil) * taux
     return impot
 
 
-def impot_foyer(revenu: float, adultes: int, enfants: int, conjugal: bool = True) -> float:
+def impot_foyer(revenu: float, adultes: int, enfants: int, conjugal: bool = True, tranches=None) -> float:
     """Impôt unique d'un foyer : quotient conjugal (couples imposés ensemble) et demi-part par enfant plafonnée."""
     parts0 = float(adultes) if conjugal else 1.0
     if not conjugal:
-        return bareme(revenu)
-    sans_enfant = parts0 * bareme(revenu / parts0)
+        return bareme(revenu, tranches)
+    sans_enfant = parts0 * bareme(revenu / parts0, tranches)
     if enfants == 0:
         return sans_enfant
     parts = parts0 + 0.5 * enfants
-    avec = parts * bareme(revenu / parts)
+    avec = parts * bareme(revenu / parts, tranches)
     return max(avec, sans_enfant - DEMI_PART_PLAFOND * enfants)
 
 
@@ -118,7 +119,7 @@ def _prelevements_pension(annuelle: float, couple: bool) -> float:
             + _interp(m, T["pension_brute_mensuelle"], T[f"{c}_impot_revenu"]))
 
 
-def impot_unique(conjugal: bool = True, taux_independants_actuel: float | None = None) -> dict:
+def impot_unique(conjugal: bool = True, taux_independants_actuel: float | None = None, tranches=None) -> dict:
     """Prélèvements actuels et impôt unique sur la population synthétique (Md€ de 2026, économie de 2026).
 
     Revenu imposable du foyer : coût employeur des salariés du privé ; coût employeur aligné sur le privé (même brut)
@@ -157,8 +158,8 @@ def impot_unique(conjugal: bool = True, taux_independants_actuel: float | None =
         tot = sum(x[1] for x in revenus)
         if tot <= 0:
             continue
-        imp = impot_foyer(tot, max(1, len(adultes)), enfants, conjugal) if conjugal else sum(
-            bareme(x[1]) for x in revenus)
+        imp = impot_foyer(tot, max(1, len(adultes)), enfants, conjugal, tranches) if conjugal else sum(
+            bareme(x[1], tranches) for x in revenus)
         for cat, base, actuel in revenus:
             out[cat]["base"] += w * base / 1e9
             out[cat]["actuel"] += w * actuel / 1e9

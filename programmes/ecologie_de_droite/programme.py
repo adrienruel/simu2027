@@ -30,9 +30,9 @@ from . import statique
 TOUTES = (2027, 2028, *ANNEES)
 
 
-@lru_cache(maxsize=2)
-def _impot_unique(conjugal: bool) -> dict:
-    return statique.impot_unique(conjugal=conjugal)
+@lru_cache(maxsize=16)
+def _impot_unique(conjugal: bool, tranches: tuple) -> dict:
+    return statique.impot_unique(conjugal=conjugal, tranches=tranches)
 
 
 @lru_cache(maxsize=4)
@@ -80,7 +80,8 @@ class EcologieDeDroite(ProgrammeSimple):
     def _impot_unique(self, p, s, idx) -> list[Mesure]:
         c = self.v("calcul.impot_unique")
         d0 = int(c["debut"])
-        iu = _impot_unique(bool(c["conjugal"]))
+        tr = tuple((float(a), float(b)) for a, b in c.get("bareme", statique.BAREME))
+        iu = _impot_unique(bool(c["conjugal"]), tr)
         rec = sq.recettes_par_impot(p, s)[2029]
 
         def ser(v, indice):

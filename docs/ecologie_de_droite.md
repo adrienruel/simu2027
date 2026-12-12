@@ -1,4 +1,4 @@
-# Écologie de droite : premier chiffrage sur le noyau commun (12/12/2026)
+# Écologie de droite : chiffrage sur le noyau commun (12/12/2026, barème révisé)
 
 Programme de travail **non publié** : absent de `programmes/publies.yaml`, du comparateur et du site (test de garde
 `tests/test_independance.py`). Texte chiffré : *Manifeste pour une écologie de droite*, version du 5 décembre 2026.
@@ -10,86 +10,104 @@ Mêmes règles que pour les autres programmes : seules les mesures sont reprises
 pas reprises, le modèle calcule ce que les mesures rapportent ou coûtent ; une économie nommée sans chiffre est estimée
 en fourchette. Taux long de 4,75 % (hypothèse centrale du comparateur).
 
-## En bref
+## Barème de l'impôt unique : révision du 12/12/2026
 
-1. **Le programme creuse fortement le déficit au départ** : 9,9 % du PIB en 2029 au médian, contre 5,8 % au statu
-   quo (−4,1 points, ≈ −130 Md€). C'est le deuxième plus fort écart en 2029, derrière Mélenchon (−4,6 points).
-2. **La cause principale est le barème de l'impôt unique.** Tel qu'il est écrit, il rapporte environ **170 Md€ de moins**
-   que les cotisations, la CSG, la CRDS et l'impôt sur le revenu qu'il remplace (statique, population synthétique). Le
-   texte compare ses taux *marginaux* (51 à 63 %) aux taux marginaux effectifs médians de l'Insee, mais la tranche à 0 %
-   jusqu'à 12 500 € et celle à 17,9 % jusqu'à 24 000 € font tomber les taux *moyens* bien sous les taux actuels à tous
-   les niveaux de revenu (gain net de 3 000 à 6 000 € par an et par salarié).
-3. **Le solde se redresse ensuite** au médian (7,8 % en 2037 contre 7,1 % au statu quo, puis 7,2 % contre 8,8 % en
-   2050) grâce au gel des pensions, aux départs à 65 puis 67 ans, à la hausse du prix du carbone et aux effets d'offre.
-   Au prudent, il reste plus mauvais que le statu quo à tous les horizons (10,8 % contre 8,2 % en 2037 ; 14,4 % contre
-   12,5 % en 2050).
-4. **Plus de la moitié de l'amélioration après 2029 vient d'effets de comportement que le modèle extrapole loin de leur
-   calage** (offre de travail sur une baisse de 6 points de PIB des prélèvements sur le travail, multiplicateur d'un
-   déficit plus large, fonds de capitalisation dans la macro). Hors effets économiques, les mesures pèsent encore
-   −117 Md€ en 2037 au médian.
-5. Résultat très dispersé selon les scénarios : en 2037, déficit de 3,0 % (optimiste) à 16,7 % (crise).
+Le premier passage (ébauche du texte telle qu'écrite) perdait **≈ 155 Md€** de recettes par rapport aux cotisations, à la
+CSG, à la CRDS et à l'impôt sur le revenu qu'il remplace (déficit de 9,9 % du PIB en 2029 au médian). À la demande
+d'Adrien, le barème est maintenant un paramètre (`ecologie_de_droite_calcul.impot_unique.bareme` : liste de [seuil bas en
+euros de 2026, taux marginal], plafond de 63 % à respecter) et il est révisé pour que l'impôt unique rapporte autant que
+ce qu'il remplace, comme le texte le promet.
 
-## Résultats
+| Tranche (coût employeur) | Ébauche du texte | Barème révisé |
+|---|---|---|
+| Jusqu'à 12 500 € | 0 % | 0 % |
+| 12 500 à 24 000 € | 17,9 % | **51 %** |
+| 24 000 à 40 000 € | 51 % | 51 % |
+| 40 000 à 55 000 € | 57 % | 57 % |
+| Au-delà de 55 000 € | 63 % | 63 % |
+
+Un seul réglage change : la tranche à 17,9 %, qui fait tomber le taux moyen très en dessous des taux actuels, disparaît.
+Écart statique de recettes : −155 Md€ avant, **−9 Md€** après (privé −62, agents publics −12 net : −96 de prélèvements mais +84 de coût employeur
+aligné sur le privé, indépendants +7, pensions +58 : les pensions au barème sans abattement rapportent ≈ 58 Md€ de plus
+qu'aujourd'hui).
+
+Autres réglages possibles (statique, Md€ de recettes en plus ou en moins) : tranche de 12 500 à 24 000 € à 45 % et le
+reste à 54 / 59 / 63 % : −21 ; à 51 % avec 54 / 59 / 63 % : +6 ; première tranche à 40 % mais exonération jusqu'à
+10 100 € au lieu de 12 500 € (54 / 59 / 63 % au-delà) : 0. Imposition individuelle des couples (sans quotient) : +40
+environ. Tous ces réglages passent par la liste `bareme` ; le noyau relit tout seul.
+
+### Ce que le barème révisé change pour les ménages (statique, personne seule, euros de 2026 par an)
+
+Revenu disponible actuel (aides comprises : prime d'activité, aides au logement) contre revenu après impôt unique, le RUI
+et les aides supprimées étant comptés.
+
+| Cas | Actuel | Ébauche du texte | Barème révisé |
+|---|---|---|---|
+| Salarié au SMIC (brut 21 800 €) | 20 110 | +380 | **−2 840 (−14 %)** |
+| Brut 26 000 € | 22 230 | +2 720 | −1 080 (−5 %) |
+| Brut 32 000 € | 24 520 | +5 570 | +1 760 (+7 %) |
+| Brut 40 000 € | 29 700 | +5 990 | +2 180 (+7 %) |
+| Brut 60 000 € | 41 150 | +5 700 | +1 890 (+5 %) |
+| Brut 100 000 € | 64 270 | +4 020 | +210 (0 %) |
+| Retraité à 1 100 € par mois | 13 200 | −130 | −360 (−3 %) |
+| Retraité à 1 500 € par mois | 17 230 | −210 | −2 030 (−12 %) |
+| Retraité à 3 000 € par mois | 29 900 | −2 080 | −5 890 (−20 %) |
+| Retraité à 4 500 € par mois | 41 110 | −5 310 | −9 120 (−22 %) |
+
+Deux constats, qui ne dépendent pas du réglage retenu :
+- **Les salariés au SMIC et juste au-dessus perdent** : ils perdent la prime d'activité et les aides au logement
+  (≈ 2 800 € par an pour un célibataire), que l'impôt unique ne compense pas. Tout barème neutre en recettes laisse
+  cette perte entre −2 700 et −2 800 € (essayé : première tranche à 30, 35, 40 ou 45 %, avec exonération de 6 100 à
+  11 400 €). Le principe du texte (« un salarié à temps plein ne touche aucune aide ») n'est donc tenable que si les
+  tranches basses sont financées autrement, en faisant payer les 24 000 à 55 000 € plus que les 63 % déjà prévus, ce que
+  le plafond interdit.
+- **Les retraités paient plus**, d'autant plus qu'ils ont une pension élevée : imposition au barème sans abattement, à la
+  place de la CSG (au taux plein 8,3 %) et d'un impôt sur le revenu à abattement de 10 %. À 1 500 € par mois, −12 %. C'est
+  ce qui équilibre le barème : sans les 58 Md€ sur les pensions, le déficit se creuse de ≈ 1 point de PIB.
+
+## Résultats avec le barème révisé
 
 Déficit et dette en % du PIB ; PIB et emploi : écart au statu quo.
 
-| Scénario | Année | Déficit (statu quo) | Dette (statu quo) | PIB | Emploi |
-|---|---|---|---|---|---|
-| Crise | 2029 | 12,2 (5,8) | 132 (126) | +0,9 % | +204 000 |
-| Crise | 2037 | 16,7 (10,4) | 224 (175) | +2,2 % | +511 000 |
-| Crise | 2050 | 25,9 (17,6) | 426 (304) | +5,4 % | +895 000 |
-| Prudent | 2029 | 10,6 (5,9) | 129 (126) | +2,2 % | +367 000 |
-| Prudent | 2037 | 10,8 (8,2) | 174 (154) | +5,4 % | +1 122 000 |
-| Prudent | 2050 | 14,4 (12,5) | 265 (229) | +9,1 % | +1 545 000 |
-| Médian | 2029 | 9,9 (5,8) | 128 (126) | +2,0 % | +374 000 |
-| Médian | 2032 | 7,9 (6,5) | 134 (132) | +5,0 % | +1 191 000 |
-| Médian | 2037 | 7,8 (7,1) | 152 (144) | +6,2 % | +1 269 000 |
-| Médian | 2050 | 7,2 (8,8) | 182 (186) | +11,3 % | +1 848 000 |
-| Optimiste | 2037 | 3,0 (6,3) | 113 (135) | +10,4 % | +1 929 000 |
-| Optimiste | 2050 | −1,2 (7,2) | 75 (162) | +16,6 % | +2 571 000 |
+| Scénario | Année | Déficit (statu quo) | Dette (statu quo) |
+|---|---|---|---|
+| Crise | 2029 / 2037 / 2050 | 8,1 / 11,5 / 16,9 (5,8 / 10,4 / 17,6) | 2050 : 317 (304) |
+| Prudent | 2029 | 6,9 (5,8) | |
+| Prudent | 2037 | 6,7 (8,2) | |
+| Prudent | 2050 | 7,6 (12,5) | 184 (229) |
+| Médian | 2029 | 6,2 (5,8) | |
+| Médian | 2032 | 4,9 (6,5) | |
+| Médian | 2037 | 4,0 (7,1) | |
+| Médian | 2050 | 1,0 (8,8) | 111 (186) |
+| Optimiste | 2037 / 2050 | −0,5 / −6,4 (6,3 / 7,2) | 2050 : 16 (162) |
 
-Pour situer (médian 2037, comparateur publié) : statu quo 7,1 ; Philippe et Retailleau 7,0 ; Attal 7,7 ; **Écologie de
-droite 7,8** ; Lisnard 8,6 ; Zemmour 9,2 ; Tondelier 9,3 ; Le Pen 9,4. En 2050 au médian, il serait le seul sous le
-statu quo de plus d'un point (7,2 contre 8,8). Ces rangs dépendent beaucoup des effets d'offre : voir les fragilités.
+Médian : PIB +2,8 % et emploi +628 000 en 2037 ; +7,8 % et +1,18 million en 2050. Prudent : +2,3 % et +532 000 en 2037.
 
-### Effet sur le solde par bloc (Md€ de 2026, + = mieux)
+Le programme devient **soutenable au prudent comme au médian** (sous le statu quo à partir de 2032) ; en crise, il reste
+au-dessus du statu quo jusqu'en 2037 et le rejoint en 2050. Les variantes ci-dessous (déficit en 2037 / 2050) :
 
-| Bloc | Médian 2029 | 2032 | 2037 | 2050 | Prudent 2037 |
-|---|---|---|---|---|---|
-| Impôt unique (salariés, agents publics, indépendants, pensions) | −171 | −179 | −192 | −221 | −183 |
-| RUI et prestations qu'il remplace | +13 | +11 | +14 | +19 | +9 |
-| Retraites (65 puis 67 ans, gel, pensions hautes, socle, remboursement, épargne) | +4 | +20 | +35 | +27 | +36 |
-| Entreprises (impôts de production, IS à 45 %, amortissement, intérêts) | +6 | −2 | −13 | −14 | −26 |
-| TVA écologique et prix du carbone | −1 | +13 | +21 | +33 | +17 |
-| Capital, patrimoine, successions (IFI, droits de mutation, flat tax…) | −19 | −13 | −13 | −13 | −20 |
-| Dépenses (État, santé, école, logement, collectivités) | +10 | +26 | +31 | +35 | +20 |
-| Effets économiques (offre, demande, emploi, seniors, démographie) | +27 | +72 | +98 | +191 | +81 |
-| **Total** | **−131** | **−52** | **−19** | **+58** | **−66** |
+| Variante | Prudent | Médian |
+|---|---|---|
+| Barème révisé (central) | 6,7 / 7,6 | 4,0 / 1,0 |
+| Ébauche du texte (barème non révisé) | 10,8 / 14,4 | 7,8 / 7,2 |
+| Barème révisé, imposition individuelle (sans quotient) | 5,4 / 5,6 | 2,8 / −0,9 |
 
-Emplois en plus au médian en 2037 (+1,27 million) : conjoncture, c'est-à-dire impulsion budgétaire du déficit plus
-large (+691 000), offre sur les prélèvements du travail (+269 000), seniors restés en emploi (+219 000), coût du travail
-(+134 000), chômage indemnisé par le RUI (+85 000), postes publics supprimés (−185 000, dont 92 000 repris par le privé),
-emplois aidés supprimés (−40 000).
+Effet sur le solde par bloc (Md€ de 2026, + = mieux), barème révisé, médian : impôt unique −17 en 2029 puis −25 en 2050 ;
+RUI et prestations remplacées +13 puis +19 ; retraites +4, +35 (2037), +27 ; entreprises +6, −13, −14 ; TVA et carbone −1,
++21, +33 ; capital et successions −19, −13, −13 ; dépenses +10, +31, +35 ; effets économiques −7, +39 (2037), +124 (2050).
+Total : −11 en 2029, +93 en 2037, +186 en 2050.
 
-### Variantes (déficit / dette en % du PIB)
-
-| Variante | Prudent 2037 | Prudent 2050 | Médian 2037 | Médian 2050 |
-|---|---|---|---|---|
-| Central | 10,8 / 174 | 14,4 / 265 | 7,8 / 152 | 7,2 / 182 |
-| Imposition individuelle (pas de quotient conjugal) | 9,3 / 165 | 12,0 / 235 | 6,5 / 144 | 5,1 / 157 |
-| Sans gel des pensions | 12,1 / 179 | 16,9 / 288 | 8,9 / 156 | 9,3 / 202 |
-| Part publique de l'épargne obligatoire nulle | 10,7 / 175 | 13,9 / 264 | 7,7 / 154 | 6,7 / 181 |
-| RUI au niveau du RSA (651,69 €) | 10,5 / 172 | 13,8 / 258 | 7,5 / 150 | 6,7 / 176 |
-
-Le gel des pensions est le pilier du redressement : sans lui, le programme reste au-dessus du statu quo au médian en
-2050. Il coûte aux retraités de l'ancien système environ 14 % de pouvoir d'achat en 2037 (≈ 80 Md€ bruts par an).
+À lire avec prudence : **l'amélioration d'après 2029 vient pour plus de moitié d'effets économiques** (offre de travail,
+multiplicateur, fonds de capitalisation dans la macro) qui extrapolent le calage du modèle, et le gel des pensions pèse
+≈ 55 à 60 Md€ en 2037 (sans lui, le médian remonte de ≈ 1 point de PIB). Premier passage, avant révision du barème :
+déficit de 9,9 % du PIB en 2029 au médian, 7,8 % en 2037, 7,2 % en 2050 (voir « Barème de l'impôt unique »).
 
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
-1. **Barème de l'impôt unique** (−170 Md€ statique). Le texte dit que les seuils « seront calibrés avec le chiffrage » :
+1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :
    ce chiffrage prend l'ébauche telle qu'écrite. Pour rapporter autant qu'aujourd'hui, le taux moyen sur le coût
-   employeur des salariés du privé devrait rester vers 45 % ; l'ébauche le ramène à 32 %. Lecture du quotient conjugal
-   (deux parts par couple) : sans quotient, 40 Md€ de perte en moins. Lecture « coût employeur inchangé, net en hausse » :
+   employeur des salariés du privé devrait rester vers 45 % ; l'ébauche le ramenait à 32 %. Lecture du quotient conjugal
+   (deux parts par couple) : sans quotient, ≈ 40 Md€ de recettes en plus. Lecture « coût employeur inchangé, net en hausse » :
    si les employeurs baissaient le coût pour garder le net (« embaucher coûte moins cher »), la base serait plus petite et
    la perte plus grande.
 2. **Effets d'offre et de demande extrapolés.** Le canal commun de l'offre de travail est calé sur des réformes de
