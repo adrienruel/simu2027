@@ -20,7 +20,7 @@ from moteur.distribution import DONNEES
 from moteur.systeme_actuel import _interp, _table_openfisca
 
 # barème de l'impôt unique (coût employeur, euros de 2026) ; valeur par défaut, le bouton est ecologie_de_droite_calcul.impot_unique.bareme : (seuil bas, taux marginal)
-BAREME = ((0.0, 0.0), (12_500.0, 0.51), (24_000.0, 0.51), (40_000.0, 0.57), (55_000.0, 0.63))  # barème révisé (12/12/2026) ; ébauche du texte : 17,9 % de 12 500 à 24 000 €
+BAREME = ((0.0, 0.0), (12_500.0, 0.20), (24_000.0, 0.63))  # 2e révision (12/12/2026) ; ébauche du texte : 17,9 / 51 / 57 / 63 % aux seuils 12 500, 24 000, 40 000, 55 000 €
 DEMI_PART_PLAFOND = 1_000.0  # avantage d'une demi-part par enfant, plafonné
 RUI_ANNUEL = 800.0 * 12
 SMIC_BRUT_ANNUEL = 1_823.03 * 12  # SMIC brut 2026 à temps plein (35 h)

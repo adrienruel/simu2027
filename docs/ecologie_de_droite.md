@@ -65,7 +65,38 @@ Deux constats, qui ne dépendent pas du réglage retenu :
   place de la CSG (au taux plein 8,3 %) et d'un impôt sur le revenu à abattement de 10 %. À 1 500 € par mois, −12 %. C'est
   ce qui équilibre le barème : sans les 58 Md€ sur les pensions, le déficit se creuse de ≈ 1 point de PIB.
 
-## Résultats avec le barème révisé
+## Deuxième révision du barème (12/12/2026, 14 h) : le salarié au SMIC et au salaire médian ne perdent rien
+
+Demande d'Adrien : plus aucune perte pour le salarié médian, avec un déficit de l'optimiste à OAT 1 % qui peut aller
+jusqu'à 2 % (lu : en 2032 et 2037, le déficit de 2029 ne peut pas descendre sous 5,7 % même au statu quo).
+Pour que le SMIC ne perde pas les ≈ 2 800 € d'aides supprimées, le taux de la tranche basse doit rester sous ≈ 22 %
+(jusqu'à 24 000 €). Le reste des recettes vient d'un taux de 63 % dès 24 000 €.
+
+| Tranche (coût employeur) | Ébauche | 1re révision | **2e révision** |
+|---|---|---|---|
+| Jusqu'à 12 500 € | 0 % | 0 % | 0 % |
+| 12 500 à 24 000 € | 17,9 % | 51 % | **20 %** |
+| 24 000 à 40 000 € | 51 % | 51 % | **63 %** |
+| 40 000 à 55 000 € | 57 % | 57 % | **63 %** |
+| Au-delà de 55 000 € | 63 % | 63 % | **63 %** |
+
+Écart statique de recettes : −91 Md€ (ébauche −156, 1re révision −9). Effet sur un célibataire (€ par an, aides comprises) :
+SMIC +180 ; brut 26 000 € +1 740 ; 34 000 € +3 460 ; 60 000 € +2 630 ; 100 000 € +960. Retraités : 1 100 € par mois −140,
+1 500 € −330, 2 500 € −2 520. Déficit (% du PIB) :
+
+| Scénario | 2029 | 2032 | 2037 | 2050 |
+|---|---|---|---|---|
+| Optimiste, OAT 1 % | 6,6 | 1,6 | −1,4 | −5,9 |
+| Optimiste, OAT 4,75 % | 6,6 | 3,2 | 1,4 | −3,5 |
+| Médian, OAT 1 % | 8,2 | – | 2,2 | −1,6 |
+| Médian, OAT 4,75 % | 8,2 | – | 6,2 | 4,6 |
+| Prudent, OAT 1 % | 8,9 | – | 4,4 | 2,5 |
+
+Au médian et au prudent, ce barème est moins soutenable que celui de la 1re révision (médian OAT 4,75 % : 6,2 % en 2037
+contre 4,0 %, statu quo 7,1 %). D'autres barèmes essayés : 0 / 20 / 57 (24 à 40 k) / 63 : −113 Md€, optimiste OAT 1 %
+2,1 % en 2032 et −1,0 % en 2037 ; 0 / 20 / 54 / 59 / 63 : −132 Md€.
+
+## Résultats avec la 1re révision du barème (51 % dès 12 500 €)
 
 Déficit et dette en % du PIB ; PIB et emploi : écart au statu quo.
 
