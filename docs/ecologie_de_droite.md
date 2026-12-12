@@ -133,6 +133,44 @@ multiplicateur, fonds de capitalisation dans la macro) qui extrapolent le calage
 ≈ 55 à 60 Md€ en 2037 (sans lui, le médian remonte de ≈ 1 point de PIB). Premier passage, avant révision du barème :
 déficit de 9,9 % du PIB en 2029 au médian, 7,8 % en 2037, 7,2 % en 2050 (voir « Barème de l'impôt unique »).
 
+## Gagnants et perdants : microsimulation statique des ménages (12/12/2026)
+
+Script : `programmes/ecologie_de_droite/micro.py` (OpenFisca-France 177, population 2026, ménages hors étudiants). Résultats détaillés : `docs/ecologie_de_droite_micro/micro_gagnants_perdants.csv`. Seuil : gagnant ou perdant si le revenu disponible par unité de consommation varie de plus de 1 %.
+
+Barème retenu (2e révision, 0 / 20 / 63 %) : 66 % de gagnants, 28 % de perdants, 6 % de neutres. Variation totale du revenu disponible : +68 Md€.
+
+| Décile | Niveau de vie actuel (€/UC) | Δ moyen €/UC | Δ % | Gagnants % | Perdants % |
+|---|---|---|---|---|---|
+| D1 | 12 117 | +467 | +3,9 | 43 | 41 |
+| D2 | 17 013 | +2 730 | +16,0 | 69 | 28 |
+| D3 | 19 978 | +2 710 | +13,6 | 73 | 19 |
+| D4 | 22 532 | +2 438 | +10,8 | 77 | 16 |
+| D5 | 25 671 | +2 264 | +8,8 | 74 | 20 |
+| D6 | 29 235 | +1 765 | +6,0 | 69 | 25 |
+| D7 | 32 352 | +1 716 | +5,3 | 67 | 29 |
+| D8 | 36 213 | +1 078 | +3,0 | 60 | 36 |
+| D9 | 42 884 | +1 167 | +2,7 | 62 | 35 |
+| D10 | 67 690 | +2 657 | +3,9 | 65 | 32 |
+
+| Catégorie | Δ €/UC | Gagnants % | Perdants % |
+|---|---|---|---|
+| Retraités | -1 467 (-4,5 %) | 27 | 59 |
+| Salariés du privé | +3 993 | 89 | 9 |
+| Agents publics | +3 245 | 85 | 12 |
+| Indépendants | +206 | 53 | 43 |
+| Chômeurs et inactifs | +1 602 | 59 | 37 |
+| Familles avec enfants | +3 072 | 78 | 19 |
+| Familles monoparentales | -371 (-2,3 %) | 47 | 46 |
+
+Comparaison : ébauche (0/17,9/51/57/63) 71 % de gagnants, 23 % de perdants, +133 Md€ ; 1re révision (51 % dès 12 500 €) 52 % de gagnants, 43 % de perdants, -10 Md€, retraités -12,4 %, familles monoparentales -6,0 %.
+
+Lecture et limites :
+- Les perdants des déciles 1 et 2 sont surtout des ménages qui perçoivent aujourd'hui RSA, prime d'activité ou aides au logement, remplacés par le RUI individuel de 800 €. Les ménages à un seul adulte avec loyer élevé ou plusieurs enfants perdent. La lecture individuelle du RUI (sans condition de ressources du ménage) est une hypothèse.
+- Les retraités perdent en moyenne : gel des pensions et cotisation d'impôt unique sur les pensions. Les pensions hautes perdent le plus.
+- Les indépendants et les ménages mixtes sont les plus sensibles à la mise à niveau du taux sur les indépendants.
+- Calcul statique, à droits pleins (pas de non-recours), sans réaction de comportement, sans bourses, taxes locales, TVA écologique ni droits de succession. L'écart de +68 Md€ avec le -91 Md€ du calcul statique budgétaire vient de ces périmètres et du traitement des revenus du capital (flat tax à 12,8 %) : à ne pas additionner.
+- La variation en % pour les chômeurs et inactifs est trompeuse (base de revenu très faible).
+
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
 1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :
