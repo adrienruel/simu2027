@@ -1501,4 +1501,5 @@ Annonces faites depuis la lecture des fiches (5 au 12/11/2026), relevées dans l
 - **Attal** (19/11) : « droit au brut » lu comme la CSG sur les salaires supprimée jusqu'à 270 € net par mois (78 Md€ en prudent au lieu de 52 Md€ de cotisations ; seule la part déductible fait monter l'IR).
 - **Zemmour** (10/11) : expulsion des étrangers après six mois de chômage au lieu d'un an (éloignements +25 %).
 - Déficit médian 2037 sur le noyau (`python -m moteur.noyau`, avant → après) : Attal 7,17 → 7,71 ; Glucksmann 9,15 → 9,61 ; Lisnard 8,25 → 8,50 ; Philippe 6,64 → 6,71 ; Le Pen 8,91 → 8,89 ; Zemmour 8,47 → 8,47.
-- Lectures à valider par Adrien : durée du plan de Glucksmann, lien entre GLU-REV-02 et GLU-FIS-03, « partielle » chez Lisnard, champ de la capitalisation du RN (actifs de 52 ans et moins).
+- Décision d'Adrien (12/12/2026) : les 200 Md€ de Glucksmann se lisent sur le quinquennat 2028-2032.
+- Lectures à valider par Adrien : lien entre GLU-REV-02 et GLU-FIS-03, « partielle » chez Lisnard, champ de la capitalisation du RN (actifs de 52 ans et moins).
