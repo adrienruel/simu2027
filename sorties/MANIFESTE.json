@@ -261,13 +261,12 @@
    "parametres": "74a9ded1656e9efa"
   },
   "controle_micro_macro.csv": {
-   "sha256": "3fdf49d036ef013523c34e19ea41f6dbee09f2ebfdb1e447700f6950773da4e4",
+   "sha256": "1dd3a25a3e41d2c4309da720ba38328a587f8c133d2665f0554086a78831793a",
    "script": "outils.controle_micro_macro",
-   "date": "2026-11-29T15:41:30Z",
-   "commit": "60a367e",
+   "date": "2026-12-13T15:35:01Z",
+   "commit": "423d7e3",
    "code_non_commite": true,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
   },
   "fiabilite_micro.csv": {
    "sha256": "f9a88bce17200b9474d47ec48d10fa7b229ab3f7e6b89f499ef534087eba9c37",
@@ -953,14 +952,253 @@
    "parametres": "74a9ded1656e9efa",
    "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
   },
-  "micro_deciles.csv": {
-   "sha256": "1b9f4dc213f053264146490cb08b5f7b374c3799f23c0381be439b44a59c921e",
+  "micro\\arthaud_deciles.csv": {
+   "sha256": "e7f6120fc4d41a91cb27657c282fe13cd31c74f6f5d207bc5adec995c2f11d75",
    "script": "outils.openfisca_mesures",
-   "date": "2026-11-29T13:54:13Z",
-   "commit": "60a367e",
-   "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "date": "2026-12-12T13:17:26Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\arthaud_emploi.csv": {
+   "sha256": "496fc51de119983c201fb636728ca1990ec559c6b34d69c630febebf830fd9bf",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:17:28Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\arthaud_mesures.csv": {
+   "sha256": "b52b123bebcdb3eb71c6453ea92dab399af6dac849b4970238503b2386f18b42",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:17:24Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\attal_deciles.csv": {
+   "sha256": "ac95d8ba67d0d41fa30cb08611354f428fcfb6058af404d393f0157e9fc9de65",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:24:53Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\attal_emploi.csv": {
+   "sha256": "cc70deb00fe007449684f1237caff4a28f3d35ed047c0a51dd9adc3d2ca309fe",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:24:55Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\attal_mesures.csv": {
+   "sha256": "f20c4606f5a947977357accec889caae8690c18e15202600ef2aa8a2c8e8e33a",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:24:52Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\glucksmann_deciles.csv": {
+   "sha256": "92ef2126ded9eea4ad8945a3bbf8f5b5bab6d0c6534c842886f7086dd2557f28",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:51:03Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\glucksmann_emploi.csv": {
+   "sha256": "9e71d3a4130da9c8f27b201c0f3428fb7189ceada3ab2dad89c45ada1586cc68",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:51:04Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\glucksmann_mesures.csv": {
+   "sha256": "32d8ce9e9e7966f3fcae2e247a0777a5ede5cbcb4cbdc1ec14e8a7809a5e8ee9",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T13:51:01Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\le_pen_deciles.csv": {
+   "sha256": "12fe1a5e8f1f3a0ac41e3c68b6bf101d0dd957d7ed2b9097bacf27c284450fc6",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T14:16:37Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\le_pen_emploi.csv": {
+   "sha256": "a75dc85f8be21e279e2d1f1193d9bc7c8f320f62260e4d7ee0aa5b0f209f7019",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T14:16:40Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\le_pen_mesures.csv": {
+   "sha256": "46d11bfe0d91d22d2a48b6b5754b841022d77768352a339fca23ae651bc2b9ad",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T14:16:35Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\lisnard_deciles.csv": {
+   "sha256": "6d090d345388f6ad342613f16fb4698f76507c993715ee5598dd15761f090ff9",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T14:38:54Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\lisnard_emploi.csv": {
+   "sha256": "22f6ceba2b3c359c86654704e213c17c7aa3a7b8cb1d95e2d395f36bb620ca6c",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T14:38:55Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\lisnard_mesures.csv": {
+   "sha256": "d7f95f9d01db92a356d6c0c92fa897bf843e0d89851f545df11166eeafd27304",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T14:38:53Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\melenchon_deciles.csv": {
+   "sha256": "870f79d69ee46f6942ff58a8a2136d29be2899934cdccbca159173e1bc005d54",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T15:34:35Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\melenchon_emploi.csv": {
+   "sha256": "35540c5649305941ceb4d107da3a864923a118f3bfa127ee682134d1c9a3d7a9",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T15:34:45Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\melenchon_mesures.csv": {
+   "sha256": "17e691eeaf3496cc4d0ef0c4f9bb7413e729e7ae9bb391560a250547166b0daf",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T15:34:44Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\retailleau_deciles.csv": {
+   "sha256": "29ed9a4102b72e7624ee36e85098d6091ca731c88624aab80101814772e378ca",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:15:08Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\retailleau_emploi.csv": {
+   "sha256": "0ca487cd226d1a7b72e81a415527bf2fe703f0b087a07e54370ad564cf65c337",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:15:10Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\retailleau_mesures.csv": {
+   "sha256": "a55164171d5f8d001c8b40ee89726c14b8fd3bf8aff3d33100f5748df920f381",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:15:06Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\roussel_deciles.csv": {
+   "sha256": "e207f4a2ee6a49210f68865022be11e8d80ba0f2904f90960d8dcfc36e641cef",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:44:48Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\roussel_emploi.csv": {
+   "sha256": "9365d7f6da5b6b4df88e6c7066427c3223cede6c509738a4eb8e180530b77c1d",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:44:51Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\roussel_mesures.csv": {
+   "sha256": "040af97e6660851b117660b49bec1999e625b03a5819a4cb78e7643607d23c8f",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:44:46Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\tondelier_deciles.csv": {
+   "sha256": "067fe4eac7284621ef18f6e02769358dd631b577b3fc9f58129183e10a25eb6e",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T14:48:11Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\tondelier_emploi.csv": {
+   "sha256": "9d51b61f1ae7516d461ce265e2f2ee0e51c8cfe19e694b14a83e62f8997ae220",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T14:48:21Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\tondelier_mesures.csv": {
+   "sha256": "9ab98e782068bbe199f5418d8e3aa8843a52a037ad4ee566b0b33c6e9a73b86f",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T14:48:20Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\zemmour_deciles.csv": {
+   "sha256": "1f51379c407493de79ea1fe9c1101b8ca7e51ec38289e469ba82b5526204e8b7",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:56:03Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\zemmour_emploi.csv": {
+   "sha256": "c25bec25dc3354f453e21516fd9de40cd18007b84cf9468451b852a71e9c8664",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:56:05Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro\\zemmour_mesures.csv": {
+   "sha256": "c43ac460d06362fe000688ea861c7238d19b30c92f0f9e22a00b8197d0e6beb9",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-12T15:56:02Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
+  },
+  "micro_deciles.csv": {
+   "sha256": "bb49820da59b3928d0a30bb899d03abb8f2333302be366205512477cbc2bd293",
+   "script": "outils.openfisca_mesures",
+   "date": "2026-12-13T15:34:48Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
   },
   "micro_entreprises.csv": {
    "sha256": "950b8a572caa3749697dbe2973ef207134e520d2d696aab52719bca6d66bf66c",
@@ -972,13 +1210,12 @@
    "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
   },
   "micro_mesures.csv": {
-   "sha256": "2bc0a8ac703d2e0b499fa294c9da1500e4c39067239ef5bd60513c79dbef37e1",
+   "sha256": "4d2028a7af4ddb26b734915172ae4885e3b8097401c51f9ae936c635748d1c18",
    "script": "outils.openfisca_mesures",
-   "date": "2026-11-29T13:54:12Z",
-   "commit": "60a367e",
-   "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "date": "2026-12-13T15:34:46Z",
+   "commit": "423d7e3",
+   "code_non_commite": true,
+   "parametres": "ee41fa941b2a5148"
   },
   "micro_vieillissement.csv": {
    "sha256": "12c4147c9372fa95d5b5838c8cee17b100fa76910a66471ee0366727e4b4af38",
