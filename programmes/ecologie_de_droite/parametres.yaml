@@ -161,19 +161,21 @@ ecologie_de_droite_mesures:
     statut: HYPOTHESE
     source: "Encadrement : jour de carence de 2018 ≈ 0,2 Md€ par an (Insee Analyses n° 46, 2019 : absences courtes en baisse) ; six jours de plus, sur des arrêts moins nombreux"
   transports_sanitaires:
-    valeur: {id: EDD-SAN-02, libelle: "Transports sanitaires partagés", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2031,
-             montant: {crise: -0.15, prudent: -0.25, median: -0.35, optimiste: -0.5}}
+    valeur: {id: EDD-SAN-02, libelle: "Transports sanitaires plus remboursés, sauf urgence (transports demandés par le Samu, garde ambulancière)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2030,
+             montant: {crise: -2.2, prudent: -3.0, median: -3.8, optimiste: -4.3}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Encadrement : transports de patients ≈ 6 Md€ (Cnam, Charges et produits 2025), transport partagé visé par la LFSS 2024 (taux de partage ≈ 15 % à 30 %)"
+    source: "Drees, Comptes de la santé 2024 (fiche 13, décembre 2025) : transports sanitaires 6,86 Md€ en 2024, dont 6,40 Md€ par la Sécurité sociale (93 %) ; taxis 49 %, ambulances 31 %, VSL 16 % ; contrats et indemnités de garde ambulancière 0,65 Md€ ; transports d'urgence (Samu) pris en charge à 100 % depuis 2023 ; SMUR et transferts entre établissements hors champ (budgets hospitaliers). Patients en ALD ≈ 91 % de la dépense, cancer et dialyse ≈ 35 % (Ifrap, d'après la Cnam, 2022)"
+    note: "Mise à jour du 14/12/2026 (demande d'Adrien) : remplace « transports sanitaires partagés ». Assiette hors urgence ≈ 5,4 Md€ (6,4 moins la garde et ≈ 0,4 Md€ de transports demandés par le Samu), ≈ 5,6 Md€ en 2029. Réalisation 40 % (crise) à 80 % (optimiste) : transports requalifiés en urgence, hospitalisations ou dialyse en centre de proximité à la place, dérogations probables pour les patients couchés (ambulance). Transfert vers les patients et les complémentaires, surtout ALD (cancer, dialyse) ; effet sur les ménages non modélisé dans la micro."
   cures:
-    valeur: {id: EDD-SAN-03, libelle: "Cures thermales moins remboursées", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
-             montant: {crise: -0.05, prudent: -0.1, median: -0.15, optimiste: -0.2}}
+    valeur: {id: EDD-SAN-03, libelle: "Cures thermales plus remboursées par la Sécurité sociale (ALD comprises)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
+             montant: {crise: -0.15, prudent: -0.2, median: -0.26, optimiste: -0.3}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Encadrement : cures thermales ≈ 0,3 Md€ remboursés (Cnam)"
+    source: "Soins thermaux ≈ 400 M€, dont ≈ 260 M€ par l'Assurance maladie (L'Officiel du thermalisme, 05/11/2026) ; 270 M€ en 2023 (Haut Conseil pour l'avenir de l'assurance maladie, Cour des comptes, cité par Public Sénat) ; ≈ 470 000 curistes en 2025, un quart en ALD ; PLFSS 2027 : passage de 65 % à 15 % ≈ 200 M€, reporté à l'avis de la HAS (juin 2027)"
+    note: "Mise à jour du 14/12/2026 (demande d'Adrien) : déremboursement complet au lieu de « moins remboursées ». Crise et prudent plus bas : forfaits de transport et d'hébergement et indemnités journalières non chiffrés à part, maintien probable pour certaines ALD, et une partie déjà faite au statu quo si le décret de 2027 passe (≈ 0,2 Md€)."
   fraude_sante:
     valeur: {id: EDD-SAN-04, libelle: "IA contre la fraude, d'abord celle des professionnels de santé", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2032,
              montant: {crise: -0.1, prudent: -0.3, median: -0.5, optimiste: -0.8}}

@@ -171,6 +171,27 @@ Lecture et limites :
 - Calcul statique, à droits pleins (pas de non-recours), sans réaction de comportement, sans bourses, taxes locales, TVA écologique ni droits de succession. L'écart de +68 Md€ avec le -91 Md€ du calcul statique budgétaire vient de ces périmètres et du traitement des revenus du capital (flat tax à 12,8 %) : à ne pas additionner.
 - La variation en % pour les chômeurs et inactifs est trompeuse (base de revenu très faible).
 
+## Santé : transports sanitaires et cures thermales (14/12/2026)
+
+Demande d'Adrien : ne plus rembourser les transports sanitaires hors urgence, ni les cures thermales. Les deux lignes
+remplacent « transports partagés » et « cures moins remboursées » (`transports_sanitaires`, `cures`).
+
+| Mesure | Assiette (Sécurité sociale) | Économie retenue, Md€ de 2026 (crise / prudent / médian / optimiste) |
+|---|---|---|
+| Transports sanitaires hors urgence | 6,40 Md€ en 2024, dont ≈ 5,4 hors urgence et hors garde | 2,2 / 3,0 / 3,8 / 4,3 (au lieu de 0,15 à 0,5) |
+| Cures thermales | ≈ 260 M€ (soins ; 470 000 curistes) | 0,15 / 0,2 / 0,26 / 0,3 (au lieu de 0,05 à 0,2) |
+
+Effet sur le déficit (médian) : −0,08 point de PIB en 2037 et −0,16 en 2050 ; prudent 2037 : 8,94 % (au lieu de 9,01).
+Restent remboursés : transports demandés par le Samu (100 % depuis 2023), garde ambulancière (0,65 Md€), SMUR et
+transferts entre établissements (payés par les hôpitaux). Ce qui pèse sur la fourchette : 91 % de la dépense concerne des
+patients en ALD, cancer et dialyse en tête (35 %) ; une partie reviendrait en urgences requalifiées, en hospitalisations
+ou en dérogations (patients couchés). Le coût, ≈ 4 Md€, passe aux patients et aux complémentaires ; il n'est pas dans la
+microsimulation. Les cures : le PLFSS 2027 prévoit 65 % → 15 % (≈ 200 M€), reporté à l'avis de la HAS (juin 2027) ;
+s'il passe, une partie de l'économie est déjà au statu quo.
+
+Sources : Drees, Comptes de la santé 2024, fiche 13 ; Ifrap d'après la Cnam (part ALD) ; L'Officiel du thermalisme
+(05/11/2026) ; Public Sénat (HCAAM et Cour des comptes, 270 M€ en 2023).
+
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
 1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :

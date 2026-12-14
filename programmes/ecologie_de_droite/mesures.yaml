@@ -44,8 +44,8 @@ mesures:
 - {id: EDD-TVA-05, intitule: "Garde-fou : accise santé relevée l'année suivante du dépassement de la pente des dépenses de santé", source: "Proposition 3", traitement: "non modélisé : règle automatique ; assiette (tabac, alcool, sucre) trop étroite pour couvrir un dépassement de plusieurs Md€ par an"}
 - {id: EDD-SAN-00, intitule: "Pente des dépenses de santé ramenée à 0,9 % par an en volume (virage préventif fort)", source: "Proposition 3", traitement: "non repris : objectif de résultat (le texte le dit), comme les économies annoncées des autres programmes"}
 - {id: EDD-SAN-01, intitule: "Délai de carence à sept jours, privé et public", source: "Proposition 3", traitement: "ecologie_de_droite_mesures.carence_prive et carence_public"}
-- {id: EDD-SAN-02, intitule: "Transports sanitaires partagés", source: "Proposition 3", traitement: ecologie_de_droite_mesures.transports_sanitaires}
-- {id: EDD-SAN-03, intitule: "Cures thermales moins remboursées", source: "Proposition 3", traitement: ecologie_de_droite_mesures.cures}
+- {id: EDD-SAN-02, intitule: "Transports sanitaires plus remboursés hors urgence (demande d'Adrien du 14/12/2026, remplace les transports partagés)", source: "Proposition 3 (à mettre à jour)", traitement: ecologie_de_droite_mesures.transports_sanitaires}
+- {id: EDD-SAN-03, intitule: "Cures thermales plus remboursées par la Sécurité sociale (demande d'Adrien du 14/12/2026)", source: "Proposition 3 (à mettre à jour)", traitement: ecologie_de_droite_mesures.cures}
 - {id: EDD-SAN-04, intitule: "IA contre la fraude des professionnels de santé", source: "Proposition 3", traitement: ecologie_de_droite_mesures.fraude_sante}
 - {id: EDD-SAN-05, intitule: "IA dans l'imagerie", source: "Proposition 3", traitement: ecologie_de_droite_mesures.imagerie_ia}
 - {id: EDD-SAN-06, intitule: "Caisses de sécurité sociale : coûts de gestion −30 % avec l'IA", source: "Proposition 3", traitement: ecologie_de_droite_mesures.gestion_caisses}
