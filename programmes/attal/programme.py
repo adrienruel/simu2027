@@ -6,8 +6,9 @@ discours de 2026, recensés par programmes-2027.fr (106 mesures) ; fiche : mesur
 
 - **mesures simples** (groupe attal_mesures, moteur/programme_simple.py) ;
 - **mesures calculées** :
-  - « droit au brut » : cotisations salariales en moins (≈ 46 Md€ en prudent), impôt sur le revenu en plus, prestations
-    en moins, effet d'offre par OpenFisca (forme de la suppression de la CSG) ;
+  - « droit au brut » : CSG sur les salaires supprimée jusqu'à 270 € net par mois (≈ 78 Md€ en prudent, veille du
+    12/12/2026), impôt sur le revenu en plus, prestations en moins, effet d'offre par OpenFisca (forme de la
+    suppression de la CSG) ;
   - « année blanche » de 2028 : prestations et pensions non revalorisées une année (petites retraites protégées) ;
     l'économie sur les pensions s'éteint avec les retraités de 2028 ;
   - assurance chômage : baisse du chômage structurel.
@@ -32,10 +33,13 @@ class Attal(ProgrammeSimple):
         out, canaux = [], {}
         e = sq.effectifs(p, s)
 
-        # ATT-ECO-01 : « droit au brut », cotisations salariales en moins (entièrement déductibles)
+        # ATT-ECO-01 : « droit au brut », CSG sur les salaires supprimée jusqu'à 270 € net par mois (19/11/2026) ;
+        # seule la part déductible de la CSG (6,8 points sur 9,2) fait monter l'impôt sur le revenu
         out += bib.baisse_prelevements_salaries(
             p, idx, self.v("droit_au_brut.baisse", s), self.v("droit_au_brut.part_ir_retrouvee", s),
-            self.v("droit_au_brut.premiere_annee"), "ATT-ECO-01 — « droit au brut » : cotisations salariales supprimées")
+            self.v("droit_au_brut.premiere_annee"),
+            "ATT-ECO-01 — « droit au brut » : CSG sur les salaires supprimée jusqu'à 270 € net par mois",
+            deductible=6.8 / 9.2)
 
         # ATT-FIS-03 : année blanche de 2028 (prestations et pensions gelées un an)
         infl = p.val("inflation.base")["2028"]

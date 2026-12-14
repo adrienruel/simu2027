@@ -7,6 +7,10 @@ glucksmann,GLU-FIS-03,crise,1002,-0.019,3.0
 glucksmann,GLU-FIS-03,prudent,1504,-0.028,3.0
 glucksmann,GLU-FIS-03,median,3850,-0.069,3.0
 glucksmann,GLU-FIS-03,optimiste,7367,-0.126,3.0
+glucksmann,GLU-REV-02,crise,317,-0.274,20.0
+glucksmann,GLU-REV-02,prudent,475,-0.411,20.0
+glucksmann,GLU-REV-02,median,1438,-1.017,20.0
+glucksmann,GLU-REV-02,optimiste,3316,-1.86,20.0
 glucksmann,GLU-FIS-05,crise,-317,-0.02,1.2
 glucksmann,GLU-FIS-05,prudent,-171,-0.011,1.2
 glucksmann,GLU-FIS-05,median,-68,-0.004,1.2

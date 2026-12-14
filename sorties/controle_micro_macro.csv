@@ -33,7 +33,7 @@ lisnard,LIS-EMP-04,1.22,1.5,-19,0
 lisnard,LIS-SOC-01,-6.46,-3.75,72,1
 lisnard,LIS-ECO-03,2.35,2.57,-9,0
 lisnard,LIS-ECO-03b,1.59,1.75,-9,0
-lisnard,LIS-RET-01,15.31,17.58,-13,0
+lisnard,LIS-RET-01,0.0,4.87,-100,1
 roussel,PCF-FIS-02,8.0,8.0,0,0
 roussel,PCF-FIS-01,3.5,3.5,0,0
 roussel,PCF-FIS-06,-2.0,-2.0,0,0
@@ -75,13 +75,13 @@ le_pen,RN-FIS-03,-4.21,-3.46,22,0
 le_pen,RN-FAM-01,-3.41,-2.7,26,0
 le_pen,RN-IMM-01,1.59,3.96,-60,1
 philippe,PHI-SOC-07,-0.7,-0.64,9,0
-philippe,PHI-SOC-02,-0.2,-0.2,,0
-philippe,PHI-FIS-05,-0.1,-0.11,,0
 philippe,PHI-EMP-06,-1.5,-1.5,0,0
-philippe,PHI-EMP-02,2.85,3.51,-19,0
-philippe,PHI-RET-01,10.23,8.45,21,0
 philippe,PHI-FIS-02,-1.75,-1.47,19,0
+philippe,PHI-SOC-02,-0.2,-0.2,,0
+philippe,PHI-EMP-02,2.85,3.51,-19,0
 philippe,PHI-SOC-01,-7.74,-7.74,0,0
+philippe,PHI-FIS-05,-0.1,-0.11,,0
+philippe,PHI-RET-01,10.23,8.45,21,0
 philippe,PHI-SOC-06,2.34,0.78,199,1
 arthaud,ART-RET-01,-3.49,-4.4,-21,0
 arthaud,ART-ENE-02,-1.2,-1.2,0,0
@@ -104,6 +104,7 @@ zemmour,ZEM-KNA-04,2.34,2.15,9,0
 zemmour,ZEM-FIS-01,-77.8,-85.69,-9,0
 glucksmann,GLU-SOC-04,-2.0,-1.84,9,0
 glucksmann,GLU-FIS-03,3.0,3.0,0,0
+glucksmann,GLU-REV-02,20.0,0.0,,0
 glucksmann,GLU-FIS-05,1.2,1.2,0,0
 glucksmann,GLU-FIS-02,0.8,0.89,-10,0
 glucksmann,GLU-FIS-01,6.0,6.67,-10,0
@@ -113,4 +114,4 @@ glucksmann,GLU-RET-01,-22.8,-21.25,7,0
 glucksmann,GLU-FIS-01b,-11.53,-11.96,-4,0
 glucksmann,GLU-ECO-01,11.98,-7.22,-266,1
 attal,ATT-EMP-01,2.92,3.61,-19,0
-attal,ATT-ECO-01,-35.95,-34.59,4,0
+attal,ATT-ECO-01,-60.16,-59.8,1,0

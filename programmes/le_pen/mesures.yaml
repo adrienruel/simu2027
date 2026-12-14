@@ -6,6 +6,7 @@ programme:
   document: contre-budget et trajectoire financière du quinquennat (06/10/2026, non publié en ligne), site rassemblementnational.fr
   recensement: votons-2027.fr (programmes-2027.fr inaccessible depuis l'outil le 11/11/2026), candidats-presidentielle-2027.fr (illustratif), swipetonvote.fr, FranceBudget
   date_lecture: '2026-11-11'
+  mise_a_jour: '2026-12-12 : veille (retraites présentées le 17/11/2026, outre-mer le 27/11/2026)'
   avertissement: programme partiel ; à refaire à la publication du programme complet et du document du contre-budget
 mesures:
 - id: RN-ECO-00
@@ -87,7 +88,35 @@ mesures:
 - id: RN-RET-03
   intitule: "15 à 20 Md€ d'économies sur les retraites par des « corrections de mesures injustes », pilier de capitalisation"
   source: "contre-budget, 06/10/2026"
-  traitement: "économies : non chiffrées, non détaillées (retraites hors enveloppe, règle commune) ; pilier de capitalisation : lecture commune du 16/11/2026 (dispositif de Retailleau, lectures_communes.capitalisation)"
+  traitement: "économies : non chiffrées, non détaillées (retraites hors enveloppe, règle commune) ; pilier de capitalisation : lecture commune du 16/11/2026 (dispositif de Retailleau, lectures_communes.capitalisation) ; précisé le 17/11/2026 (Public Sénat) : second pilier obligatoire et universel, d'abord pour les actifs de 52 ans au plus, fonds de « quasi 900 Md€ en une génération » sans taux ni cotisation : lecture commune gardée (à valider : le champ des 52 ans et moins est plus large que les seuls entrants)"
+- id: RN-RET-05
+  intitule: "Départ entre 60 et 62 ans par cinq paliers de six mois selon l'âge d'entrée dans l'emploi ; 40 annuités avant 20 ans, 42 après 23 ans"
+  source: "conférence de presse sur les retraites, Public Sénat, 17/11/2026"
+  traitement: "le_pen_mesures.paliers (entrées de 20 à 23 ans, en plus du profil de RN-RET-01)"
+- id: RN-RET-06
+  intitule: "Décote portée à 5 % par trimestre manquant, plafonnée à 50 % ; taux plein à 67 ans"
+  source: "conférence de presse sur les retraites, Public Sénat, 17/11/2026"
+  traitement: "le_pen_mesures.decote (économie estimée ; les 2,7 Md€ annoncés ne sont pas repris)"
+- id: RN-RET-07
+  intitule: "Majoration pour trois enfants supprimée peu à peu pour les pères, portée à 12 % pour les mères"
+  source: "conférence de presse sur les retraites, Public Sénat, 17/11/2026"
+  traitement: "le_pen_mesures.majorations_enfants"
+- id: RN-RET-08
+  intitule: "Droits à retraite acquis au titre du chômage réduits ; trimestre validé par un mi-temps au lieu de 150 heures au SMIC"
+  source: "conférence de presse sur les retraites, Public Sénat, 17/11/2026"
+  traitement: "le_pen_mesures.droits_chomage (économie estimée) ; validation par un mi-temps : non chiffrée (sens incertain)"
+- id: RN-RET-09
+  intitule: "APA et Aspa suspendues au-delà de 3 000 € de pension ; moitié des excédents de l'Unédic affectée aux retraites"
+  source: "conférence de presse sur les retraites, Public Sénat, 17/11/2026"
+  traitement: "le_pen_mesures.apa_aspa ; excédents de l'Unédic : transfert interne aux administrations publiques, sans effet sur le solde (9,7 Md€ annoncés, non repris)"
+- id: RN-OM-01
+  intitule: "Outre-mer : effort de l'État relevé de 10 %, loi de programmation sur douze ans, conseil interministériel deux fois par an"
+  source: "LCP, 27/11/2026"
+  traitement: "le_pen_mesures.outre_mer (≈ 3 Md€ sur le quinquennat annoncés, non repris)"
+- id: RN-OM-02
+  intitule: "Outre-mer : un aller-retour par an vers l'Hexagone à prix encadré"
+  source: "LCP, 27/11/2026"
+  traitement: "le_pen_mesures.continuite_territoriale"
 - id: RN-FAM-01
   intitule: "Soutien aux mères isolées doublé, contrôles renforcés"
   source: "rassemblementnational.fr"

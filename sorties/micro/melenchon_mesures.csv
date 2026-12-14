@@ -1,5 +1,5 @@
 programme,mesure,openfisca_md,moteur_md,ecart_pct,emplois_milliers,budget_emploi_md,d_rsa,d_ppa,d_asf,d_aide_logement,d_af,d_aspa,d_aah,d_impot_revenu,d_csg,note
-melenchon,LFI-PRE-06,-4.5,-4.5,0,-0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Derniers trous (22/11/2026), règle commune : montant du moteur réparti par enfant de 0 an(s) au plus."
+melenchon,LFI-PRE-06,-4.5,-4.5,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Derniers trous (22/11/2026), règle commune : montant du moteur réparti par enfant de 0 an(s) au plus."
 melenchon,LFI-REC-20,2.2,2.2,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"Derniers trous (22/11/2026) : exonération de cotisations des heures supplémentaires supprimée ; la population n'a pas les heures : montant du moteur sur les salariés du privé de 1 à 2,5 SMIC, au prorata du brut."
 melenchon,LFI-PRE-05,-5.8,-7.2,-20,-0.3,-0.01,-0.02,-0.01,0.0,-0.15,0.0,-0.0,0.0,1.04,0.16,"Roadmap 3.4 (22/11/2026) : la population n'a ni la durée d'indemnisation ni l'ancienneté ; le montant du moteur (à plein effet) se répartit au prorata de l'allocation des chômeurs. L'emploi passe par le canal de l'assurance chômage du programme, pas par la micro."
 melenchon,LFI-PRE-04,-1.45,-1.7,-15,-5.4,-0.09,-0.0,-0.04,0.0,1.49,0.0,0.0,0.0,0.0,0.0,

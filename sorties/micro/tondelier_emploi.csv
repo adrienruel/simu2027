@@ -1,8 +1,8 @@
 programme,mesure,scenario,emplois,budget_md,statique_md
-tondelier,PRE-14,crise,0,0.0,-5.5
-tondelier,PRE-14,prudent,0,0.0,-5.5
-tondelier,PRE-14,median,0,0.0,-5.5
-tondelier,PRE-14,optimiste,0,0.0,-5.5
+tondelier,PRE-14,crise,0,-0.0,-5.5
+tondelier,PRE-14,prudent,0,-0.0,-5.5
+tondelier,PRE-14,median,0,-0.0,-5.5
+tondelier,PRE-14,optimiste,0,-0.0,-5.5
 tondelier,COT-03,crise,0,0.0,4.0
 tondelier,COT-03,prudent,0,0.0,4.0
 tondelier,COT-03,median,0,0.0,4.0

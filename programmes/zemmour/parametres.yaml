@@ -101,11 +101,12 @@ zemmour_mesures:
     note: "Les effets de l'arrêt de l'immigration sur la population active, le PIB et les comptes (OCDE, 2021 : contribution nette des immigrés proche de zéro) ne sont pas encore modélisés : variante démographique à construire (solde migratoire de l'Insee)."
   eloignements:
     valeur: {id: ZEM-IMM-02, libelle: "« Remigration » : éloignements forcés en plus", poste: etat_missions, moteur: pib, debut: 2028, plein: 2030,
-             montant: {crise: 1.0, prudent: 0.8, median: 0.6, optimiste: 0.4}}
+             montant: {crise: 1.2, prudent: 1.0, median: 0.75, optimiste: 0.5}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Encadrement : coût d'un éloignement forcé ≈ 14 000 € (Sénat, rapport sur le PLF 2020, rétention, escorte, transport) ; 50 000 à 70 000 éloignements de plus par an, centres de rétention en plus"
+    source: "Encadrement : coût d'un éloignement forcé ≈ 14 000 € (Sénat, rapport sur le PLF 2020, rétention, escorte, transport) ; 50 000 à 70 000 éloignements de plus par an, centres de rétention en plus ; TF1 (10/11/2026) : étrangers sans emploi depuis plus de six mois expulsés (en septembre : un an)"
+    note: "Veille du 12/12/2026 : le seuil passe d'un an à six mois de chômage ; parmi les chômeurs, ceux de six mois à un an sont ≈ 20 % (Insee, enquête Emploi : ≈ 40 % de chômeurs depuis plus d'un an, ≈ 60 % depuis plus de six mois), d'où ≈ +25 % de personnes visées : 0,8 → 1,0 Md€ en prudent. Avant : 1,0 / 0,8 / 0,6 / 0,4. Expulsion d'étrangers en séjour régulier : contraire au droit au séjour (directive résidents de longue durée, CEDH) ; comptée comme appliquée, comme le reste de ZEM-IMM-02."
 
   # ---------------------------------------------------------------- économies identifiées (la liste de 80 Md€ n'est pas reprise)
   aide_developpement:

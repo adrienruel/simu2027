@@ -11,6 +11,7 @@ programme:
   url: https://assets.ericzemmour.fr/ressources/tracts/avenir-est-a-nous.pdf
   liste: https://programmes-2027.fr/candidats/zemmour/
   date_lecture: 2026-11-06
+  mise_a_jour: '2026-12-12 : veille (déclaration de candidature sur TF1, 10/11/2026)'
   plan_knafo: "Plan de Sarah Knafo, « 140 Md€ d'économies par an au minimum », 24 mesures (https://www.budget2027.fr/, lu le 06/11/2026), présenté par Reconquête comme la matière première du programme : une seule source de chiffrage citée (IA, rapport IGF-IGAS 2025)"
   annonces_non_saisies: "baisse de 100 Md€ par an des dépenses de l'État (CNews, 19/05/2026) ; plan de 80 Md€ d'économies urgentes (tract, 13/11/2025) ; 140 Md€ par an (budget2027.fr, S. Knafo, 24/09/2026) ; montants par ligne (15 Md€ APD, 8 Md€ renouvelables, 16 Md€ subventions, 8 Md€ politique de la Ville, 8 à 12 Md€ agences, 4 Md€ audiovisuel, 15 à 20 Md€ préférence nationale)"
 
@@ -43,7 +44,7 @@ mesures:
   - {id: ZEM-SEC-04, intitule: "Déchéance de nationalité des binationaux condamnés", source: "https://www.cnews.fr/france/2026-05-19/immigration-negative-erreur-de-la-binationalite-rassemblement-national-ce-quil", date: 2026-05-19, traitement: sans_effet}
   - {id: ZEM-IMM-01, intitule: "Arrêter l'immigration légale", source: "https://www.cnews.fr/france/2026-05-19/immigration-negative-erreur-de-la-binationalite-rassemblement-national-ce-quil", date: 2026-05-19,
      traitement: estime, cle: asile, note: "Dépenses d'asile seulement. L'effet sur la population active, le PIB et les comptes n'est pas chiffré : variante démographique à construire (solde migratoire de l'Insee), limite principale de ce chiffrage."}
-  - {id: ZEM-IMM-02, intitule: "« Remigration » : expulsions, y compris d'étrangers au chômage depuis un an", source: "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027", date: 2026-09-18, traitement: estime, cle: eloignements, note: "Coût des éloignements ; effets démographiques non chiffrés (voir ZEM-IMM-01)."}
+  - {id: ZEM-IMM-02, intitule: "« Remigration » : expulsions, y compris d'étrangers au chômage depuis six mois (un an en septembre ; TF1, 10/11/2026)", source: "https://www.publicsenat.fr/actualites/politique/eric-zemmour-officialise-sa-candidature-a-la-presidentielle-2027", date: 2026-09-18, traitement: estime, cle: eloignements, note: "Coût des éloignements ; effets démographiques non chiffrés (voir ZEM-IMM-01)."}
   - {id: ZEM-IMM-03, intitule: "Référendum sur l'immigration", source: "https://www.europe1.fr/politique/presidentielle-2027-pour-eric-zemmour-sa-candidature-a-lelysee-na-jamais-fait-lobjet-du-moindre-doute-1054310", date: 2026-09-04, traitement: sans_effet}
   - {id: ZEM-IMM-04, intitule: "Prestations non contributives et allocations familiales réservées aux Français ; AME supprimée", source: "https://assets.ericzemmour.fr/ressources/tracts/avenir-est-a-nous.pdf#page=2", date: 2026-10-06,
      traitement: estime, cle: "preference_famille, preference_logement, preference_pauvrete, ame", note: "Annonce : 15 à 20 Md€ et 1 Md€, non saisie. Ressortissants européens exclus (droit de l'Union) ; risque constitutionnel dans le prudent."}

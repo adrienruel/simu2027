@@ -6,6 +6,7 @@ programme:
   document: pages thématiques, carnets, Le livre noir, discours de Bayeux, fiches « Questions », entretiens (2026)
   recensement: https://programmes-2027.fr/candidats/lisnard/ (91 mesures)
   date_lecture: '2026-11-07'
+  mise_a_jour: '2026-12-12 : veille (entretien rapporté par La Gazette le 10/12/2026)'
   avertissement: pas de document programmatique complet ; site de campagne pas encore ouvert
 mesures:
 - id: LIS-ECO-01
@@ -86,8 +87,9 @@ mesures:
   source: Page programme (non datée)
   traitement: lisnard_mesures.embauche_rsa
 - id: LIS-RET-01
-  intitule: Capitalisation obligatoire amorcée par la désindexation des pensions au-delà de ≈ 2 000 €
-  source: Fiche « Questions », 03/10/2026
+  intitule: Capitalisation obligatoire amorcée par la désindexation « partielle et provisoire » des pensions au-delà de 2 200 €
+    (le 03/10/2026, au-delà d'environ 2 000 €)
+  source: La Gazette, 10/12/2026 ; Fiche « Questions », 03/10/2026
   traitement: 'calculé : lisnard_retraites.desindexation_* (économie estimée ; fonds de capitalisation public)'
 - id: LIS-RET-02
   intitule: Réforme de 2023 gardée (une page non datée évoque 65 ans)
@@ -374,8 +376,8 @@ mesures:
   source: Le livre noir, 22/04/2026, p. 24
   traitement: lisnard_mesures.insp (économie estimée)
 - id: LIS-TER-07
-  intitule: Effectifs publics −12 % (plus de 400 000 suppressions)
-  source: CNEWS, 28/10/2026
+  intitule: Effectifs publics −12 % (450 000 suppressions, « presque un point de PIB »)
+  source: La Gazette, 10/12/2026 ; CNEWS, 28/10/2026 (plus de 400 000)
   traitement: lisnard_mesures.postes_*
 - id: LIS-SOC-01
   intitule: Quotient familial déplafonné

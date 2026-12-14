@@ -6,6 +6,7 @@ programme:
   document: site de campagne (https://www.edouardphilippe.fr/programme, 15 pages thématiques mises à jour le 12/11/2026), interviews et discours de 2025-2026
   recensement: https://programmes-2027.fr/candidats/philippe/ (87 mesures), complété par la lecture des 15 pages du site le 12/11/2026
   date_lecture: '2026-11-12'
+  mise_a_jour: '2026-12-12 : veille (conférence de presse du 18/11/2026)'
   avertissement: programme présenté par thème, peu chiffré (le site « s'enrichit au fil de la campagne »)
 mesures:
 - id: PHI-ECO-01
@@ -152,6 +153,10 @@ mesures:
   intitule: Droits des bailleurs renforcés, pression fiscale réduite, pas d'encadrement des loyers
   source: Congrès de la FNAIM, 10/12/2025
   traitement: philippe_mesures.bailleurs
+- id: PHI-LOG-03
+  intitule: Frais de notaire supprimés pour le premier achat des moins de 35 ans
+  source: Conférence de presse, Public Sénat, 18/11/2026
+  traitement: philippe_mesures.notaire_primo
 - id: PHI-SAN-01
   intitule: Dépenses de santé stabilisées par la prévention et la technologie
   source: Site (« Pour une France plus prospère »)
@@ -452,6 +457,14 @@ mesures:
   intitule: Dissolution des Frères musulmans et des organisations affiliées
   source: Site, page Sécurité et Immigration, mise à jour du 12/11/2026
   traitement: non chiffré
+- id: PHI-SEC-14
+  intitule: 30 000 places de prison à construire
+  source: Conférence de presse, Public Sénat, 18/11/2026
+  traitement: 'philippe_mesures.prisons_invest ; fonctionnement : philippe_mesures.prisons_fonctionnement (PHI-SEC-14b)'
+- id: PHI-SEC-14b
+  intitule: '30 000 places de prison : fonctionnement'
+  source: Conférence de presse, Public Sénat, 18/11/2026
+  traitement: philippe_mesures.prisons_fonctionnement
 - id: PHI-IMM-08
   intitule: 'Double peine rétablie : expulsion et perte des prestations des étrangers délinquants'
   source: Site, page Immigration, mise à jour du 12/11/2026

@@ -50,11 +50,17 @@ lisnard_retraites:
     unite: sans_unite
     statut: DECISION
   desindexation_part:
-    valeur: {crise: 0.65, prudent: 0.65, median: 0.65, optimiste: 0.65}
+    valeur: {crise: 0.18, prudent: 0.18, median: 0.18, optimiste: 0.18}
     unite: taux
     statut: DECISION
-    source: "Fiche « Questions » (03/10/2026) : amorçage de la capitalisation par la désindexation des pensions au-delà d'environ 2 000 € par mois. Part de la masse des pensions versée aux retraités au-delà de 2 000 € brut : 65 % (DÉCISION d'Adrien du 28/11/2026, contrôle micro/macro : 71 % dans la population synthétique, qui a un peu trop de hautes pensions ; Drees, Les retraités et les retraites 2025, fiche 5 : pension moyenne de droit direct 1 666 € fin 2023, 8 % au-delà de 3 000 € fin 2020). Avant le 28/11 : 0,30 à 0,45, encadrement non retrouvé dans les publications de la Drees"
-    note: "Économie non chiffrée par le candidat : estimée. Lecture : les pensions de plus de 2 000 € ne sont pas revalorisées de 2028 à 2032 (le quinquennat), puis le sont de nouveau ; la perte de niveau s'éteint avec les retraités concernés (durée moyenne ≈ 18 ans). Le fonds de capitalisation amorcé est public (comme le Fonds de réserve pour les retraites) : l'économie reste dans les comptes publics."
+    source: "La Gazette (10/12/2026) : « désindexation partielle et provisoire » des pensions au-delà de 2 200 € (Fiche « Questions » du 03/10/2026 : au-delà d'environ 2 000 €). DÉCISION d'Adrien du 12/12/2026 : « partielle » = seule la part de la pension au-delà de 2 200 € n'est pas revalorisée. Part de la masse des pensions qui dépasse 2 200 € brut : 20,2 % dans la population synthétique (parametres/donnees/population_synthetique_2026.csv), ramenée comme au seuil de 2 000 € (DÉCISION d'Adrien du 28/11/2026 : 65 % retenus pour 71,4 % dans la population, qui a un peu trop de hautes pensions) : 20,2 × 65 / 71,4 ≈ 18 %"
+    note: "Mis à jour le 12/12/2026 (veille). Avant : 0,65 de la masse des pensions au-delà de 2 000 €, gel complet (DÉCISION du 28/11/2026) ; lecture intermédiaire du 12/12 non retenue : 0,59 de la masse, moitié de l'inflation non rendue. Économie non chiffrée par le candidat : estimée (≈ 5 à 6 Md€ en 2032). Le fonds de capitalisation amorcé est public (comme le Fonds de réserve pour les retraites) : l'économie reste dans les comptes publics. La perte de niveau s'éteint avec les retraités concernés (durée moyenne ≈ 18 ans)."
+  desindexation_intensite:
+    valeur: {crise: 1.0, prudent: 1.0, median: 1.0, optimiste: 1.0}
+    unite: taux
+    statut: DECISION
+    source: "DÉCISION d'Adrien du 12/12/2026 : la part au-delà de 2 200 € n'est pas revalorisée du tout (intensité 1) ; la moitié de l'inflation non rendue sur toute la pension, lecture écartée"
+    note: "Part de l'inflation non rendue sur la part de la pension au-delà du seuil (1 : gel de cette part)."
   desindexation_annees:
     valeur: 5
     unite: annees
@@ -156,7 +162,7 @@ lisnard_mesures:
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "CNEWS (28/10/2026) : plus de 400 000 suppressions, 200 000 à 300 000 redéploiements ; réalisés (règle commune depuis la relecture neutre du 11/11/2026 : précédent de la RGPP) : 120 000 (crise), 200 000 (prudent), 300 000 (médian), 400 000 (optimiste) ; 55 000 € par poste ; 45 % État, 35 % collectivités, 20 % hôpitaux (même ventilation que retailleau_mesures)"
+    source: "La Gazette (10/12/2026) : 450 000 postes d'agents publics supprimés (« presque un point de PIB », 30 Md€ annoncés, non repris) ; CNEWS (28/10/2026) : plus de 400 000 suppressions, 200 000 à 300 000 redéploiements ; réalisés (règle commune depuis la relecture neutre du 11/11/2026 : précédent de la RGPP) : 120 000 (crise), 200 000 (prudent), 300 000 (médian), 400 000 (optimiste) ; 55 000 € par poste ; 45 % État, 35 % collectivités, 20 % hôpitaux (même ventilation que retailleau_mesures)"
   postes_collectivites:
     valeur: {id: LIS-TER-07, libelle: "Effectifs publics −12 % : collectivités", poste: collectivites, moteur: pib, debut: 2028, plein: 2032, fp: true, postes: true,
              montant: {crise: -2.31, prudent: -3.85, median: -5.78, optimiste: -7.7}}

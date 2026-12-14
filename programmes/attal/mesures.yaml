@@ -9,12 +9,13 @@ programme:
     2026
   recensement: https://programmes-2027.fr/candidats/attal/ (106 mesures)
   date_lecture: '2026-11-07'
+  mise_a_jour: '2026-12-12 : veille (France 2, 19/11/2026) ; programme complet annoncé pour janvier 2027'
   avertissement: pas de programme complet au 6/11/2026 ; les mesures tirées seulement des conventions et pétitions de Renaissance
     (2025) sont des propositions du parti, non chiffrées
 mesures:
 - id: ATT-ECO-01
-  intitule: 'Droit au brut : +250 € net par mois au salaire médian (cotisations salariales supprimées)'
-  source: Site du candidat, Le Télégramme, 22/07/2026
+  intitule: 'Droit au brut : CSG sur les salaires supprimée, jusqu''à 270 € net par mois (avant le 19/11/2026 : +250 € net au salaire médian, cotisations salariales supprimées)'
+  source: France 2, L'Heure de vérité, 19/11/2026 (Capital) ; site du candidat, Le Télégramme, 22/07/2026
   traitement: 'calculé : attal_droit_au_brut'
 - id: ATT-ECO-02
   intitule: 'Carburant : barème kilométrique, bonus électrique d''occasion, boîtier E85, prime carburant à 1 000 €'

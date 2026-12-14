@@ -63,7 +63,7 @@ def empreinte_parametres() -> str:
     import yaml
     h = hashlib.sha256()
     for f in fichiers_parametres():
-        h.update(str(f.relative_to(RACINE)).encode())
+        h.update(f.relative_to(RACINE).as_posix().encode())
         if f.suffix in (".yaml", ".yml"):
             contenu = _sans_documentation(yaml.safe_load(f.read_text(encoding="utf-8")))
             h.update(json.dumps(contenu, sort_keys=True, ensure_ascii=False, default=str).encode())
@@ -84,7 +84,7 @@ def empreinte_calcul(noms: list[str] | None = None) -> str:
     autres = [f for f in (RACINE / "parametres").rglob("*") if f.is_file() and "commun" not in f.parts]
     code = [f for d in ("moteur", "programmes") for f in (RACINE / d).rglob("*.py") if "__pycache__" not in f.parts]
     for f in sorted(autres) + sorted(code):
-        h.update(str(f.relative_to(RACINE)).encode())
+        h.update(f.relative_to(RACINE).as_posix().encode())
         if f.suffix in (".yaml", ".yml") and "parametres" in f.parts:
             contenu = _sans_documentation(yaml.safe_load(f.read_text(encoding="utf-8")))
             h.update(json.dumps(contenu, sort_keys=True, ensure_ascii=False, default=str).encode())
@@ -129,12 +129,27 @@ def _script_principal() -> str:
     return Path(getattr(m, "__file__", "inconnu")).stem
 
 
+def _verrouiller(verrou) -> None:
+    """Verrou exclusif sur le fichier ouvert, sous Unix (fcntl) comme sous Windows (msvcrt)."""
+    try:
+        import fcntl
+    except ImportError:  # Windows
+        import msvcrt
+        import time
+        while True:
+            try:
+                msvcrt.locking(verrou.fileno(), msvcrt.LK_NBLCK, 1)
+                return
+            except OSError:
+                time.sleep(0.05)
+    fcntl.flock(verrou, fcntl.LOCK_EX)
+
+
 def enregistrer(fichiers, script: str | None = None, note: str | None = None) -> None:
     """Inscrit au manifeste les fichiers que le script vient d'écrire (noms relatifs à sorties/, ou chemins).
 
     Verrou de fichier : plusieurs processus de la micro peuvent écrire en même temps. Un fichier hors de sorties/,
     est ignoré."""
-    import fcntl
     if isinstance(fichiers, (str, Path)):
         fichiers = [fichiers]
     noms = []
@@ -144,7 +159,7 @@ def enregistrer(fichiers, script: str | None = None, note: str | None = None) ->
             rel = f.resolve().relative_to(SORTIES.resolve())
         except ValueError:
             continue
-        noms.append(str(rel))
+        noms.append(rel.as_posix())
     if not noms:
         return
     script = script or _script_principal()
@@ -152,7 +167,7 @@ def enregistrer(fichiers, script: str | None = None, note: str | None = None) ->
     quand = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     emp = empreinte_parametres()
     with (SORTIES / ".manifeste.verrou").open("w") as verrou:
-        fcntl.flock(verrou, fcntl.LOCK_EX)
+        _verrouiller(verrou)
         m = lire()
         for nom in noms:
             m["fichiers"][nom] = {"sha256": empreinte_fichier(SORTIES / nom), "script": script, "date": quand, **c,
@@ -167,7 +182,7 @@ def suivis() -> list[str]:
         if not f.is_file() or f == MANIFESTE or f.name == ".manifeste.verrou":
             continue
         rel = f.relative_to(SORTIES)
-        out.append(str(rel))
+        out.append(rel.as_posix())
     return sorted(out)
 
 
