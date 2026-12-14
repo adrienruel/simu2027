@@ -201,6 +201,20 @@ comptes) à 1,5 Md€ (IGAS), chiffres anciens ; collectivités et hôpitaux non
 2,0 Md€ (crise / prudent / médian / optimiste) ; après les prélèvements qui reviennent sur ces rémunérations, l'effet net
 sur le solde est de ≈ 0,6 Md€. Déficit médian 2037 : 6,11 → 6,09 % du PIB. Les agents gardent la part enfant du RUI.
 
+## Doublons avec le RUI supprimés (14/12/2026)
+
+Demande d'Adrien : retirer ce qui fait doublon avec le programme. Deux lignes ajoutées, toutes deux remplacées par le RUI :
+
+| Ligne | Économie (crise / prudent / médian / optimiste), Md€ | Source |
+|---|---|---|
+| EDD-EMP-09 : aide à l'embauche d'apprentis | 1,8 / 2,2 / 2,7 / 3,2 (3,5 Md€ versés en 2025) | ASP, Dares ; Cour des comptes (25/11/2026) |
+| EDD-SOC-05 : prime de Noël des minima sociaux | 0,4 / 0,45 / 0,47 / 0,47 | MoneyVox (466,5 M€ en 2025) |
+
+Effet sur le déficit médian : 6,09 → 6,01 % du PIB en 2037, 4,38 → 4,24 % en 2050. Non modélisé : le recul des contrats
+d'apprentissage sans l'aide (le RUI du jeune et la part du RUI versée à l'employeur, EDD-EMP-04, le compensent en
+partie). Écartées parce qu'elles contredisent le manifeste : sur-rémunérations des agents publics outre-mer et indemnité
+temporaire de retraite (l'État s'engage à y dépenser « au moins autant qu'aujourd'hui »).
+
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
 1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :
