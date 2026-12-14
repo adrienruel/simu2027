@@ -123,22 +123,20 @@
    "parametres": "ee41fa941b2a5148"
   },
   "comparaison_incertitude.csv": {
-   "sha256": "bda959a7450906ed7b3bbd073785b72fcf797486627bc5fffd9e5246b7231549",
+   "sha256": "fc94d43a7d196684baed7d0db21137a25376d932dbcde504f7f7c59a3225873f",
    "script": "outils.export_incertitude",
-   "date": "2026-11-29T22:13:38Z",
-   "commit": "c010a97",
+   "date": "2026-12-14T16:10:00Z",
+   "commit": "b864cb4",
    "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
   },
   "comparaison_incertitude_fonds.csv": {
-   "sha256": "668b3dc3aa6358fa6383b01ab7980aca1d430c8260ed9b9ed532ba1d3f84669d",
+   "sha256": "7f9ef5098f2911483498f0dbba7ca3007da7879dad24839de592e90369c8ed67",
    "script": "outils.export_incertitude",
-   "date": "2026-11-29T22:13:39Z",
-   "commit": "c010a97",
+   "date": "2026-12-14T16:10:02Z",
+   "commit": "b864cb4",
    "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
   },
   "comparaison_incidence_entreprises.csv": {
    "sha256": "0cc2f095a27d22f32781a77470ff3e24e1839ba694fe189325f2eaf5add7769f",
@@ -229,12 +227,12 @@
    "parametres": "ee41fa941b2a5148"
   },
   "comparateur.html": {
-   "sha256": "559b1c6587305414aa6c10bcf87b2ce9503fa4f1cf06344b86a41cff81e5c0a6",
+   "sha256": "a605c3341bf19584c9e76ab0cf05bccd34a184b0ef8057c039369b092396e268",
    "script": "outils.page_comparateur",
-   "date": "2026-12-02T07:08:38Z",
-   "commit": "3fed6f5",
-   "code_non_commite": true,
-   "parametres": "74a9ded1656e9efa"
+   "date": "2026-12-14T16:10:07Z",
+   "commit": "b864cb4",
+   "code_non_commite": false,
+   "parametres": "ee41fa941b2a5148"
   },
   "controle_micro_macro.csv": {
    "sha256": "183b714c967f1b06ec312779391224eef7cb4d5974318463291f52a116af47de",
@@ -262,40 +260,52 @@
    "parametres": "ee41fa941b2a5148"
   },
   "incertitude_rho0.json": {
-   "sha256": "351fe303ed6d547023679acaefb690c6f700dd23ede45683de2c699caefa4343",
+   "sha256": "cf41cfeebacd4639f9bf761d6813139e0e7c4f8496c7c5faf87b204422f98a8e",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T21:54:24Z",
-   "commit": "c010a97",
+   "date": "2026-12-14T16:09:47Z",
+   "commit": "b864cb4",
    "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
   },
   "incertitude_rho1.json": {
-   "sha256": "58ef99ce28de2a1e9df978ad10ee87fa1451634700dba8b13da6a9fad1c00774",
+   "sha256": "492fc613b4cbc968595db795c4f188b29e27eec369fc626228e5cedc84c3ade7",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T22:13:29Z",
-   "commit": "c010a97",
+   "date": "2026-12-14T16:09:37Z",
+   "commit": "b864cb4",
    "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
   },
   "incertitude_tirages_rho0_graine2029.jsonl": {
-   "sha256": "b092b9d6b95a75987614b056aa0b301a9c625406ce8c0aec6e95ebebe76d6d80",
+   "sha256": "59ad9e68f13e76090524b47d408c2aabf4d0e53308a90ac9ce9257c36b60fef7",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T21:54:24Z",
-   "commit": "c010a97",
+   "date": "2026-12-14T16:09:47Z",
+   "commit": "b864cb4",
    "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
+  },
+  "incertitude_tirages_rho0_graine2029.signature.json": {
+   "sha256": "e6da73cb7c10cfb3fd6429d50c0a3f29eda25061e4073697c706247f372140ac",
+   "script": "moteur.incertitude",
+   "date": "2026-12-14T16:09:47Z",
+   "commit": "b864cb4",
+   "code_non_commite": false,
+   "parametres": "ee41fa941b2a5148"
   },
   "incertitude_tirages_rho1_graine2029.jsonl": {
-   "sha256": "56a692646ea06d9f55d64eba6acca67c8595ba45e4acdaac9e839baefdc351d3",
+   "sha256": "71749f007f180aa266c6f885737911af44edec95eefda6ba3bef47731abcdefa",
    "script": "moteur.incertitude",
-   "date": "2026-11-29T22:13:29Z",
-   "commit": "c010a97",
+   "date": "2026-12-14T16:09:37Z",
+   "commit": "b864cb4",
    "code_non_commite": false,
-   "parametres": "74a9ded1656e9efa",
-   "note": "02/12/2026 : empreinte reportée sans recalcul ; seuls des champs documentaires, des valeurs anciennes que rien ne lisait et un groupe de paramètres mort ont changé, photo du moteur identique au bit près"
+   "parametres": "ee41fa941b2a5148"
+  },
+  "incertitude_tirages_rho1_graine2029.signature.json": {
+   "sha256": "7e7c6d5ce353e05f3550658a6f3fbe2175391bac343b893a4eb652fbc49387d9",
+   "script": "moteur.incertitude",
+   "date": "2026-12-14T16:09:37Z",
+   "commit": "b864cb4",
+   "code_non_commite": false,
+   "parametres": "ee41fa941b2a5148"
   },
   "micro/arthaud_deciles.csv": {
    "sha256": "e7f6120fc4d41a91cb27657c282fe13cd31c74f6f5d207bc5adec995c2f11d75",
