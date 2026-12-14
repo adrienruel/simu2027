@@ -63,7 +63,7 @@ def empreinte_parametres() -> str:
     import yaml
     h = hashlib.sha256()
     for f in fichiers_parametres():
-        h.update(str(f.relative_to(RACINE)).encode())
+        h.update(f.relative_to(RACINE).as_posix().encode())
         if f.suffix in (".yaml", ".yml"):
             contenu = _sans_documentation(yaml.safe_load(f.read_text(encoding="utf-8")))
             h.update(json.dumps(contenu, sort_keys=True, ensure_ascii=False, default=str).encode())
@@ -84,7 +84,7 @@ def empreinte_calcul(noms: list[str] | None = None) -> str:
     autres = [f for f in (RACINE / "parametres").rglob("*") if f.is_file() and "commun" not in f.parts]
     code = [f for d in ("moteur", "programmes") for f in (RACINE / d).rglob("*.py") if "__pycache__" not in f.parts]
     for f in sorted(autres) + sorted(code):
-        h.update(str(f.relative_to(RACINE)).encode())
+        h.update(f.relative_to(RACINE).as_posix().encode())
         if f.suffix in (".yaml", ".yml") and "parametres" in f.parts:
             contenu = _sans_documentation(yaml.safe_load(f.read_text(encoding="utf-8")))
             h.update(json.dumps(contenu, sort_keys=True, ensure_ascii=False, default=str).encode())
@@ -159,7 +159,7 @@ def enregistrer(fichiers, script: str | None = None, note: str | None = None) ->
             rel = f.resolve().relative_to(SORTIES.resolve())
         except ValueError:
             continue
-        noms.append(str(rel))
+        noms.append(rel.as_posix())
     if not noms:
         return
     script = script or _script_principal()
@@ -182,7 +182,7 @@ def suivis() -> list[str]:
         if not f.is_file() or f == MANIFESTE or f.name == ".manifeste.verrou":
             continue
         rel = f.relative_to(SORTIES)
-        out.append(str(rel))
+        out.append(rel.as_posix())
     return sorted(out)
 
 
