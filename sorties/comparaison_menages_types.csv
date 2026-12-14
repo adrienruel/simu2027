@@ -21,28 +21,28 @@ Arthaud (Lutte ouvrière) — partiel|couple_deux_medians,Arthaud (Lutte ouvriè
 Arthaud (Lutte ouvrière) — partiel|couple_cadre_median_deux_enfants,Arthaud (Lutte ouvrière) — partiel,couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,80908.0,2446.0,204.0,3.12,4
 Arthaud (Lutte ouvrière) — partiel|retraite_seul,Arthaud (Lutte ouvrière) — partiel,retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,19201.0,-321.0,-27.0,-1.65,4
 Arthaud (Lutte ouvrière) — partiel|couple_retraites,Arthaud (Lutte ouvrière) — partiel,couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,38642.0,346.0,29.0,0.9,4
-Attal (Renaissance)|jeune_smic,Attal (Renaissance),jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,20925.0,761.0,63.0,3.77,2
-Attal (Renaissance)|seul_smic,Attal (Renaissance),seul_smic,Personne seule au SMIC,1,20165.0,20925.0,761.0,63.0,3.77,2
-Attal (Renaissance)|seul_median,Attal (Renaissance),seul_median,"Personne seule, salaire médian",2,25027.0,26348.0,1320.0,110.0,5.28,2
-Attal (Renaissance)|seul_cadre,Attal (Renaissance),seul_cadre,"Personne seule, cadre (100 000 € de coût employeur)",3,47275.0,49681.0,2406.0,200.0,5.09,2
-Attal (Renaissance)|parent_isole_smic,Attal (Renaissance),parent_isole_smic,"Parent isolé au SMIC, un enfant de 8 ans",4,26516.0,26962.0,446.0,37.0,1.68,2
-Attal (Renaissance)|couple_deux_smic_deux_enfants,Attal (Renaissance),couple_deux_smic_deux_enfants,"Couple, deux SMIC, deux enfants (6 et 10 ans)",5,41945.0,43466.0,1521.0,127.0,3.63,2
-Attal (Renaissance)|couple_median_inactif_deux_enfants,Attal (Renaissance),couple_median_inactif_deux_enfants,"Couple, un salaire médian et un conjoint sans emploi, deux enfants (6 et 10 ans)",6,35297.0,36154.0,857.0,71.0,2.43,2
-Attal (Renaissance)|couple_deux_medians,Attal (Renaissance),couple_deux_medians,"Couple, deux salaires médians, sans enfant",7,49744.0,52386.0,2642.0,220.0,5.31,2
-Attal (Renaissance)|couple_cadre_median_deux_enfants,Attal (Renaissance),couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,81083.0,2620.0,218.0,3.34,2
+Attal (Renaissance)|jeune_smic,Attal (Renaissance),jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,21306.0,1142.0,95.0,5.66,2
+Attal (Renaissance)|seul_smic,Attal (Renaissance),seul_smic,Personne seule au SMIC,1,20165.0,21306.0,1142.0,95.0,5.66,2
+Attal (Renaissance)|seul_median,Attal (Renaissance),seul_median,"Personne seule, salaire médian",2,25027.0,27098.0,2070.0,173.0,8.27,2
+Attal (Renaissance)|seul_cadre,Attal (Renaissance),seul_cadre,"Personne seule, cadre (100 000 € de coût employeur)",3,47275.0,51233.0,3959.0,330.0,8.37,2
+Attal (Renaissance)|parent_isole_smic,Attal (Renaissance),parent_isole_smic,"Parent isolé au SMIC, un enfant de 8 ans",4,26516.0,27307.0,791.0,66.0,2.98,2
+Attal (Renaissance)|couple_deux_smic_deux_enfants,Attal (Renaissance),couple_deux_smic_deux_enfants,"Couple, deux SMIC, deux enfants (6 et 10 ans)",5,41945.0,44229.0,2284.0,190.0,5.44,2
+Attal (Renaissance)|couple_median_inactif_deux_enfants,Attal (Renaissance),couple_median_inactif_deux_enfants,"Couple, un salaire médian et un conjoint sans emploi, deux enfants (6 et 10 ans)",6,35297.0,36606.0,1309.0,109.0,3.71,2
+Attal (Renaissance)|couple_deux_medians,Attal (Renaissance),couple_deux_medians,"Couple, deux salaires médians, sans enfant",7,49744.0,53885.0,4141.0,345.0,8.32,2
+Attal (Renaissance)|couple_cadre_median_deux_enfants,Attal (Renaissance),couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,83364.0,4901.0,408.0,6.25,2
 Attal (Renaissance)|retraite_seul,Attal (Renaissance),retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,19523.0,0.0,0.0,0.0,2
 Attal (Renaissance)|couple_retraites,Attal (Renaissance),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,38296.0,0.0,0.0,0.0,2
-Glucksmann (Place publique)|jeune_smic,Glucksmann (Place publique),jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,21516.0,1352.0,113.0,6.7,10
-Glucksmann (Place publique)|seul_smic,Glucksmann (Place publique),seul_smic,Personne seule au SMIC,1,20165.0,21516.0,1352.0,113.0,6.7,10
-Glucksmann (Place publique)|seul_median,Glucksmann (Place publique),seul_median,"Personne seule, salaire médian",2,25027.0,25526.0,499.0,42.0,1.99,10
-Glucksmann (Place publique)|seul_cadre,Glucksmann (Place publique),seul_cadre,"Personne seule, cadre (100 000 € de coût employeur)",3,47275.0,48113.0,838.0,70.0,1.77,10
-Glucksmann (Place publique)|parent_isole_smic,Glucksmann (Place publique),parent_isole_smic,"Parent isolé au SMIC, un enfant de 8 ans",4,26516.0,27395.0,879.0,73.0,3.31,10
-Glucksmann (Place publique)|couple_deux_smic_deux_enfants,Glucksmann (Place publique),couple_deux_smic_deux_enfants,"Couple, deux SMIC, deux enfants (6 et 10 ans)",5,41945.0,44762.0,2818.0,235.0,6.72,10
-Glucksmann (Place publique)|couple_median_inactif_deux_enfants,Glucksmann (Place publique),couple_median_inactif_deux_enfants,"Couple, un salaire médian et un conjoint sans emploi, deux enfants (6 et 10 ans)",6,35297.0,35636.0,338.0,28.0,0.96,10
-Glucksmann (Place publique)|couple_deux_medians,Glucksmann (Place publique),couple_deux_medians,"Couple, deux salaires médians, sans enfant",7,49744.0,50672.0,928.0,77.0,1.87,10
-Glucksmann (Place publique)|couple_cadre_median_deux_enfants,Glucksmann (Place publique),couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,79678.0,1215.0,101.0,1.55,10
-Glucksmann (Place publique)|retraite_seul,Glucksmann (Place publique),retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,19591.0,68.0,6.0,0.35,10
-Glucksmann (Place publique)|couple_retraites,Glucksmann (Place publique),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,38368.0,72.0,6.0,0.19,10
+Glucksmann (Place publique)|jeune_smic,Glucksmann (Place publique),jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,21516.0,1352.0,113.0,6.7,11
+Glucksmann (Place publique)|seul_smic,Glucksmann (Place publique),seul_smic,Personne seule au SMIC,1,20165.0,21516.0,1352.0,113.0,6.7,11
+Glucksmann (Place publique)|seul_median,Glucksmann (Place publique),seul_median,"Personne seule, salaire médian",2,25027.0,25526.0,499.0,42.0,1.99,11
+Glucksmann (Place publique)|seul_cadre,Glucksmann (Place publique),seul_cadre,"Personne seule, cadre (100 000 € de coût employeur)",3,47275.0,48113.0,838.0,70.0,1.77,11
+Glucksmann (Place publique)|parent_isole_smic,Glucksmann (Place publique),parent_isole_smic,"Parent isolé au SMIC, un enfant de 8 ans",4,26516.0,27395.0,879.0,73.0,3.31,11
+Glucksmann (Place publique)|couple_deux_smic_deux_enfants,Glucksmann (Place publique),couple_deux_smic_deux_enfants,"Couple, deux SMIC, deux enfants (6 et 10 ans)",5,41945.0,44762.0,2818.0,235.0,6.72,11
+Glucksmann (Place publique)|couple_median_inactif_deux_enfants,Glucksmann (Place publique),couple_median_inactif_deux_enfants,"Couple, un salaire médian et un conjoint sans emploi, deux enfants (6 et 10 ans)",6,35297.0,35636.0,338.0,28.0,0.96,11
+Glucksmann (Place publique)|couple_deux_medians,Glucksmann (Place publique),couple_deux_medians,"Couple, deux salaires médians, sans enfant",7,49744.0,50672.0,928.0,77.0,1.87,11
+Glucksmann (Place publique)|couple_cadre_median_deux_enfants,Glucksmann (Place publique),couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,79678.0,1215.0,101.0,1.55,11
+Glucksmann (Place publique)|retraite_seul,Glucksmann (Place publique),retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,19591.0,68.0,6.0,0.35,11
+Glucksmann (Place publique)|couple_retraites,Glucksmann (Place publique),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,38368.0,72.0,6.0,0.19,11
 Le Pen (Rassemblement national) — partiel|jeune_smic,Le Pen (Rassemblement national) — partiel,jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,20569.0,404.0,34.0,2.01,11
 Le Pen (Rassemblement national) — partiel|seul_smic,Le Pen (Rassemblement national) — partiel,seul_smic,Personne seule au SMIC,1,20165.0,20678.0,514.0,43.0,2.55,11
 Le Pen (Rassemblement national) — partiel|seul_median,Le Pen (Rassemblement national) — partiel,seul_median,"Personne seule, salaire médian",2,25027.0,25626.0,599.0,50.0,2.39,11
@@ -64,7 +64,7 @@ Lisnard (Nouvelle Énergie)|couple_median_inactif_deux_enfants,Lisnard (Nouvelle
 Lisnard (Nouvelle Énergie)|couple_deux_medians,Lisnard (Nouvelle Énergie),couple_deux_medians,"Couple, deux salaires médians, sans enfant",7,49744.0,56974.0,7231.0,603.0,14.54,10
 Lisnard (Nouvelle Énergie)|couple_cadre_median_deux_enfants,Lisnard (Nouvelle Énergie),couple_cadre_median_deux_enfants,"Couple, un cadre (100 000 €) et un salaire médian, deux enfants (6 et 10 ans)",8,78462.0,90584.0,12122.0,1010.0,15.45,10
 Lisnard (Nouvelle Énergie)|retraite_seul,Lisnard (Nouvelle Énergie),retraite_seul,"Retraité seul, pension de 1 700 € bruts par mois",9,19523.0,19523.0,0.0,0.0,0.0,10
-Lisnard (Nouvelle Énergie)|couple_retraites,Lisnard (Nouvelle Énergie),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,36714.0,-1582.0,-132.0,-4.13,10
+Lisnard (Nouvelle Énergie)|couple_retraites,Lisnard (Nouvelle Énergie),couple_retraites,"Couple de retraités, pensions de 2 200 € et 1 300 € bruts par mois",10,38296.0,38296.0,0.0,0.0,0.0,10
 Mélenchon (La France insoumise)|jeune_smic,Mélenchon (La France insoumise),jeune_smic,"Jeune salarié au SMIC, 24 ans, entré sur le marché du travail",0,20165.0,22105.0,1941.0,162.0,9.62,17
 Mélenchon (La France insoumise)|seul_smic,Mélenchon (La France insoumise),seul_smic,Personne seule au SMIC,1,20165.0,22105.0,1941.0,162.0,9.62,17
 Mélenchon (La France insoumise)|seul_median,Mélenchon (La France insoumise),seul_median,"Personne seule, salaire médian",2,25027.0,25592.0,564.0,47.0,2.25,17
