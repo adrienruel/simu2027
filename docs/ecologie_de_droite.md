@@ -192,6 +192,15 @@ s'il passe, une partie de l'économie est déjà au statu quo.
 Sources : Drees, Comptes de la santé 2024, fiche 13 ; Ifrap d'après la Cnam (part ALD) ; L'Officiel du thermalisme
 (05/11/2026) ; Public Sénat (HCAAM et Cour des comptes, 270 M€ en 2023).
 
+## Supplément familial de traitement supprimé (14/12/2026)
+
+Demande d'Adrien (hors manifeste, à y ajouter) : le supplément familial de traitement (SFT) des agents publics est
+supprimé pour tous (`sft_supprime`, EDD-ETA-12). Barème 2027 : 2,29 € par mois pour un enfant, 77,71 à 117,29 € pour
+deux, 194,03 à 299,57 € pour trois, 138,66 à 217,82 € par enfant en plus. Coût pour l'État seul ≈ 1,3 Md€ (Cour des
+comptes) à 1,5 Md€ (IGAS), chiffres anciens ; collectivités et hôpitaux non sourcés. Économie retenue : 1,0 / 1,3 / 1,6 /
+2,0 Md€ (crise / prudent / médian / optimiste) ; après les prélèvements qui reviennent sur ces rémunérations, l'effet net
+sur le solde est de ≈ 0,6 Md€. Déficit médian 2037 : 6,11 → 6,09 % du PIB. Les agents gardent la part enfant du RUI.
+
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
 1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :

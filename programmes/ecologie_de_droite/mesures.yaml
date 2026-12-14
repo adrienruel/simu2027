@@ -78,6 +78,7 @@ mesures:
 - {id: EDD-ETA-09, intitule: "Audiovisuel public recentré", source: "Proposition 1", traitement: ecologie_de_droite_mesures.audiovisuel}
 - {id: EDD-ETA-10, intitule: "Fin des aides à la presse", source: "Proposition 1", traitement: ecologie_de_droite_mesures.presse}
 - {id: EDD-ETA-11, intitule: "Crédits du sport, de l'économie, de l'écologie hors énergie réduits", source: "Proposition 1", traitement: ecologie_de_droite_mesures.credits_sport_economie_ecologie}
+- {id: EDD-ETA-12, intitule: "Supplément familial de traitement supprimé pour tous les agents publics (demande d'Adrien du 14/12/2026)", source: "Demande d'Adrien (hors manifeste)", traitement: ecologie_de_droite_mesures.sft_supprime}
 - {id: EDD-ENE-01, intitule: "Plus de soutien aux renouvelables après 2028", source: "Proposition 4", traitement: "ecologie_de_droite_mesures.renouvelables et émissions"}
 # ------------------------------------------------------------------ 6. école
 - {id: EDD-EDU-01, intitule: "Enseignement privé sous contrat plus financé par l'État", source: "Proposition 6", traitement: ecologie_de_droite_mesures.prive_sous_contrat}

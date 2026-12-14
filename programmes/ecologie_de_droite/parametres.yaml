@@ -160,6 +160,14 @@ ecologie_de_droite_mesures:
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : jour de carence de 2018 ≈ 0,2 Md€ par an (Insee Analyses n° 46, 2019 : absences courtes en baisse) ; six jours de plus, sur des arrêts moins nombreux"
+  sft_supprime:
+    valeur: {id: EDD-ETA-12, libelle: "Supplément familial de traitement supprimé pour tous les agents publics (la part enfant du RUI le remplace)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029, fp: true,
+             montant: {crise: -1.0, prudent: -1.3, median: -1.6, optimiste: -2.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "SFT (2027) : 2,29 € par mois pour un enfant, 77,71 à 117,29 € pour deux, 194,03 à 299,57 € pour trois, 138,66 à 217,82 € par enfant en plus (salaireclair.fr d'après le barème officiel). Coût pour l'État seul ≈ 1,3 Md€ (Cour des comptes) à 1,5 Md€ (IGAS), chiffres anciens (Ifrap, 2014) ; collectivités et hôpitaux non chiffrés par les sources"
+    note: "Ajouté le 14/12/2026 (demande d'Adrien). Fourchette prudente : la part des collectivités et des hôpitaux n'est pas sourcée, et le coût de l'État date de plus de dix ans. Les agents perdent le supplément mais gardent la part enfant du RUI (règle commune du RUI, sans condition d'emploi public)."
   transports_sanitaires:
     valeur: {id: EDD-SAN-02, libelle: "Transports sanitaires plus remboursés, sauf urgence (transports demandés par le Samu, garde ambulancière)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2030,
              montant: {crise: -2.2, prudent: -3.0, median: -3.8, optimiste: -4.3}}
