@@ -171,6 +171,59 @@ Lecture et limites :
 - Calcul statique, à droits pleins (pas de non-recours), sans réaction de comportement, sans bourses, taxes locales, TVA écologique ni droits de succession. L'écart de +68 Md€ avec le -91 Md€ du calcul statique budgétaire vient de ces périmètres et du traitement des revenus du capital (flat tax à 12,8 %) : à ne pas additionner.
 - La variation en % pour les chômeurs et inactifs est trompeuse (base de revenu très faible).
 
+## Santé : transports sanitaires et cures thermales (14/12/2026)
+
+Demande d'Adrien : ne plus rembourser les transports sanitaires hors urgence, ni les cures thermales. Les deux lignes
+remplacent « transports partagés » et « cures moins remboursées » (`transports_sanitaires`, `cures`).
+
+| Mesure | Assiette (Sécurité sociale) | Économie retenue, Md€ de 2026 (crise / prudent / médian / optimiste) |
+|---|---|---|
+| Transports sanitaires hors urgence | 6,40 Md€ en 2024, dont ≈ 5,4 hors urgence et hors garde | 2,2 / 3,0 / 3,8 / 4,3 (au lieu de 0,15 à 0,5) |
+| Cures thermales | ≈ 260 M€ (soins ; 470 000 curistes) | 0,15 / 0,2 / 0,26 / 0,3 (au lieu de 0,05 à 0,2) |
+
+Effet sur le déficit (médian) : −0,08 point de PIB en 2037 et −0,16 en 2050 ; prudent 2037 : 8,94 % (au lieu de 9,01).
+Restent remboursés : transports demandés par le Samu (100 % depuis 2023), garde ambulancière (0,65 Md€), SMUR et
+transferts entre établissements (payés par les hôpitaux). Ce qui pèse sur la fourchette : 91 % de la dépense concerne des
+patients en ALD, cancer et dialyse en tête (35 %) ; une partie reviendrait en urgences requalifiées, en hospitalisations
+ou en dérogations (patients couchés). Le coût, ≈ 4 Md€, passe aux patients et aux complémentaires ; il n'est pas dans la
+microsimulation. Les cures : le PLFSS 2027 prévoit 65 % → 15 % (≈ 200 M€), reporté à l'avis de la HAS (juin 2027) ;
+s'il passe, une partie de l'économie est déjà au statu quo.
+
+Sources : Drees, Comptes de la santé 2024, fiche 13 ; Ifrap d'après la Cnam (part ALD) ; L'Officiel du thermalisme
+(05/11/2026) ; Public Sénat (HCAAM et Cour des comptes, 270 M€ en 2023).
+
+## Supplément familial de traitement supprimé (14/12/2026)
+
+Demande d'Adrien (hors manifeste, à y ajouter) : le supplément familial de traitement (SFT) des agents publics est
+supprimé pour tous (`sft_supprime`, EDD-ETA-12). Barème 2027 : 2,29 € par mois pour un enfant, 77,71 à 117,29 € pour
+deux, 194,03 à 299,57 € pour trois, 138,66 à 217,82 € par enfant en plus. Coût pour l'État seul ≈ 1,3 Md€ (Cour des
+comptes) à 1,5 Md€ (IGAS), chiffres anciens ; collectivités et hôpitaux non sourcés. Économie retenue : 1,0 / 1,3 / 1,6 /
+2,0 Md€ (crise / prudent / médian / optimiste) ; après les prélèvements qui reviennent sur ces rémunérations, l'effet net
+sur le solde est de ≈ 0,6 Md€. Déficit médian 2037 : 6,11 → 6,09 % du PIB. Les agents gardent la part enfant du RUI.
+
+## Doublons avec le RUI supprimés (14/12/2026)
+
+Demande d'Adrien : retirer ce qui fait doublon avec le programme. Deux lignes ajoutées, toutes deux remplacées par le RUI :
+
+| Ligne | Économie (crise / prudent / médian / optimiste), Md€ | Source |
+|---|---|---|
+| EDD-EMP-09 : aide à l'embauche d'apprentis | 1,8 / 2,2 / 2,7 / 3,2 (3,5 Md€ versés en 2025) | ASP, Dares ; Cour des comptes (25/11/2026) |
+| EDD-SOC-05 : prime de Noël des minima sociaux | 0,4 / 0,45 / 0,47 / 0,47 | MoneyVox (466,5 M€ en 2025) |
+
+Effet sur le déficit médian : 6,09 → 6,01 % du PIB en 2037, 4,38 → 4,24 % en 2050. Non modélisé : le recul des contrats
+d'apprentissage sans l'aide (le RUI du jeune et la part du RUI versée à l'employeur, EDD-EMP-04, le compensent en
+partie). Écartées parce qu'elles contredisent le manifeste : sur-rémunérations des agents publics outre-mer et indemnité
+temporaire de retraite (l'État s'engage à y dépenser « au moins autant qu'aujourd'hui »).
+
+## Crédit d'impôt emploi à domicile gardé pour la garde d'enfants (15/12/2026)
+
+Demande d'Adrien : garder le crédit d'impôt emploi à domicile pour la garde d'enfants. Le nouvel impôt unique n'a aucun
+crédit, et le crédit était dans l'impôt sur le revenu net qu'il remplace : sans ligne dédiée, il disparaissait en entier
+(7,2 Md€ en 2026). Rétabli pour la garde d'enfants et l'aide aux personnes âgées ou handicapées, soit 27 % du coût :
+≈ 1,9 Md€ par an (`credit_emploi_domicile_garde`, EDD-SOC-06). Les ≈ 5,3 Md€ de services du quotidien ne sont pas
+rétablis. Déficit médian 2037 : 6,01 → 6,06 % du PIB ; 2050 : 4,24 → 4,33 %. Le barème kilométrique (frais réels) n'a pas
+d'équivalent dans l'impôt unique et n'est pas rétabli.
+
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
 1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :
@@ -180,7 +233,7 @@ Lecture et limites :
    si les employeurs baissaient le coût pour garder le net (« embaucher coûte moins cher »), la base serait plus petite et
    la perte plus grande.
 2. **Effets d'offre et de demande extrapolés.** Le canal commun de l'offre de travail est calé sur des réformes de
-   quelques Md€ ; il est appliqué ici à une baisse de ≈ 190 Md€. Le multiplicateur compte le déficit plus large comme une
+   quelques Md€ ; il est appliqué ici à une baisse du coût du travail de l'ordre de 4 points de PIB (≈ 130 à 140 Md€). Le multiplicateur compte le déficit plus large comme une
    relance (+690 000 emplois en 2037) : un programme moins financé « gagne » ainsi de l'activité. Le fonds de
    capitalisation dans la macro est signalé comme un « effet haut » dans tout le comparateur (+48 Md€ de PIB en 2037).
 3. **Gel des pensions** : l'économie (≈ 55 à 60 Md€ nets des prélèvements en 2037) suppose un gel tenu vingt ans sans rattrapage ; les sous-indexations
@@ -257,3 +310,26 @@ Lecture et limites :
 
 Ce chiffrage est un premier passage : les fourchettes sans source sont à relire mesure par mesure, comme pour les autres
 programmes, et la microsimulation reste à faire.
+
+## Économies de dépenses ajoutées le 15/12/2026
+
+À la demande d'Adrien : produits de santé maîtrisés (1,9 Md€), MaPrimeRénov' supprimée de l'État (2,1 Md€ au niveau de 2027 ; le fonds la reprend, hors administrations publiques), revalorisations conventionnelles gelées (0,6), FCTVA réduit (0,3), CESE supprimé (0,03). Pass Culture gardé. Le déficit médian passe de 6,06 à 5,94 % du PIB en 2037 et de 4,33 à 4,11 % en 2050. Montants de la Cour des comptes (rapport du 9 novembre 2026), lus à travers des résumés (Ifrap, Aladom), pas dans le PDF.
+
+## Partie verte du fonds et accise carbone sur les importations (15/12/2026)
+
+- **Partie verte du fonds (EDD-FON-01)** : le fonds comble une part de l'écart entre les émissions du statu quo et le plafond des budgets carbone (décret n° 2026-636 du 16 juillet 2026 : 194 Mt par an pour 2034-2038, puis ligne droite vers 2050) : 0 % en crise, 10 % en prudent, 20 % au médian, 30 % en optimiste (choix d'Adrien), montée de 2035 à 2050, répartie entre transports (40 %), bâtiments (30 %) et industrie (30 %). Les six EPR2 sont déjà dans le statu quo : seul le supplément d'investissement compte. Les importations fossiles évitées (300 € par tonne, hypothèse non sourcée) ajoutent de la demande intérieure. Besoins d'investissement : +110 Md€ par an en brut, +63 en net d'ici 2030 (Trésor-Éco n° 342), sans ventilation par secteur.
+- **Accise carbone sur les importations (EDD-TVA-03, commun)** : assiette de 50 % des 110 Mt d'émissions importées pour la demande finale (SDES 2024, hypothèse sur la part), réaction de 5 à 20 % de l'assiette selon le scénario (borne : fuites de carbone de 5 à 30 %, Trésor-Éco n° 280), dont la moitié relocalisée en France à l'intensité de ecologie.intensite_relocalisee. Recette non comptée (rendement constant). Même lecture pour Philippe, Retailleau et Le Pen, qui proposent un ajustement ou une taxe carbone aux frontières : sans autre effet que sur les émissions importées et la relocalisation. Mélenchon (taxe kilométrique aux frontières) reste comptée comme recette annoncée.
+- **Effet** (médian, 2037, Écologie de droite) : émissions territoriales 3,97 t par habitant, empreinte 7,08 t (statu quo 7,14 t).
+- **Conséquence à connaître** : la relocalisation ajoute des émissions sur le territoire. Pour Philippe en prudent, l'effet sur les émissions territoriales devient positif (+0,7 Mt) alors que l'empreinte baisse : le test des émissions le lit désormais sur l'empreinte.
+
+## Arbitrages sur les niches (15/12/2026)
+
+- Gardées : régime mère-fille et taxe au tonnage ; impôt sur le revenu (niches maintenues) ; épargne ; outre-mer ; agriculture (gagnante avec le barème carbone).
+- Autres niches de l'IS : lues comme absorbées par la déduction immédiate des investissements (hypothèse, non chiffrée).
+- TICPE : aucune exemption, tout bascule dans la TVA écologique.
+- Niches du logement supprimées (EDD-LOG-03, ≈ 2,0 Md€ médian, source : Jaune « Logement » PLF 2026) ; Pinel gardé (droits acquis, 1,3 Md€ éteint).
+- Régimes spéciaux (décision du 15/12/2026) : mêmes règles que la réforme générale, les nés avant 1979 gardent leur régime, les autres passent au socle universel. Aucune ligne ajoutée ; subvention d'équilibre 2026 ≈ 6 Md€ (SNCF 3,2, RATP 0,9, mines 0,8, marins 0,8 ; IEG hors mission) ; le modèle ne distingue pas ces régimes dans le bloc retraites (non vérifié).
+
+## Impôt local des ménages (15/12/2026)
+
+Décision d'Adrien : transfert neutre. Les collectivités fixent librement leur impôt local (≈ 5 % en moyenne, estimé d'après leurs besoins de dépenses) ; l'État prélève d'autant moins (fin des dotations et des fractions d'impôts, ≈ 100 Md€). Le barème de l'impôt unique du modèle est donc lu comme le total État + local : aucune ligne ajoutée, solde public, macro et ménages types inchangés. Limites : la répartition entre État et collectivités n'est pas affichée ; un taux local qui varie d'une commune à l'autre change la facture d'un ménage à revenu égal (non modélisé) ; la taxe foncière des ménages reste au statu quo (non remplacée explicitement).

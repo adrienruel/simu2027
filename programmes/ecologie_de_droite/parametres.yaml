@@ -118,12 +118,13 @@ ecologie_de_droite_mesures:
     source: "Encadrement : aides au poste de l'insertion par l'activité économique ≈ 1,5 Md€, parcours emploi compétences ≈ 0,4 Md€, aides de France Travail ≈ 0,3 Md€ (PLF 2026, mission Travail et emploi) ; 138 500 salariés en insertion fin 2024 (Dares)"
     note: "Emplois perdus : canal de programme.py (« Subventions à l'emploi supprimées »)."
   aides_entreprises:
-    valeur: {id: EDD-ETA-04, instrument: capital_entreprises, libelle: "Aides aux entreprises devenues inutiles avec la fin des impôts de production", poste: recettes, moteur: pib, debut: 2029, plein: 2030,
-             montant: {crise: 0.5, prudent: 1.0, median: 1.5, optimiste: 2.0}}
+    valeur: {id: EDD-ETA-04, instrument: capital_entreprises, libelle: "Aides directes aux entreprises supprimées (hors énergie et défense) : devenues inutiles avec la fin des impôts de production", poste: recettes, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: 4.0, prudent: 6.0, median: 8.0, optimiste: 10.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Même encadrement que lisnard_mesures.subventions (aides compensant des charges : 2 à 8 Md€) ; le texte ne les liste pas"
+    source: "Jaune « Aides publiques aux entreprises » (octobre 2026, relayé par Vie publique) : aides budgétaires directes 24,3 Md€ en 2024 (périmètre socle 59,8 Md€). Retraits : aides aux employeurs d'alternants 4,4 Md€ (EDD-EMP-09), énergie ≈ 4,0 Md€ (67 % de 6,0 Md€ de charges de service public budgétaires), France 2030 et PIA 2,4 Md€ (fonds souverain), subventions à l'emploi ≈ 2,2 Md€ (EDD-EMP-03) : reste ≈ 11,3 Md€, défense non ventilée"
+    note: "Remplace le forfait de 1,5 Md€ (15/12/2026, demande d'Adrien : suppression de toutes les aides directes hors énergie et défense). Hypothèse : 35 à 90 % des ≈ 11,3 Md€ restants sont réellement supprimés (le reste : défense, agriculture, outre-mer, culture, non ventilés dans le jaune). Ventilation ligne à ligne (annexe 1 du jaune, p. 48) non lue. Effet sur l'investissement et l'emploi de ces aides non modélisé."
 
   # ---------------------------------------------------------------------------------- 3. TVA écologique et santé
   tva_ecologique_depart:
@@ -160,20 +161,94 @@ ecologie_de_droite_mesures:
     annee_euros: 2026
     statut: HYPOTHESE
     source: "Encadrement : jour de carence de 2018 ≈ 0,2 Md€ par an (Insee Analyses n° 46, 2019 : absences courtes en baisse) ; six jours de plus, sur des arrêts moins nombreux"
+  aide_apprentissage_supprimee:
+    valeur: {id: EDD-EMP-09, libelle: "Aide à l'embauche d'apprentis supprimée (remplacée par la part du RUI versée à l'employeur et par le RUI des jeunes)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -1.8, prudent: -2.2, median: -2.7, optimiste: -3.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "ASP : 3,5 Md€ d'aides aux employeurs d'apprentis versés en 2025, 16,0 Md€ de dépense nationale d'apprentissage en 2024 (Dares) ; Cour des comptes, 25/11/2026 : 10 à 20 % de la dépense exposés à la fraude et aux abus (Ifrap, 30/11/2026)"
+    note: "Ajouté le 14/12/2026 (demande d'Adrien) : l'aide est remplacée par le RUI des jeunes et la part du RUI versée à l'employeur (EDD-EMP-04, déjà chiffrée). Fourchette sous 3,5 Md€ : l'aide baisse déjà au statu quo (plan de réduction 2025-2026) et la fin de l'aide fait reculer les contrats, ce que le modèle ne chiffre pas (effet sur l'emploi des jeunes non modélisé). Les exonérations de cotisations (2,7 Md€) sont déjà dans l'impôt unique."
+  prime_noel_supprimee:
+    valeur: {id: EDD-SOC-05, libelle: "Prime de Noël des minima sociaux supprimée (remplacée par le RUI)", poste: pauvrete, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -0.4, prudent: -0.45, median: -0.47, optimiste: -0.47}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Prime de Noël 2025 : 466,5 M€, plus de 2,2 millions de foyers (MoneyVox, décembre 2026)"
+    note: "Ajouté le 14/12/2026 (demande d'Adrien) : la prime est versée aux bénéficiaires du RSA, de l'ASS et de l'allocation chômage, que le RUI remplace. Non reprise dans le calcul statique du RUI (qui retire le RSA, la prime d'activité, l'ASS, le chômage, les aides au logement, les allocations familiales et les bourses)."
+  credit_emploi_domicile_garde:
+    valeur: {id: EDD-SOC-06, libelle: "Crédit d'impôt emploi à domicile gardé pour la garde d'enfants et l'aide aux personnes âgées ou handicapées (rétabli dans l'impôt unique)", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -1.9, prudent: -1.9, median: -1.9, optimiste: -1.9}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Crédit d'impôt emploi à domicile : 7,2 Md€ en 2026, 4,9 millions de foyers ; garde d'enfants et aide aux personnes âgées ou handicapées = 27 % du coût, services du quotidien ≈ 5,3 Md€ (Cour des comptes, 9/11/2026, d'après Aladom)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : garder le crédit pour la garde d'enfants). Sans cette ligne, l'impôt unique n'a aucun crédit et le crédit disparaît en entier (il est inclus dans l'impôt sur le revenu net remplacé). Les 5,3 Md€ de services du quotidien ne sont pas rétablis. Montant constant en euros de 2026 ; non indexé sur la hausse de 52 % depuis 2018."
+  sft_supprime:
+    valeur: {id: EDD-ETA-12, libelle: "Supplément familial de traitement supprimé pour tous les agents publics (la part enfant du RUI le remplace)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029, fp: true,
+             montant: {crise: -1.0, prudent: -1.3, median: -1.6, optimiste: -2.0}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "SFT (2027) : 2,29 € par mois pour un enfant, 77,71 à 117,29 € pour deux, 194,03 à 299,57 € pour trois, 138,66 à 217,82 € par enfant en plus (salaireclair.fr d'après le barème officiel). Coût pour l'État seul ≈ 1,3 Md€ (Cour des comptes) à 1,5 Md€ (IGAS), chiffres anciens (Ifrap, 2014) ; collectivités et hôpitaux non chiffrés par les sources"
+    note: "Ajouté le 14/12/2026 (demande d'Adrien). Fourchette prudente : la part des collectivités et des hôpitaux n'est pas sourcée, et le coût de l'État date de plus de dix ans. Les agents perdent le supplément mais gardent la part enfant du RUI (règle commune du RUI, sans condition d'emploi public)."
   transports_sanitaires:
-    valeur: {id: EDD-SAN-02, libelle: "Transports sanitaires partagés", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2031,
-             montant: {crise: -0.15, prudent: -0.25, median: -0.35, optimiste: -0.5}}
+    valeur: {id: EDD-SAN-02, libelle: "Transports sanitaires plus remboursés, sauf urgence (transports demandés par le Samu, garde ambulancière)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2030,
+             montant: {crise: -2.2, prudent: -3.0, median: -3.8, optimiste: -4.3}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Encadrement : transports de patients ≈ 6 Md€ (Cnam, Charges et produits 2025), transport partagé visé par la LFSS 2024 (taux de partage ≈ 15 % à 30 %)"
+    source: "Drees, Comptes de la santé 2024 (fiche 13, décembre 2025) : transports sanitaires 6,86 Md€ en 2024, dont 6,40 Md€ par la Sécurité sociale (93 %) ; taxis 49 %, ambulances 31 %, VSL 16 % ; contrats et indemnités de garde ambulancière 0,65 Md€ ; transports d'urgence (Samu) pris en charge à 100 % depuis 2023 ; SMUR et transferts entre établissements hors champ (budgets hospitaliers). Patients en ALD ≈ 91 % de la dépense, cancer et dialyse ≈ 35 % (Ifrap, d'après la Cnam, 2022)"
+    note: "Mise à jour du 14/12/2026 (demande d'Adrien) : remplace « transports sanitaires partagés ». Assiette hors urgence ≈ 5,4 Md€ (6,4 moins la garde et ≈ 0,4 Md€ de transports demandés par le Samu), ≈ 5,6 Md€ en 2029. Réalisation 40 % (crise) à 80 % (optimiste) : transports requalifiés en urgence, hospitalisations ou dialyse en centre de proximité à la place, dérogations probables pour les patients couchés (ambulance). Transfert vers les patients et les complémentaires, surtout ALD (cancer, dialyse) ; effet sur les ménages non modélisé dans la micro."
   cures:
-    valeur: {id: EDD-SAN-03, libelle: "Cures thermales moins remboursées", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
-             montant: {crise: -0.05, prudent: -0.1, median: -0.15, optimiste: -0.2}}
+    valeur: {id: EDD-SAN-03, libelle: "Cures thermales plus remboursées par la Sécurité sociale (ALD comprises)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
+             montant: {crise: -0.15, prudent: -0.2, median: -0.26, optimiste: -0.3}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Encadrement : cures thermales ≈ 0,3 Md€ remboursés (Cnam)"
+    source: "Soins thermaux ≈ 400 M€, dont ≈ 260 M€ par l'Assurance maladie (L'Officiel du thermalisme, 05/11/2026) ; 270 M€ en 2023 (Haut Conseil pour l'avenir de l'assurance maladie, Cour des comptes, cité par Public Sénat) ; ≈ 470 000 curistes en 2025, un quart en ALD ; PLFSS 2027 : passage de 65 % à 15 % ≈ 200 M€, reporté à l'avis de la HAS (juin 2027)"
+    note: "Mise à jour du 14/12/2026 (demande d'Adrien) : déremboursement complet au lieu de « moins remboursées ». Crise et prudent plus bas : forfaits de transport et d'hébergement et indemnités journalières non chiffrés à part, maintien probable pour certaines ALD, et une partie déjà faite au statu quo si le décret de 2027 passe (≈ 0,2 Md€)."
+  produits_sante_maitrise:
+    valeur: {id: EDD-SAN-05, libelle: "Dépenses de produits de santé maîtrisées (médicaments, dispositifs médicaux)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2030,
+             montant: {crise: -1.0, prudent: -1.5, median: -1.9, optimiste: -2.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, rapport du 9 novembre 2026, lu à travers des résumés (Ifrap, Aladom) : ≈ 1,9 Md€ par an"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Crise et prudent plus bas : réalisation partielle. Risque de double compte avec les économies de santé déjà nommées (plafonnées par le bloc santé)."
+  maprimerenov_supprimee:
+    valeur: {id: EDD-ETA-13, libelle: "MaPrimeRénov' supprimée de l'État (le fonds la prend en charge, hors administrations publiques)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -1.5, prudent: -1.8, median: -2.1, optimiste: -2.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, 9 novembre 2026 (via résumés) : 3,2 Md€ en 2026, 2,1 Md€ en 2027"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : « c'est le fonds qui prendra »). Économie comptée pour l'État au niveau de 2027 ; la dépense du fonds n'est pas comptée (fonds hors administrations publiques, règle du programme) : à relire si le fonds est rangé dans les administrations publiques."
+  conventions_gel:
+    valeur: {id: EDD-SAN-06, libelle: "Revalorisations conventionnelles gelées", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
+             montant: {crise: -0.3, prudent: -0.45, median: -0.6, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, 9 novembre 2026 (via résumés) : ≈ 0,6 Md€"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien)."
+  fctva_reduit:
+    valeur: {id: EDD-COL-01, libelle: "FCTVA réduit (remboursement de TVA aux collectivités)", poste: collectivites, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -0.15, prudent: -0.2, median: -0.3, optimiste: -0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, 9 novembre 2026 (via résumés) : ≈ 0,3 Md€ en version réduite ; option à 2,0 Md€ non retenue (« qui décide paie »)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien)."
+  cese_supprime:
+    valeur: {id: EDD-ETA-14, libelle: "Conseil économique, social et environnemental supprimé", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -0.03, prudent: -0.03, median: -0.03, optimiste: -0.03}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Budget du CESE ≈ 0,03 Md€ (rapport sur les dépenses peu justifiées, 14/12/2026)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Pass Culture gardé (acceptabilité politique)."
   fraude_sante:
     valeur: {id: EDD-SAN-04, libelle: "IA contre la fraude, d'abord celle des professionnels de santé", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2032,
              montant: {crise: -0.1, prudent: -0.3, median: -0.5, optimiste: -0.8}}
@@ -336,6 +411,14 @@ ecologie_de_droite_mesures:
     statut: HYPOTHESE
     source: "Encadrement : autofinancement net des organismes HLM ≈ 2 à 3 Md€ (Banque des Territoires, Perspectives 2026) ; loyers libres : avantage de loyer ≈ 13 Md€ (manifeste, SDES), repris en partie par les bailleurs au fil des relocations"
     note: "Les locataires du parc social paient davantage (transfert des locataires vers les bailleurs) : effet sur les ménages non modélisé ici (micro)."
+  niches_logement:
+    valeur: {id: EDD-LOG-03, instrument: capital_menages, libelle: "Niches fiscales du logement supprimées (déduction des grosses réparations, éco-PTZ, TVA des logements intermédiaires), hors Pinel (droits acquis)", poste: recettes, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: 1.0, prudent: 1.5, median: 2.0, optimiste: 2.4}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Jaune « Logement » du PLF 2026 : déduction des grosses réparations ≈ 2,0 Md€ (2024, non chiffrée en 2026), éco-PTZ 0,26 Md€, TVA à 10 % des logements intermédiaires 0,39 Md€ ; fourchette plus basse que la somme (≈ 2,6 Md€) : report vers l'immobilier non déductible et moindres travaux"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : les niches du logement sont supprimées, le fonds finance l'investissement). Non comptés ici : TVA à 10 % et 5,5 % sur travaux (≈ 3,5 Md€) et TVA du logement social (≈ 1,2 Md€), remplacées par le barème de la TVA écologique ; Pinel (1,3 Md€, éteint) : droits acquis ; Loc'Avantages et LMNP : montants non lus dans le Jaune, à vérifier."
   departements:
     valeur: {id: EDD-TER-01, libelle: "Départements supprimés en mars 2034, compétences aux régions", poste: collectivites, moteur: pib, debut: 2034, plein: 2036,
              montant: {crise: 0.0, prudent: -0.3, median: -0.6, optimiste: -1.0}}
@@ -419,6 +502,18 @@ ecologie_de_droite_calcul:
     statut: HYPOTHESE
     source: "Manifeste, proposition 3 : valeur de l'action pour le climat (France Stratégie, rapport Quinet actualisé en 2025) : 269 € la tonne en 2029, 315 en 2030, 393 en 2037, en euros de 2026, sur tous les usages ; carburants ≈ 110 % → 98 % du prix hors taxe, gaz et fioul ≈ 40 % → 70 %, électricité ≈ 37 % → 5,5 % ; la hausse après 2029 n'est pas compensée"
     note: "Prix prolongé après 2037 par la pente de 2030-2037 (11,1 € par an). Recette en plus de la hausse non compensée = prix × émissions du programme − 269 × émissions du statu quo (transports, bâtiments, agriculture, aérien international au départ de France ≈ 20 Mt), l'érosion de l'assiette étant comptée des deux côtés ; le statu quo du noyau fait suivre le PIB aux accises (pas d'érosion) : écart de méthode signalé."
+  fonds_vert_part:
+    valeur: {crise: 0.0, prudent: 0.1, median: 0.2, optimiste: 0.3}
+    unite: taux
+    statut: HYPOTHESE
+    source: "Écart = émissions territoriales du statu quo − plafond des budgets carbone (décret n° 2026-636 du 16 juillet 2026 : 194 Mt par an pour 2034-2038, puis ligne droite vers l'objectif de 2050) ; environ 94 Mt en 2037 au médian"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien) : part de l'écart que comble la partie verte du fonds (nucléaire, réseaux, renouvelables, industrie verte, décarbonation) ; choix d'Adrien, pas une valeur d'étude. Les six EPR2 sont déjà dans le statu quo : seul le supplément d'investissement compte. Adrien : on peut augmenter tant que le fonds a l'argent et qu'il y a des projets."
+  fonds_vert:
+    valeur: {debut: 2035, plein: 2050, secteurs: {transports: 0.4, batiments: 0.3, industrie: 0.3}, eur_par_t_fossile_evite: 300.0}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Besoins d'investissement bas carbone : +110 Md€ par an en brut, +63 Md€ en net d'ici 2030 (Trésor-Éco n° 342, avril 2024), sans ventilation par secteur ; le prix hors taxes d'une tonne de CO2 fossile importée est approché par le contenu carbone du repo (ecologie.reponse_prix, ≈ 1,3 kg par euro TTC pour les carburants) corrigé des taxes"
+    note: "Montée en charge de 2035 à 2050 (le fonds ne change d'échelle qu'avec l'épargne, puis les participations de l'État à partir de 2047). Répartition entre secteurs : hypothèse. 300 € par tonne de CO2 fossile évitée : importation en moins, ajoutée à la demande intérieure (hypothèse non sourcée, ordre de grandeur)."
 
 ecologie_de_droite_chomage:
   reforme:
@@ -447,6 +542,12 @@ ecologie_de_droite_canaux:
     note: "IA dans l'administration (achetée à des entreprises françaises), sans montant : barème commun."
 
 ecologie_de_droite_ecologie:
+  accise_importations:
+    valeur: {id: "EDD-TVA-03", libelle: "Accise sur le carbone des biens manufacturés et des véhicules importés hors de l'Union, à partir de 2029", debut: 2029, plein: 2035}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 3 (paragraphe sur le carbone des produits importés) ; assiette, réaction et relocalisation : ecologie.accise_importations (commun)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Recette non comptée : le manifeste prévoit un rendement constant (TVA et accises rapportent ce que rapportent les taxes remplacées)."
   renouvelables:
     valeur: {id: "EDD-ENE-01", libelle: "Plus de contrats de soutien aux renouvelables après 2028", secteur: "energie", debut: 2029, plein: 2035, suit_intensite: false, effet_mt: {crise: 2.5, prudent: 1.5, median: 0.8, optimiste: 0.3}}
     unite: mt_co2e

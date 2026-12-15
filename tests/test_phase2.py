@@ -20,6 +20,13 @@ def test_emissions_des_cinq_programmes(p, nom, signe):
     MaPrimeRénov' ou des ZFE) émettent plus que le statu quo, les trois autres moins."""
     prog = noyau.charger(nom)
     b = em.bilan(p, "prudent", prog.mesures(p)["prudent"], prog.contexte(p)["prudent"])
+    if nom == "philippe":
+        # 15/12/2026 : son prix du carbone aux frontières (accise commune sur les importations) relocalise une partie de la
+        # production, donc ajoute des émissions territoriales (intensité de 0,7 en prudent) tout en baissant l'empreinte :
+        # on lit ce programme sur l'empreinte (domestique + importée), hors effet de l'activité
+        sq = em.bilan(p, "prudent")
+        assert b[2037]["empreinte"] - b[2037]["effet_activite"] < sq[2037]["empreinte"] - 0.05
+        return
     assert signe * b[2037]["effet_mesures"] > 0.05
 
 

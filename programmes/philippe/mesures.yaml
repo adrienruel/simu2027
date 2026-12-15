@@ -103,7 +103,7 @@ mesures:
 - id: PHI-CLI-02
   intitule: Prix du carbone aux frontières de l'UE
   source: Site (« … plus conquérante »)
-  traitement: hors budget national
+  traitement: philippe_ecologie.accise_importations (émissions importées seulement)
 - id: PHI-CLI-03
   intitule: Mêmes aides pour un véhicule électrique d'occasion que neuf
   source: Site (« … plus conquérante »)

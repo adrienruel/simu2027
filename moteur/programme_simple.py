@@ -337,6 +337,11 @@ class ProgrammeSimple:
             if not nom.startswith(prefixe):
                 continue
             x = par.valeur
+            if nom == prefixe + "accise_importations":
+                ph = em.accise_importations(p, s, x)
+                out.append(Mesure(f"{x['id']} — {x['libelle']} (émissions importées et relocalisation)", "recettes", {}, "physique",
+                                  physique=ph, vert="favorable"))
+                continue
             serie = em.profil(p, s, x)
             out.append(Mesure(f"{x['id']} — {x['libelle']} (émissions)", "recettes", {}, "physique",
                               physique={f"emissions_mt:{x['secteur']}": serie},

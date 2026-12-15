@@ -245,3 +245,24 @@ if __name__ == "__main__":
         b = bilan(p, s)
         print(f"  {s:<10}" + "  ".join(f"{t} : {b[t]['territoriales']:5.0f} / {b[t]['empreinte_hab']:4.1f} t / {b[t]['plafond_snbc']:4.0f}"
                                        for t in (2025, 2030, 2037, 2050, 2073)))
+
+def accise_importations(p: Parametres, s: str, x: dict) -> dict[str, dict[int, float]]:
+    """Accise sur le carbone des biens importés (15/12/2026, demande d'Adrien : pour tous les programmes qui la proposent).
+
+    Assiette : une part (ecologie.accise_importations.part_assiette) des émissions importées pour la demande finale
+    (110 Mt en 2024, SDES), suivant les importations du statu quo. Réaction : une part de l'assiette est évitée
+    (réaction par scénario), dont une part est relocalisée en France (« relocalisation_mt », intensité réduite) et
+    le reste est évité ailleurs (« importees_mt »). Montée de x["debut"] à x["plein"]. Recette non comptée ici."""
+    c = p.val("ecologie.accise_importations")
+    sq_b = bilan(p, s)
+    r_s = scenario(p, s)
+    react = _v(p, "ecologie.accise_importations_reaction", r_s)
+    out = {"importees_mt": {}, "relocalisation_mt": {}}
+    imp0 = p.val("ecologie.importations_2024")["importees"]
+    for t in ANNEES:
+        rampe = min(1.0, max(0.0, (t - x["debut"] + 1) / (x["plein"] - x["debut"] + 1)))
+        assiette = c["final_mt_2024"] * c["part_assiette"] * sq_b[t]["importees"] / imp0
+        evite = react * rampe * assiette
+        out["relocalisation_mt"][t] = c["part_relocalisee"] * evite
+        out["importees_mt"][t] = -(1 - c["part_relocalisee"]) * evite
+    return out

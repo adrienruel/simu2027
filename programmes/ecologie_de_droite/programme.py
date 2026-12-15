@@ -261,9 +261,33 @@ class EcologieDeDroite(ProgrammeSimple):
                    physique={"emissions_mt:transports": d_tr, "emissions_mt:batiments": d_bat}, vert="favorable"),
         ]
 
+    # ------------------------------------------------------------------ 4 bis. partie verte du fonds (électrification, industrie verte)
+    def _fonds_vert(self, p, s, idx) -> list[Mesure]:
+        """Part de l'écart entre les émissions du statu quo et le plafond des budgets carbone comblée par le fonds
+        (hypothèse d'Adrien, 15/12/2026), répartie entre secteurs, plus l'importation fossile évitée en demande."""
+        from moteur.ecologie import emissions as em
+        c, part = self.v("calcul.fonds_vert", s), self.v("calcul.fonds_vert_part", s)
+        terr, plafond = em.territoriales(p, s), em.snbc(p)
+        d = {i: {} for i in c["secteurs"]}
+        evite = {}
+        for t in ANNEES:
+            ecart = max(0.0, sum(terr[t].values()) - plafond.get(t, 0.0))
+            rampe = min(1.0, max(0.0, (t - c["debut"] + 1) / (c["plein"] - c["debut"] + 1)))
+            e = part * rampe * ecart
+            evite[t] = e
+            for i, w in c["secteurs"].items():
+                d[i][t] = -e * w
+        dem = {t: evite[t] * c["eur_par_t_fossile_evite"] / 1000 for t in ANNEES}
+        return [
+            Mesure("EDD-FON-01 — partie verte du fonds : électrification et décarbonation (émissions)", "recettes", {}, "physique",
+                   physique={f"emissions_mt:{i}": v for i, v in d.items()}, vert="favorable"),
+            Mesure("EDD-FON-01 — partie verte du fonds : importations fossiles évitées (demande)", "recettes", {}, "physique",
+                   physique={"demande_md": dem}),
+        ]
+
     def mesures_calculees(self, p, s, idx):
         out = (self._impot_unique(p, s, idx) + self._rui(p, s, idx) + self._retraites(p, s, idx)
-               + self._epargne(p, s, idx) + self._carbone(p, s, idx))
+               + self._epargne(p, s, idx) + self._carbone(p, s, idx) + self._fonds_vert(p, s, idx))
         canaux = {}
         e = sq.effectifs(p, s)
         h = -self.effet_ac(s)
