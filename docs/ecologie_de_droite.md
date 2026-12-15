@@ -215,6 +215,15 @@ d'apprentissage sans l'aide (le RUI du jeune et la part du RUI versée à l'empl
 partie). Écartées parce qu'elles contredisent le manifeste : sur-rémunérations des agents publics outre-mer et indemnité
 temporaire de retraite (l'État s'engage à y dépenser « au moins autant qu'aujourd'hui »).
 
+## Crédit d'impôt emploi à domicile gardé pour la garde d'enfants (15/12/2026)
+
+Demande d'Adrien : garder le crédit d'impôt emploi à domicile pour la garde d'enfants. Le nouvel impôt unique n'a aucun
+crédit, et le crédit était dans l'impôt sur le revenu net qu'il remplace : sans ligne dédiée, il disparaissait en entier
+(7,2 Md€ en 2026). Rétabli pour la garde d'enfants et l'aide aux personnes âgées ou handicapées, soit 27 % du coût :
+≈ 1,9 Md€ par an (`credit_emploi_domicile_garde`, EDD-SOC-06). Les ≈ 5,3 Md€ de services du quotidien ne sont pas
+rétablis. Déficit médian 2037 : 6,01 → 6,06 % du PIB ; 2050 : 4,24 → 4,33 %. Le barème kilométrique (frais réels) n'a pas
+d'équivalent dans l'impôt unique et n'est pas rétabli.
+
 ## Hypothèses fragiles, de la plus lourde à la plus légère
 
 1. **Barème de l'impôt unique** (ébauche du texte : −155 Md€ statique ; barème révisé : −9 Md€ ; reste le point le plus sensible : un point de taux sur la tranche de 12 500 à 40 000 € vaut ≈ 8 Md€). Le texte dit que les seuils « seront calibrés avec le chiffrage » :

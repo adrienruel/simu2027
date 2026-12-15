@@ -176,6 +176,14 @@ ecologie_de_droite_mesures:
     statut: HYPOTHESE
     source: "Prime de Noël 2025 : 466,5 M€, plus de 2,2 millions de foyers (MoneyVox, décembre 2026)"
     note: "Ajouté le 14/12/2026 (demande d'Adrien) : la prime est versée aux bénéficiaires du RSA, de l'ASS et de l'allocation chômage, que le RUI remplace. Non reprise dans le calcul statique du RUI (qui retire le RSA, la prime d'activité, l'ASS, le chômage, les aides au logement, les allocations familiales et les bourses)."
+  credit_emploi_domicile_garde:
+    valeur: {id: EDD-SOC-06, libelle: "Crédit d'impôt emploi à domicile gardé pour la garde d'enfants et l'aide aux personnes âgées ou handicapées (rétabli dans l'impôt unique)", poste: recettes, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -1.9, prudent: -1.9, median: -1.9, optimiste: -1.9}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Crédit d'impôt emploi à domicile : 7,2 Md€ en 2026, 4,9 millions de foyers ; garde d'enfants et aide aux personnes âgées ou handicapées = 27 % du coût, services du quotidien ≈ 5,3 Md€ (Cour des comptes, 9/11/2026, d'après Aladom)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : garder le crédit pour la garde d'enfants). Sans cette ligne, l'impôt unique n'a aucun crédit et le crédit disparaît en entier (il est inclus dans l'impôt sur le revenu net remplacé). Les 5,3 Md€ de services du quotidien ne sont pas rétablis. Montant constant en euros de 2026 ; non indexé sur la hausse de 52 % depuis 2018."
   sft_supprime:
     valeur: {id: EDD-ETA-12, libelle: "Supplément familial de traitement supprimé pour tous les agents publics (la part enfant du RUI le remplace)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029, fp: true,
              montant: {crise: -1.0, prudent: -1.3, median: -1.6, optimiste: -2.0}}
