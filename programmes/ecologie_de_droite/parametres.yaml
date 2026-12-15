@@ -208,6 +208,46 @@ ecologie_de_droite_mesures:
     statut: HYPOTHESE
     source: "Soins thermaux ≈ 400 M€, dont ≈ 260 M€ par l'Assurance maladie (L'Officiel du thermalisme, 05/11/2026) ; 270 M€ en 2023 (Haut Conseil pour l'avenir de l'assurance maladie, Cour des comptes, cité par Public Sénat) ; ≈ 470 000 curistes en 2025, un quart en ALD ; PLFSS 2027 : passage de 65 % à 15 % ≈ 200 M€, reporté à l'avis de la HAS (juin 2027)"
     note: "Mise à jour du 14/12/2026 (demande d'Adrien) : déremboursement complet au lieu de « moins remboursées ». Crise et prudent plus bas : forfaits de transport et d'hébergement et indemnités journalières non chiffrés à part, maintien probable pour certaines ALD, et une partie déjà faite au statu quo si le décret de 2027 passe (≈ 0,2 Md€)."
+  produits_sante_maitrise:
+    valeur: {id: EDD-SAN-05, libelle: "Dépenses de produits de santé maîtrisées (médicaments, dispositifs médicaux)", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2030,
+             montant: {crise: -1.0, prudent: -1.5, median: -1.9, optimiste: -2.2}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, rapport du 9 novembre 2026, lu à travers des résumés (Ifrap, Aladom) : ≈ 1,9 Md€ par an"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Crise et prudent plus bas : réalisation partielle. Risque de double compte avec les économies de santé déjà nommées (plafonnées par le bloc santé)."
+  maprimerenov_supprimee:
+    valeur: {id: EDD-ETA-13, libelle: "MaPrimeRénov' supprimée de l'État (le fonds la prend en charge, hors administrations publiques)", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -1.5, prudent: -1.8, median: -2.1, optimiste: -2.1}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, 9 novembre 2026 (via résumés) : 3,2 Md€ en 2026, 2,1 Md€ en 2027"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : « c'est le fonds qui prendra »). Économie comptée pour l'État au niveau de 2027 ; la dépense du fonds n'est pas comptée (fonds hors administrations publiques, règle du programme) : à relire si le fonds est rangé dans les administrations publiques."
+  conventions_gel:
+    valeur: {id: EDD-SAN-06, libelle: "Revalorisations conventionnelles gelées", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2029,
+             montant: {crise: -0.3, prudent: -0.45, median: -0.6, optimiste: -0.6}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, 9 novembre 2026 (via résumés) : ≈ 0,6 Md€"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien)."
+  fctva_reduit:
+    valeur: {id: EDD-COL-01, libelle: "FCTVA réduit (remboursement de TVA aux collectivités)", poste: collectivites, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -0.15, prudent: -0.2, median: -0.3, optimiste: -0.3}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Cour des comptes, 9 novembre 2026 (via résumés) : ≈ 0,3 Md€ en version réduite ; option à 2,0 Md€ non retenue (« qui décide paie »)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien)."
+  cese_supprime:
+    valeur: {id: EDD-ETA-14, libelle: "Conseil économique, social et environnemental supprimé", poste: etat_missions, moteur: pib, debut: 2029, plein: 2029,
+             montant: {crise: -0.03, prudent: -0.03, median: -0.03, optimiste: -0.03}}
+    unite: md_eur
+    annee_euros: 2026
+    statut: HYPOTHESE
+    source: "Budget du CESE ≈ 0,03 Md€ (rapport sur les dépenses peu justifiées, 14/12/2026)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Pass Culture gardé (acceptabilité politique)."
   fraude_sante:
     valeur: {id: EDD-SAN-04, libelle: "IA contre la fraude, d'abord celle des professionnels de santé", poste: sante, moteur: "bloc:sante", debut: 2029, plein: 2032,
              montant: {crise: -0.1, prudent: -0.3, median: -0.5, optimiste: -0.8}}
