@@ -329,3 +329,7 @@ programmes, et la microsimulation reste à faire.
 - TICPE : aucune exemption, tout bascule dans la TVA écologique.
 - Niches du logement supprimées (EDD-LOG-03, ≈ 2,0 Md€ médian, source : Jaune « Logement » PLF 2026) ; Pinel gardé (droits acquis, 1,3 Md€ éteint).
 - Régimes spéciaux (décision du 15/12/2026) : mêmes règles que la réforme générale, les nés avant 1979 gardent leur régime, les autres passent au socle universel. Aucune ligne ajoutée ; subvention d'équilibre 2026 ≈ 6 Md€ (SNCF 3,2, RATP 0,9, mines 0,8, marins 0,8 ; IEG hors mission) ; le modèle ne distingue pas ces régimes dans le bloc retraites (non vérifié).
+
+## Impôt local des ménages (15/12/2026)
+
+Décision d'Adrien : transfert neutre. Les collectivités fixent librement leur impôt local (≈ 5 % en moyenne, estimé d'après leurs besoins de dépenses) ; l'État prélève d'autant moins (fin des dotations et des fractions d'impôts, ≈ 100 Md€). Le barème de l'impôt unique du modèle est donc lu comme le total État + local : aucune ligne ajoutée, solde public, macro et ménages types inchangés. Limites : la répartition entre État et collectivités n'est pas affichée ; un taux local qui varie d'une commune à l'autre change la facture d'un ménage à revenu égal (non modélisé) ; la taxe foncière des ménages reste au statu quo (non remplacée explicitement).
