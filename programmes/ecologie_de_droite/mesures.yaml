@@ -98,5 +98,6 @@ mesures:
 # ------------------------------------------------------------------ 7. logement
 - {id: EDD-LOG-00, intitule: "Droit à construire opposable", source: "Propositions 1 et 7", traitement: "canal commun de l'offre de logements (intensité 1)"}
 - {id: EDD-LOG-01, intitule: "Fin des aides au logement social ; statut HLM supprimé, loyers libres", source: "Proposition 7", traitement: "ecologie_de_droite_mesures.logement_social_aides et bailleurs_sociaux_is ; hausse des loyers des locataires du parc social non modélisée"}
+- {id: EDD-LOG-03, intitule: "Niches fiscales du logement supprimées (grosses réparations, éco-PTZ, TVA des logements intermédiaires) ; Pinel conservé pour les droits acquis", source: "Décision d'Adrien 15/12/2026", traitement: ecologie_de_droite_mesures.niches_logement}
 - {id: EDD-LOG-03, intitule: "Expulsion en trois mois sans trêve hivernale, loyer prélevé sur le RUI, dépôt de garantie libre", source: "Proposition 7", traitement: "non chiffré"}
 - {id: EDD-LOG-04, intitule: "Protection contre la chaleur comme critère de décence", source: "Proposition 7", traitement: "non chiffré : coût pour les bailleurs"}

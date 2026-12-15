@@ -321,3 +321,11 @@ programmes, et la microsimulation reste à faire.
 - **Accise carbone sur les importations (EDD-TVA-03, commun)** : assiette de 50 % des 110 Mt d'émissions importées pour la demande finale (SDES 2024, hypothèse sur la part), réaction de 5 à 20 % de l'assiette selon le scénario (borne : fuites de carbone de 5 à 30 %, Trésor-Éco n° 280), dont la moitié relocalisée en France à l'intensité de ecologie.intensite_relocalisee. Recette non comptée (rendement constant). Même lecture pour Philippe, Retailleau et Le Pen, qui proposent un ajustement ou une taxe carbone aux frontières : sans autre effet que sur les émissions importées et la relocalisation. Mélenchon (taxe kilométrique aux frontières) reste comptée comme recette annoncée.
 - **Effet** (médian, 2037, Écologie de droite) : émissions territoriales 3,97 t par habitant, empreinte 7,08 t (statu quo 7,14 t).
 - **Conséquence à connaître** : la relocalisation ajoute des émissions sur le territoire. Pour Philippe en prudent, l'effet sur les émissions territoriales devient positif (+0,7 Mt) alors que l'empreinte baisse : le test des émissions le lit désormais sur l'empreinte.
+
+## Arbitrages sur les niches (15/12/2026)
+
+- Gardées : régime mère-fille et taxe au tonnage ; impôt sur le revenu (niches maintenues) ; épargne ; outre-mer ; agriculture (gagnante avec le barème carbone).
+- Autres niches de l'IS : lues comme absorbées par la déduction immédiate des investissements (hypothèse, non chiffrée).
+- TICPE : aucune exemption, tout bascule dans la TVA écologique.
+- Niches du logement supprimées (EDD-LOG-03, ≈ 2,0 Md€ médian, source : Jaune « Logement » PLF 2026) ; Pinel gardé (droits acquis, 1,3 Md€ éteint).
+- Régimes spéciaux : suppression décidée, pas encore chiffrée (subvention d'équilibre 2026 ≈ 6 Md€ : SNCF 3,2, RATP 0,9, mines 0,8, marins 0,8 ; IEG hors mission).
