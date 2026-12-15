@@ -328,4 +328,4 @@ programmes, et la microsimulation reste à faire.
 - Autres niches de l'IS : lues comme absorbées par la déduction immédiate des investissements (hypothèse, non chiffrée).
 - TICPE : aucune exemption, tout bascule dans la TVA écologique.
 - Niches du logement supprimées (EDD-LOG-03, ≈ 2,0 Md€ médian, source : Jaune « Logement » PLF 2026) ; Pinel gardé (droits acquis, 1,3 Md€ éteint).
-- Régimes spéciaux : suppression décidée, pas encore chiffrée (subvention d'équilibre 2026 ≈ 6 Md€ : SNCF 3,2, RATP 0,9, mines 0,8, marins 0,8 ; IEG hors mission).
+- Régimes spéciaux (décision du 15/12/2026) : mêmes règles que la réforme générale, les nés avant 1979 gardent leur régime, les autres passent au socle universel. Aucune ligne ajoutée ; subvention d'équilibre 2026 ≈ 6 Md€ (SNCF 3,2, RATP 0,9, mines 0,8, marins 0,8 ; IEG hors mission) ; le modèle ne distingue pas ces régimes dans le bloc retraites (non vérifié).
