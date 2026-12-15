@@ -118,12 +118,13 @@ ecologie_de_droite_mesures:
     source: "Encadrement : aides au poste de l'insertion par l'activité économique ≈ 1,5 Md€, parcours emploi compétences ≈ 0,4 Md€, aides de France Travail ≈ 0,3 Md€ (PLF 2026, mission Travail et emploi) ; 138 500 salariés en insertion fin 2024 (Dares)"
     note: "Emplois perdus : canal de programme.py (« Subventions à l'emploi supprimées »)."
   aides_entreprises:
-    valeur: {id: EDD-ETA-04, instrument: capital_entreprises, libelle: "Aides aux entreprises devenues inutiles avec la fin des impôts de production", poste: recettes, moteur: pib, debut: 2029, plein: 2030,
-             montant: {crise: 0.5, prudent: 1.0, median: 1.5, optimiste: 2.0}}
+    valeur: {id: EDD-ETA-04, instrument: capital_entreprises, libelle: "Aides directes aux entreprises supprimées (hors énergie et défense) : devenues inutiles avec la fin des impôts de production", poste: recettes, moteur: pib, debut: 2029, plein: 2031,
+             montant: {crise: 4.0, prudent: 7.0, median: 10.0, optimiste: 13.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Même encadrement que lisnard_mesures.subventions (aides compensant des charges : 2 à 8 Md€) ; le texte ne les liste pas"
+    source: "Jaune « Aides publiques aux entreprises » (octobre 2026, relayé par Vie publique) : aides budgétaires directes 24,3 Md€ en 2024, périmètre socle 59,8 Md€ (dépenses fiscales 27,1, exonérations ciblées 4,5, aides financières 3,9). Retrait de ce qui est déjà compté (aide à l'apprentissage ≈ 3,5 Md€, subventions à l'emploi ≈ 2,2 Md€) : ≈ 18,6 Md€ ; énergie et défense non ventilées, non retirées précisément"
+    note: "Remplace le forfait de 1,5 Md€ (15/12/2026, demande d'Adrien : suppression de toutes les aides directes hors énergie et défense). Hypothèse : 20 à 70 % des ≈ 18,6 Md€ restants sont réellement supprimés (le reste relève de l'énergie, de la défense, de France 2030 repris par le fonds ou n'est pas supprimable). Ventilation par programme à établir dans le PLF 2027. Effet sur l'investissement et l'emploi de ces aides non modélisé."
 
   # ---------------------------------------------------------------------------------- 3. TVA écologique et santé
   tva_ecologique_depart:
