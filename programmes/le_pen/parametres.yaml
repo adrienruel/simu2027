@@ -789,6 +789,12 @@ le_pen_mesures:
 # Même méthode que tondelier_ecologie (moteur/ecologie/emissions.profil, lu par ProgrammeSimple.mesures_ecologie).
 # Négatif : émissions évitées. Prudence : dans le prudent, l'effet favorable au climat est le plus faible.
 le_pen_ecologie:
+  accise_importations:
+    valeur: {id: "RN-ECO-02", libelle: "Taxe carbone aux frontières (le protectionnisme ciblé et le moratoire sur les accords de libre-échange ne sont pas chiffrés)", debut: 2029, plein: 2035}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Mesure du programme (voir mesures.yaml) ; assiette, réaction et relocalisation : ecologie.accise_importations (commun, même lecture pour tous les programmes qui proposent un ajustement carbone aux frontières)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : pour tous les programmes qui en parlent). Lecture commune : accise sur le carbone des biens importés, sans recette comptée (le programme ne la chiffre pas), effet sur les seules émissions importées et la relocalisation."
   tva_energie:
     valeur: {id: RN-FIS-01, libelle: "TVA à 5,5 % sur l'énergie : carburants, gaz et fioul moins chers", secteur: transports, debut: 2028, plein: 2032, effet_mt: {crise: 6.0, prudent: 5.0, median: 3.5, optimiste: 2.5}}
     unite: mt_co2e

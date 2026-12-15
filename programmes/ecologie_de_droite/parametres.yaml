@@ -493,6 +493,18 @@ ecologie_de_droite_calcul:
     statut: HYPOTHESE
     source: "Manifeste, proposition 3 : valeur de l'action pour le climat (France Stratégie, rapport Quinet actualisé en 2025) : 269 € la tonne en 2029, 315 en 2030, 393 en 2037, en euros de 2026, sur tous les usages ; carburants ≈ 110 % → 98 % du prix hors taxe, gaz et fioul ≈ 40 % → 70 %, électricité ≈ 37 % → 5,5 % ; la hausse après 2029 n'est pas compensée"
     note: "Prix prolongé après 2037 par la pente de 2030-2037 (11,1 € par an). Recette en plus de la hausse non compensée = prix × émissions du programme − 269 × émissions du statu quo (transports, bâtiments, agriculture, aérien international au départ de France ≈ 20 Mt), l'érosion de l'assiette étant comptée des deux côtés ; le statu quo du noyau fait suivre le PIB aux accises (pas d'érosion) : écart de méthode signalé."
+  fonds_vert_part:
+    valeur: {crise: 0.0, prudent: 0.1, median: 0.2, optimiste: 0.3}
+    unite: taux
+    statut: HYPOTHESE
+    source: "Écart = émissions territoriales du statu quo − plafond des budgets carbone (décret n° 2026-636 du 16 juillet 2026 : 194 Mt par an pour 2034-2038, puis ligne droite vers l'objectif de 2050) ; environ 94 Mt en 2037 au médian"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien) : part de l'écart que comble la partie verte du fonds (nucléaire, réseaux, renouvelables, industrie verte, décarbonation) ; choix d'Adrien, pas une valeur d'étude. Les six EPR2 sont déjà dans le statu quo : seul le supplément d'investissement compte. Adrien : on peut augmenter tant que le fonds a l'argent et qu'il y a des projets."
+  fonds_vert:
+    valeur: {debut: 2035, plein: 2050, secteurs: {transports: 0.4, batiments: 0.3, industrie: 0.3}, eur_par_t_fossile_evite: 300.0}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Besoins d'investissement bas carbone : +110 Md€ par an en brut, +63 Md€ en net d'ici 2030 (Trésor-Éco n° 342, avril 2024), sans ventilation par secteur ; le prix hors taxes d'une tonne de CO2 fossile importée est approché par le contenu carbone du repo (ecologie.reponse_prix, ≈ 1,3 kg par euro TTC pour les carburants) corrigé des taxes"
+    note: "Montée en charge de 2035 à 2050 (le fonds ne change d'échelle qu'avec l'épargne, puis les participations de l'État à partir de 2047). Répartition entre secteurs : hypothèse. 300 € par tonne de CO2 fossile évitée : importation en moins, ajoutée à la demande intérieure (hypothèse non sourcée, ordre de grandeur)."
 
 ecologie_de_droite_chomage:
   reforme:
@@ -521,6 +533,12 @@ ecologie_de_droite_canaux:
     note: "IA dans l'administration (achetée à des entreprises françaises), sans montant : barème commun."
 
 ecologie_de_droite_ecologie:
+  accise_importations:
+    valeur: {id: "EDD-TVA-03", libelle: "Accise sur le carbone des biens manufacturés et des véhicules importés hors de l'Union, à partir de 2029", debut: 2029, plein: 2035}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Manifeste, proposition 3 (paragraphe sur le carbone des produits importés) ; assiette, réaction et relocalisation : ecologie.accise_importations (commun)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Recette non comptée : le manifeste prévoit un rendement constant (TVA et accises rapportent ce que rapportent les taxes remplacées)."
   renouvelables:
     valeur: {id: "EDD-ENE-01", libelle: "Plus de contrats de soutien aux renouvelables après 2028", secteur: "energie", debut: 2029, plein: 2035, suit_intensite: false, effet_mt: {crise: 2.5, prudent: 1.5, median: 0.8, optimiste: 0.3}}
     unite: mt_co2e

@@ -77,11 +77,26 @@ ecologie:
     source: "SNBC-2 : environ 80 Mt d'émissions brutes en 2050 pour la neutralité carbone"
     note: "Après le cinquième budget (2034-2038), trajectoire droite jusqu'à cette valeur en 2050, puis stable. À remplacer par la valeur de la SNBC-3 si elle en publie une."
 
+  accise_importations:
+    valeur: {final_mt_2024: 110.0, part_assiette: 0.5, part_relocalisee: 0.5}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "SDES, empreinte carbone de la France de 1990 à 2024 (octobre 2025), section 3.1 : 284 Mt d'émissions importées nettes en 2024, dont 110 Mt dans des biens et services produits à l'étranger pour la demande finale (174 Mt dans la production française)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien). Part de l'assiette (biens manufacturés et véhicules hors alimentation, énergie et services) : 50 % des 110 Mt, faute de ventilation publiée par produit (hypothèse). Part relocalisée en France : 50 % (hypothèse ; intensité de la production relocalisée : ecologie.intensite_relocalisee)."
+  accise_importations_reaction:
+    valeur: {crise: 0.05, prudent: 0.10, median: 0.15, optimiste: 0.20}
+    unite: taux
+    statut: HYPOTHESE
+    source: "Borne : taux de fuite de carbone de 5 à 30 % des émissions évitées, environ 20 % ex post pour le marché européen (Trésor-Éco n° 280, mars 2021). Une accise qui évite 80 % de la fuite d'un statu quo sans accise donne 15 % de l'assiette au médian"
+    note: "Part de l'assiette évitée à plein effet (2035). Choix de l'hypothèse, pas une valeur d'étude : aucune étude citée ne donne la réaction des importations françaises à un prix du carbone sur les produits finis."
+
+# `nucleaire` (moteur/nucleaire.py, moteur/canaux_declares.py) : budget, prix de l'électricité, électrification.
+
 # --- Nouveau nucléaire (27/11/2026, demande d'Adrien) -------------------------------------------------------------
 # « Pour ceux qui ne disent rien, il faut intégrer les nouveaux EPR qui vont être livrés, avec la conséquence sur le
 # prix de l'électricité et la décarbonation. » Le statu quo compte les six EPR2 décidés (calendrier, prêt bonifié,
 # contrat pour différence) ; un programme qui en ajoute, n'en veut pas ou sort du nucléaire passe par le canal commun
-# `nucleaire` (moteur/nucleaire.py, moteur/canaux_declares.py) : budget, prix de l'électricité, électrification.
+
 nucleaire:
   epr2:
     valeur: {nombre_statu_quo: 6, puissance_gw: 1.67, facteur_charge: 0.80, debut_financement: 2027, debut_supplementaires: 2029,

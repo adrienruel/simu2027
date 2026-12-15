@@ -369,6 +369,12 @@ retailleau_enveloppe:
 # Même méthode que tondelier_ecologie (moteur/ecologie/emissions.profil, lu par ProgrammeSimple.mesures_ecologie).
 # Négatif : émissions évitées. Prudence : dans le prudent, l'effet favorable au climat est le plus faible.
 retailleau_ecologie:
+  accise_importations:
+    valeur: {id: "RET-CLI-03", libelle: "Ajustement carbone aux frontières étendu aux biens manufacturés importés", debut: 2029, plein: 2035}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Mesure du programme (voir mesures.yaml) ; assiette, réaction et relocalisation : ecologie.accise_importations (commun, même lecture pour tous les programmes qui proposent un ajustement carbone aux frontières)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : pour tous les programmes qui en parlent). Lecture commune : accise sur le carbone des biens importés, sans recette comptée (le programme ne la chiffre pas), effet sur les seules émissions importées et la relocalisation."
   maprimerenov:
     valeur: {id: "RET-CUL-01", libelle: "MaPrimeRénov' supprimée", secteur: "batiments", debut: 2028, plein: 2050, effet_mt: {crise: 1.52, prudent: 1.19, median: 0.85, optimiste: 0.68}}
     unite: mt_co2e

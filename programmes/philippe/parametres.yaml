@@ -455,6 +455,12 @@ philippe_enveloppe:
 # Même méthode que tondelier_ecologie (moteur/ecologie/emissions.profil, lu par ProgrammeSimple.mesures_ecologie).
 # Négatif : émissions évitées. Prudence : dans le prudent, l'effet favorable au climat est le plus faible.
 philippe_ecologie:
+  accise_importations:
+    valeur: {id: "PHI-CLI-02", libelle: "Prix du carbone aux frontières de l'UE : accise sur le carbone des biens importés", debut: 2029, plein: 2035}
+    unite: sans_unite
+    statut: HYPOTHESE
+    source: "Mesure du programme (voir mesures.yaml) ; assiette, réaction et relocalisation : ecologie.accise_importations (commun, même lecture pour tous les programmes qui proposent un ajustement carbone aux frontières)"
+    note: "Ajouté le 15/12/2026 (demande d'Adrien : pour tous les programmes qui en parlent). Lecture commune : accise sur le carbone des biens importés, sans recette comptée (le programme ne la chiffre pas), effet sur les seules émissions importées et la relocalisation."
   vehicules_occasion:
     valeur: {id: "PHI-CLI-03", libelle: "Mêmes aides pour un véhicule électrique d'occasion que neuf", secteur: "transports", debut: 2028, plein: 2032, fin_debut: 2035, fin: 2045, effet_mt: {crise: -0.08, prudent: -0.11, median: -0.17, optimiste: -0.22}}
     unite: mt_co2e

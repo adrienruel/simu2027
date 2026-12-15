@@ -233,7 +233,7 @@ d'équivalent dans l'impôt unique et n'est pas rétabli.
    si les employeurs baissaient le coût pour garder le net (« embaucher coûte moins cher »), la base serait plus petite et
    la perte plus grande.
 2. **Effets d'offre et de demande extrapolés.** Le canal commun de l'offre de travail est calé sur des réformes de
-   quelques Md€ ; il est appliqué ici à une baisse de ≈ 190 Md€. Le multiplicateur compte le déficit plus large comme une
+   quelques Md€ ; il est appliqué ici à une baisse du coût du travail de l'ordre de 4 points de PIB (≈ 130 à 140 Md€). Le multiplicateur compte le déficit plus large comme une
    relance (+690 000 emplois en 2037) : un programme moins financé « gagne » ainsi de l'activité. Le fonds de
    capitalisation dans la macro est signalé comme un « effet haut » dans tout le comparateur (+48 Md€ de PIB en 2037).
 3. **Gel des pensions** : l'économie (≈ 55 à 60 Md€ nets des prélèvements en 2037) suppose un gel tenu vingt ans sans rattrapage ; les sous-indexations
@@ -310,3 +310,14 @@ d'équivalent dans l'impôt unique et n'est pas rétabli.
 
 Ce chiffrage est un premier passage : les fourchettes sans source sont à relire mesure par mesure, comme pour les autres
 programmes, et la microsimulation reste à faire.
+
+## Économies de dépenses ajoutées le 15/12/2026
+
+À la demande d'Adrien : produits de santé maîtrisés (1,9 Md€), MaPrimeRénov' supprimée de l'État (2,1 Md€ au niveau de 2027 ; le fonds la reprend, hors administrations publiques), revalorisations conventionnelles gelées (0,6), FCTVA réduit (0,3), CESE supprimé (0,03). Pass Culture gardé. Le déficit médian passe de 6,06 à 5,94 % du PIB en 2037 et de 4,33 à 4,11 % en 2050. Montants de la Cour des comptes (rapport du 9 novembre 2026), lus à travers des résumés (Ifrap, Aladom), pas dans le PDF.
+
+## Partie verte du fonds et accise carbone sur les importations (15/12/2026)
+
+- **Partie verte du fonds (EDD-FON-01)** : le fonds comble une part de l'écart entre les émissions du statu quo et le plafond des budgets carbone (décret n° 2026-636 du 16 juillet 2026 : 194 Mt par an pour 2034-2038, puis ligne droite vers 2050) : 0 % en crise, 10 % en prudent, 20 % au médian, 30 % en optimiste (choix d'Adrien), montée de 2035 à 2050, répartie entre transports (40 %), bâtiments (30 %) et industrie (30 %). Les six EPR2 sont déjà dans le statu quo : seul le supplément d'investissement compte. Les importations fossiles évitées (300 € par tonne, hypothèse non sourcée) ajoutent de la demande intérieure. Besoins d'investissement : +110 Md€ par an en brut, +63 en net d'ici 2030 (Trésor-Éco n° 342), sans ventilation par secteur.
+- **Accise carbone sur les importations (EDD-TVA-03, commun)** : assiette de 50 % des 110 Mt d'émissions importées pour la demande finale (SDES 2024, hypothèse sur la part), réaction de 5 à 20 % de l'assiette selon le scénario (borne : fuites de carbone de 5 à 30 %, Trésor-Éco n° 280), dont la moitié relocalisée en France à l'intensité de ecologie.intensite_relocalisee. Recette non comptée (rendement constant). Même lecture pour Philippe, Retailleau et Le Pen, qui proposent un ajustement ou une taxe carbone aux frontières : sans autre effet que sur les émissions importées et la relocalisation. Mélenchon (taxe kilométrique aux frontières) reste comptée comme recette annoncée.
+- **Effet** (médian, 2037, Écologie de droite) : émissions territoriales 3,97 t par habitant, empreinte 7,08 t (statu quo 7,14 t).
+- **Conséquence à connaître** : la relocalisation ajoute des émissions sur le territoire. Pour Philippe en prudent, l'effet sur les émissions territoriales devient positif (+0,7 Mt) alors que l'empreinte baisse : le test des émissions le lit désormais sur l'empreinte.

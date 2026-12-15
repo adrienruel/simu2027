@@ -131,7 +131,7 @@ mesures:
 - id: RET-CLI-03
   intitule: Ajustement carbone aux frontières étendu
   source: Produire plus pour vivre mieux (19/02/2026), p. 25
-  traitement: hors budget national
+  traitement: retailleau_ecologie.accise_importations (émissions importées seulement)
 - id: RET-CLI-04
   intitule: Moratoire de dix ans sur la RE2020
   source: Se loger mieux et moins cher (28/05/2026), p. 16
