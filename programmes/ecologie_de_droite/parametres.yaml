@@ -119,12 +119,12 @@ ecologie_de_droite_mesures:
     note: "Emplois perdus : canal de programme.py (« Subventions à l'emploi supprimées »)."
   aides_entreprises:
     valeur: {id: EDD-ETA-04, instrument: capital_entreprises, libelle: "Aides directes aux entreprises supprimées (hors énergie et défense) : devenues inutiles avec la fin des impôts de production", poste: recettes, moteur: pib, debut: 2029, plein: 2031,
-             montant: {crise: 4.0, prudent: 7.0, median: 10.0, optimiste: 13.0}}
+             montant: {crise: 4.0, prudent: 6.0, median: 8.0, optimiste: 10.0}}
     unite: md_eur
     annee_euros: 2026
     statut: HYPOTHESE
-    source: "Jaune « Aides publiques aux entreprises » (octobre 2026, relayé par Vie publique) : aides budgétaires directes 24,3 Md€ en 2024, périmètre socle 59,8 Md€ (dépenses fiscales 27,1, exonérations ciblées 4,5, aides financières 3,9). Retrait de ce qui est déjà compté (aide à l'apprentissage ≈ 3,5 Md€, subventions à l'emploi ≈ 2,2 Md€) : ≈ 18,6 Md€ ; énergie et défense non ventilées, non retirées précisément"
-    note: "Remplace le forfait de 1,5 Md€ (15/12/2026, demande d'Adrien : suppression de toutes les aides directes hors énergie et défense). Hypothèse : 20 à 70 % des ≈ 18,6 Md€ restants sont réellement supprimés (le reste relève de l'énergie, de la défense, de France 2030 repris par le fonds ou n'est pas supprimable). Ventilation par programme à établir dans le PLF 2027. Effet sur l'investissement et l'emploi de ces aides non modélisé."
+    source: "Jaune « Aides publiques aux entreprises » (octobre 2026, relayé par Vie publique) : aides budgétaires directes 24,3 Md€ en 2024 (périmètre socle 59,8 Md€). Retraits : aides aux employeurs d'alternants 4,4 Md€ (EDD-EMP-09), énergie ≈ 4,0 Md€ (67 % de 6,0 Md€ de charges de service public budgétaires), France 2030 et PIA 2,4 Md€ (fonds souverain), subventions à l'emploi ≈ 2,2 Md€ (EDD-EMP-03) : reste ≈ 11,3 Md€, défense non ventilée"
+    note: "Remplace le forfait de 1,5 Md€ (15/12/2026, demande d'Adrien : suppression de toutes les aides directes hors énergie et défense). Hypothèse : 35 à 90 % des ≈ 11,3 Md€ restants sont réellement supprimés (le reste : défense, agriculture, outre-mer, culture, non ventilés dans le jaune). Ventilation ligne à ligne (annexe 1 du jaune, p. 48) non lue. Effet sur l'investissement et l'emploi de ces aides non modélisé."
 
   # ---------------------------------------------------------------------------------- 3. TVA écologique et santé
   tva_ecologique_depart:
